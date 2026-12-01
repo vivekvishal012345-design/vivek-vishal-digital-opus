@@ -54,6 +54,7 @@ export function Nav() {
     setOpen(false);
   }, [pathname]);
 
+  const isMarketsWorld = pathname.startsWith("/markets");
   const isActive = (to: string) =>
     to === "/" ? pathname === "/" : pathname === to || pathname.startsWith(to + "/");
 
@@ -65,7 +66,7 @@ export function Nav() {
       />
       <header
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-          scrolled || open ? "glass border-b border-border" : "bg-transparent"
+          scrolled || open ? isMarketsWorld ? "border-b border-[color:var(--world-line)] bg-[color:var(--background)]/85 backdrop-blur-xl" : "glass border-b border-border" : "bg-transparent"
         }`}
       >
         <nav className="container-x flex h-16 items-center justify-between gap-4">
@@ -102,7 +103,12 @@ export function Nav() {
             })}
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex min-w-0 items-center gap-2">
+            {isMarketsWorld && (
+              <span className="hidden items-center gap-2 border-l border-[color:var(--world-line)] pl-3 font-mono text-[9px] uppercase tracking-[0.16em] text-[color:var(--royal)] xl:inline-flex">
+                <span className="h-1.5 w-1.5 rounded-full bg-current" /> Intelligence Terminal
+              </span>
+            )}
             {mounted && (
               <button
                 onClick={toggle}
