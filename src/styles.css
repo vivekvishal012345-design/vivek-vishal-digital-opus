@@ -184,3 +184,177 @@
 @utility tabular {
   font-variant-numeric: tabular-nums lining-nums;
 }
+
+
+/* -------------------------------------------------------------------------
+   THE WORLDS — one shared identity, distinct atmospheres for every section.
+   Each route receives its own palette, light, texture and typographic mood.
+   ------------------------------------------------------------------------- */
+.world-shell {
+  --accent: color-mix(in oklab, var(--royal) 18%, var(--background));
+  background-color: color-mix(in oklab, var(--background) 97%, var(--royal) 3%);
+  --world-glow: color-mix(in oklab, var(--royal) 22%, transparent);
+  --world-line: color-mix(in oklab, var(--royal) 24%, var(--border));
+  position: relative;
+  isolation: isolate;
+  transition: background-color 500ms ease, color 500ms ease;
+}
+.world-shell::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: min(76vh, 760px);
+  z-index: -1;
+  pointer-events: none;
+  opacity: .78;
+  background:
+    radial-gradient(ellipse at 78% 5%, var(--world-glow), transparent 48%),
+    linear-gradient(180deg, color-mix(in oklab, var(--background) 88%, transparent), transparent 88%);
+}
+.world-shell > main,
+.world-shell > footer { position: relative; z-index: 1; }
+.world-shell h1 { text-wrap: balance; }
+.world-shell a { text-underline-offset: .22em; }
+
+/* Gateway — the common threshold: deep blue, quiet geometry. */
+.world-gateway {
+  --royal: oklch(0.66 0.16 248);
+  --world-glow: oklch(0.52 0.19 250 / 22%);
+}
+.world-gateway::before {
+  background:
+    radial-gradient(ellipse at 50% 0%, oklch(0.48 0.19 250 / 25%), transparent 52%),
+    linear-gradient(180deg, transparent, var(--background));
+}
+
+/* Markets — a disciplined intelligence terminal: ink, teal and grid lines. */
+.world-markets {
+  --royal: oklch(0.72 0.13 174);
+  --world-glow: oklch(0.48 0.13 174 / 20%);
+  --world-line: oklch(0.72 0.13 174 / 22%);
+}
+.world-markets::before {
+  background-image:
+    linear-gradient(var(--world-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--world-line) 1px, transparent 1px),
+    radial-gradient(ellipse at 80% 0%, var(--world-glow), transparent 55%);
+  background-size: 54px 54px, 54px 54px, auto;
+  mask-image: linear-gradient(to bottom, black, transparent 82%);
+  opacity: .32;
+}
+.world-markets h1, .world-markets h2, .world-markets h3 {
+  font-family: var(--font-sans);
+  letter-spacing: -.045em;
+}
+
+/* Writing — warm editorial desk: paper light, ink and an amber reading lamp. */
+.world-writing {
+  --royal: oklch(0.72 0.13 68);
+  --world-glow: oklch(0.65 0.13 72 / 20%);
+}
+.world-writing::before {
+  background:
+    radial-gradient(ellipse at 15% 8%, oklch(0.68 0.13 68 / 16%), transparent 48%),
+    repeating-linear-gradient(0deg, transparent 0 31px, color-mix(in oklab, var(--foreground) 3%, transparent) 32px);
+  opacity: .5;
+}
+.world-writing h1, .world-writing h2, .world-writing h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: -.035em;
+}
+
+/* Library — archival atmosphere: plum shadows and quiet catalogue lines. */
+.world-library {
+  --royal: oklch(0.69 0.11 320);
+  --world-glow: oklch(0.48 0.12 320 / 23%);
+}
+.world-library::before {
+  background:
+    radial-gradient(ellipse at 88% 12%, var(--world-glow), transparent 50%),
+    linear-gradient(90deg, transparent 0 7%, color-mix(in oklab, var(--royal) 8%, transparent) 7.1% 7.25%, transparent 7.35%);
+}
+.world-library h1, .world-library h2, .world-library h3 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Photography — gallery silence: cool charcoal, silver and a cinematic vignette. */
+.world-photography {
+  --royal: oklch(0.78 0.07 220);
+  --world-glow: oklch(0.62 0.07 225 / 18%);
+}
+.world-photography::before {
+  height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% 0%, var(--world-glow), transparent 56%),
+    radial-gradient(ellipse at 50% 55%, transparent 35%, color-mix(in oklab, black 20%, transparent) 100%);
+}
+.world-photography h1, .world-photography h2, .world-photography h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+/* Projects — the workshop: violet light, modular geometry and sharper edges. */
+.world-projects {
+  --royal: oklch(0.72 0.17 292);
+  --world-glow: oklch(0.55 0.18 292 / 23%);
+}
+.world-projects::before {
+  background:
+    linear-gradient(135deg, transparent 0 48%, color-mix(in oklab, var(--royal) 7%, transparent) 48.1% 48.3%, transparent 48.4%),
+    radial-gradient(ellipse at 85% 0%, var(--world-glow), transparent 50%);
+}
+.world-projects .card-elevated { border-radius: 1rem; }
+
+/* Work — a tailored professional environment: steel blue and precise rules. */
+.world-work {
+  --royal: oklch(0.68 0.12 238);
+  --world-glow: oklch(0.48 0.13 238 / 20%);
+}
+.world-work::before {
+  background:
+    linear-gradient(90deg, var(--world-line) 1px, transparent 1px),
+    radial-gradient(ellipse at 75% 0%, var(--world-glow), transparent 52%);
+  background-size: 12.5% 100%, auto;
+  opacity: .22;
+}
+
+/* Now — a field journal: sage green and open, organic light. */
+.world-now {
+  --royal: oklch(0.70 0.11 150);
+  --world-glow: oklch(0.52 0.12 150 / 20%);
+}
+.world-now::before {
+  background:
+    radial-gradient(ellipse at 8% 12%, var(--world-glow), transparent 42%),
+    radial-gradient(ellipse at 95% 28%, color-mix(in oklab, var(--royal) 10%, transparent), transparent 40%);
+}
+.world-now h1, .world-now h2, .world-now h3 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Principles — the manifesto: oxblood accent, strong type, deliberate contrast. */
+.world-principles {
+  --royal: oklch(0.68 0.15 20);
+  --world-glow: oklch(0.48 0.16 20 / 20%);
+}
+.world-principles::before {
+  background:
+    linear-gradient(135deg, color-mix(in oklab, var(--royal) 8%, transparent), transparent 42%),
+    radial-gradient(ellipse at 100% 0%, var(--world-glow), transparent 50%);
+}
+.world-principles h1 { letter-spacing: -.055em; }
+
+/* Contact — a clear signal: cool cyan, generous negative space. */
+.world-contact {
+  --royal: oklch(0.73 0.12 205);
+  --world-glow: oklch(0.55 0.14 205 / 22%);
+}
+.world-contact::before {
+  background:
+    radial-gradient(ellipse at 50% 0%, var(--world-glow), transparent 52%),
+    linear-gradient(180deg, color-mix(in oklab, var(--royal) 4%, transparent), transparent 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .world-shell { transition: none; }
+}

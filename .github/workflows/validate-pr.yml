@@ -1,0 +1,23 @@
+name: Validate pull request
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: ["design/**"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bunx vite build

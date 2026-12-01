@@ -50,7 +50,7 @@ export function Contact() {
           <div className="card-elevated card-elevated-hover flex items-center gap-4 p-5">
             <a
               href={`mailto:${EMAIL}`}
-              className="flex min-w-0 flex-1 items-center gap-4 focus-visible:outline-none"
+              className="flex min-w-0 flex-1 items-center gap-4 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--royal)] focus-visible:ring-offset-4 focus-visible:ring-offset-[color:var(--card)]"
               aria-label={`Email ${EMAIL}`}
             >
               <div className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-[color:var(--royal)]/12 text-[color:var(--royal)]">
@@ -135,8 +135,8 @@ export function Contact() {
             />
           </label>
           <div className="mt-5 flex items-center justify-between gap-3">
-            <p className="text-xs text-muted-foreground">
-              {sent ? "Opening your email client…" : "I usually reply within two business days."}
+            <p className="text-xs text-muted-foreground" aria-live="polite">
+              {sent ? "Your email app should open with the message ready to send. If it doesn’t, email hello@vivekvishal.com directly." : "I usually reply within two business days."}
             </p>
             <button
               type="submit"

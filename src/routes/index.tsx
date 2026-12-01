@@ -1,65 +1,34 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
-import { ArrowUpRight, MapPin } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, BriefcaseBusiness, Camera, Compass, Mail, PenLine, TrendingUp, Wrench } from "lucide-react";
 import { SiteChrome } from "@/components/portfolio/SiteChrome";
 
 const sections = [
-  {
-    to: "/work",
-    label: "Work",
-    line: "Professional experience, education, certifications, and skills.",
-  },
-  {
-    to: "/writing",
-    label: "Writing",
-    line: "Essays and notes on markets, funds, and things worth thinking about.",
-  },
-  {
-    to: "/library",
-    label: "Library",
-    line: "Books I return to, with short reflections on why they stay on the shelf.",
-  },
-  {
-    to: "/photography",
-    label: "Photography",
-    line: "A slowly growing set of photographs from travel and everyday life.",
-  },
-  {
-    to: "/projects",
-    label: "Projects",
-    line: "This site, upcoming tools, and other things I'm quietly building.",
-  },
-  {
-    to: "/now",
-    label: "Now",
-    line: "What I'm focused on this season — reading, learning, working on.",
-  },
-  {
-    to: "/principles",
-    label: "Principles",
-    line: "How I try to think, work, and hold my opinions.",
-  },
-  {
-    to: "/contact",
-    label: "Contact",
-    line: "For introductions, referrals, or a good conversation about markets.",
-  },
+  { to: "/markets", label: "Markets", line: "A research desk for Indian equities, macro signals, and cross-asset risk.", icon: TrendingUp, featured: true },
+  { to: "/writing", label: "Writing", line: "Essays and notes on markets, funds, and ideas worth thinking about.", icon: PenLine },
+  { to: "/work", label: "Work", line: "Professional experience, education, certifications, and skills.", icon: BriefcaseBusiness },
+  { to: "/library", label: "Library", line: "Books I return to, with short reflections on why they stay.", icon: BookOpen },
+  { to: "/projects", label: "Projects", line: "Tools, experiments, and things I'm quietly building.", icon: Wrench },
+  { to: "/photography", label: "Photography", line: "A growing collection from travel and everyday life.", icon: Camera },
+  { to: "/now", label: "Now", line: "What has my attention in this season of life.", icon: Compass },
+  { to: "/principles", label: "Principles", line: "The ideas and standards I try to bring to my work.", icon: ArrowUpRight },
+  { to: "/contact", label: "Contact", line: "For introductions, referrals, or a thoughtful conversation.", icon: Mail },
 ] as const;
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Vivek Vishal — Writing, Work, and a Long-Form Personal Site" },
+      { title: "Vivek Vishal — Markets, Ideas, Work" },
       {
         name: "description",
         content:
-          "The personal site of Vivek Vishal — MBA (Finance), Deputy Manager at Mahindra Manulife Mutual Fund. Writing, work, library, photography, and projects, kept in one place.",
+          "The personal website of Vivek Vishal: market research, writing, professional work, books, projects, and an evolving record of ideas.",
       },
-      { property: "og:title", content: "Vivek Vishal" },
+      { property: "og:title", content: "Vivek Vishal — Markets, Ideas, Work" },
       {
         property: "og:description",
         content:
-          "A personal site for writing, work, library, photography, and projects — from Vivek Vishal.",
+          "A personal home for market research, writing, professional work, and ideas worth returning to.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://vivekvishal.com/" },
@@ -67,8 +36,7 @@ export const Route = createFileRoute("/")({
       { name: "twitter:title", content: "Vivek Vishal" },
       {
         name: "twitter:description",
-        content:
-          "Writing, work, and a long-form personal site by Vivek Vishal.",
+        content: "Markets, ideas, work, and a life in progress.",
       },
     ],
     links: [{ rel: "canonical", href: "https://vivekvishal.com/" }],
@@ -83,10 +51,7 @@ export const Route = createFileRoute("/")({
           worksFor: { "@type": "Organization", name: "Mahindra Manulife Mutual Fund" },
           email: "hello@vivekvishal.com",
           url: "https://vivekvishal.com/",
-          alumniOf: [
-            { "@type": "CollegeOrUniversity", name: "Sarala Birla University" },
-            { "@type": "CollegeOrUniversity", name: "Ranchi University" },
-          ],
+          alumniOf: [{ "@type": "CollegeOrUniversity", name: "Sarala Birla University" }],
         }),
       },
     ],
@@ -97,128 +62,154 @@ export const Route = createFileRoute("/")({
 function Home() {
   return (
     <SiteChrome>
-      {/* Hero */}
-      <section className="relative overflow-hidden pt-36 pb-16 sm:pt-44 sm:pb-20">
+      <section className="relative overflow-hidden pb-16 pt-28 sm:pb-24 sm:pt-36 lg:pt-40">
         <div className="pointer-events-none absolute inset-0 -z-10">
-          <div className="absolute left-1/2 top-0 h-[520px] w-[900px] -translate-x-1/2 rounded-full bg-[color:var(--royal)] opacity-[0.10] blur-[130px]" />
+          <div className="absolute -top-24 right-[-10%] h-[440px] w-[640px] rounded-full bg-[color:var(--royal)] opacity-[0.11] blur-[130px]" />
           <div
-            className="absolute inset-0 opacity-[0.30]"
+            className="absolute inset-0 opacity-[0.16]"
             style={{
               backgroundImage:
-                "radial-gradient(circle at 1px 1px, color-mix(in oklab, var(--foreground) 12%, transparent) 1px, transparent 0)",
-              backgroundSize: "30px 30px",
-              maskImage: "radial-gradient(ellipse at center, black 25%, transparent 75%)",
+                "linear-gradient(to right, color-mix(in oklab, var(--foreground) 8%, transparent) 1px, transparent 1px), linear-gradient(to bottom, color-mix(in oklab, var(--foreground) 8%, transparent) 1px, transparent 1px)",
+              backgroundSize: "72px 72px",
+              maskImage: "linear-gradient(to bottom, black, transparent 78%)",
             }}
           />
         </div>
 
         <div className="container-x">
           <motion.div
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-[color:var(--surface)] px-3 py-1 text-xs text-muted-foreground"
-          >
-            <span className="relative flex h-1.5 w-1.5">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" />
-            </span>
-            The digital home of Vivek Vishal
-          </motion.div>
-
-          <motion.h1
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-            className="font-display text-5xl font-medium leading-[1.02] tracking-tight sm:text-6xl md:text-7xl lg:text-[5.5rem]"
-          >
-            Vivek Vishal
-          </motion.h1>
-
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-6 max-w-2xl text-lg leading-relaxed text-foreground/85 sm:text-xl"
-          >
-            A quiet corner of the internet for writing, work, and the things I return to.
-            Kept, slowly, as a long-term record rather than a résumé.
-          </motion.p>
-
-          <motion.div
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.25 }}
-            className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted-foreground"
+            transition={{ duration: 0.45 }}
+            className="mb-7 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.22em] text-[color:var(--royal)]"
           >
-            <span>MBA (Finance)</span>
-            <span className="h-1 w-1 rounded-full bg-border" />
-            <span>Deputy Manager, Mahindra Manulife Mutual Fund</span>
-            <span className="h-1 w-1 rounded-full bg-border" />
-            <span className="inline-flex items-center gap-1.5">
-              <MapPin className="h-3.5 w-3.5" /> India
-            </span>
+            <span className="h-px w-8 bg-[color:var(--royal)]" />
+            Markets · Ideas · Work
           </motion.div>
-        </div>
-      </section>
 
-      {/* Currently */}
-      <section className="pb-4">
-        <div className="container-x">
-          <div className="grid gap-6 border-y border-border py-8 sm:grid-cols-[10rem_minmax(0,1fr)] sm:gap-8 sm:py-10">
-            <span className="text-xs font-medium uppercase tracking-[0.18em] text-[color:var(--royal)]">
-              Currently
-            </span>
-            <p className="max-w-2xl text-base leading-relaxed text-foreground/85">
-              Deputy Manager at Mahindra Manulife Mutual Fund, full-time, Oct 2026–Present.{" "}
-              <Link to="/now" className="text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-[color:var(--royal)] hover:decoration-[color:var(--royal)]">
-                More on the Now page
-              </Link>
-              .
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Section index */}
-      <section className="pb-24 sm:pb-32">
-        <div className="container-x">
-          <div className="mb-10 flex items-end justify-between gap-6">
+          <div className="grid gap-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(16rem,0.8fr)] lg:items-end lg:gap-16">
             <div>
-              <div className="mb-3 inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.18em] text-[color:var(--royal)]">
-                <span className="h-px w-6 bg-[color:var(--royal)]" />
-                Index
-              </div>
-              <h2 className="font-display text-3xl font-medium tracking-tight sm:text-4xl">
-                The sections of this site.
-              </h2>
-            </div>
-          </div>
-
-          <ul className="divide-y divide-border border-y border-border">
-            {sections.map((s, i) => (
-              <motion.li
-                key={s.to}
-                initial={{ opacity: 0, y: 12 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-40px" }}
-                transition={{ duration: 0.4, delay: i * 0.04 }}
+              <motion.h1
+                initial={{ opacity: 0, y: 18 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
+                className="max-w-4xl font-display text-[clamp(3.5rem,11vw,7.5rem)] font-medium leading-[0.92] tracking-[-0.055em]"
+              >
+                Vivek Vishal<span className="text-[color:var(--royal)]">.</span>
+              </motion.h1>
+              <motion.p
+                initial={{ opacity: 0, y: 14 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.08 }}
+                className="mt-7 max-w-2xl text-lg leading-[1.7] text-foreground/80 sm:text-xl"
+              >
+                I work in asset management and write about markets, ideas, and the systems behind good decisions. This is a living record of the work and questions I keep returning to.
+              </motion.p>
+              <motion.div
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.16 }}
+                className="mt-8 flex flex-wrap items-center gap-3"
               >
                 <Link
-                  to={s.to}
-                  className="group grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-6 py-6 transition-colors sm:grid-cols-[13rem_minmax(0,1fr)_auto] sm:py-7"
+                  to="/markets"
+                  className="inline-flex min-h-12 items-center gap-3 rounded-full bg-[color:var(--royal)] px-5 py-3 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
                 >
-                  <span className="font-display text-2xl font-medium tracking-tight text-foreground transition-colors group-hover:text-[color:var(--royal)] sm:text-3xl">
-                    {s.label}
-                  </span>
-                  <span className="col-span-2 text-sm leading-relaxed text-muted-foreground sm:col-span-1 sm:text-base">
-                    {s.line}
-                  </span>
-                  <ArrowUpRight className="hidden h-5 w-5 text-muted-foreground transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[color:var(--royal)] sm:block" />
+                  Explore Markets <ArrowUpRight className="h-4 w-4" />
                 </Link>
-              </motion.li>
-            ))}
-          </ul>
+                <Link
+                  to="/work"
+                  className="inline-flex min-h-12 items-center gap-2 rounded-full border border-border px-5 py-3 text-sm font-medium text-foreground transition-colors hover:bg-[color:var(--surface)]"
+                >
+                  My work <ArrowRight className="h-4 w-4" />
+                </Link>
+              </motion.div>
+            </div>
+
+            <motion.aside
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.18 }}
+              className="border-l border-border pl-5 sm:pl-6 lg:mb-2"
+            >
+              <div className="text-[11px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">A little context</div>
+              <div className="mt-5 space-y-4">
+                <div>
+                  <div className="text-sm text-muted-foreground">Currently</div>
+                  <div className="mt-1 text-base leading-relaxed">Deputy Manager, Mahindra Manulife Mutual Fund</div>
+                </div>
+                <div>
+                  <div className="text-sm text-muted-foreground">Education</div>
+                  <div className="mt-1 text-base">MBA · Finance</div>
+                </div>
+                <div>
+                  <div className="text-sm text-muted-foreground">Based in</div>
+                  <div className="mt-1 text-base">India</div>
+                </div>
+              </div>
+              <Link to="/now" className="mt-6 inline-flex items-center gap-2 text-sm text-[color:var(--royal)] hover:underline">
+                What I'm focused on now <ArrowUpRight className="h-4 w-4" />
+              </Link>
+            </motion.aside>
+          </div>
+        </div>
+      </section>
+
+      <section className="container-x pb-20 sm:pb-28">
+        <div className="mb-6 flex items-end justify-between gap-4 border-b border-border pb-4">
+          <div>
+            <div className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[color:var(--royal)]">The workbench</div>
+            <h2 className="mt-2 font-display text-3xl font-medium tracking-tight sm:text-4xl">What I'm working on.</h2>
+          </div>
+          <span className="hidden pb-1 text-xs text-muted-foreground sm:block">A selection of this site</span>
+        </div>
+
+        <Link
+          to="/markets"
+          className="group relative mb-5 grid overflow-hidden rounded-2xl border border-[color:var(--royal)]/30 bg-[color:var(--surface)] p-6 transition-all hover:border-[color:var(--royal)]/70 sm:p-9 lg:grid-cols-[1fr_auto] lg:items-end"
+        >
+          <div className="pointer-events-none absolute -right-16 -top-24 h-72 w-72 rounded-full bg-[color:var(--royal)] opacity-[0.12] blur-[90px] transition-opacity group-hover:opacity-20" />
+          <div className="relative">
+            <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[color:var(--royal)]">
+              <TrendingUp className="h-4 w-4" /> Featured · Markets Desk
+            </div>
+            <h3 className="mt-5 max-w-2xl font-display text-3xl font-medium leading-tight tracking-tight sm:text-4xl">
+              Indian markets, read carefully.
+            </h3>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+              A research desk for Indian equities, macro signals, institutional flows, and cross-asset risk — with sources, timestamps, and uncertainty kept visible.
+            </p>
+          </div>
+          <span className="relative mt-7 inline-flex items-center gap-2 text-sm font-semibold text-foreground lg:mt-0">
+            Enter the desk <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
+          </span>
+        </Link>
+
+        <div className="grid gap-px overflow-hidden rounded-2xl border border-border bg-border sm:grid-cols-2">
+          {sections.filter((s) => !s.featured).map((s, i) => {
+            const Icon = s.icon;
+            return (
+              <motion.div
+                key={s.to}
+                initial={{ opacity: 0, y: 10 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-30px" }}
+                transition={{ duration: 0.35, delay: (i % 2) * 0.04 }}
+                className="bg-background"
+              >
+                <Link to={s.to} className="group flex h-full min-h-36 flex-col justify-between p-5 transition-colors hover:bg-[color:var(--surface)] sm:min-h-40 sm:p-7">
+                  <div className="flex items-center justify-between">
+                    <Icon className="h-5 w-5 text-muted-foreground transition-colors group-hover:text-[color:var(--royal)]" />
+                    <ArrowUpRight className="h-4 w-4 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[color:var(--royal)]" />
+                  </div>
+                  <div className="mt-7">
+                    <h3 className="font-display text-2xl font-medium tracking-tight">{s.label}</h3>
+                    <p className="mt-2 max-w-sm text-sm leading-relaxed text-muted-foreground">{s.line}</p>
+                  </div>
+                </Link>
+              </motion.div>
+            );
+          })}
         </div>
       </section>
     </SiteChrome>

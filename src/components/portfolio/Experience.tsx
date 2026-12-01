@@ -45,36 +45,48 @@ export function Experience() {
       intro="Where I've worked, in short."
     >
       <div className="relative">
-        <div className="absolute left-4 top-2 bottom-2 w-px bg-border sm:left-6" aria-hidden />
-        <div className="space-y-6">
+        <div
+          className="absolute bottom-3 left-[7px] top-3 w-px bg-gradient-to-b from-[color:var(--royal)]/70 via-border to-transparent sm:left-[9px]"
+          aria-hidden="true"
+        />
+        <div className="space-y-5 sm:space-y-7">
           {experienceItems.map((it, i) => (
             <motion.article
-              key={it.role}
-              initial={{ opacity: 0, x: -16 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              key={`${it.role}-${it.company}`}
+              initial={{ opacity: 0, y: 14 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.5, delay: i * 0.08, ease: [0.16, 1, 0.3, 1] }}
-              className="relative pl-12 sm:pl-16"
+              transition={{ duration: 0.5, delay: i * 0.07, ease: [0.16, 1, 0.3, 1] }}
+              className="relative pl-8 sm:pl-10"
             >
-              <span className="absolute left-[11px] top-6 h-2.5 w-2.5 rounded-full bg-[color:var(--royal)] ring-4 ring-background sm:left-[19px]" />
-              <div className="card-elevated card-elevated-hover p-6 sm:p-7">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <div>
-                    <h3 className="text-lg font-medium tracking-tight">{it.role}</h3>
-                    <p className="text-sm text-[color:var(--royal)]">{it.company}</p>
+              <span
+                className="absolute left-0 top-7 grid h-4 w-4 place-items-center rounded-full border border-[color:var(--royal)]/50 bg-background"
+                aria-hidden="true"
+              >
+                <span className="h-1.5 w-1.5 rounded-full bg-[color:var(--royal)]" />
+              </span>
+              <div className="group rounded-xl border border-border bg-[color:var(--surface)] p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-[color:var(--royal)]/40 hover:shadow-[0_16px_50px_-32px_color-mix(in_srgb,var(--royal)_35%,transparent)] sm:p-7">
+                <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+                  <div className="min-w-0">
+                    <h3 className="text-lg font-medium tracking-tight transition-colors group-hover:text-[color:var(--royal)]">
+                      {it.role}
+                    </h3>
+                    <p className="mt-1 text-sm text-muted-foreground">{it.company}</p>
                   </div>
-                  <div className="text-xs text-muted-foreground">
+                  <div className="inline-flex w-fit shrink-0 items-center rounded-full border border-border px-3 py-1 text-[11px] font-medium tabular-nums text-muted-foreground">
                     {it.period}{it.employmentType ? ` · ${it.employmentType}` : ""}
                   </div>
                 </div>
-                {it.points.length > 0 && <ul className="mt-4 space-y-2">
-                  {it.points.map((p) => (
-                    <li key={p} className="flex gap-3 text-sm text-muted-foreground">
-                      <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-[color:var(--royal)]" />
-                      {p}
-                    </li>
-                  ))}
-                </ul>}
+                {it.points.length > 0 && (
+                  <ul className="mt-5 space-y-3 border-t border-border pt-5">
+                    {it.points.map((point) => (
+                      <li key={point} className="flex gap-3 text-sm leading-relaxed text-muted-foreground">
+                        <span className="mt-[0.6rem] h-1 w-1 shrink-0 rounded-full bg-[color:var(--royal)]" />
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
             </motion.article>
           ))}
