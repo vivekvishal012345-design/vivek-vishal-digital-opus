@@ -6,15 +6,15 @@ import { useTheme } from "@/hooks/use-theme";
 
 export const navLinks = [
   { to: "/", label: "Home" },
-  { to: "/markets", label: "Markets" },
+  { to: "/markets", label: "Markets Desk" },
   { to: "/writing", label: "Writing" },
   { to: "/work", label: "Work" },
-  { to: "/library", label: "Library" },
+  { to: "/library", label: "The Library" },
   { to: "/photography", label: "Photography" },
   { to: "/projects", label: "Projects" },
   { to: "/now", label: "Now" },
   { to: "/principles", label: "Principles" },
-  { to: "/contact", label: "Contact" },
+  { to: "/contact", label: "Correspondence" },
 ] as const;
 
 const primaryLinks = ["/", "/markets", "/writing", "/work"];
