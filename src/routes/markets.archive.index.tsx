@@ -34,7 +34,7 @@ function ArchivePage() {
         </Select>
       </div>
       {groups.length === 0 ? (
-        <p className="mt-10 border-y border-border py-12 text-center text-muted-foreground">No reports published yet.</p>
+        <p className="mt-10 border-y border-border py-12 text-center text-muted-foreground">No verified report available</p>
       ) : (
         <div className="mt-10 border-t border-border">
           {groups.map((g) => (

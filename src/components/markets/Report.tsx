@@ -88,8 +88,9 @@ export function ReportView({ report }: { report: Report }) {
         <div className="text-xs font-medium uppercase tracking-[0.18em] text-[color:var(--royal)]">{meta.title}</div>
         <h1 className="mt-3 font-display text-3xl font-medium sm:text-4xl">{report.title ?? formatDate(report.date)}</h1>
         <dl className="tabular mt-4 flex flex-wrap gap-x-6 gap-y-1 text-xs text-muted-foreground">
+          <div><dt className="inline">Market session / data date </dt><dd className="inline font-medium text-foreground">{report.date} · {formatDate(report.date)} (IST)</dd></div>
           <div><dt className="inline">Data as of </dt><dd className="inline text-foreground/85">{formatIST(report.asOf)}</dd></div>
-          <div><dt className="inline">Generated </dt><dd className="inline">{formatIST(report.generatedAt)}</dd></div>
+          <div><dt className="inline">Published / generated </dt><dd className="inline">{formatIST(report.generatedAt)}</dd></div>
           {report.provisional && <StatusBadge status="provisional-report" />}
         </dl>
       </header>
@@ -174,7 +175,7 @@ export function EmptyReport({ type }: { type: ReportType }) {
   return (
     <div className="mx-auto max-w-3xl border-y border-border py-12 text-center">
       <h1 className="mb-4 font-display text-2xl">{meta.title}</h1>
-      <p className="text-foreground">No report published yet.</p>
+      <p className="text-foreground">No verified report available</p>
       <p className="mt-2 text-sm text-muted-foreground">
         {meta.schedule ? `Scheduled for ${meta.schedule} on trading days.` : "Published on an intraday basis when warranted."}
       </p>

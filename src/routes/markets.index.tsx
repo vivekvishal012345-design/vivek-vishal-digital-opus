@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ACTIVE_PUBLISHABLE_TYPES, HUB_NAME, REPORT_META } from "@/lib/markets/schema";
-import { formatIST, latestByType } from "@/lib/markets/reports";
+import { formatDate, formatIST, latestByType } from "@/lib/markets/reports";
 import { marketsHead } from "@/lib/markets/head";
 import { RecentReports } from "@/components/markets/RecentReports";
 
@@ -35,7 +35,7 @@ function MarketsOverview() {
                 <span className="font-display text-xl text-foreground transition-colors group-hover:text-[color:var(--royal)]">{meta.title}</span>
                 <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">{meta.blurb}</span>
                 <span className="tabular mt-3 block text-xs text-muted-foreground">
-                  {latest ? <>Latest: {formatIST(latest.asOf)}</> : "Not yet published"}
+                  {latest ? <>Most recent available · market session / data date {latest.date} ({formatDate(latest.date)}) · data as of {formatIST(latest.asOf)}</> : "No verified report available"}
                 </span>
                 {latest && <span className="mt-2 line-clamp-2 block text-sm text-foreground/85">{latest.conclusion}</span>}
               </span>

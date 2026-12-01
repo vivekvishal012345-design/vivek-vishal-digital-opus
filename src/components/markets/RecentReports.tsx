@@ -30,7 +30,7 @@ export function RecentReports() {
         )}
       </div>
       {shown.length === 0 ? (
-        <p className="mt-6 border-y border-border py-8 text-center text-sm text-muted-foreground">No reports published yet.</p>
+        <p className="mt-6 border-y border-border py-8 text-center text-sm text-muted-foreground">No verified report available</p>
       ) : (
         <div className="mt-6 space-y-5">
           {shown.map((g) => (
