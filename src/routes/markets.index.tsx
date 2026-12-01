@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowUpRight, Clock3, ShieldCheck, TrendingUp } from "lucide-react";
+import { motion } from "framer-motion";
+import { ArrowDownRight, ArrowUpRight, Clock3, Command, ShieldCheck, Activity, Globe2, Layers3 } from "lucide-react";
 import { ACTIVE_PUBLISHABLE_TYPES, HUB_NAME, REPORT_META } from "@/lib/markets/schema";
 import { formatDate, formatIST, latestByType } from "@/lib/markets/reports";
 import { marketsHead } from "@/lib/markets/head";
@@ -14,144 +15,172 @@ export const Route = createFileRoute("/markets/")({
   component: MarketsOverview,
 });
 
+const researchPillars = [
+  ["01", "Market structure", "Index movement, breadth, participation, volatility and leadership."],
+  ["02", "Sector & earnings", "Sector rotation, relative strength, earnings quality and valuation context."],
+  ["03", "Institutional flows", "FPI and domestic institutional activity, positioning and liquidity."],
+  ["04", "Rates & currency", "RBI and Federal Reserve expectations, bond yields and USD/INR."],
+  ["05", "Commodities", "Crude, precious metals and inputs shaping inflation and risk appetite."],
+  ["06", "Global risk", "Overseas markets, policy signals, credit conditions and cross-asset correlations."],
+] as const;
+
 function MarketsOverview() {
   return (
-    <div className="mx-auto max-w-[1320px]">
-      <header className="relative overflow-hidden border-b border-border pb-10 pt-7 sm:pb-14 sm:pt-10">
-        <div className="pointer-events-none absolute right-0 top-0 h-80 w-80 rounded-full bg-[color:var(--royal)] opacity-[0.10] blur-[110px]" />
-        <div className="relative">
-          <div className="flex flex-wrap items-center justify-between gap-3 text-[10px] font-semibold uppercase tracking-[0.22em] text-muted-foreground">
-            <span className="inline-flex items-center gap-2 text-[color:var(--royal)]"><TrendingUp className="h-4 w-4" /> {HUB_NAME}</span>
-            <span>Research · India · Daily editions</span>
-          </div>
-          <div className="mt-9 grid gap-8 lg:grid-cols-[1.3fr_.7fr] lg:items-end lg:gap-16">
-            <div>
-              <p className="text-[10px] uppercase tracking-[0.25em] text-muted-foreground">A publication for the curious investor</p>
-              <h1 className="mt-4 max-w-4xl font-display text-[clamp(3.5rem,8vw,7.5rem)] font-medium leading-[.88] tracking-[-.075em]">
-                The market is<br /><em className="font-normal text-[color:var(--royal)]">never just</em> a number.
-              </h1>
-              <p className="mt-7 max-w-2xl text-base leading-[1.85] text-muted-foreground sm:text-lg">
-                A daily research journal connecting price action to the forces beneath it — earnings, liquidity, policy, positioning and global risk.
-              </p>
+    <div className="markets-terminal mx-auto max-w-[1440px]">
+      <header className="terminal-hero relative overflow-hidden px-5 pb-12 pt-10 sm:px-8 sm:pb-16 sm:pt-14 lg:px-12 lg:pt-16">
+        <div className="terminal-grid absolute inset-0 pointer-events-none" aria-hidden="true" />
+        <div className="terminal-orbit terminal-orbit-one" aria-hidden="true" />
+        <div className="terminal-orbit terminal-orbit-two" aria-hidden="true" />
+        <div className="relative z-10">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[color:var(--world-line)] pb-4">
+            <div className="flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.24em] text-[color:var(--royal)]">
+              <span className="grid h-8 w-8 place-items-center border border-[color:var(--world-line)]"><Command className="h-4 w-4" /></span>
+              <span>{HUB_NAME}</span>
             </div>
-            <aside className="border-t border-border pt-5 lg:border-l lg:border-t-0 lg:pl-7 lg:pt-0">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[color:var(--royal)]">The publishing rhythm</p>
-              <div className="mt-5 grid grid-cols-2 gap-5">
-                <div>
-                  <span className="text-[10px] uppercase tracking-[0.16em] text-muted-foreground">Before the bell</span>
-                  <p className="mt-2 font-display text-3xl tracking-tight">09:45</p>
-                  <p className="mt-1 text-xs text-muted-foreground">The Opening Brief · IST</p>
+            <div className="flex items-center gap-2 text-[9px] uppercase tracking-[0.2em] text-muted-foreground">
+              <span className="terminal-live-dot" /> Research system · India
+            </div>
+          </div>
+
+          <div className="mt-12 grid gap-12 lg:mt-16 lg:grid-cols-[1.25fr_.75fr] lg:items-end">
+            <div>
+              <p className="terminal-kicker">Independent market intelligence / 001</p>
+              <h1 className="terminal-title mt-5 max-w-5xl">
+                The market is<br /><span>never just</span> a number.
+              </h1>
+              <p className="mt-7 max-w-2xl text-base leading-8 text-muted-foreground sm:text-lg">
+                A research system for understanding what moves Indian markets — and the capital flows, earnings, policy and global forces underneath.
+              </p>
+              <div className="mt-9 flex flex-wrap gap-3">
+                <a href="#daily-editions" className="terminal-primary-link">Enter the research desk <ArrowDownRight className="h-4 w-4" /></a>
+                <Link to="/markets/archive" className="terminal-secondary-link">Explore the archive <ArrowUpRight className="h-4 w-4" /></Link>
+              </div>
+            </div>
+
+            <aside className="terminal-console">
+              <div className="flex items-center justify-between border-b border-[color:var(--world-line)] px-4 py-3">
+                <span className="text-[9px] font-semibold uppercase tracking-[0.2em]">Publication protocol</span>
+                <span className="text-[9px] text-muted-foreground">IST / UTC+05:30</span>
+              </div>
+              <div className="grid grid-cols-2">
+                <div className="terminal-session border-r border-[color:var(--world-line)] p-4 sm:p-5">
+                  <span className="text-[9px] uppercase tracking-[0.18em] text-muted-foreground">Session 01</span>
+                  <p className="mt-3 font-mono text-3xl tracking-tight sm:text-4xl">09:45</p>
+                  <p className="mt-2 text-xs text-muted-foreground">The Opening Brief</p>
+                  <span className="mt-5 inline-flex items-center gap-2 text-[9px] uppercase tracking-[0.14em] text-[color:var(--royal)]"><span className="h-1.5 w-1.5 rounded-full bg-current" /> Morning edition</span>
                 </div>
-                <div>
-                  <span className="text-[10px] uppercase tracking-[0.16em] text-muted-foreground">After the close</span>
-                  <p className="mt-2 font-display text-3xl tracking-tight">18:00</p>
-                  <p className="mt-1 text-xs text-muted-foreground">The Market Review · IST</p>
+                <div className="terminal-session p-4 sm:p-5">
+                  <span className="text-[9px] uppercase tracking-[0.18em] text-muted-foreground">Session 02</span>
+                  <p className="mt-3 font-mono text-3xl tracking-tight sm:text-4xl">18:00</p>
+                  <p className="mt-2 text-xs text-muted-foreground">The Market Review</p>
+                  <span className="mt-5 inline-flex items-center gap-2 text-[9px] uppercase tracking-[0.14em] text-[color:var(--royal)]"><span className="h-1.5 w-1.5 rounded-full bg-current" /> Evening edition</span>
                 </div>
               </div>
-              <div className="mt-6 border-t border-border pt-4 text-xs leading-6 text-muted-foreground">
-                Each edition is timestamped. Missing data is disclosed, not filled with guesswork.
+              <div className="flex items-center gap-2 border-t border-[color:var(--world-line)] px-4 py-3 text-[10px] text-muted-foreground">
+                <ShieldCheck className="h-3.5 w-3.5 text-[color:var(--royal)]" />
+                Timestamped evidence. Explicit uncertainty. No invented figures.
               </div>
             </aside>
+          </div>
+
+          <div className="terminal-statusbar mt-14 grid grid-cols-2 gap-px border border-[color:var(--world-line)] sm:grid-cols-4">
+            <div><span>Coverage</span><strong>Indian equities</strong></div>
+            <div><span>Perspective</span><strong>Macro to micro</strong></div>
+            <div><span>Method</span><strong>Evidence first</strong></div>
+            <div><span>Cadence</span><strong>Two daily editions</strong></div>
           </div>
         </div>
       </header>
 
-      <section className="py-10 sm:py-14">
-        <div className="mb-7 flex flex-wrap items-end justify-between gap-3">
+      <section id="daily-editions" className="px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
+        <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[color:var(--royal)]">The daily editions</p>
-            <h2 className="mt-2 font-display text-3xl tracking-[-0.04em] sm:text-4xl">Two moments. One bigger picture.</h2>
+            <p className="terminal-kicker">01 / The daily intelligence cycle</p>
+            <h2 className="mt-3 font-display text-3xl tracking-tight sm:text-4xl">Two moments. One bigger picture.</h2>
           </div>
-          <span className="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.14em] text-muted-foreground"><ShieldCheck className="h-4 w-4 text-[color:var(--royal)]" /> Evidence before opinion</span>
+          <span className="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.16em] text-muted-foreground"><Activity className="h-4 w-4 text-[color:var(--royal)]" /> Verified publication only</span>
         </div>
 
         <div className="grid gap-4 lg:grid-cols-2">
-          {ACTIVE_PUBLISHABLE_TYPES.map((t) => {
+          {ACTIVE_PUBLISHABLE_TYPES.map((t, index) => {
             const meta = REPORT_META[t];
             const latest = latestByType(t);
             const morning = t === "opening-brief";
             const href = morning ? "/markets/opening-brief" : "/markets/market-review";
             return (
-              <Link key={t} to={href} className="group relative flex min-h-[25rem] flex-col overflow-hidden border border-border bg-[color:var(--surface)] p-6 transition-all hover:-translate-y-1 hover:border-[color:var(--royal)]/60 sm:p-8 lg:p-9">
-                <div className="pointer-events-none absolute -right-12 -top-16 h-64 w-64 rounded-full bg-[color:var(--royal)] opacity-[0.07] blur-[80px] transition-opacity group-hover:opacity-[0.15]" />
-                <div className="relative flex items-center justify-between border-b border-border pb-5">
-                  <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[color:var(--royal)]">{morning ? "Edition 01 / The opening" : "Edition 02 / The close"}</span>
-                  <ArrowUpRight className="h-5 w-5 text-muted-foreground transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
-                </div>
-                <div className="relative mt-8">
-                  <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.16em] text-muted-foreground"><Clock3 className="h-3.5 w-3.5" /> {meta.schedule}</div>
-                  <h3 className="mt-4 max-w-md font-display text-3xl leading-[1.04] tracking-[-0.04em] sm:text-4xl">{meta.title}</h3>
-                  <p className="mt-4 max-w-md text-sm leading-7 text-muted-foreground">{meta.blurb}</p>
-                </div>
-                <div className="relative mt-auto border-t border-border pt-5">
-                  {latest ? (
-                    <>
-                      <div className="text-[9px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">Latest verified edition</div>
-                      <div className="mt-2 text-sm tabular">{formatDate(latest.date)} <span className="text-muted-foreground">· Data as of {formatIST(latest.asOf)}</span></div>
-                      <p className="mt-2 line-clamp-2 text-sm leading-6 text-foreground/80">{latest.conclusion}</p>
-                    </>
-                  ) : (
-                    <>
-                      <div className="text-[9px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">Publication status</div>
-                      <p className="mt-2 text-sm text-muted-foreground">No verified edition has been published yet.</p>
-                    </>
-                  )}
-                </div>
-              </Link>
+              <motion.div key={t} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.55, delay: index * 0.08 }}>
+                <Link to={href} className="terminal-edition group relative flex min-h-[26rem] flex-col overflow-hidden p-6 sm:p-8">
+                  <div className="terminal-edition-mark" aria-hidden="true">{morning ? "01" : "02"}</div>
+                  <div className="relative z-10 flex items-center justify-between border-b border-[color:var(--world-line)] pb-5">
+                    <span className="text-[9px] font-semibold uppercase tracking-[0.22em] text-[color:var(--royal)]">{morning ? "Before the bell / Morning" : "After the close / Evening"}</span>
+                    <ArrowUpRight className="h-5 w-5 text-muted-foreground transition-transform group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[color:var(--royal)]" />
+                  </div>
+                  <div className="relative z-10 mt-8">
+                    <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.15em] text-muted-foreground"><Clock3 className="h-3.5 w-3.5" /> {meta.schedule}</div>
+                    <h3 className="mt-4 max-w-xl font-display text-3xl leading-[1.04] tracking-tight sm:text-4xl">{meta.title}</h3>
+                    <p className="mt-4 max-w-lg text-sm leading-7 text-muted-foreground">{meta.blurb}</p>
+                  </div>
+                  <div className="relative z-10 mt-auto border-t border-[color:var(--world-line)] pt-5">
+                    {latest ? (
+                      <>
+                        <div className="text-[9px] uppercase tracking-[0.18em] text-muted-foreground">Latest verified edition</div>
+                        <div className="mt-2 font-mono text-xs">{formatDate(latest.date)} <span className="text-muted-foreground">· Data as of {formatIST(latest.asOf)}</span></div>
+                        <p className="mt-2 line-clamp-2 text-sm leading-6 text-foreground/80">{latest.conclusion}</p>
+                      </>
+                    ) : (
+                      <>
+                        <div className="text-[9px] uppercase tracking-[0.18em] text-muted-foreground">Publication status</div>
+                        <p className="mt-2 text-sm text-muted-foreground">No verified edition has been published yet.</p>
+                      </>
+                    )}
+                  </div>
+                </Link>
+              </motion.div>
             );
           })}
         </div>
       </section>
 
-      <section className="py-10 sm:py-14">
-        <div className="grid gap-8 lg:grid-cols-[.7fr_1.3fr] lg:gap-16">
+      <section className="terminal-research px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
+        <div className="grid gap-10 lg:grid-cols-[.72fr_1.28fr] lg:gap-16">
           <div>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[color:var(--royal)]">The research lens</p>
-            <h2 className="mt-3 max-w-sm font-display text-3xl leading-[1.05] tracking-[-0.045em] sm:text-4xl">A market is a system, not a headline.</h2>
-            <p className="mt-4 max-w-sm text-sm leading-7 text-muted-foreground">The desk looks for connections between price, participation, capital flows and the wider economic setting. No single indicator is treated as the whole story.</p>
+            <p className="terminal-kicker">02 / The research architecture</p>
+            <h2 className="mt-3 max-w-md font-display text-4xl leading-[1.04] tracking-tight sm:text-5xl">A market is a system, not a headline.</h2>
+            <p className="mt-5 max-w-md text-sm leading-7 text-muted-foreground">Six connected lenses. One disciplined view of the forces shaping price, participation and risk.</p>
+            <div className="mt-8 flex items-center gap-3 border-t border-[color:var(--world-line)] pt-5 text-xs text-muted-foreground"><Layers3 className="h-4 w-4 text-[color:var(--royal)]" /> Cross-asset by design</div>
           </div>
-          <div className="grid border-l border-t border-border sm:grid-cols-2">
-            {[
-              ["01", "Market structure", "Index movement, breadth, participation, volatility and leadership."],
-              ["02", "Sector & earnings", "Sector rotation, relative strength, earnings quality and valuation context."],
-              ["03", "Institutional flows", "FPI and domestic institutional activity, positioning and liquidity."],
-              ["04", "Rates & currency", "RBI and Federal Reserve expectations, bond yields and USD/INR."],
-              ["05", "Commodities", "Crude, precious metals and other inputs that shape inflation and risk appetite."],
-              ["06", "Global risk", "Overseas markets, policy signals, credit conditions and cross-asset correlations."],
-            ].map(([number, title, detail]) => (
-              <div key={number} className="group border-b border-r border-border p-5 transition-colors hover:bg-[color:var(--surface)] sm:p-6">
-                <div className="flex items-center justify-between">
-                  <span className="text-[10px] font-semibold tracking-[0.18em] text-[color:var(--royal)]">{number}</span>
-                  <span className="h-px w-8 bg-[color:var(--royal)]/50 transition-all group-hover:w-12" />
-                </div>
-                <h3 className="mt-6 font-display text-xl tracking-[-0.03em]">{title}</h3>
+          <div className="terminal-pillar-grid">
+            {researchPillars.map(([number, title, detail]) => (
+              <article key={number} className="terminal-pillar group">
+                <span className="font-mono text-[10px] text-[color:var(--royal)]">{number}</span>
+                <h3 className="mt-5 text-lg font-semibold tracking-tight">{title}</h3>
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">{detail}</p>
-              </div>
+                <span className="terminal-pillar-line" aria-hidden="true" />
+              </article>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="border-y border-border py-9 sm:py-12">
-        <div className="grid gap-6 lg:grid-cols-[.55fr_1.45fr] lg:gap-12">
+      <section className="px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
+        <div className="grid gap-8 lg:grid-cols-[.55fr_1.45fr] lg:gap-12">
           <div>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[color:var(--royal)]">The archive</p>
-            <h2 className="mt-2 font-display text-3xl tracking-[-0.04em]">Recent research.</h2>
-            <p className="mt-3 max-w-xs text-sm leading-6 text-muted-foreground">A growing record of market sessions, observations and the evidence behind each view.</p>
+            <p className="terminal-kicker">03 / The record</p>
+            <h2 className="mt-3 font-display text-3xl tracking-tight sm:text-4xl">Recent research.</h2>
+            <p className="mt-4 max-w-xs text-sm leading-7 text-muted-foreground">A dated record of market sessions, observations and the evidence behind each view.</p>
+            <Link to="/markets/archive" className="mt-6 inline-flex items-center gap-2 text-xs text-[color:var(--royal)] hover:underline">Open full archive <ArrowUpRight className="h-3.5 w-3.5" /></Link>
           </div>
           <RecentReports />
         </div>
       </section>
 
-      <section className="my-9 grid gap-5 border border-border p-5 sm:my-12 sm:grid-cols-[auto_1fr] sm:items-start sm:p-7">
-        <ShieldCheck className="h-5 w-5 text-[color:var(--royal)]" />
+      <footer className="terminal-standard mx-5 mb-10 grid gap-4 p-5 sm:mx-8 sm:grid-cols-[auto_1fr] sm:p-7 lg:mx-12">
+        <Globe2 className="h-5 w-5 text-[color:var(--royal)]" />
         <div>
           <h2 className="text-sm font-semibold">The editorial standard</h2>
-          <p className="mt-2 max-w-4xl text-sm leading-7 text-muted-foreground">
-            Reports are prepared with AI assistance from public sources. Figures are timestamped and sourced; facts, estimates and interpretation are distinguished. Missing information is labelled rather than invented. These are research notes, not investment advice.
-          </p>
+          <p className="mt-2 max-w-4xl text-sm leading-7 text-muted-foreground">Reports are prepared with AI assistance from public sources. Figures are timestamped and sourced; facts, estimates and interpretation are distinguished. Missing information is labelled rather than invented. These are research notes, not investment advice.</p>
         </div>
-      </section>
+      </footer>
     </div>
   );
 }
