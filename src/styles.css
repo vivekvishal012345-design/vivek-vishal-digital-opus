@@ -358,3 +358,174 @@
 @media (prefers-reduced-motion: reduce) {
   .world-shell { transition: none; }
 }
+
+
+/* Markets Intelligence Terminal — hybrid institutional/editorial world. */
+.world-markets {
+  --background: oklch(0.125 0.025 225);
+  --foreground: oklch(0.94 0.018 190);
+  --surface: oklch(0.16 0.035 220);
+  --card: oklch(0.155 0.035 220);
+  --muted: oklch(0.20 0.035 220);
+  --muted-foreground: oklch(0.68 0.035 205);
+  --border: oklch(0.72 0.10 180 / 17%);
+  --royal: oklch(0.78 0.14 172);
+  --world-glow: oklch(0.48 0.15 175 / 24%);
+  --world-line: oklch(0.72 0.12 175 / 19%);
+  background-color: var(--background);
+  background-image:
+    radial-gradient(ellipse at 82% 4%, oklch(0.30 0.09 190 / 25%), transparent 38%),
+    linear-gradient(180deg, oklch(0.14 0.035 225), var(--background) 46rem);
+}
+.world-markets::before { display: none; }
+.world-markets h1, .world-markets h2, .world-markets h3 {
+  font-family: var(--font-sans);
+  letter-spacing: -.045em;
+}
+.world-markets .terminal-hero { min-height: 660px; }
+.world-markets .terminal-grid {
+  opacity: .24;
+  background-image:
+    linear-gradient(var(--world-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--world-line) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: linear-gradient(110deg, black, transparent 78%);
+}
+.world-markets .terminal-orbit {
+  position: absolute;
+  pointer-events: none;
+  border: 1px solid var(--world-line);
+  border-radius: 50%;
+  transform: rotate(-28deg);
+}
+.world-markets .terminal-orbit-one {
+  width: min(62vw, 760px); height: min(30vw, 360px);
+  right: -12%; top: 9%; opacity: .42;
+}
+.world-markets .terminal-orbit-two {
+  width: min(48vw, 590px); height: min(23vw, 280px);
+  right: -4%; top: 16%; opacity: .24;
+}
+.world-markets .terminal-kicker {
+  color: var(--royal);
+  font: 600 9px/1.5 var(--font-sans);
+  letter-spacing: .24em;
+  text-transform: uppercase;
+}
+.world-markets .terminal-title {
+  font-size: clamp(3.4rem, 8vw, 7.7rem);
+  font-weight: 520;
+  line-height: .88;
+  letter-spacing: -.085em;
+  text-wrap: balance;
+}
+.world-markets .terminal-title span {
+  color: var(--royal);
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -.075em;
+}
+.world-markets .terminal-console {
+  position: relative;
+  border: 1px solid var(--world-line);
+  background: color-mix(in oklab, var(--surface) 82%, transparent);
+  box-shadow: 0 28px 90px -52px oklch(0.72 0.16 175 / 48%);
+  backdrop-filter: blur(18px);
+}
+.world-markets .terminal-session { min-height: 172px; }
+.world-markets .terminal-live-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--royal);
+  box-shadow: 0 0 12px var(--royal);
+  animation: terminal-pulse 2.2s ease-in-out infinite;
+}
+.world-markets .terminal-primary-link,
+.world-markets .terminal-secondary-link {
+  display: inline-flex; align-items: center; gap: .65rem;
+  min-height: 44px; padding: .7rem 1rem;
+  font-size: 11px; font-weight: 600; letter-spacing: .04em;
+  transition: transform .25s ease, background .25s ease, border-color .25s ease;
+}
+.world-markets .terminal-primary-link {
+  color: oklch(0.12 0.03 220);
+  background: var(--royal);
+}
+.world-markets .terminal-primary-link:hover { transform: translateY(-2px); background: oklch(0.86 0.12 170); }
+.world-markets .terminal-secondary-link {
+  border: 1px solid var(--world-line); color: var(--foreground);
+}
+.world-markets .terminal-secondary-link:hover { transform: translateY(-2px); border-color: var(--royal); }
+.world-markets .terminal-statusbar { background: var(--world-line); }
+.world-markets .terminal-statusbar > div {
+  display: flex; flex-direction: column; gap: .5rem;
+  padding: 1rem; background: var(--background);
+}
+.world-markets .terminal-statusbar span {
+  color: var(--muted-foreground); font-size: 9px;
+  letter-spacing: .17em; text-transform: uppercase;
+}
+.world-markets .terminal-statusbar strong {
+  font-size: 11px; font-weight: 550; letter-spacing: .02em;
+}
+.world-markets .terminal-edition {
+  border: 1px solid var(--world-line);
+  background: linear-gradient(145deg, color-mix(in oklab, var(--surface) 96%, var(--royal)), var(--surface) 65%);
+  transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .35s ease, box-shadow .35s ease;
+}
+.world-markets .terminal-edition:hover {
+  transform: translateY(-5px);
+  border-color: color-mix(in oklab, var(--royal) 65%, var(--world-line));
+  box-shadow: 0 24px 70px -48px var(--royal);
+}
+.world-markets .terminal-edition-mark {
+  position: absolute; right: 1.2rem; top: 3.2rem;
+  color: color-mix(in oklab, var(--royal) 12%, transparent);
+  font: 700 clamp(6rem, 13vw, 10rem)/1 var(--font-sans);
+  letter-spacing: -.1em;
+  pointer-events: none;
+}
+.world-markets .terminal-research {
+  border-block: 1px solid var(--world-line);
+  background: linear-gradient(115deg, color-mix(in oklab, var(--surface) 88%, transparent), transparent);
+}
+.world-markets .terminal-pillar-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--world-line); border-left: 1px solid var(--world-line);
+}
+.world-markets .terminal-pillar {
+  position: relative; min-height: 190px; overflow: hidden;
+  padding: 1.25rem; border-right: 1px solid var(--world-line); border-bottom: 1px solid var(--world-line);
+  transition: background .3s ease;
+}
+.world-markets .terminal-pillar:hover { background: color-mix(in oklab, var(--royal) 7%, transparent); }
+.world-markets .terminal-pillar-line {
+  position: absolute; bottom: 0; left: 0; width: 0; height: 2px;
+  background: var(--royal); transition: width .4s ease;
+}
+.world-markets .terminal-pillar:hover .terminal-pillar-line { width: 100%; }
+.world-markets .terminal-standard {
+  border: 1px solid var(--world-line);
+  background: color-mix(in oklab, var(--surface) 78%, transparent);
+}
+.world-markets #recent-reports,
+.world-markets #recent-reports + p { color: var(--foreground); }
+.world-markets [aria-labelledby="recent-reports"] {
+  margin-top: 0; border-color: var(--world-line);
+  border-radius: 0; background: color-mix(in oklab, var(--surface) 70%, transparent);
+}
+@keyframes terminal-pulse {
+  0%, 100% { opacity: .65; box-shadow: 0 0 5px var(--royal); }
+  50% { opacity: 1; box-shadow: 0 0 15px var(--royal); }
+}
+@media (max-width: 640px) {
+  .world-markets .terminal-hero { min-height: 0; }
+  .world-markets .terminal-orbit { opacity: .12; }
+  .world-markets .terminal-pillar { min-height: 170px; padding: 1rem; }
+  .world-markets .terminal-statusbar > div { padding: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-markets .terminal-live-dot { animation: none; }
+  .world-markets .terminal-edition,
+  .world-markets .terminal-pillar-line { transition: none; }
+}
