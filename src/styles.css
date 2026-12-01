@@ -191,6 +191,8 @@
    Each route receives its own palette, light, texture and typographic mood.
    ------------------------------------------------------------------------- */
 .world-shell {
+  --accent: color-mix(in oklab, var(--royal) 18%, var(--background));
+  background-color: color-mix(in oklab, var(--background) 97%, var(--royal) 3%);
   --world-glow: color-mix(in oklab, var(--royal) 22%, transparent);
   --world-line: color-mix(in oklab, var(--royal) 24%, var(--border));
   position: relative;
