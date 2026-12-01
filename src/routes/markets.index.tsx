@@ -103,6 +103,35 @@ function MarketsOverview() {
         </div>
       </section>
 
+      <section className="py-10 sm:py-14">
+        <div className="grid gap-8 lg:grid-cols-[.7fr_1.3fr] lg:gap-16">
+          <div>
+            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[color:var(--royal)]">The research lens</p>
+            <h2 className="mt-3 max-w-sm font-display text-3xl leading-[1.05] tracking-[-0.045em] sm:text-4xl">A market is a system, not a headline.</h2>
+            <p className="mt-4 max-w-sm text-sm leading-7 text-muted-foreground">The desk looks for connections between price, participation, capital flows and the wider economic setting. No single indicator is treated as the whole story.</p>
+          </div>
+          <div className="grid border-l border-t border-border sm:grid-cols-2">
+            {[
+              ["01", "Market structure", "Index movement, breadth, participation, volatility and leadership."],
+              ["02", "Sector & earnings", "Sector rotation, relative strength, earnings quality and valuation context."],
+              ["03", "Institutional flows", "FPI and domestic institutional activity, positioning and liquidity."],
+              ["04", "Rates & currency", "RBI and Federal Reserve expectations, bond yields and USD/INR."],
+              ["05", "Commodities", "Crude, precious metals and other inputs that shape inflation and risk appetite."],
+              ["06", "Global risk", "Overseas markets, policy signals, credit conditions and cross-asset correlations."],
+            ].map(([number, title, detail]) => (
+              <div key={number} className="group border-b border-r border-border p-5 transition-colors hover:bg-[color:var(--surface)] sm:p-6">
+                <div className="flex items-center justify-between">
+                  <span className="text-[10px] font-semibold tracking-[0.18em] text-[color:var(--royal)]">{number}</span>
+                  <span className="h-px w-8 bg-[color:var(--royal)]/50 transition-all group-hover:w-12" />
+                </div>
+                <h3 className="mt-6 font-display text-xl tracking-[-0.03em]">{title}</h3>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">{detail}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="border-y border-border py-9 sm:py-12">
         <div className="grid gap-6 lg:grid-cols-[.55fr_1.45fr] lg:gap-12">
           <div>
