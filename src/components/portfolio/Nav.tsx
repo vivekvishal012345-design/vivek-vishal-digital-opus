@@ -6,16 +6,18 @@ import { useTheme } from "@/hooks/use-theme";
 
 export const navLinks = [
   { to: "/", label: "Home" },
-  { to: "/work", label: "Work" },
+  { to: "/markets", label: "Markets" },
   { to: "/writing", label: "Writing" },
+  { to: "/work", label: "Work" },
   { to: "/library", label: "Library" },
   { to: "/photography", label: "Photography" },
   { to: "/projects", label: "Projects" },
-  { to: "/markets", label: "Markets" },
   { to: "/now", label: "Now" },
   { to: "/principles", label: "Principles" },
   { to: "/contact", label: "Contact" },
 ] as const;
+
+const primaryLinks = ["/", "/markets", "/writing", "/work"];
 
 export function Nav() {
   const { theme, toggle, mounted } = useTheme();
@@ -72,13 +74,12 @@ export function Nav() {
             onClick={() => setOpen(false)}
             className="flex items-center gap-2 font-display text-lg tracking-tight"
           >
-            <span className="grid h-8 w-8 place-items-center rounded-md bg-[color:var(--royal)] text-white font-semibold">
-              V
-            </span>
+            <span className="grid h-8 w-8 place-items-center rounded-md bg-[color:var(--royal)] text-white font-semibold">V</span>
             <span className="hidden sm:inline">Vivek Vishal</span>
           </Link>
+
           <div className="hidden items-center gap-0.5 lg:flex">
-            {navLinks.map((l) => {
+            {navLinks.filter((l) => primaryLinks.includes(l.to)).map((l) => {
               const active = isActive(l.to);
               return (
                 <Link
@@ -100,6 +101,7 @@ export function Nav() {
               );
             })}
           </div>
+
           <div className="flex items-center gap-2">
             {mounted && (
               <button
@@ -112,60 +114,64 @@ export function Nav() {
             )}
             <button
               onClick={() => setOpen((v) => !v)}
-              aria-label={open ? "Close menu" : "Open menu"}
+              aria-label={open ? "Close site menu" : "Explore the site"}
               aria-expanded={open}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border transition-all active:scale-95 lg:hidden"
+              className="inline-flex h-10 items-center justify-center gap-2 rounded-full border border-border px-3 text-sm transition-all hover:bg-accent active:scale-95"
             >
               {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+              <span className="hidden sm:inline">Explore</span>
             </button>
           </div>
         </nav>
       </header>
 
       <AnimatePresence>
-      {open && (
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          className="fixed inset-0 top-16 z-40 lg:hidden"
-        >
-          <div className="absolute inset-0 glass border-t border-border" />
+        {open && (
           <motion.div
-            initial={{ opacity: 0, y: -8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-            className="container-x relative flex flex-col py-4"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 top-16 z-40"
           >
-            {navLinks.map((l, i) => {
-              const active = isActive(l.to);
-              return (
-                <motion.div
-                  key={l.to}
-                  initial={{ opacity: 0, x: -8 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: i * 0.03 }}
-                >
-                  <Link
-                    to={l.to}
-                    onClick={() => setOpen(false)}
-                    className={`flex items-center justify-between rounded-lg px-3 py-3 text-base transition-colors ${
-                      active
-                        ? "bg-[color:var(--accent)] text-foreground"
-                        : "text-muted-foreground hover:bg-[color:var(--accent)]/60 hover:text-foreground"
-                    }`}
+            <div className="absolute inset-0 glass border-t border-border" />
+            <motion.div
+              initial={{ opacity: 0, y: -8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
+              className="container-x relative grid max-h-[calc(100dvh-4rem)] grid-cols-1 gap-1 overflow-y-auto py-6 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-1 lg:max-w-5xl lg:gap-x-16 lg:py-10"
+            >
+              <div className="mb-3 sm:col-span-2">
+                <div className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[color:var(--royal)]">Explore</div>
+                <p className="mt-2 font-display text-2xl tracking-tight sm:text-3xl">A little of everything. Nothing in the way.</p>
+              </div>
+              {navLinks.map((l, i) => {
+                const active = isActive(l.to);
+                return (
+                  <motion.div
+                    key={l.to}
+                    initial={{ opacity: 0, x: -8 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: i * 0.025 }}
                   >
-                    {l.label}
-                    {active && (
-                      <span className="h-1.5 w-1.5 rounded-full bg-[color:var(--royal)]" />
-                    )}
-                  </Link>
-                </motion.div>
-              );
-            })}
+                    <Link
+                      to={l.to}
+                      onClick={() => setOpen(false)}
+                      className={`flex items-center justify-between border-b border-border px-2 py-3 text-base transition-colors ${
+                        active ? "text-foreground" : "text-muted-foreground hover:text-foreground"
+                      }`}
+                    >
+                      {l.label}
+                      <span className="flex items-center gap-3">
+                        {active && <span className="h-1.5 w-1.5 rounded-full bg-[color:var(--royal)]" />}
+                        <span aria-hidden="true" className="text-muted-foreground">↗</span>
+                      </span>
+                    </Link>
+                  </motion.div>
+                );
+              })}
+            </motion.div>
           </motion.div>
-        </motion.div>
-      )}
+        )}
       </AnimatePresence>
     </>
   );
