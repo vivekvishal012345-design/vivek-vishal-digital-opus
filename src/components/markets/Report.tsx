@@ -90,7 +90,7 @@ export function ReportView({ report }: { report: Report }) {
         <dl className="tabular mt-4 flex flex-wrap gap-x-6 gap-y-1 text-xs text-muted-foreground">
           <div><dt className="inline">Market session / data date </dt><dd className="inline font-medium text-foreground">{report.date} · {formatDate(report.date)} (IST)</dd></div>
           <div><dt className="inline">Data as of </dt><dd className="inline text-foreground/85">{formatIST(report.asOf)}</dd></div>
-          <div><dt className="inline">Published / generated </dt><dd className="inline">{formatIST(report.generatedAt)}</dd></div>
+          <div><dt className="inline">Generated </dt><dd className="inline">{formatIST(report.generatedAt)}</dd></div>
           {report.provisional && <StatusBadge status="provisional-report" />}
         </dl>
       </header>
