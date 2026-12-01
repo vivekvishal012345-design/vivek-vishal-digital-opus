@@ -79,7 +79,7 @@ function MarketsOverview() {
                   <ArrowUpRight className="h-5 w-5 text-muted-foreground transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
                 </div>
                 <div className="relative mt-8">
-                  <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.16em] text-muted-foreground"><Clock3 className="h-3.5 w-3.5" /> {meta.schedule} IST</div>
+                  <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.16em] text-muted-foreground"><Clock3 className="h-3.5 w-3.5" /> {meta.schedule}</div>
                   <h3 className="mt-4 max-w-md font-display text-3xl leading-[1.04] tracking-[-0.04em] sm:text-4xl">{meta.title}</h3>
                   <p className="mt-4 max-w-md text-sm leading-7 text-muted-foreground">{meta.blurb}</p>
                 </div>
