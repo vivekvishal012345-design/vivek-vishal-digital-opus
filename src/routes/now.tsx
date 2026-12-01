@@ -26,7 +26,6 @@ export const Route = createFileRoute("/now")({
 });
 
 function NowPage() {
-  const updated = new Date().toLocaleString("en-IN", { month: "long", year: "numeric" });
   return (
     <SiteChrome>
       <main className="mx-auto max-w-[1320px] pb-16 sm:pb-24">
@@ -35,7 +34,7 @@ function NowPage() {
             <div><p className="text-[10px] font-semibold uppercase tracking-[.24em] text-[color:var(--royal)]">Now · The present tense</p><h1 className="mt-6 font-display text-[clamp(3.8rem,9vw,8rem)] leading-[.84] tracking-[-.075em]">Life,<br /><em className="font-normal text-muted-foreground">currently.</em></h1></div>
             <div className="max-w-lg border-l border-[color:var(--royal)]/50 pl-5 sm:pl-7"><p className="font-display text-2xl leading-[1.3] tracking-[-.03em] sm:text-3xl">A snapshot of what has my attention in this chapter.</p><p className="mt-4 text-sm leading-7 text-muted-foreground">A living note, not a performance update. Changed when life changes, rather than on a content calendar.</p></div>
           </div>
-          <div className="mt-12 flex items-center justify-between border-t border-border pt-4 text-[9px] font-semibold uppercase tracking-[.2em] text-muted-foreground sm:mt-16"><span>Last reviewed · {updated}</span><span>Four current threads</span></div>
+          <div className="mt-12 flex items-center justify-between border-t border-border pt-4 text-[9px] font-semibold uppercase tracking-[.2em] text-muted-foreground sm:mt-16"><span>A living note · Updated as life changes</span><span>Four areas of focus</span></div>
         </header>
         <section className="py-10 sm:py-14">
           <div className="mb-7"><p className="text-[10px] font-semibold uppercase tracking-[.22em] text-[color:var(--royal)]">The current chapter</p><h2 className="mt-2 font-display text-3xl tracking-[-.045em] sm:text-4xl">Where the hours go.</h2></div>
