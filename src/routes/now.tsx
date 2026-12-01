@@ -1,42 +1,21 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { ArrowUpRight, BookOpen, BriefcaseBusiness, Brain, Hammer } from "lucide-react";
 import { SiteChrome } from "@/components/portfolio/SiteChrome";
-import { PageHeader } from "@/components/portfolio/PageHeader";
-import { motion } from "framer-motion";
 
 const items = [
-  {
-    label: "Work",
-    body: "Deputy Manager at Mahindra Manulife Mutual Fund, full-time, Oct 2026–Present.",
-  },
-  {
-    label: "Reading",
-    body: "Fund commentaries and factsheets during the week; longer books on markets and behaviour on weekends.",
-  },
-  {
-    label: "Learning",
-    body: "Slowly deepening the fixed-income side of the toolkit — credit, duration, and how debt category positioning actually plays out in portfolios.",
-  },
-  {
-    label: "Building",
-    body: "This site — writing the first essays, planning the library section, and figuring out what to publish first.",
-  },
+  { label: "Work", body: "Deputy Manager at Mahindra Manulife Mutual Fund, full-time, Oct 2026–Present.", icon: BriefcaseBusiness },
+  { label: "Reading", body: "Fund commentaries and factsheets during the week; longer books on markets and behaviour on weekends.", icon: BookOpen },
+  { label: "Learning", body: "Slowly deepening the fixed-income side of the toolkit — credit, duration, and how debt category positioning actually plays out in portfolios.", icon: Brain },
+  { label: "Building", body: "This site — writing the first essays, planning the library section, and figuring out what to publish first.", icon: Hammer },
 ];
 
 export const Route = createFileRoute("/now")({
   head: () => ({
     meta: [
       { title: "Now — Vivek Vishal" },
-      {
-        name: "description",
-        content:
-          "What Vivek Vishal is focused on right now — work, reading, learning, and things in progress this season.",
-      },
+      { name: "description", content: "What Vivek Vishal is focused on right now — work, reading, learning and things in progress this season." },
       { property: "og:title", content: "Now — Vivek Vishal" },
-      {
-        property: "og:description",
-        content:
-          "A short note on what I'm working on, reading, and learning this season.",
-      },
+      { property: "og:description", content: "A short note on what I'm working on, reading and learning this season." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://vivekvishal.com/now" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -50,41 +29,29 @@ function NowPage() {
   const updated = new Date().toLocaleString("en-IN", { month: "long", year: "numeric" });
   return (
     <SiteChrome>
-      <PageHeader
-        eyebrow="Now"
-        title="What I'm focused on."
-        intro="A short, honest note on where my time is going this season — updated when it actually changes, not on a schedule."
-      >
-        <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
-          Last reviewed · {updated}
-        </p>
-      </PageHeader>
-
-      <section className="pb-24 sm:pb-32">
-        <div className="container-x">
-          <ul className="divide-y divide-border border-y border-border">
-            {items.map((it, i) => (
-              <motion.li
-                key={it.label}
-                initial={{ opacity: 0, y: 12 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-40px" }}
-                transition={{ duration: 0.4, delay: i * 0.05 }}
-                className="grid gap-2 py-6 sm:grid-cols-[10rem_minmax(0,1fr)] sm:gap-8 sm:py-8"
-              >
-                <span className="text-xs font-medium uppercase tracking-[0.18em] text-[color:var(--royal)]">
-                  {it.label}
-                </span>
-                <p className="text-base leading-relaxed text-foreground/85">{it.body}</p>
-              </motion.li>
-            ))}
-          </ul>
-          <p className="mt-8 max-w-xl text-sm leading-relaxed text-muted-foreground">
-            Inspired by the <span className="text-foreground">/now</span> page convention — a small
-            piece of the internet where people say, plainly, what they're up to.
-          </p>
-        </div>
-      </section>
+      <main className="mx-auto max-w-[1320px] pb-16 sm:pb-24">
+        <header className="relative overflow-hidden border-b border-border pb-10 pt-28 sm:pb-16 sm:pt-36">
+          <div className="grid gap-10 lg:grid-cols-[1.2fr_.8fr] lg:items-end lg:gap-20">
+            <div><p className="text-[10px] font-semibold uppercase tracking-[.24em] text-[color:var(--royal)]">Now · The present tense</p><h1 className="mt-6 font-display text-[clamp(3.8rem,9vw,8rem)] leading-[.84] tracking-[-.075em]">Life,<br /><em className="font-normal text-muted-foreground">currently.</em></h1></div>
+            <div className="max-w-lg border-l border-[color:var(--royal)]/50 pl-5 sm:pl-7"><p className="font-display text-2xl leading-[1.3] tracking-[-.03em] sm:text-3xl">A snapshot of what has my attention in this chapter.</p><p className="mt-4 text-sm leading-7 text-muted-foreground">A living note, not a performance update. Changed when life changes, rather than on a content calendar.</p></div>
+          </div>
+          <div className="mt-12 flex items-center justify-between border-t border-border pt-4 text-[9px] font-semibold uppercase tracking-[.2em] text-muted-foreground sm:mt-16"><span>Last reviewed · {updated}</span><span>Four current threads</span></div>
+        </header>
+        <section className="py-10 sm:py-14">
+          <div className="mb-7"><p className="text-[10px] font-semibold uppercase tracking-[.22em] text-[color:var(--royal)]">The current chapter</p><h2 className="mt-2 font-display text-3xl tracking-[-.045em] sm:text-4xl">Where the hours go.</h2></div>
+          <div className="border-l border-t border-border">
+            {items.map((it, i) => {
+              const Icon = it.icon;
+              return <article key={it.label} className="grid gap-4 border-b border-r border-border p-5 sm:grid-cols-[3rem_12rem_1fr] sm:items-start sm:gap-6 sm:p-7">
+                <span className="text-[10px] font-semibold tracking-[.18em] text-[color:var(--royal)]">0{i+1}</span>
+                <div className="flex items-center gap-3"><Icon className="h-4 w-4 text-[color:var(--royal)]" /><h3 className="font-display text-xl tracking-[-.03em]">{it.label}</h3></div>
+                <p className="max-w-2xl text-sm leading-7 text-muted-foreground">{it.body}</p>
+              </article>;
+            })}
+          </div>
+        </section>
+        <p className="flex items-center gap-2 border-t border-border pt-6 text-[10px] font-semibold uppercase tracking-[.16em] text-muted-foreground"><ArrowUpRight className="h-3.5 w-3.5 text-[color:var(--royal)]" /> A small, honest corner of the internet.</p>
+      </main>
     </SiteChrome>
   );
 }
