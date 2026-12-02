@@ -39,7 +39,7 @@ function PrinciplesPage() {
         </header>
         <section className="py-10 sm:py-14">
           <ol className="border-l border-t border-border">
-            {principles.map((p) => <li key={p.n} className="grid gap-4 border-b border-r border-border p-5 sm:grid-cols-[5rem_.9fr_1.1fr] sm:items-start sm:gap-8 sm:p-8">
+            {principles.map((p) => <li key={p.n} data-principle-index={p.n} className="grid gap-4 border-b border-r border-border p-5 sm:grid-cols-[5rem_.9fr_1.1fr] sm:items-start sm:gap-8 sm:p-8">
               <span className="font-display text-2xl italic text-[color:var(--royal)]">{p.n}</span>
               <h2 className="max-w-md font-display text-2xl leading-[1.12] tracking-[-.035em] sm:text-3xl">{p.title}</h2>
               <p className="max-w-xl text-sm leading-7 text-muted-foreground">{p.body}</p>
