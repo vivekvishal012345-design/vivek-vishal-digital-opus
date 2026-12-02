@@ -144,11 +144,31 @@ function Home() {
             </div>
           </section>
 
-          <section className="flex flex-col gap-5 border-t border-[#191a17]/25 py-8 text-[10px] uppercase tracking-[0.18em] text-[#77776d] sm:flex-row sm:items-center sm:justify-between">
-            <span>A work in progress, by design.</span>
-            <span>Curiosity is a practice.</span>
-            <Link to="/contact" className="inline-flex items-center gap-2 text-[#8e3f2d] hover:text-[#191a17]">Start a conversation <ArrowUpRight className="h-3.5 w-3.5" /></Link>
-          </section>
+        <div className="grid gap-px overflow-hidden rounded-2xl border border-border bg-border sm:grid-cols-2">
+          {sections.filter((s) => !("featured" in s && s.featured)).map((s, i) => {
+            const Icon = s.icon;
+            return (
+              <motion.div
+                key={s.to}
+                initial={{ opacity: 0, y: 10 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-30px" }}
+                transition={{ duration: 0.35, delay: (i % 2) * 0.04 }}
+                className="bg-background"
+              >
+                <Link to={s.to} className="group flex h-full min-h-36 flex-col justify-between p-5 transition-colors hover:bg-[color:var(--surface)] sm:min-h-40 sm:p-7">
+                  <div className="flex items-center justify-between">
+                    <Icon className="h-5 w-5 text-muted-foreground transition-colors group-hover:text-[color:var(--royal)]" />
+                    <ArrowUpRight className="h-4 w-4 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[color:var(--royal)]" />
+                  </div>
+                  <div className="mt-7">
+                    <h3 className="font-display text-2xl font-medium tracking-tight">{s.label}</h3>
+                    <p className="mt-2 max-w-sm text-sm leading-relaxed text-muted-foreground">{s.line}</p>
+                  </div>
+                </Link>
+              </motion.div>
+            );
+          })}
         </div>
       </div>
     </SiteChrome>
