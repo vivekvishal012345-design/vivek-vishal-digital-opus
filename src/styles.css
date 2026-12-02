@@ -1394,3 +1394,49 @@
   .world-shell .world-navigation-intro { padding: 1.15rem; }
   .world-shell .world-navigation > div:not(.world-navigation-intro) a { min-height: 3.6rem; }
 }
+
+
+/* Route-aware navigation: a shared frame, subtly tuned to each world. */
+.world-shell .world-navigation {
+  --nav-accent: var(--royal);
+  border-bottom-color: color-mix(in oklab, var(--nav-accent) 22%, transparent);
+}
+.world-shell .world-navigation nav > a:first-child > span:first-child {
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--nav-accent) 28%, transparent);
+}
+.world-shell .world-navigation nav > div a[aria-current="page"] {
+  color: var(--foreground);
+}
+.world-shell .world-navigation nav > div a[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -1.05rem;
+  width: 1rem;
+  height: 2px;
+  background: var(--nav-accent);
+  transform: translateX(-50%);
+}
+.world-shell .world-navigation button {
+  transition: border-color .2s ease, color .2s ease, background .2s ease;
+}
+.world-shell .world-navigation button:hover {
+  border-color: color-mix(in oklab, var(--nav-accent) 55%, var(--border));
+}
+.world-shell .world-navigation [data-world-index] {
+  color: var(--nav-accent);
+}
+.world-shell.world-writing .world-navigation { --nav-accent: oklch(0.72 0.12 62); }
+.world-shell.world-library .world-navigation { --nav-accent: oklch(0.72 0.12 320); }
+.world-shell.world-photography .world-navigation { --nav-accent: oklch(0.78 0.025 230); }
+.world-shell.world-projects .world-navigation { --nav-accent: oklch(0.72 0.15 292); }
+.world-shell.world-work .world-navigation { --nav-accent: oklch(0.72 0.10 238); }
+.world-shell.world-now .world-navigation { --nav-accent: oklch(0.72 0.10 150); }
+.world-shell.world-principles .world-navigation { --nav-accent: oklch(0.72 0.13 20); }
+.world-shell.world-contact .world-navigation { --nav-accent: oklch(0.76 0.10 205); }
+.light .world-shell .world-navigation {
+  border-bottom-color: color-mix(in oklab, var(--nav-accent) 26%, transparent);
+}
+@media (max-width: 1023px) {
+  .world-shell .world-navigation nav > div a[aria-current="page"]::after { display: none; }
+}
