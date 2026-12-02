@@ -1358,3 +1358,39 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+
+/* Site explorer — a numbered atlas, with the current world setting the tone. */
+.world-shell .world-navigation-intro {
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  border: 1px solid var(--world-line);
+  background:
+    radial-gradient(ellipse at 100% 0%, var(--world-glow), transparent 58%),
+    color-mix(in oklab, var(--surface) 74%, transparent);
+}
+.world-shell .world-navigation > div:not(.world-navigation-intro) a {
+  min-height: 4.15rem;
+  padding-inline: .85rem;
+  border-color: var(--world-line);
+  transition: padding .25s ease, color .25s ease, background .25s ease;
+}
+.world-shell .world-navigation > div:not(.world-navigation-intro) a:hover {
+  padding-left: 1.2rem;
+  background: color-mix(in oklab, var(--royal) 7%, transparent);
+}
+.world-shell .world-navigation > div:not(.world-navigation-intro) a[aria-current="page"] {
+  background: color-mix(in oklab, var(--royal) 9%, transparent);
+}
+.world-shell header:has(+ div .world-navigation) {
+  border-color: var(--world-line);
+}
+.world-shell > header {
+  transition: background-color .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+.world-shell > header:has(+ div .world-navigation) {
+  box-shadow: 0 18px 50px -42px var(--world-glow);
+}
+@media (max-width: 639px) {
+  .world-shell .world-navigation-intro { padding: 1.15rem; }
+  .world-shell .world-navigation > div:not(.world-navigation-intro) a { min-height: 3.6rem; }
+}
