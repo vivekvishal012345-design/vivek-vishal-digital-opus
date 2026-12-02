@@ -48,11 +48,11 @@ function PhotographyPage() {
             </motion.div>
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-1">
               <motion.div initial={{ opacity: 0, x: 24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: .25 }} transition={{ duration: .65, delay: .12 }} className="flex min-h-[210px] flex-col justify-between border border-border p-6"><Camera className="h-5 w-5 text-[color:var(--royal)]" /><div><p className="text-[9px] font-semibold uppercase tracking-[.2em] text-muted-foreground">The approach</p><h2 className="mt-2 font-display text-2xl tracking-[-.035em]">Small, deliberate sets.</h2><p className="mt-2 text-sm leading-6 text-muted-foreground">Only photographs worth keeping. No pressure to turn every day into content.</p></div></div>
-              <div className="flex min-h-[210px] flex-col justify-between border border-border p-6"><ImageIcon className="h-5 w-5 text-[color:var(--royal)]" /><div><p className="text-[9px] font-semibold uppercase tracking-[.2em] text-muted-foreground">The collection</p><h2 className="mt-2 font-display text-2xl tracking-[-.035em]">Places and passing moments.</h2><p className="mt-2 text-sm leading-6 text-muted-foreground">Travel, city textures, changing light and the details easy to walk past.</p></div></div>
+              <motion.div initial={{ opacity: 0, x: 24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: .25 }} transition={{ duration: .65, delay: .24 }} className="flex min-h-[210px] flex-col justify-between border border-border p-6"><ImageIcon className="h-5 w-5 text-[color:var(--royal)]" /><div><p className="text-[9px] font-semibold uppercase tracking-[.2em] text-muted-foreground">The collection</p><h2 className="mt-2 font-display text-2xl tracking-[-.035em]">Places and passing moments.</h2><p className="mt-2 text-sm leading-6 text-muted-foreground">Travel, city textures, changing light and the details easy to walk past.</p></div></div>
             </div>
           </div>
         </section>
-        <section className="border-t border-border pt-7"><p className="text-sm leading-7 text-muted-foreground">No stock imagery, borrowed photographs or invented memories. This gallery will be built from real frames, added with care.</p></motion.section>
+        <motion.section initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: .6 }} className="border-t border-border pt-7"><p className="text-sm leading-7 text-muted-foreground">No stock imagery, borrowed photographs or invented memories. This gallery will be built from real frames, added with care.</p></motion.section>
       </main>
     </SiteChrome>
   );
