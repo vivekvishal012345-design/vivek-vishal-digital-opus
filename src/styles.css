@@ -747,3 +747,207 @@
   .world-library main section article,
   .world-projects main section article { transition: none; }
 }
+
+
+/* -------------------------------------------------------------------------
+   WORLD FINISHING PASS — route-scoped composition details and light-mode
+   counterparts. These selectors stay inside their own world boundary.
+   ------------------------------------------------------------------------- */
+
+/* Editorial Room: a proper margin rail and measured reading column. */
+.world-writing main > div,
+.world-writing main > main { position: relative; }
+.world-writing main section { position: relative; }
+.world-writing main section + section { margin-top: .25rem; }
+.world-writing main section article { min-width: 0; }
+.world-writing main section article h3 { text-wrap: balance; }
+.world-writing main section article p { max-width: 38ch; }
+.world-writing main section:last-child {
+  border-top: 1px solid var(--world-line);
+}
+
+/* Archive: catalogue index and tactile shelf rhythm. */
+.world-library main section:first-of-type { position: relative; }
+.world-library main section article { min-height: 17rem; }
+.world-library main section article > div:last-child { padding-left: .25rem; }
+.world-library main section article:hover::after { opacity: 1; }
+.world-library main section:last-of-type {
+  background: linear-gradient(90deg, color-mix(in oklab, var(--royal) 5%, transparent), transparent 68%);
+}
+
+/* Gallery: keep the frame dominant and avoid faux photographs. */
+.world-photography main section:first-of-type > div > div:first-child {
+  min-height: clamp(22rem, 48vw, 34rem);
+}
+.world-photography main section:first-of-type > div > div:first-child::after {
+  content: "FRAME  /  001";
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1.25rem;
+  color: var(--royal);
+  font: 600 8px/1 ui-monospace, monospace;
+  letter-spacing: .2em;
+}
+.world-photography main section:last-child {
+  max-width: 52rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+/* Laboratory: featured project has a different scale from experiments. */
+.world-projects main section article {
+  position: relative;
+  overflow: hidden;
+  transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease, background .3s ease;
+}
+.world-projects main section article::before {
+  content: attr(data-project-index);
+  position: absolute;
+  top: 1.1rem;
+  right: 1.25rem;
+  color: var(--royal);
+  opacity: .08;
+  font: 700 clamp(4rem, 9vw, 7rem)/1 var(--font-sans);
+  pointer-events: none;
+}
+.world-projects main section article h3 { text-wrap: balance; }
+
+/* Professional Studio: shared component cards inherit the studio timeline. */
+.world-work main section article > div,
+.world-work main section [class*="card-elevated"] {
+  border-radius: .35rem;
+}
+.world-work main section article .group {
+  box-shadow: inset 3px 0 0 color-mix(in oklab, var(--royal) 35%, transparent);
+}
+.world-work main section article .group:hover {
+  box-shadow: inset 3px 0 0 var(--royal), 0 18px 48px -38px var(--royal);
+}
+.world-work main section h2,
+.world-work main section h3 { text-wrap: balance; }
+
+/* Field Journal: dates and entries read as a quiet, ordered log. */
+.world-now main section > div:last-child { border-color: var(--world-line); }
+.world-now main section article { position: relative; }
+.world-now main section article > span:first-child {
+  font: 600 9px/1.5 ui-monospace, monospace;
+  letter-spacing: .18em;
+}
+.world-now main section article + article { border-top-color: var(--world-line); }
+
+/* Manifesto: each principle gets a deliberate typographic pause. */
+.world-principles main ol li {
+  position: relative;
+  transition: background .25s ease;
+}
+.world-principles main ol li:hover {
+  background: color-mix(in oklab, var(--royal) 7%, transparent);
+}
+.world-principles main ol li h2 { text-wrap: balance; }
+.world-principles main > section:last-child {
+  position: relative;
+  padding-left: clamp(1rem, 4vw, 3rem);
+  border-left: 2px solid var(--royal);
+}
+
+/* Correspondence: inputs remain readable and the form feels intentional. */
+.world-contact main form {
+  border: 1px solid var(--world-line);
+  background: color-mix(in oklab, var(--surface) 76%, transparent);
+  box-shadow: 0 24px 70px -56px var(--royal);
+}
+.world-contact main form label { min-width: 0; }
+.world-contact main form input,
+.world-contact main form textarea {
+  color: var(--foreground);
+  border-radius: .35rem;
+}
+.world-contact main form input:focus,
+.world-contact main form textarea:focus {
+  outline: 2px solid color-mix(in oklab, var(--royal) 42%, transparent);
+  outline-offset: 1px;
+}
+
+/* The worlds retain their identity when the site's light theme is selected. */
+.light .world-writing {
+  --background: oklch(0.965 0.018 78);
+  --surface: oklch(0.935 0.025 78);
+  --card: oklch(0.985 0.012 78);
+  --foreground: oklch(0.23 0.035 62);
+  --muted-foreground: oklch(0.43 0.035 65);
+  --border: oklch(0.42 0.06 68 / 18%);
+  --royal: oklch(0.48 0.12 62);
+}
+.light .world-library {
+  --background: oklch(0.96 0.012 320);
+  --surface: oklch(0.925 0.018 320);
+  --card: oklch(0.985 0.008 320);
+  --foreground: oklch(0.22 0.035 315);
+  --muted-foreground: oklch(0.43 0.035 315);
+  --border: oklch(0.42 0.06 315 / 18%);
+  --royal: oklch(0.45 0.12 320);
+}
+.light .world-photography {
+  --background: oklch(0.94 0.008 230);
+  --surface: oklch(0.89 0.012 230);
+  --card: oklch(0.975 0.005 230);
+  --foreground: oklch(0.19 0.02 235);
+  --muted-foreground: oklch(0.42 0.02 230);
+  --border: oklch(0.35 0.025 230 / 18%);
+  --royal: oklch(0.38 0.045 225);
+}
+.light .world-projects {
+  --background: oklch(0.955 0.015 292);
+  --surface: oklch(0.92 0.025 292);
+  --card: oklch(0.985 0.008 292);
+  --foreground: oklch(0.22 0.045 292);
+  --muted-foreground: oklch(0.43 0.045 292);
+  --border: oklch(0.42 0.08 292 / 18%);
+  --royal: oklch(0.46 0.17 292);
+}
+.light .world-work {
+  --background: oklch(0.955 0.01 240);
+  --surface: oklch(0.925 0.016 240);
+  --card: oklch(0.985 0.005 240);
+  --foreground: oklch(0.20 0.035 240);
+  --muted-foreground: oklch(0.42 0.025 240);
+  --border: oklch(0.38 0.045 240 / 18%);
+  --royal: oklch(0.42 0.12 238);
+}
+.light .world-now {
+  --background: oklch(0.955 0.018 150);
+  --surface: oklch(0.92 0.028 150);
+  --card: oklch(0.985 0.01 150);
+  --foreground: oklch(0.21 0.035 150);
+  --muted-foreground: oklch(0.43 0.035 150);
+  --border: oklch(0.40 0.06 150 / 18%);
+  --royal: oklch(0.42 0.11 150);
+}
+.light .world-principles {
+  --background: oklch(0.96 0.014 28);
+  --surface: oklch(0.925 0.025 28);
+  --card: oklch(0.985 0.008 28);
+  --foreground: oklch(0.23 0.04 25);
+  --muted-foreground: oklch(0.44 0.04 25);
+  --border: oklch(0.42 0.07 25 / 18%);
+  --royal: oklch(0.47 0.15 20);
+}
+.light .world-contact {
+  --background: oklch(0.95 0.012 205);
+  --surface: oklch(0.92 0.018 205);
+  --card: oklch(0.985 0.006 205);
+  --foreground: oklch(0.19 0.035 205);
+  --muted-foreground: oklch(0.42 0.03 205);
+  --border: oklch(0.38 0.05 205 / 18%);
+  --royal: oklch(0.40 0.11 205);
+}
+
+@media (max-width: 640px) {
+  .world-photography main section:first-of-type > div > div:first-child::after { right: 1rem; }
+  .world-projects main section article { min-height: 16rem; }
+  .world-contact main form { padding: 1.15rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-projects main section article,
+  .world-principles main ol li { transition: none; }
+}
