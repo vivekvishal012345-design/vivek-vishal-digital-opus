@@ -67,6 +67,11 @@ export function Nav() {
     if (pathname.startsWith("/contact")) return { name: "Correspondence", index: "09", mode: "Open channel" };
     return { name: "Personal Index", index: "00", mode: "Home" };
   })();
+  const worldOrder: Record<string, string> = {
+    "/": "00", "/markets": "01", "/writing": "02", "/work": "03",
+    "/library": "04", "/photography": "05", "/projects": "06",
+    "/now": "07", "/principles": "08", "/contact": "09",
+  };
   const isActive = (to: string) =>
     to === "/" ? pathname === "/" : pathname === to || pathname.startsWith(to + "/");
 
@@ -158,11 +163,16 @@ export function Nav() {
               initial={{ opacity: 0, y: -8 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-              className="container-x relative grid max-h-[calc(100dvh-4rem)] grid-cols-1 gap-1 overflow-y-auto py-6 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-1 lg:max-w-5xl lg:gap-x-16 lg:py-10"
+              className="world-navigation container-x relative grid max-h-[calc(100dvh-4rem)] grid-cols-1 gap-1 overflow-y-auto py-6 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-1 lg:max-w-5xl lg:gap-x-16 lg:py-10"
             >
-              <div className="mb-3 sm:col-span-2">
-                <div className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[color:var(--royal)]">Explore</div>
-                <p className="mt-2 font-display text-2xl tracking-tight sm:text-3xl">A little of everything. Nothing in the way.</p>
+              <div className="world-navigation-intro mb-5 sm:col-span-2">
+                <div className="flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-[color:var(--royal)]">
+                  <span className="font-mono tabular-nums">{worldIdentity.index} / 09</span>
+                  <span className="h-px w-10 bg-[color:var(--world-line)]" />
+                  <span>{worldIdentity.mode}</span>
+                </div>
+                <p className="mt-3 font-display text-3xl tracking-tight sm:text-4xl">{worldIdentity.name}</p>
+                <p className="mt-2 max-w-xl text-sm leading-6 text-muted-foreground">Choose a world to enter. Each has its own point of view.</p>
               </div>
               {navLinks.map((l, i) => {
                 const active = isActive(l.to);
@@ -180,7 +190,10 @@ export function Nav() {
                         active ? "text-foreground" : "text-muted-foreground hover:text-foreground"
                       }`}
                     >
-                      {l.label}
+                      <span className="flex items-center gap-4">
+                        <span className="font-mono text-[9px] tabular-nums tracking-[0.12em] text-[color:var(--royal)] opacity-80">{worldOrder[l.to]}</span>
+                        <span>{l.label}</span>
+                      </span>
                       <span className="flex items-center gap-3">
                         {active && <span className="h-1.5 w-1.5 rounded-full bg-[color:var(--royal)]" />}
                         <span aria-hidden="true" className="text-muted-foreground">↗</span>
