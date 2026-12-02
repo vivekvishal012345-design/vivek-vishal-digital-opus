@@ -123,7 +123,7 @@ function Home() {
             </Link>
 
             <div className="grid border-l border-t border-[#191a17]/20 sm:grid-cols-2 lg:grid-cols-4">
-              {sections.filter((s) => !s.featured).map((s, i) => {
+              {sections.filter((s) => !("featured" in s && s.featured)).map((s, i) => {
                 const Icon = s.icon;
                 return (
                   <motion.div key={s.to} initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-20px" }} transition={{ duration: 0.35, delay: (i % 4) * 0.04 }}>

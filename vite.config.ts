@@ -8,6 +8,7 @@
 // - /not-found is prerendered to 404.html; GitHub Pages serves it for any unknown URL
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 import { existsSync, readdirSync } from "node:fs";
+import { writeFile } from "node:fs/promises";
 
 // One static page per published market report file in content/markets/<date>/<type>.json
 const reportDir = "content/markets";
@@ -43,7 +44,15 @@ const routes = [
 export default defineConfig({
   nitro: false,
   tanstackStart: {
-    prerender: { enabled: true, crawlLinks: false, autoStaticPathsDiscovery: false, autoSubfolderIndex: true },
+    prerender: {
+      enabled: true,
+      crawlLinks: false,
+      autoStaticPathsDiscovery: false,
+      autoSubfolderIndex: true,
+      onSuccess: async ({ page, html }: { page: { path: string }; html: string }) => {
+        if (page.path === "/not-found") await writeFile("dist/client/404.html", html);
+      },
+    },
     pages: [
       ...routes.map((path) => ({ path, prerender: { enabled: true } })),
       { path: "/not-found", prerender: { enabled: true, outputPath: "/404.html" } },
