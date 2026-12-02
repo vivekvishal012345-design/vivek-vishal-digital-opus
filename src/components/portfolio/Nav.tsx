@@ -84,7 +84,7 @@ export function Nav() {
       <header
         data-world-index={worldIdentity.index}
         className={`world-navigation fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-          scrolled || open ? isMarketsWorld ? "border-b border-[color:var(--world-line)] bg-[color:var(--background)]/85 backdrop-blur-xl" : "glass border-b border-border" : "bg-transparent"
+          scrolled || open ? isMarketsWorld ? "border-b border-[color:var(--world-line)] bg-[color:var(--background)] backdrop-blur-xl" : "border-b border-border bg-[color:var(--background)]" : "bg-transparent"
         }`}
       >
         <nav className="container-x flex h-16 items-center justify-between gap-4">
@@ -159,7 +159,7 @@ export function Nav() {
             exit={{ opacity: 0 }}
             className="fixed inset-0 top-16 z-40"
           >
-            <div className="absolute inset-0 glass border-t border-border" />
+            <div className="absolute inset-0 border-t border-border bg-[color:var(--background)]" />
             <motion.div
               initial={{ opacity: 0, y: -8 }}
               animate={{ opacity: 1, y: 0 }}
