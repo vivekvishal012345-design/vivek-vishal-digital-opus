@@ -1176,3 +1176,185 @@
   .world-projects main > section:first-of-type article,
   .world-contact main form button[type="submit"] { transition: none; }
 }
+
+
+/* -------------------------------------------------------------------------
+   FINISHING LAYER — details tied to the actual route component structure.
+   ------------------------------------------------------------------------- */
+
+/* Professional Studio: distinguish the experience timeline from credentials. */
+.world-work #experience {
+  padding-top: clamp(3rem, 6vw, 5.5rem);
+}
+.world-work #experience > .container-x > div:first-child {
+  max-width: 44rem;
+}
+.world-work #experience article {
+  padding-left: 2.5rem;
+}
+.world-work #experience article > div {
+  border-radius: .35rem;
+  background:
+    linear-gradient(105deg, color-mix(in oklab, var(--royal) 5%, transparent), transparent 58%),
+    var(--surface);
+}
+.world-work #experience article:first-child > div {
+  border-color: color-mix(in oklab, var(--royal) 48%, var(--border));
+}
+.world-work #education .card-elevated,
+.world-work #certifications .card-elevated {
+  border-radius: .35rem;
+  background: color-mix(in oklab, var(--surface) 78%, transparent);
+}
+.world-work #education .card-elevated:hover,
+.world-work #certifications .card-elevated:hover {
+  border-color: color-mix(in oklab, var(--royal) 55%, var(--border));
+  transform: translateY(-3px);
+}
+.world-work #skills {
+  border-top: 1px solid var(--world-line);
+  background: linear-gradient(180deg, color-mix(in oklab, var(--royal) 4%, transparent), transparent 70%);
+}
+.world-work #skills .rounded-full {
+  border-radius: .25rem;
+  letter-spacing: .01em;
+}
+
+/* Writing: the notebook's index behaves like a printed colophon. */
+.world-writing main > div > header > div:last-child {
+  position: relative;
+}
+.world-writing main > div > header > div:last-child::before {
+  content: "FIELD NOTES";
+  display: block;
+  margin-bottom: 1rem;
+  color: var(--royal);
+  font: 600 8px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .22em;
+}
+.world-writing main > div > section:first-of-type article {
+  border-top: 2px solid color-mix(in oklab, var(--royal) 40%, transparent);
+}
+.world-writing main > div > section:first-of-type article:nth-child(2) {
+  border-top-color: color-mix(in oklab, var(--royal) 68%, transparent);
+}
+.world-writing main > div > section:first-of-type article:nth-child(3) {
+  border-top-color: var(--royal);
+}
+
+/* Library: the shelves are indexed as catalogue cards, not generic tiles. */
+.world-library main > section:first-of-type article {
+  position: relative;
+}
+.world-library main > section:first-of-type article::after {
+  content: "CATALOGUE  /  " attr(data-shelf);
+  position: absolute;
+  right: 1.5rem;
+  top: 1.5rem;
+  color: var(--muted-foreground);
+  opacity: .55;
+  font: 500 7px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .16em;
+}
+.world-library main > section:first-of-type article > div:last-child p {
+  max-width: 28ch;
+}
+
+/* Gallery: frame label and exhibition copy sit on a shared baseline. */
+.world-photography main > section:first-of-type > div:first-child > div:first-child {
+  background-color: color-mix(in oklab, var(--surface) 85%, var(--royal) 15%);
+}
+.world-photography main > section:first-of-type > div:first-child > div:last-child > div {
+  border-color: var(--world-line);
+  background: color-mix(in oklab, var(--background) 42%, transparent);
+}
+.world-photography main > section:last-child p {
+  line-height: 1.9;
+}
+
+/* Workshop: card numbering and status form a quiet project index. */
+.world-projects main > section:first-of-type article > div:first-child > span {
+  font: 600 9px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .13em;
+}
+.world-projects main > section:first-of-type article > div:last-child > span {
+  border-bottom-style: dotted;
+}
+.world-projects main > section:last-of-type {
+  background: linear-gradient(90deg, color-mix(in oklab, var(--royal) 5%, transparent), transparent 75%);
+  padding-inline: clamp(1rem, 3vw, 2rem);
+}
+
+/* Field Journal: one column of thought, one column of context. */
+.world-now #main > section:first-of-type > div:last-child article {
+  min-height: 7.5rem;
+  align-items: center;
+}
+.world-now #main > section:first-of-type > div:last-child article:nth-child(odd) {
+  background: color-mix(in oklab, var(--surface) 52%, transparent);
+}
+.world-now #main > section:first-of-type > div:last-child article > div h3 {
+  letter-spacing: -.045em;
+}
+.world-now #main > section:first-of-type > div:last-child article > p {
+  max-width: 56ch;
+}
+
+/* Manifesto: turn the six principles into a deliberate reading sequence. */
+.world-principles #main > section:first-of-type ol {
+  border-top: 0;
+}
+.world-principles #main > section:first-of-type li {
+  grid-template-columns: 3rem minmax(0, .9fr) minmax(0, 1.1fr);
+  border-right: 0;
+}
+.world-principles #main > section:first-of-type li:nth-child(odd) {
+  background: color-mix(in oklab, var(--surface) 42%, transparent);
+}
+.world-principles #main > section:first-of-type li > span {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.world-principles #main > section:last-of-type p {
+  max-width: 25ch;
+  font-style: italic;
+}
+
+/* Correspondence: the information cards become a contact index. */
+.world-contact #contact {
+  padding-top: clamp(2rem, 5vw, 4rem);
+}
+.world-contact #contact > .container-x > div:last-child {
+  align-items: start;
+}
+.world-contact #contact .card-elevated {
+  border-radius: .4rem;
+  background: color-mix(in oklab, var(--surface) 78%, transparent);
+}
+.world-contact #contact form {
+  border-radius: .4rem;
+}
+.world-contact #contact form input,
+.world-contact #contact form textarea {
+  min-height: 2.8rem;
+  border-radius: .25rem;
+}
+.world-contact #contact form textarea {
+  min-height: 9rem;
+}
+.world-contact #contact form button {
+  min-height: 2.75rem;
+  border-radius: .25rem;
+}
+
+@media (max-width: 640px) {
+  .world-work #experience article { padding-left: 1.9rem; }
+  .world-principles #main > section:first-of-type li {
+    grid-template-columns: 2.5rem minmax(0, 1fr);
+  }
+  .world-principles #main > section:first-of-type li > p {
+    grid-column: 2;
+  }
+  .world-contact #contact form .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
