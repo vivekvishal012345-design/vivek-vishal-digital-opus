@@ -63,7 +63,7 @@ function ProjectsPage() {
           <div className="grid gap-4 lg:grid-cols-2">
             {projects.map((p) => {
               const Icon = p.icon;
-              return <article key={p.number} className={`group flex min-h-[280px] flex-col border border-border p-6 transition-colors hover:bg-[color:var(--surface)] sm:p-8 ${p.featured ? "lg:row-span-2 lg:min-h-[580px] lg:p-10" : ""}`}>
+              return <article key={p.number} data-project-index={p.number} className={`group flex min-h-[280px] flex-col border border-border p-6 transition-colors hover:bg-[color:var(--surface)] sm:p-8 ${p.featured ? "lg:row-span-2 lg:min-h-[580px] lg:p-10" : ""}`}>
                 <div className="flex items-center justify-between"><span className="text-[10px] font-semibold tracking-[.18em] text-[color:var(--royal)]">{p.number} / {p.kind}</span><Icon className="h-5 w-5 text-[color:var(--royal)]" /></div>
                 <div className="mt-auto pt-16"><span className="inline-flex border-b border-[color:var(--royal)]/50 pb-1 text-[9px] font-semibold uppercase tracking-[.18em] text-muted-foreground">{p.status}</span><h3 className="mt-4 max-w-xl font-display text-3xl leading-[1.05] tracking-[-.045em] sm:text-4xl">{p.title}</h3><p className="mt-4 max-w-xl text-sm leading-7 text-muted-foreground">{p.detail}</p></div>
               </article>;
