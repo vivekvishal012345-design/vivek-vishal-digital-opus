@@ -1648,3 +1648,16 @@
   .world-contact #contact form input,
   .world-contact #contact form textarea { transition: none; }
 }
+
+
+/* Liquid-glass navigation: translucent, softened background with readable foreground. */
+.world-menu-header {
+  background: color-mix(in oklab, var(--surface) 86%, transparent);
+  -webkit-backdrop-filter: saturate(185%) blur(22px);
+  backdrop-filter: saturate(185%) blur(22px);
+}
+.world-menu-glass {
+  background: color-mix(in oklab, var(--surface) 78%, transparent);
+  -webkit-backdrop-filter: saturate(190%) blur(26px);
+  backdrop-filter: saturate(190%) blur(26px);
+}
