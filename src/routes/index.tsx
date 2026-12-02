@@ -145,6 +145,7 @@ function Home() {
           </section>
 
       </div>
+      </div>
     </SiteChrome>
   );
 }
