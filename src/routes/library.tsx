@@ -51,7 +51,7 @@ function LibraryPage() {
           <div className="mt-7 grid border-l border-t border-border md:grid-cols-3">
             {shelves.map((s) => {
               const Icon = s.icon;
-              return <article key={s.no} className="flex min-h-[250px] flex-col border-b border-r border-border p-6 sm:p-8">
+              return <article key={s.no} data-shelf-index={s.no} className="flex min-h-[250px] flex-col border-b border-r border-border p-6 sm:p-8">
                 <div className="flex items-center justify-between"><span className="text-[10px] font-semibold tracking-[.18em] text-[color:var(--royal)]">{s.no}</span><Icon className="h-5 w-5 text-[color:var(--royal)]" /></div>
                 <div className="mt-auto pt-12"><h3 className="font-display text-2xl tracking-[-.035em]">{s.title}</h3><p className="mt-3 text-sm leading-7 text-muted-foreground">{s.note}</p></div>
               </article>;
