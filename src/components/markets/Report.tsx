@@ -85,8 +85,8 @@ export function ReportView({ report }: { report: Report }) {
   return (
     <article className="mx-auto max-w-3xl">
       <header className="border-b border-border pb-6">
-        <div className="text-xs font-medium uppercase tracking-[0.18em] text-[color:var(--royal)]">{meta.title}</div>
-        <h1 className="mt-3 font-display text-3xl font-medium sm:text-4xl">{report.title ?? formatDate(report.date)}</h1>
+        <div className="terminal-report-type">{meta.title}</div>
+        <h1 className="terminal-report-title mt-3 font-display text-3xl font-medium sm:text-5xl">{report.title ?? formatDate(report.date)}</h1>
         <dl className="tabular mt-4 flex flex-wrap gap-x-6 gap-y-1 text-xs text-muted-foreground">
           <div><dt className="inline">Market session / data date </dt><dd className="inline font-medium text-foreground">{report.date} · {formatDate(report.date)} (IST)</dd></div>
           <div><dt className="inline">Data as of </dt><dd className="inline text-foreground/85">{formatIST(report.asOf)}</dd></div>
@@ -112,7 +112,7 @@ export function ReportView({ report }: { report: Report }) {
       )}
 
       {report.sections.length > 0 && (
-        <section className="border-t border-border">
+        <section className="terminal-report-sections border-t border-border">
           {report.sections.map((s, i) => (
             <details key={i} className="group border-b border-border">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4">
