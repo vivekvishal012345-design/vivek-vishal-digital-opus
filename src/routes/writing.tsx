@@ -92,7 +92,7 @@ function WritingPage() {
             {themes.map((theme) => {
               const Icon = theme.icon;
               return (
-                <article key={theme.number} className="flex min-h-[280px] flex-col border-b border-r border-border p-6 transition-colors hover:bg-[color:var(--surface)] sm:p-7 lg:p-8">
+                <article key={theme.number} data-entry-index={theme.number} className="flex min-h-[280px] flex-col border-b border-r border-border p-6 transition-colors hover:bg-[color:var(--surface)] sm:p-7 lg:p-8">
                   <div className="flex items-center justify-between">
                     <span className="text-[10px] font-semibold tracking-[0.18em] text-[color:var(--royal)]">{theme.number}</span>
                     <Icon className="h-5 w-5 text-[color:var(--royal)]" />
