@@ -951,3 +951,228 @@
   .world-projects main section article,
   .world-principles main ol li { transition: none; }
 }
+
+
+/* -------------------------------------------------------------------------
+   ART DIRECTION — stronger page compositions, not just colour changes.
+   ------------------------------------------------------------------------- */
+
+/* Shared editorial masthead rhythm; each world then bends the grid differently. */
+.world-shell main > header {
+  isolation: isolate;
+}
+.world-shell main > header::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  bottom: 0;
+  width: min(34vw, 28rem);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--world-line));
+}
+.world-shell main > header > div,
+.world-shell main > header > p { position: relative; }
+.world-shell main > header h1 {
+  max-width: 11ch;
+  text-wrap: pretty;
+}
+.world-shell main > section { scroll-margin-top: 6rem; }
+.world-shell main > section h2 { text-wrap: balance; }
+.world-shell main > section article { min-width: 0; }
+.world-shell main > section article,
+.world-shell main > section [class*="border"] {
+  transition: border-color .28s ease, background-color .28s ease, box-shadow .28s ease;
+}
+
+/* Writing: a typographic desk with a narrow column and visible notebook rules. */
+.world-writing main > div > header {
+  padding-left: clamp(0rem, 3vw, 2.5rem);
+}
+.world-writing main > div > header > div:last-child {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.world-writing main > div > section:nth-of-type(1) article {
+  background: color-mix(in oklab, var(--surface) 52%, transparent);
+}
+.world-writing main > div > section:nth-of-type(1) article:hover {
+  background: color-mix(in oklab, var(--surface) 92%, var(--royal) 8%);
+}
+.world-writing main > div > section:nth-of-type(2) {
+  border-top: 1px solid var(--world-line);
+  border-bottom: 1px solid var(--world-line);
+}
+.world-writing main > div > section:nth-of-type(2) p { max-width: 62ch; }
+
+/* Library: numbered spine, tall shelves, and restrained catalogue typography. */
+.world-library main > header {
+  padding-left: clamp(0rem, 2vw, 1.5rem);
+}
+.world-library main > section:nth-of-type(1) article {
+  min-height: 19rem;
+  background:
+    linear-gradient(180deg, transparent 72%, color-mix(in oklab, var(--royal) 7%, transparent)),
+    color-mix(in oklab, var(--surface) 55%, transparent);
+}
+.world-library main > section:nth-of-type(1) article:hover {
+  box-shadow: inset 0 -3px 0 var(--royal);
+}
+.world-library main > section:nth-of-type(1) article h3 {
+  max-width: 12ch;
+  font-size: clamp(1.65rem, 2.5vw, 2.35rem);
+}
+.world-library main > section:nth-of-type(2) {
+  background: linear-gradient(90deg, color-mix(in oklab, var(--royal) 5%, transparent), transparent 65%);
+}
+
+/* Photography: monochrome exhibition wall, quiet captions, generous negative space. */
+.world-photography main > header h1 { max-width: 9ch; }
+.world-photography main > section:first-of-type > div:first-child {
+  align-items: stretch;
+}
+.world-photography main > section:first-of-type > div:first-child > div:first-child {
+  outline: 1px solid var(--world-line);
+  outline-offset: -10px;
+}
+.world-photography main > section:first-of-type > div:first-child > div:first-child::before {
+  content: "";
+  position: absolute;
+  inset: 1.1rem;
+  border: 1px solid color-mix(in oklab, var(--royal) 35%, transparent);
+  pointer-events: none;
+}
+.world-photography main > section:first-of-type > div:first-child > div:first-child > div:last-child {
+  max-width: 28rem;
+}
+.world-photography main > section:last-of-type {
+  max-width: 52rem;
+  margin-inline: auto;
+  text-align: center;
+  padding-block: 2rem;
+  font-family: Georgia, serif;
+  font-size: 1.05rem;
+}
+
+/* Projects: workshop index with a more pronounced feature/experiment hierarchy. */
+.world-projects main > section:first-of-type article:first-child {
+  background:
+    radial-gradient(ellipse at 100% 0%, var(--world-glow), transparent 55%),
+    color-mix(in oklab, var(--surface) 86%, transparent);
+}
+.world-projects main > section:first-of-type article:not(:first-child) {
+  background: color-mix(in oklab, var(--surface) 48%, transparent);
+}
+.world-projects main > section:first-of-type article:hover {
+  border-color: color-mix(in oklab, var(--royal) 65%, var(--border));
+  transform: translateY(-3px);
+}
+.world-projects main > section:first-of-type article:first-child h2,
+.world-projects main > section:first-of-type article:first-child h3 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+/* Work: executive profile and career record get separate visual weights. */
+.world-work main > section:first-of-type {
+  position: relative;
+}
+.world-work main > section:first-of-type::before {
+  content: "PROFILE";
+  display: block;
+  margin-bottom: 1rem;
+  color: var(--royal);
+  font: 600 9px/1 ui-monospace, monospace;
+  letter-spacing: .2em;
+}
+.world-work main > section article {
+  border-left: 2px solid var(--world-line);
+}
+.world-work main > section article:hover {
+  border-left-color: var(--royal);
+}
+.world-work main > section article h3 {
+  letter-spacing: -.04em;
+}
+
+/* Now: the page reads like a living logbook, not a generic portfolio grid. */
+.world-now main > section:first-of-type {
+  border-top: 1px solid var(--world-line);
+}
+.world-now main > section:first-of-type article:nth-child(odd) {
+  background: color-mix(in oklab, var(--surface) 42%, transparent);
+}
+.world-now main > section:first-of-type article > span:first-child {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--world-line);
+  border-radius: 50%;
+}
+.world-now main > p:last-child {
+  max-width: 42rem;
+  margin-left: auto;
+  font-family: Georgia, serif;
+  font-size: 1.1rem;
+}
+
+/* Principles: large index numerals, quieter explanations, stronger statements. */
+.world-principles main > section:first-of-type ol li {
+  padding-block: clamp(1.5rem, 4vw, 2.7rem);
+}
+.world-principles main > section:first-of-type ol li > span {
+  font-size: clamp(1.6rem, 3vw, 2.6rem);
+}
+.world-principles main > section:first-of-type ol li > h2 {
+  max-width: 13ch;
+  font-size: clamp(1.55rem, 2.6vw, 2.45rem);
+}
+.world-principles main > section:first-of-type ol li > p {
+  max-width: 38ch;
+}
+.world-principles main > section:last-of-type {
+  margin-top: 1.5rem;
+  padding-left: clamp(1.25rem, 4vw, 3rem);
+  border-left: 2px solid var(--royal);
+}
+
+/* Contact: split correspondence details from the message surface. */
+.world-contact main > header {
+  border-bottom-color: var(--world-line);
+}
+.world-contact main > header + main,
+.world-contact main > header + section {
+  padding-top: clamp(2rem, 5vw, 4rem);
+}
+.world-contact main form {
+  border-radius: .5rem;
+  backdrop-filter: blur(12px);
+}
+.world-contact main form button[type="submit"] {
+  box-shadow: 0 8px 24px -12px var(--royal);
+}
+.world-contact main form button[type="submit"]:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
+
+@media (max-width: 767px) {
+  .world-shell main > header {
+    padding-top: 7rem;
+  }
+  .world-shell main > header h1 {
+    max-width: 12ch;
+  }
+  .world-library main > section:nth-of-type(1) article { min-height: 15rem; }
+  .world-photography main > section:first-of-type > div:first-child > div:first-child {
+    min-height: 24rem;
+  }
+  .world-principles main > section:first-of-type ol li {
+    gap: .85rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-shell main > section article,
+  .world-projects main > section:first-of-type article,
+  .world-contact main form button[type="submit"] { transition: none; }
+}
