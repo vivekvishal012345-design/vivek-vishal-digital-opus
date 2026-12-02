@@ -82,7 +82,8 @@ export function Nav() {
         className="fixed left-0 right-0 top-0 z-[70] h-[2px] origin-left bg-[color:var(--royal)]"
       />
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
+        data-world-index={worldIdentity.index}
+        className={`world-navigation fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
           scrolled || open ? isMarketsWorld ? "border-b border-[color:var(--world-line)] bg-[color:var(--background)]/85 backdrop-blur-xl" : "glass border-b border-border" : "bg-transparent"
         }`}
       >
