@@ -186,7 +186,7 @@ function Home() {
         </Link>
 
         <div className="grid gap-px overflow-hidden rounded-2xl border border-border bg-border sm:grid-cols-2">
-          {sections.filter((s) => !s.featured).map((s, i) => {
+          {sections.filter((s) => !("featured" in s && s.featured)).map((s, i) => {
             const Icon = s.icon;
             return (
               <motion.div
