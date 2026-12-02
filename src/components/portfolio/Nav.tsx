@@ -55,6 +55,18 @@ export function Nav() {
   }, [pathname]);
 
   const isMarketsWorld = pathname.startsWith("/markets");
+  const worldIdentity = (() => {
+    if (pathname.startsWith("/markets")) return { name: "Intelligence Terminal", index: "01", mode: "Research" };
+    if (pathname.startsWith("/writing")) return { name: "The Notebook", index: "02", mode: "Editorial" };
+    if (pathname.startsWith("/work")) return { name: "Professional Studio", index: "03", mode: "Career" };
+    if (pathname.startsWith("/library")) return { name: "The Reading Room", index: "04", mode: "Archive" };
+    if (pathname.startsWith("/photography")) return { name: "Visual Journal", index: "05", mode: "Gallery" };
+    if (pathname.startsWith("/projects")) return { name: "The Workshop", index: "06", mode: "Experiments" };
+    if (pathname.startsWith("/now")) return { name: "Field Journal", index: "07", mode: "Current" };
+    if (pathname.startsWith("/principles")) return { name: "The Manifesto", index: "08", mode: "Beliefs" };
+    if (pathname.startsWith("/contact")) return { name: "Correspondence", index: "09", mode: "Open channel" };
+    return { name: "Personal Index", index: "00", mode: "Home" };
+  })();
   const isActive = (to: string) =>
     to === "/" ? pathname === "/" : pathname === to || pathname.startsWith(to + "/");
 
@@ -104,11 +116,13 @@ export function Nav() {
           </div>
 
           <div className="flex min-w-0 items-center gap-2">
-            {isMarketsWorld && (
-              <span className="hidden items-center gap-2 border-l border-[color:var(--world-line)] pl-3 font-mono text-[9px] uppercase tracking-[0.16em] text-[color:var(--royal)] xl:inline-flex">
-                <span className="h-1.5 w-1.5 rounded-full bg-current" /> Intelligence Terminal
+            <span className="hidden min-w-0 items-center gap-2 border-l border-[color:var(--world-line)] pl-3 xl:inline-flex">
+              <span className="font-mono text-[9px] tabular-nums tracking-[0.14em] text-[color:var(--royal)]">{worldIdentity.index}</span>
+              <span className="flex min-w-0 flex-col gap-0.5">
+                <span className="truncate text-[10px] font-semibold uppercase tracking-[0.13em] text-foreground">{worldIdentity.name}</span>
+                <span className="text-[8px] uppercase tracking-[0.18em] text-muted-foreground">{worldIdentity.mode}</span>
               </span>
-            )}
+            </span>
             {mounted && (
               <button
                 onClick={toggle}
