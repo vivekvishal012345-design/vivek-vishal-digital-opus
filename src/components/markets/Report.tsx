@@ -83,8 +83,9 @@ export function ReportView({ report }: { report: Report }) {
   const meta = REPORT_META[report.type];
   const src = new Map(report.sources.map((s, i) => [s.id, i + 1]));
   return (
-    <article className="mx-auto max-w-3xl">
-      <header className="border-b border-border pb-6">
+    <article className="terminal-report mx-auto max-w-5xl">
+      <div className="terminal-report-topline"><span>Markets Intelligence / Research Note</span><Link to="/markets/archive">All editions ↗</Link></div>
+      <header className="terminal-report-header border-b border-border pb-6">
         <div className="terminal-report-type">{meta.title}</div>
         <h1 className="terminal-report-title mt-3 font-display text-3xl font-medium sm:text-5xl">{report.title ?? formatDate(report.date)}</h1>
         <dl className="tabular mt-4 flex flex-wrap gap-x-6 gap-y-1 text-xs text-muted-foreground">
@@ -95,8 +96,8 @@ export function ReportView({ report }: { report: Report }) {
         </dl>
       </header>
 
-      <section className="py-8">
-        <h3 className="mb-3 text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">Conclusion</h3>
+      <section className="terminal-report-conclusion py-8">
+        <h3 className="mb-3 text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">Executive conclusion</h3>
         <p className="whitespace-pre-line text-lg leading-relaxed text-foreground sm:text-xl">{report.conclusion}</p>
         <p className="mt-4 border-l-2 border-border pl-4 text-sm leading-relaxed text-muted-foreground">
           {report.session.status === "closed" ? "No Indian market session. " : "Session note: "}{report.session.note}{" "}
@@ -105,8 +106,8 @@ export function ReportView({ report }: { report: Report }) {
       </section>
 
       {report.metrics.length > 0 && (
-        <section className="pb-8">
-          <h3 className="mb-3 text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">Key levels</h3>
+        <section className="terminal-report-metrics pb-8">
+          <h3 className="mb-3 text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">Market dashboard / Key levels</h3>
           <MetricsTable report={report} />
         </section>
       )}
@@ -146,8 +147,8 @@ export function ReportView({ report }: { report: Report }) {
         </details>)}
       </section>}
 
-      <section className="pt-8">
-        <h3 className="mb-3 text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">Sources</h3>
+      <section className="terminal-report-sources pt-8">
+        <h3 className="mb-3 text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">Source register / Audit trail</h3>
         <ol className="space-y-1.5 text-sm text-muted-foreground">
           {report.sources.map((s, i) => (
             <li key={s.id} id={`src-${i + 1}`} className="tabular">
