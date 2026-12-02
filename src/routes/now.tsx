@@ -41,7 +41,7 @@ function NowPage() {
           <div className="border-l border-t border-border">
             {items.map((it, i) => {
               const Icon = it.icon;
-              return <article key={it.label} className="grid gap-4 border-b border-r border-border p-5 sm:grid-cols-[3rem_12rem_1fr] sm:items-start sm:gap-6 sm:p-7">
+              return <article key={it.label} data-journal-index={`0${i+1}`} className="grid gap-4 border-b border-r border-border p-5 sm:grid-cols-[3rem_12rem_1fr] sm:items-start sm:gap-6 sm:p-7">
                 <span className="text-[10px] font-semibold tracking-[.18em] text-[color:var(--royal)]">0{i+1}</span>
                 <div className="flex items-center gap-3"><Icon className="h-4 w-4 text-[color:var(--royal)]" /><h3 className="font-display text-xl tracking-[-.03em]">{it.label}</h3></div>
                 <p className="max-w-2xl text-sm leading-7 text-muted-foreground">{it.body}</p>
