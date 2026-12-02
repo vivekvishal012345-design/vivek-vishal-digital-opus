@@ -594,3 +594,156 @@
   .world-markets .terminal-live-dot { animation:none; }
   .world-markets .terminal-primary-link, .world-markets .terminal-secondary-link { transition:none; }
 }
+
+
+/* -------------------------------------------------------------------------
+   SMALL WORLDS — give each non-Markets section its own spatial language.
+   Shared shell and navigation remain the connective tissue.
+   ------------------------------------------------------------------------- */
+
+/* Writing / Editorial Room: ruled paper, margin notes and a warm reading light. */
+.world-writing {
+  --background: oklch(0.19 0.025 65);
+  --surface: oklch(0.235 0.03 65);
+  --card: oklch(0.22 0.028 65);
+  --border: oklch(0.72 0.12 72 / 20%);
+  --foreground: oklch(0.94 0.025 75);
+  --muted-foreground: oklch(0.72 0.035 70);
+  background-image: linear-gradient(115deg, oklch(0.24 0.035 68 / 35%), transparent 48%);
+}
+.world-writing main > div > header,
+.world-writing main > header {
+  border-bottom: 1px solid var(--world-line);
+}
+.world-writing main > div > header::after,
+.world-writing main > header::after {
+  content: "FIELD NOTES  /  VV";
+  position: absolute; right: 1.5rem; bottom: 1.25rem;
+  color: var(--royal); opacity: .62;
+  font: 600 8px/1 ui-monospace, monospace; letter-spacing: .2em;
+}
+.world-writing main section article { background: color-mix(in oklab, var(--surface) 42%, transparent); }
+.world-writing main section article:hover { background: color-mix(in oklab, var(--royal) 8%, var(--surface)); }
+
+/* Library / Archive: vertical shelf rhythm, catalogue labels and archival plum. */
+.world-library {
+  --background: oklch(0.16 0.035 315);
+  --surface: oklch(0.205 0.045 315);
+  --card: oklch(0.19 0.04 315);
+  --border: oklch(0.72 0.10 320 / 22%);
+  --foreground: oklch(0.95 0.012 315);
+  --muted-foreground: oklch(0.70 0.035 315);
+  background-image: linear-gradient(90deg, oklch(0.28 0.06 315 / 14%) 0 1px, transparent 1px);
+  background-size: 8.333% 100%;
+}
+.world-library main > header { border-bottom: 1px solid var(--world-line); }
+.world-library main section article { position: relative; background: linear-gradient(145deg, color-mix(in oklab, var(--surface) 76%, transparent), transparent); }
+.world-library main section article::after {
+  content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+  background: var(--royal); opacity: .55;
+}
+.world-library main section article:hover { transform: translateY(-3px); transition: transform .3s ease, background .3s ease; }
+
+/* Photography / Gallery: near-monochrome, full-frame silence and silver detail. */
+.world-photography {
+  --background: oklch(0.13 0.012 235);
+  --surface: oklch(0.19 0.014 235);
+  --card: oklch(0.17 0.014 235);
+  --border: oklch(0.78 0.035 225 / 18%);
+  --foreground: oklch(0.94 0.008 225);
+  --muted-foreground: oklch(0.68 0.015 225);
+  --royal: oklch(0.78 0.035 220);
+  background-image: radial-gradient(ellipse at 50% 12%, oklch(0.35 0.025 225 / 28%), transparent 55%);
+}
+.world-photography main > header { border-color: var(--world-line); }
+.world-photography main section > div > div:first-child {
+  outline: 1px solid color-mix(in oklab, var(--royal) 28%, transparent);
+  outline-offset: -8px;
+}
+.world-photography main section article,
+.world-photography main section > div > div { border-color: var(--world-line); }
+
+/* Projects / Laboratory: modular panels, measurement marks and violet energy. */
+.world-projects {
+  --background: oklch(0.15 0.035 292);
+  --surface: oklch(0.205 0.05 292);
+  --card: oklch(0.19 0.045 292);
+  --border: oklch(0.72 0.14 292 / 22%);
+  --foreground: oklch(0.95 0.012 292);
+  --muted-foreground: oklch(0.70 0.04 292);
+  background-image: linear-gradient(0deg, transparent 49.8%, oklch(0.72 0.14 292 / 5%) 50%, transparent 50.2%);
+  background-size: 100% 44px;
+}
+.world-projects main section article { background: color-mix(in oklab, var(--surface) 74%, transparent); }
+.world-projects main section article:hover { border-color: var(--royal); box-shadow: 0 18px 55px -42px var(--royal); }
+.world-projects main section article [class*="rounded"] { border-radius: .35rem; }
+
+/* Work / Studio: precise columns, restrained steel and a clear career timeline. */
+.world-work {
+  --background: oklch(0.16 0.025 240);
+  --surface: oklch(0.205 0.03 240);
+  --card: oklch(0.19 0.028 240);
+  --border: oklch(0.68 0.08 238 / 22%);
+  --foreground: oklch(0.95 0.01 235);
+  --muted-foreground: oklch(0.70 0.025 238);
+  background-image: linear-gradient(90deg, transparent 0 7.9%, var(--world-line) 8%, transparent 8.1%);
+}
+.world-work main > header { border-bottom: 1px solid var(--world-line); }
+.world-work main section article { border-left: 2px solid var(--world-line); }
+.world-work main section article:hover { border-left-color: var(--royal); background: color-mix(in oklab, var(--royal) 5%, transparent); }
+
+/* Now / Field Journal: organic sage, soft light and open notebook spacing. */
+.world-now {
+  --background: oklch(0.17 0.03 150);
+  --surface: oklch(0.22 0.04 150);
+  --card: oklch(0.205 0.035 150);
+  --border: oklch(0.70 0.09 150 / 22%);
+  --foreground: oklch(0.94 0.02 145);
+  --muted-foreground: oklch(0.70 0.035 150);
+  background-image: radial-gradient(ellipse at 0% 25%, oklch(0.42 0.10 150 / 18%), transparent 48%);
+}
+.world-now main > header { border-bottom: 1px solid var(--world-line); }
+.world-now main section article { padding-block: 1.65rem; }
+.world-now main section article:nth-child(even) { background: color-mix(in oklab, var(--royal) 4%, transparent); }
+
+/* Principles / Manifesto: oxblood, oversized type and editorial pauses. */
+.world-principles {
+  --background: oklch(0.16 0.035 20);
+  --surface: oklch(0.22 0.05 20);
+  --card: oklch(0.19 0.04 20);
+  --border: oklch(0.70 0.12 20 / 23%);
+  --foreground: oklch(0.95 0.018 35);
+  --muted-foreground: oklch(0.72 0.04 25);
+  background-image: linear-gradient(135deg, oklch(0.32 0.09 20 / 16%), transparent 52%);
+}
+.world-principles main > header { border-bottom: 1px solid var(--world-line); }
+.world-principles main ol li { padding-block: clamp(1.5rem, 4vw, 3rem); }
+.world-principles main ol li:nth-child(odd) { background: color-mix(in oklab, var(--royal) 4%, transparent); }
+.world-principles main ol li > span { font-size: 1.8rem; }
+
+/* Contact / Correspondence: bright signal, clean lines and an uncluttered form. */
+.world-contact {
+  --background: oklch(0.15 0.025 205);
+  --surface: oklch(0.205 0.035 205);
+  --card: oklch(0.19 0.03 205);
+  --border: oklch(0.72 0.10 205 / 22%);
+  --foreground: oklch(0.95 0.012 205);
+  --muted-foreground: oklch(0.70 0.03 205);
+  background-image: radial-gradient(ellipse at 100% 0%, oklch(0.43 0.12 205 / 20%), transparent 48%);
+}
+.world-contact main > header { border-bottom: 1px solid var(--world-line); }
+.world-contact main form,
+.world-contact main [data-slot="card"] { border-color: var(--world-line); }
+.world-contact main input,
+.world-contact main textarea { background: color-mix(in oklab, var(--surface) 82%, transparent); border-color: var(--world-line); }
+
+@media (max-width: 640px) {
+  .world-writing main > div > header::after,
+  .world-writing main > header::after { right: 1rem; font-size: 7px; }
+  .world-library { background-size: 20% 100%; }
+  .world-work { background-image: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-library main section article,
+  .world-projects main section article { transition: none; }
+}
