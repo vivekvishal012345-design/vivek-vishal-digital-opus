@@ -1440,3 +1440,211 @@
 @media (max-width: 1023px) {
   .world-shell .world-navigation nav > div a[aria-current="page"]::after { display: none; }
 }
+
+
+/* -------------------------------------------------------------------------
+   WORLD DETAILS — semantic index treatments, closing rituals and transitions.
+   ------------------------------------------------------------------------- */
+
+/* A consistent threshold between page content and the shared closing area. */
+.world-shell > footer {
+  border-top-color: var(--world-line);
+  background:
+    radial-gradient(ellipse at 88% 0%, var(--world-glow), transparent 42%),
+    color-mix(in oklab, var(--background) 94%, var(--surface));
+}
+.world-shell > footer > div {
+  border-color: var(--world-line);
+}
+.world-shell > footer a {
+  text-decoration: none;
+  transition: color .2s ease, transform .2s ease;
+}
+.world-shell > footer a:hover {
+  color: var(--royal);
+}
+.world-shell > footer h2 {
+  max-width: 12ch;
+  text-wrap: balance;
+}
+.world-shell > footer a[href^="mailto:"] {
+  text-underline-offset: .3em;
+}
+
+/* Notebook: marginalia-like index, ruled cards and a quieter reading measure. */
+.world-writing [data-entry-index] {
+  position: relative;
+  background:
+    linear-gradient(90deg, color-mix(in oklab, var(--royal) 7%, transparent) 0 2px, transparent 2px),
+    color-mix(in oklab, var(--surface) 54%, transparent);
+}
+.world-writing [data-entry-index] > div:first-child > span {
+  font: 600 10px/1 ui-monospace, monospace;
+  letter-spacing: .18em;
+}
+.world-writing [data-entry-index] h3 {
+  max-width: 13ch;
+  font-size: clamp(1.7rem, 2.7vw, 2.35rem);
+}
+.world-writing [data-entry-index]:hover {
+  box-shadow: inset 0 -2px 0 var(--royal);
+}
+
+/* Reading room: each shelf is a catalogue drawer with a visible spine. */
+.world-library [data-shelf-index] {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, color-mix(in oklab, var(--royal) 10%, transparent) 0 3px, transparent 3px),
+    color-mix(in oklab, var(--surface) 48%, transparent);
+}
+.world-library [data-shelf-index]::after {
+  content: attr(data-shelf-index);
+  position: absolute;
+  right: .9rem;
+  top: .8rem;
+  color: var(--royal);
+  opacity: .10;
+  font: 600 3.4rem/.9 Georgia, serif;
+  pointer-events: none;
+}
+.world-library [data-shelf-index] h3 {
+  max-width: 11ch;
+}
+
+/* Field journal: a timeline rail links the current areas of attention. */
+.world-now [data-journal-index] {
+  position: relative;
+  transition: background .25s ease, padding .25s ease;
+}
+.world-now [data-journal-index]::before {
+  content: "";
+  position: absolute;
+  left: 1.55rem;
+  top: 3.4rem;
+  bottom: -1px;
+  width: 1px;
+  background: var(--world-line);
+}
+.world-now [data-journal-index]:last-child::before { display: none; }
+.world-now [data-journal-index]:hover {
+  background: color-mix(in oklab, var(--royal) 6%, transparent);
+}
+.world-now [data-journal-index] > span:first-child {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border: 1px solid var(--world-line);
+  border-radius: 50%;
+  background: var(--background);
+  color: var(--royal);
+  font: 600 9px/1 ui-monospace, monospace;
+}
+
+/* Manifesto: index numbers become a restrained typographic signature. */
+.world-principles [data-principle-index] {
+  position: relative;
+  transition: background .25s ease;
+}
+.world-principles [data-principle-index]::before {
+  content: attr(data-principle-index);
+  position: absolute;
+  right: 1rem;
+  top: .5rem;
+  color: var(--royal);
+  opacity: .07;
+  font: 700 clamp(4.5rem, 10vw, 8rem)/1 var(--font-sans);
+  letter-spacing: -.1em;
+  pointer-events: none;
+}
+.world-principles [data-principle-index] > span:first-child {
+  font: italic 400 clamp(1.8rem, 3vw, 2.8rem)/1 Georgia, serif;
+}
+.world-principles [data-principle-index] h2 {
+  position: relative;
+  z-index: 1;
+}
+
+/* Gallery: exhibition labels and a frame-like visual hierarchy. */
+.world-photography main section:first-of-type > div:first-child > div:first-child {
+  box-shadow: inset 0 0 0 1px var(--world-line);
+}
+.world-photography main section:first-of-type > div:first-child > div:not(:first-child) > div {
+  transition: background .3s ease, border-color .3s ease;
+}
+.world-photography main section:first-of-type > div:first-child > div:not(:first-child) > div:hover {
+  background: color-mix(in oklab, var(--royal) 6%, var(--surface));
+  border-color: var(--royal);
+}
+
+/* Professional record: make the three factual categories read as an index. */
+.world-work main > header > div:last-child > div {
+  position: relative;
+  padding-left: .9rem;
+  border-left: 1px solid var(--world-line);
+}
+.world-work main > header > div:last-child > div svg {
+  width: 1rem;
+  height: 1rem;
+}
+.world-work main > header > div:last-child > div p:last-child {
+  letter-spacing: -.035em;
+}
+
+/* Correspondence: the contact details and form share a clear grid rhythm. */
+.world-contact #contact {
+  scroll-margin-top: 6rem;
+}
+.world-contact #contact > div {
+  align-items: start;
+}
+.world-contact #contact form {
+  min-width: 0;
+}
+.world-contact #contact form label span {
+  letter-spacing: .14em;
+}
+.world-contact #contact form input,
+.world-contact #contact form textarea {
+  min-height: 2.9rem;
+  transition: border-color .2s ease, background .2s ease, box-shadow .2s ease;
+}
+.world-contact #contact form textarea {
+  min-height: 9rem;
+}
+.world-contact #contact form input:focus,
+.world-contact #contact form textarea:focus {
+  background: color-mix(in oklab, var(--surface) 96%, var(--royal) 4%);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--royal) 14%, transparent);
+}
+
+/* Navigation header: keep the world accent visible without competing with content. */
+.world-shell > header nav > a:first-child > span:first-child {
+  border-radius: .25rem;
+  box-shadow: 0 5px 18px -10px var(--royal);
+}
+.world-shell > header nav button {
+  transition: border-color .2s ease, background .2s ease, color .2s ease, transform .2s ease;
+}
+.world-shell > header nav button:hover {
+  border-color: var(--world-line);
+}
+.world-shell > header nav button:active { transform: scale(.96); }
+
+@media (max-width: 640px) {
+  .world-now [data-journal-index]::before { left: 1.45rem; }
+  .world-principles [data-principle-index]::before { right: .5rem; top: .8rem; }
+  .world-library [data-shelf-index]::after { font-size: 2.6rem; }
+  .world-shell > footer { margin-top: 4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-shell > footer a,
+  .world-writing [data-entry-index],
+  .world-now [data-journal-index],
+  .world-principles [data-principle-index],
+  .world-contact #contact form input,
+  .world-contact #contact form textarea { transition: none; }
+}
