@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { motion } from "framer-motion";
 import { SiteChrome } from "@/components/portfolio/SiteChrome";
 
 const principles = [
@@ -30,23 +31,23 @@ function PrinciplesPage() {
   return (
     <SiteChrome>
       <main className="mx-auto max-w-[1320px] pb-16 sm:pb-24">
-        <header className="relative overflow-hidden border-b border-border pb-10 pt-28 sm:pb-16 sm:pt-36">
+        <motion.header initial={{ opacity: 0, y: 26 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }} className="relative overflow-hidden border-b border-border pb-10 pt-28 sm:pb-16 sm:pt-36">
           <div className="grid gap-10 lg:grid-cols-[1.2fr_.8fr] lg:items-end lg:gap-20">
             <div><p className="text-[10px] font-semibold uppercase tracking-[.24em] text-[color:var(--royal)]">Principles · A working philosophy</p><h1 className="mt-6 font-display text-[clamp(3.8rem,9vw,8rem)] leading-[.84] tracking-[-.075em]">The way<br /><em className="font-normal text-muted-foreground">I work.</em></h1></div>
             <div className="max-w-lg border-l border-[color:var(--royal)]/50 pl-5 sm:pl-7"><p className="font-display text-2xl leading-[1.3] tracking-[-.03em] sm:text-3xl">Standards for the work. Reminders for the person doing it.</p><p className="mt-4 text-sm leading-7 text-muted-foreground">Not rules for other people. A set of ideas to return to, question and revise as experience accumulates.</p></div>
           </div>
           <div className="mt-12 flex items-center justify-between border-t border-border pt-4 text-[9px] font-semibold uppercase tracking-[.2em] text-muted-foreground sm:mt-16"><span>Personal working principles</span><span>Six reminders</span></div>
-        </header>
+        </motion.header>
         <section className="py-10 sm:py-14">
           <ol className="border-l border-t border-border">
-            {principles.map((p) => <li key={p.n} data-principle-index={p.n} className="grid gap-4 border-b border-r border-border p-5 sm:grid-cols-[5rem_.9fr_1.1fr] sm:items-start sm:gap-8 sm:p-8">
+            {principles.map((p) => <motion.li key={p.n} data-principle-index={p.n} initial={{ opacity: 0, y: 34, clipPath: "inset(0 0 18% 0)" }} whileInView={{ opacity: 1, y: 0, clipPath: "inset(0 0 0% 0)" }} viewport={{ once: true, amount: 0.28 }} transition={{ duration: 0.65, delay: Number(p.n.slice(1)) * 0.045, ease: [0.22, 1, 0.36, 1] }} className="grid gap-4 border-b border-r border-border p-5 sm:grid-cols-[5rem_.9fr_1.1fr] sm:items-start sm:gap-8 sm:p-8">
               <span className="font-display text-2xl italic text-[color:var(--royal)]">{p.n}</span>
               <h2 className="max-w-md font-display text-2xl leading-[1.12] tracking-[-.035em] sm:text-3xl">{p.title}</h2>
               <p className="max-w-xl text-sm leading-7 text-muted-foreground">{p.body}</p>
-            </li>)}
+            </motion.li>)}
           </ol>
         </section>
-        <section className="border-y border-border py-8 sm:py-10"><p className="max-w-3xl font-display text-2xl leading-[1.3] tracking-[-.025em] sm:text-3xl">“Keep opinions revisable.” Perhaps the most important principle of all — especially when the evidence changes.</p></section>
+        <motion.section initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.35 }} transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }} className="border-y border-border py-8 sm:py-10"><p className="max-w-3xl font-display text-2xl leading-[1.3] tracking-[-.025em] sm:text-3xl">“Keep opinions revisable.” Perhaps the most important principle of all — especially when the evidence changes.</p></motion.section>
       </main>
     </SiteChrome>
   );
