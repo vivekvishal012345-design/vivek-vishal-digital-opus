@@ -19,7 +19,8 @@ function MarketsLayout() {
     <SiteChrome>
       <div className="pt-24 sm:pt-28">
         <div className="container-x">
-          <nav aria-label="Markets sections" className="-mx-4 overflow-x-auto border-b border-border px-4 sm:mx-0 sm:px-0">
+          <div className="terminal-localnav-label">Research desk <span>/ Navigate the publication</span></div>
+          <nav aria-label="Markets sections" className="terminal-localnav -mx-4 overflow-x-auto border-b border-border px-4 sm:mx-0 sm:px-0">
             <ul className="flex min-w-max gap-1">
               {tabs.map((t) => (
                 <li key={t.to}>
