@@ -6,15 +6,15 @@ import { useTheme } from "@/hooks/use-theme";
 
 export const navLinks = [
   { to: "/", label: "Home" },
-  { to: "/markets", label: "Markets" },
+  { to: "/markets", label: "Markets Desk" },
   { to: "/writing", label: "Writing" },
   { to: "/work", label: "Work" },
-  { to: "/library", label: "Library" },
+  { to: "/library", label: "The Library" },
   { to: "/photography", label: "Photography" },
   { to: "/projects", label: "Projects" },
   { to: "/now", label: "Now" },
   { to: "/principles", label: "Principles" },
-  { to: "/contact", label: "Contact" },
+  { to: "/contact", label: "Correspondence" },
 ] as const;
 
 const primaryLinks = ["/", "/markets", "/writing", "/work"];
@@ -54,6 +54,24 @@ export function Nav() {
     setOpen(false);
   }, [pathname]);
 
+  const isMarketsWorld = pathname.startsWith("/markets");
+  const worldIdentity = (() => {
+    if (pathname.startsWith("/markets")) return { name: "Intelligence Terminal", index: "01", mode: "Research" };
+    if (pathname.startsWith("/writing")) return { name: "The Notebook", index: "02", mode: "Editorial" };
+    if (pathname.startsWith("/work")) return { name: "Professional Studio", index: "03", mode: "Career" };
+    if (pathname.startsWith("/library")) return { name: "The Reading Room", index: "04", mode: "Archive" };
+    if (pathname.startsWith("/photography")) return { name: "Visual Journal", index: "05", mode: "Gallery" };
+    if (pathname.startsWith("/projects")) return { name: "The Workshop", index: "06", mode: "Experiments" };
+    if (pathname.startsWith("/now")) return { name: "Field Journal", index: "07", mode: "Current" };
+    if (pathname.startsWith("/principles")) return { name: "The Manifesto", index: "08", mode: "Beliefs" };
+    if (pathname.startsWith("/contact")) return { name: "Correspondence", index: "09", mode: "Open channel" };
+    return { name: "Personal Index", index: "00", mode: "Home" };
+  })();
+  const worldOrder: Record<string, string> = {
+    "/": "00", "/markets": "01", "/writing": "02", "/work": "03",
+    "/library": "04", "/photography": "05", "/projects": "06",
+    "/now": "07", "/principles": "08", "/contact": "09",
+  };
   const isActive = (to: string) =>
     to === "/" ? pathname === "/" : pathname === to || pathname.startsWith(to + "/");
 
@@ -64,8 +82,9 @@ export function Nav() {
         className="fixed left-0 right-0 top-0 z-[70] h-[2px] origin-left bg-[color:var(--royal)]"
       />
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-          scrolled || open ? "glass border-b border-border" : "bg-transparent"
+        data-world-index={worldIdentity.index}
+        className={`world-navigation fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
+          scrolled || open ? isMarketsWorld ? "border-b border-[color:var(--world-line)] bg-[color:var(--background)]/85 backdrop-blur-xl" : "glass border-b border-border" : "bg-transparent"
         }`}
       >
         <nav className="container-x flex h-16 items-center justify-between gap-4">
@@ -102,7 +121,14 @@ export function Nav() {
             })}
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex min-w-0 items-center gap-2">
+            <span className="hidden min-w-0 items-center gap-2 border-l border-[color:var(--world-line)] pl-3 xl:inline-flex">
+              <span className="font-mono text-[9px] tabular-nums tracking-[0.14em] text-[color:var(--royal)]">{worldIdentity.index}</span>
+              <span className="flex min-w-0 flex-col gap-0.5">
+                <span className="truncate text-[10px] font-semibold uppercase tracking-[0.13em] text-foreground">{worldIdentity.name}</span>
+                <span className="text-[8px] uppercase tracking-[0.18em] text-muted-foreground">{worldIdentity.mode}</span>
+              </span>
+            </span>
             {mounted && (
               <button
                 onClick={toggle}
@@ -138,11 +164,16 @@ export function Nav() {
               initial={{ opacity: 0, y: -8 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-              className="container-x relative grid max-h-[calc(100dvh-4rem)] grid-cols-1 gap-1 overflow-y-auto py-6 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-1 lg:max-w-5xl lg:gap-x-16 lg:py-10"
+              className="world-navigation container-x relative grid max-h-[calc(100dvh-4rem)] grid-cols-1 gap-1 overflow-y-auto py-6 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-1 lg:max-w-5xl lg:gap-x-16 lg:py-10"
             >
-              <div className="mb-3 sm:col-span-2">
-                <div className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[color:var(--royal)]">Explore</div>
-                <p className="mt-2 font-display text-2xl tracking-tight sm:text-3xl">A little of everything. Nothing in the way.</p>
+              <div className="world-navigation-intro mb-5 sm:col-span-2">
+                <div className="flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-[color:var(--royal)]">
+                  <span className="font-mono tabular-nums">{worldIdentity.index} / 09</span>
+                  <span className="h-px w-10 bg-[color:var(--world-line)]" />
+                  <span>{worldIdentity.mode}</span>
+                </div>
+                <p className="mt-3 font-display text-3xl tracking-tight sm:text-4xl">{worldIdentity.name}</p>
+                <p className="mt-2 max-w-xl text-sm leading-6 text-muted-foreground">Choose a world to enter. Each has its own point of view.</p>
               </div>
               {navLinks.map((l, i) => {
                 const active = isActive(l.to);
@@ -160,7 +191,10 @@ export function Nav() {
                         active ? "text-foreground" : "text-muted-foreground hover:text-foreground"
                       }`}
                     >
-                      {l.label}
+                      <span className="flex items-center gap-4">
+                        <span className="font-mono text-[9px] tabular-nums tracking-[0.12em] text-[color:var(--royal)] opacity-80">{worldOrder[l.to]}</span>
+                        <span>{l.label}</span>
+                      </span>
                       <span className="flex items-center gap-3">
                         {active && <span className="h-1.5 w-1.5 rounded-full bg-[color:var(--royal)]" />}
                         <span aria-hidden="true" className="text-muted-foreground">↗</span>

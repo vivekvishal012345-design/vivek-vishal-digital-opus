@@ -1,0 +1,874 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-02",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-02T09:45:36+05:30",
+  "generatedAt": "2026-12-02T09:45:36+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Wednesday, 2 December 2026 is a regular NSE/BSE equity session; the official NSE 2026 holiday circular lists 25 December as the only December weekday holiday. Report generated at 09:45:36 IST. Latest verified benchmark observations are asynchronous: Nifty 50 09:27 IST; Sensex 09:15 IST; no reliable 2 December Bank Nifty opening or latest quote was located. Do not interpret the report as a synchronized 09:45 live board.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-02T09:45:36+05:30"
+  },
+  "conclusion": "Indian equities opened lower as higher crude and US Treasury yields prompted profit-taking ahead of Friday's RBI decision. At 09:15 IST, Nifty 50 was down 0.36% and Sensex down 0.48%; by 09:27, the verified Nifty snapshot had weakened to -0.84% versus the previous close. Twelve of sixteen major sector indices were lower at the open. Current Bank Nifty pricing and current constituent point attribution remain unavailable. Strong GDP growth and modest FII buying on 1 December are counterweights, but the immediate tone remains cautious until breadth and banking participation improve.",
+  "metrics": [
+    {
+      "label": "Nifty 50 — previous close (1 Dec)",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 25893.25,
+      "status": "confirmed",
+      "sourceId": "nifty-live",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "NSE close for the previous completed session."
+    },
+    {
+      "label": "Nifty 50 — 09:15 opening observation",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": 25893.25,
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 25800.7,
+      "status": "confirmed",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-02T09:15:00+05:30",
+      "note": "Reuters' 09:15 IST opening snapshot; used as the opening observation, not independently reconciled to a raw exchange tick.",
+      "baselineLabel": "1 Dec previous close"
+    },
+    {
+      "label": "Nifty 50 — latest verified observation",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": 25893.25,
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 25674.9,
+      "status": "confirmed",
+      "sourceId": "nifty-live",
+      "capturedAt": "2026-12-02T09:27:00+05:30",
+      "note": "Alphave timestamp: 09:27 IST. Down 218.35 points (-0.84%) from previous close; 125.80 points below the 09:15 opening observation.",
+      "baselineLabel": "1 Dec previous close"
+    },
+    {
+      "label": "Sensex — previous close (1 Dec)",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 84483.08,
+      "status": "confirmed",
+      "sourceId": "sensex-prior",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "BSE close for the previous completed session."
+    },
+    {
+      "label": "Sensex — 09:15 opening observation",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": 84483.08,
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 84075.98,
+      "status": "confirmed",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-02T09:15:00+05:30",
+      "note": "Reuters' 09:15 IST opening snapshot; used as the opening observation, not independently reconciled to a raw BSE tick.",
+      "baselineLabel": "1 Dec previous close"
+    },
+    {
+      "label": "Sensex — latest verified observation",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": 84483.08,
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 84075.98,
+      "status": "stale",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-02T09:15:00+05:30",
+      "note": "The latest timestamped Sensex observation located is Reuters' 09:15 IST opening snapshot; no later reliable quote was verified by the report cut-off.",
+      "baselineLabel": "1 Dec previous close"
+    },
+    {
+      "label": "Bank Nifty — previous close (1 Dec)",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 64168.05,
+      "status": "confirmed",
+      "sourceId": "banknifty-prior",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "NSE close for the previous completed session."
+    },
+    {
+      "label": "Bank Nifty — official open (2 Dec)",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": 64168.05,
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "banknifty-prior",
+      "capturedAt": "2026-12-02T09:45:36+05:30",
+      "note": "No reliable timestamped 2 December opening print was available in the sources checked.",
+      "baselineLabel": "1 Dec previous close"
+    },
+    {
+      "label": "Bank Nifty — latest verified observation",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": 64168.05,
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "banknifty-prior",
+      "capturedAt": "2026-12-02T09:45:36+05:30",
+      "note": "No reliable timestamped 2 December Bank Nifty observation was available by 09:45:36 IST.",
+      "baselineLabel": "1 Dec previous close"
+    },
+    {
+      "label": "Major sector indices declining at 09:15",
+      "scope": "india-session",
+      "unit": "count",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 12,
+      "status": "confirmed",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-02T09:15:00+05:30",
+      "note": "12 of 16 major sector indices were lower at the open; four were not lower."
+    },
+    {
+      "label": "Nifty Midcap and Smallcap opening direction",
+      "scope": "india-session",
+      "unit": "index direction",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-02T09:15:00+05:30",
+      "note": "Reuters described both indices as little changed at the open; no exact index levels or percentage changes were supplied."
+    },
+    {
+      "label": "Nifty 50 constituents advancing — previous session",
+      "scope": "historical",
+      "unit": "count",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 16,
+      "status": "confirmed",
+      "sourceId": "nifty-live",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Previous-session close breadth, 1 Dec: 16 advancing, 32 declining, 2 unchanged."
+    },
+    {
+      "label": "Nifty 50 constituents declining — previous session",
+      "scope": "historical",
+      "unit": "count",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 32,
+      "status": "confirmed",
+      "sourceId": "nifty-live",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Previous-session close breadth, 1 Dec."
+    },
+    {
+      "label": "Nifty 50 constituents unchanged — previous session",
+      "scope": "historical",
+      "unit": "count",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 2,
+      "status": "confirmed",
+      "sourceId": "nifty-live",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Previous-session close breadth, 1 Dec."
+    },
+    {
+      "label": "Bank Nifty constituents advancing — previous session",
+      "scope": "historical",
+      "unit": "count",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 5,
+      "status": "confirmed",
+      "sourceId": "banknifty-prior",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Previous-session close breadth, 1 Dec: 5 advancing and 9 declining."
+    },
+    {
+      "label": "Bank Nifty constituents declining — previous session",
+      "scope": "historical",
+      "unit": "count",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 9,
+      "status": "confirmed",
+      "sourceId": "banknifty-prior",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Previous-session close breadth, 1 Dec."
+    },
+    {
+      "label": "Sensex constituents advancing — previous session",
+      "scope": "historical",
+      "unit": "count",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 8,
+      "status": "confirmed",
+      "sourceId": "sensex-prior",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Previous-session close breadth, 1 Dec: 8 advancing, 21 declining and 1 unchanged."
+    },
+    {
+      "label": "Sensex constituents declining — previous session",
+      "scope": "historical",
+      "unit": "count",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 21,
+      "status": "confirmed",
+      "sourceId": "sensex-prior",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Previous-session close breadth, 1 Dec."
+    },
+    {
+      "label": "Sensex constituents unchanged — previous session",
+      "scope": "historical",
+      "unit": "count",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 1,
+      "status": "confirmed",
+      "sourceId": "sensex-prior",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Previous-session close breadth, 1 Dec."
+    },
+    {
+      "label": "USD/INR — indicative overnight quote",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 92.49,
+      "status": "provisional",
+      "sourceId": "fx",
+      "capturedAt": "2026-12-02T01:57:00+05:30",
+      "note": "Provider's early-morning panel; no matched prior cash-market close was verified and its displayed daily-change sign could not be reconciled. No directional inference is made."
+    },
+    {
+      "label": "Brent crude — overnight futures quote",
+      "scope": "global",
+      "unit": "USD per barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 91.97,
+      "status": "provisional",
+      "sourceId": "commodities",
+      "capturedAt": "2026-12-02T02:21:00+05:30",
+      "note": "Delayed front-month futures snapshot; provider reported +4.56% versus its prior reference. Not a synchronized 09:45 quote."
+    },
+    {
+      "label": "WTI crude — overnight futures quote",
+      "scope": "global",
+      "unit": "USD per barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 86.27,
+      "status": "provisional",
+      "sourceId": "commodities",
+      "capturedAt": "2026-12-02T02:21:00+05:30",
+      "note": "Delayed front-month futures snapshot; provider reported +4.70%. Not a synchronized 09:45 quote."
+    },
+    {
+      "label": "Natural gas — overnight futures quote",
+      "scope": "global",
+      "unit": "USD per MMBtu",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 3.51,
+      "status": "provisional",
+      "sourceId": "commodities",
+      "capturedAt": "2026-12-02T02:21:00+05:30",
+      "note": "Delayed front-month futures snapshot; provider reported +3.84%. Not a synchronized 09:45 quote."
+    },
+    {
+      "label": "Gold — COMEX overnight futures quote",
+      "scope": "global",
+      "unit": "USD per troy oz",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 3641.8,
+      "status": "provisional",
+      "sourceId": "commodities",
+      "capturedAt": "2026-12-02T02:21:00+05:30",
+      "note": "Delayed front-month futures snapshot; provider reported -0.65%. Not a synchronized 09:45 quote."
+    },
+    {
+      "label": "Silver — COMEX overnight futures quote",
+      "scope": "global",
+      "unit": "USD per troy oz",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 43.5,
+      "status": "provisional",
+      "sourceId": "commodities",
+      "capturedAt": "2026-12-02T02:21:00+05:30",
+      "note": "Delayed front-month futures snapshot; provider reported +0.17%. Not a synchronized 09:45 quote."
+    },
+    {
+      "label": "India 10-year G-Sec yield — 1 Dec close",
+      "scope": "global",
+      "unit": "%",
+      "baseline": 7.26,
+      "baselineAt": "2026-11-30T17:00:00+05:30",
+      "latest": 7.317,
+      "status": "provisional",
+      "sourceId": "india-gsec",
+      "capturedAt": "2026-12-01T17:00:00+05:30",
+      "note": "Investing.com/NSE historical series: +5.7 bps on 1 Dec. TradingEconomics' OTC series reports a different level and daily direction; benchmark and methodology differences are material.",
+      "baselineLabel": "30 Nov close",
+      "changeBps": 5.7
+    },
+    {
+      "label": "US 10-year Treasury yield proxy — 1 Dec close",
+      "scope": "global",
+      "unit": "%",
+      "baseline": 4.923,
+      "baselineAt": "2026-11-30T16:00:00-05:00",
+      "latest": 5.054,
+      "status": "provisional",
+      "sourceId": "us-treasury",
+      "capturedAt": "2026-12-01T16:00:00-05:00",
+      "note": "Cboe TNX daily close, +13.1 bps from 30 Nov; this is a Treasury-yield market proxy, not the US Treasury's official constant-maturity par series.",
+      "baselineLabel": "30 Nov close",
+      "changeBps": 13.1
+    },
+    {
+      "label": "FII provisional net cash flow (1 Dec)",
+      "scope": "india-session",
+      "unit": "INR crore",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 604.06,
+      "status": "provisional",
+      "sourceId": "fii-dii",
+      "capturedAt": "2026-12-01T18:45:00+05:30",
+      "note": "NSE provisional cash-market net flow for 1 Dec; not F&O positioning."
+    },
+    {
+      "label": "DII provisional net cash flow (1 Dec)",
+      "scope": "india-session",
+      "unit": "INR crore",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -119.36,
+      "status": "provisional",
+      "sourceId": "fii-dii",
+      "capturedAt": "2026-12-01T18:45:00+05:30",
+      "note": "NSE provisional cash-market net flow for 1 Dec; not F&O positioning."
+    },
+    {
+      "label": "India Q2 FY27 real GDP growth",
+      "scope": "historical",
+      "unit": "% year-on-year",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7.9,
+      "status": "confirmed",
+      "sourceId": "flows-news",
+      "capturedAt": "2026-12-02T09:45:36+05:30",
+      "note": "Latest reported July–September GDP growth; above the 7.6% Reuters economist-poll expectation."
+    },
+    {
+      "label": "Nifty 50 trailing 3-month price return to 1 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7.64,
+      "status": "confirmed",
+      "sourceId": "nifty-returns",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Price return; dividends excluded."
+    },
+    {
+      "label": "Nifty 50 trailing 6-month price return to 1 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 10.74,
+      "status": "confirmed",
+      "sourceId": "nifty-returns",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Price return; dividends excluded."
+    },
+    {
+      "label": "Nifty 50 trailing 1-year price return to 1 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -1.08,
+      "status": "confirmed",
+      "sourceId": "nifty-returns",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Price return; dividends excluded."
+    },
+    {
+      "label": "Sensex trailing 3-month price return to 1 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 9.8,
+      "status": "confirmed",
+      "sourceId": "sensex-returns",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Price return; dividends excluded."
+    },
+    {
+      "label": "Sensex trailing 6-month price return to 1 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 13.76,
+      "status": "confirmed",
+      "sourceId": "sensex-returns",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Price return; dividends excluded."
+    },
+    {
+      "label": "Sensex trailing 1-year price return to 1 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -1.35,
+      "status": "confirmed",
+      "sourceId": "sensex-returns",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Price return; dividends excluded."
+    },
+    {
+      "label": "Bank Nifty trailing 3-month price return to 1 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 11.77,
+      "status": "confirmed",
+      "sourceId": "banknifty-returns",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Price return; dividends excluded."
+    },
+    {
+      "label": "Bank Nifty trailing 6-month price return to 1 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 19.62,
+      "status": "confirmed",
+      "sourceId": "banknifty-returns",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Price return; dividends excluded."
+    },
+    {
+      "label": "Bank Nifty trailing 1-year price return to 1 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7.52,
+      "status": "confirmed",
+      "sourceId": "banknifty-returns",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Price return; dividends excluded."
+    },
+    {
+      "label": "Nifty 50 classic pivot for 2 Dec",
+      "scope": "historical",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 25944.92,
+      "status": "confirmed",
+      "sourceId": "nifty-technical",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Calculated from 1 Dec high/low/close; reference level, not a forecast."
+    },
+    {
+      "label": "Nifty 50 first support S1 for 2 Dec",
+      "scope": "historical",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 25812.68,
+      "status": "confirmed",
+      "sourceId": "nifty-technical",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Calculated from 1 Dec high/low/close; reference level, not a forecast."
+    },
+    {
+      "label": "Nifty 50 second support S2 for 2 Dec",
+      "scope": "historical",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 25732.12,
+      "status": "confirmed",
+      "sourceId": "nifty-technical",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Calculated from 1 Dec high/low/close; reference level, not a forecast."
+    },
+    {
+      "label": "Nifty 50 first resistance R1 for 2 Dec",
+      "scope": "historical",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 26025.48,
+      "status": "confirmed",
+      "sourceId": "nifty-technical",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Calculated from 1 Dec high/low/close; reference level, not a forecast."
+    },
+    {
+      "label": "Sensex classic pivot for 2 Dec",
+      "scope": "historical",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 84565.73,
+      "status": "confirmed",
+      "sourceId": "sensex-technical",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Calculated from 1 Dec high/low/close; reference level, not a forecast."
+    },
+    {
+      "label": "Sensex first support S1 for 2 Dec",
+      "scope": "historical",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 84149.22,
+      "status": "confirmed",
+      "sourceId": "sensex-technical",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Calculated from 1 Dec high/low/close; reference level, not a forecast."
+    },
+    {
+      "label": "Bank Nifty classic pivot for 2 Dec",
+      "scope": "historical",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 64282.07,
+      "status": "confirmed",
+      "sourceId": "banknifty-technical",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Calculated from 1 Dec high/low/close; reference level, not a forecast."
+    },
+    {
+      "label": "Bank Nifty first support S1 for 2 Dec",
+      "scope": "historical",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 63901.13,
+      "status": "confirmed",
+      "sourceId": "banknifty-technical",
+      "capturedAt": "2026-12-01T15:30:00+05:30",
+      "note": "Calculated from 1 Dec high/low/close; reference level, not a forecast."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-02T09:45:36+05:30",
+      "title": "Nifty and Sensex opened lower; Nifty extended the decline by 09:27",
+      "body": "Previous closes on 1 Dec: Nifty 50 25,893.25, Sensex 84,483.08 and Bank Nifty 64,168.05. Reuters' 09:15 IST opening snapshot put Nifty at 25,800.70, down 92.55 points (-0.36%), and Sensex at 84,075.98, down 407.10 points (-0.48%). Alphave's Nifty observation at 09:27 was 25,674.90, down 218.35 points (-0.84%) from the previous close and 125.80 points below the 09:15 opening observation. No reliable 2 December Bank Nifty opening or later quote was verified. Sensex's 09:15 quote is the latest timestamped observation located for that index. These are asynchronous observations, not a synchronized 09:45 board.",
+      "sourceIds": [
+        "reuters-open",
+        "nifty-live",
+        "sensex-prior",
+        "banknifty-prior"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "confirmed",
+      "asOf": "2026-12-02T09:15:00+05:30",
+      "title": "Twelve of sixteen major sectors declined at the open",
+      "body": "Reuters reported 12 of 16 major sector indices lower at 09:15 IST. Small-cap and mid-cap indices were little changed. Exact sector percentage moves and a synchronized sector heatmap were not available in the opening report checked, so no individual sector ranking is inferred.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-02T09:45:36+05:30",
+      "title": "Current-session Nifty point attribution is unavailable; prior-session stock movers are context only",
+      "body": "No verified 2 December Nifty constituent point-contribution table or timestamped stock leaderboard was located by the report cut-off. For context only, on 1 December the largest Nifty 50 percentage gainers were Tata Motors Passenger Vehicles (+3.45%), Bharat Electronics (+2.17%) and Tata Consumer Products (+1.91%); the largest percentage laggards were Bajaj Auto (-3.00%), Power Grid (-2.93%) and Sun Pharma (-2.87%). These are prior-session stock percentage changes, not 2 December movers and not index-point contributions.",
+      "sourceIds": [
+        "nifty-live",
+        "nifty-returns"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-02T09:45:36+05:30",
+      "title": "Sector breadth was weak at the open; current constituent breadth remains unverified",
+      "body": "Twelve of sixteen major sector indices were lower at 09:15; mid- and small-cap indices were described as little changed. Current Nifty 50, Sensex and Bank Nifty advance/decline counts were not supplied in the verified opening sources. Previous-session close breadth on 1 December: Nifty 50 had 16 advancers, 32 decliners and 2 unchanged; Sensex had 8 advancers, 21 decliners and 1 unchanged; Bank Nifty had 5 advancers and 9 decliners. Those counts are historical context, not today's breadth.",
+      "sourceIds": [
+        "reuters-open",
+        "nifty-live",
+        "sensex-prior",
+        "banknifty-prior"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-02T09:45:36+05:30",
+      "title": "Higher crude and US yields are the clearest external headwinds",
+      "body": "A delayed futures snapshot at 02:21 IST showed Brent $91.97/bbl (+4.56%), WTI $86.27/bbl (+4.70%), natural gas $3.51/MMBtu (+3.84%), COMEX gold $3,641.80/oz (-0.65%) and silver $43.50/oz (+0.17%). An indicative 01:57 IST currency panel showed USD/INR 92.49, but its displayed daily-change sign could not be reconciled to a matched cash close; no direction is inferred. India 10-year yield data for 1 Dec differ by provider: Investing.com/NSE series 7.317% (+5.7bp day-on-day), while TradingEconomics' OTC series showed 7.30% and a 1bp decline. The Cboe TNX 10-year Treasury proxy closed 1 Dec at 5.054%, up 13.1bp from 4.923% at end-November. Commodity and FX observations are overnight snapshots, not synchronized 09:45 prices.",
+      "sourceIds": [
+        "commodities",
+        "fx",
+        "india-gsec",
+        "us-treasury"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "confirmed",
+      "asOf": "2026-12-02T09:45:36+05:30",
+      "title": "Profit-taking follows Tuesday's decline; RBI and Fed rate expectations dominate",
+      "body": "Reuters attributed the lower open to higher crude and US Treasury yields, with investors taking profits ahead of the RBI's 4 December policy decision. Stronger-than-expected October US job-openings data lifted Treasury yields and reinforced expectations of a Federal Reserve rate increase the following week. India's Q2 FY27 GDP growth was reported at 7.9%, above a 7.6% Reuters poll forecast. On 1 December, provisional cash-market flows showed FII net buying of ₹604.06 crore and DII net selling of ₹119.36 crore. A Reuters poll published 20 November found 56 of 61 economists expected a 25bp RBI hike; Nomura later raised its call to 50bp while Bank of Baroda retained 25bp. These are analyst expectations, not the RBI decision.",
+      "sourceIds": [
+        "reuters-open",
+        "flows-news",
+        "fii-dii",
+        "rbi-poll",
+        "rbi-analysts"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "watchlist",
+      "status": "confirmed",
+      "asOf": "2026-12-02T09:45:36+05:30",
+      "title": "Watch the Nifty 25,650–25,730 area, the 26,000 reclaim and Bank Nifty confirmation",
+      "body": "Nifty's 1 December classic pivot was 25,944.92, with S1 25,812.68, S2 25,732.12 and R1 26,025.48. Its 09:27 observation at 25,674.90 was already below S2; the chart's nearest intraday support was 25,565.90. Sensex's prior-session pivot was 84,565.73 and S1 84,149.22; its 09:15 snapshot at 84,075.98 was below S1. Bank Nifty's prior-session pivot was 64,282.07 and S1 63,901.13, but a current Bank Nifty quote was unavailable. These are calculated or chart-derived reference levels, not forecasts. Watch whether Nifty stabilizes above 25,565.90, whether breadth improves, and whether a verified Bank Nifty recovery confirms any bounce.",
+      "sourceIds": [
+        "nifty-live",
+        "nifty-technical",
+        "sensex-technical",
+        "banknifty-technical"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "confirmed",
+      "asOf": "2026-12-01T15:30:00+05:30",
+      "title": "Trailing price returns to the 1 December 2026 close",
+      "body": "Nifty 50: +7.64% over 3 months, +10.74% over 6 months and -1.08% over 1 year. Sensex: +9.80%, +13.76% and -1.35%, respectively. Bank Nifty: +11.77%, +19.62% and +7.52%, respectively. These are price returns to the 1 December close, excluding dividends; they are not today's intraday returns.",
+      "sourceIds": [
+        "nifty-returns",
+        "sensex-returns",
+        "banknifty-returns"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE India — Trading holidays for calendar year 2026, Circular NSE/CMTR/71775",
+      "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "reuters-open",
+      "name": "Reuters — Indian shares open lower as higher crude and US yields weigh, 2 December 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-set-muted-start-higher-crude-us-yields-weigh-2026-12-02/",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "nifty-live",
+      "name": "Alphave — Nifty 50 live NSE index, 2 December 2026 (09:27 IST snapshot)",
+      "url": "https://www.alphave.in/chart/nifty-50",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "sensex-prior",
+      "name": "Alphave — Sensex BSE index, previous close and historical levels",
+      "url": "https://www.alphave.in/chart/bse-sensex",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "banknifty-prior",
+      "name": "Alphave — Bank Nifty NSE index, previous close and technical levels",
+      "url": "https://www.alphave.in/chart/nifty-bank",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "nifty-returns",
+      "name": "Strota — Nifty 50 historical price returns to 1 December 2026 close",
+      "url": "https://strota.in/nifty-50",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "sensex-returns",
+      "name": "Alphave — Sensex historical price returns to 1 December 2026 close",
+      "url": "https://www.alphave.in/chart/bse-sensex",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "banknifty-returns",
+      "name": "Strota — Nifty Bank historical price returns to 1 December 2026 close",
+      "url": "https://strota.in/nifty-bank",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "fii-dii",
+      "name": "EquityX — NSE provisional FII/DII cash-market flows, 1 December 2026",
+      "url": "https://equityx.in/fii-dii-data-today/",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "flows-news",
+      "name": "Financial Express — FII/DII flows and Indian market context, 2 December 2026",
+      "url": "https://www.financialexpress.com/market/december-1-fund-flow-fiis-buy-rs-604-cr-while-diis-offload-rs-119-cr-4399163/",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "commodities",
+      "name": "CompanyStockPrice — commodity futures snapshot, 2 December 2026 (02:21 IST)",
+      "url": "https://www.companystockprice.com/commodities",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "fx",
+      "name": "Vittarthi — commodities and currency snapshot, 2 December 2026 (01:57 IST)",
+      "url": "https://vittarthi.com/markets/commodities-and-currency",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "india-gsec",
+      "name": "Investing.com — India 10-year bond-yield daily history to 1 December 2026",
+      "url": "https://ng.investing.com/rates-bonds/india-10-year-bond-yield-historical-data",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "us-treasury",
+      "name": "Portfolio Terminal — Cboe 10-year Treasury yield daily close, 1 December 2026",
+      "url": "https://portfolio-terminal.com/markets/10-year-treasury-yield/december-2026",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "rbi-poll",
+      "name": "Reuters — Economists expect RBI to raise rates in December, 20 November 2026",
+      "url": "https://www.reuters.com/world/india/indias-rbi-expected-raise-rates-december-deliver-final-hike-february-2026-11-20/",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "rbi-analysts",
+      "name": "Business Standard — Nomura and Bank of Baroda December RBI rate-hike forecasts, 27 November 2026",
+      "url": "https://www.business-standard.com/finance/news/nomura-raises-december-rbi-rate-hike-call-to-50-bps-bob-sticks-to-25-bps-126112700852_1.html",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "nifty-technical",
+      "name": "Alphave — Nifty 50 pivots and support/resistance for 2 December, calculated from 1 December OHLC",
+      "url": "https://www.alphave.in/chart/nifty-50",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "sensex-technical",
+      "name": "Alphave — Sensex pivots and support/resistance for 2 December, calculated from 1 December OHLC",
+      "url": "https://www.alphave.in/chart/bse-sensex",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    },
+    {
+      "id": "banknifty-technical",
+      "name": "Alphave — Bank Nifty pivots and support/resistance for 2 December, calculated from 1 December OHLC",
+      "url": "https://www.alphave.in/chart/nifty-bank",
+      "accessedAt": "2026-12-02T09:45:36+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Indian equities, crude oil, RBI policy and foreign flows",
+      "status": "estimate",
+      "confidence": "low",
+      "outlook": "Base case: volatile consolidation with a cautious-to-neutral bias. Assumes the RBI delivers a measured 25bp increase, crude stabilizes after its overnight rise, corporate earnings remain resilient and the rupee does not weaken materially.",
+      "alternative": "Bear case: a 50bp RBI hike or hawkish guidance, persistent oil-supply disruption, a stronger US dollar and renewed foreign outflows extend the correction. Bull case: crude retreats, policy uncertainty clears and domestic earnings breadth improves.",
+      "confirmation": "Nifty holds the 25,565–25,730 support zone, reclaims 25,813 and then 25,945 with improving advance/decline breadth; Bank Nifty confirms above its 64,282 prior-session pivot when a live quote is available.",
+      "invalidation": "Sustained closes below 25,565, expanding sector declines, a persistent rise in Brent and further sharp increases in US/Indian yields.",
+      "sourceIds": [
+        "reuters-open",
+        "rbi-poll",
+        "rbi-analysts",
+        "commodities",
+        "us-treasury",
+        "nifty-technical"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Earnings breadth, domestic demand, rates and currency stability",
+      "status": "estimate",
+      "confidence": "low",
+      "outlook": "Base case: moderately constructive but uneven returns, provided 7.9% GDP momentum supports corporate revenues, earnings upgrades broaden and the RBI's tightening cycle remains measured.",
+      "alternative": "Sideways-to-negative performance if higher rates compress valuations, energy costs squeeze margins, trade uncertainty hurts exporters or earnings downgrades spread beyond a few sectors.",
+      "confirmation": "Two or more quarters of broad earnings upgrades, stronger market breadth beyond a handful of large caps, stable USD/INR and orderly government-bond yields.",
+      "invalidation": "Broad earnings downgrades, sustained crude above recent ranges, continued currency pressure, sharply higher sovereign yields or persistent foreign equity selling.",
+      "sourceIds": [
+        "flows-news",
+        "rbi-poll",
+        "rbi-analysts",
+        "india-gsec",
+        "nifty-returns",
+        "sensex-returns",
+        "banknifty-returns"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Structural Indian earnings growth versus valuation and global macro risk",
+      "status": "estimate",
+      "confidence": "low",
+      "outlook": "Base case: positive structural earnings potential, but returns depend more on earnings delivery than further valuation expansion. Domestic consumption and investment remain supports while global yields and trade uncertainty constrain multiples.",
+      "alternative": "Bear case: energy shock, trade barriers, credit stress or persistent global yields lead to earnings cuts and foreign capital outflows. Bull case: productivity and capex improve, inflation cools and broad earnings growth accelerates.",
+      "confirmation": "Broad-based earnings growth, sustained private capex, stable external balances, easing energy risks and orderly domestic/global bond markets.",
+      "invalidation": "Sustained energy shock, widening credit spreads, persistent currency stress, broad earnings downgrades or prolonged foreign equity withdrawals.",
+      "sourceIds": [
+        "flows-news",
+        "rbi-poll",
+        "commodities",
+        "fx",
+        "india-gsec",
+        "us-treasury"
+      ]
+    }
+  ],
+  "revisions": []
+}
