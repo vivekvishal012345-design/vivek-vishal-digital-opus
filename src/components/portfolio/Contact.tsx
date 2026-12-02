@@ -31,8 +31,9 @@ export function Contact() {
     const name = String(data.get("name") ?? "");
     const email = String(data.get("email") ?? "");
     const message = String(data.get("message") ?? "");
-    const subject = encodeURIComponent(`Website enquiry from ${name}`);
-    const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
+    const topic = String(data.get("topic") ?? "A general conversation");
+    const subject = encodeURIComponent(`${topic} — website enquiry from ${name}`);
+    const body = encodeURIComponent(`Topic: ${topic}\n\n${message}\n\n— ${name} (${email})`);
     window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
     setSent(true);
     form.reset();
@@ -125,6 +126,20 @@ export function Contact() {
               />
             </label>
           </div>
+          <label className="mt-4 flex flex-col gap-1.5">
+            <span className="text-xs font-medium uppercase tracking-widest text-muted-foreground">What would you like to discuss?</span>
+            <select
+              name="topic"
+              defaultValue="A general conversation"
+              className="rounded-lg border border-border bg-[color:var(--surface)] px-3.5 py-2.5 text-sm outline-none transition focus:border-[color:var(--royal)] focus:ring-2 focus:ring-[color:var(--royal)]/25"
+            >
+              <option>A general conversation</option>
+              <option>Markets and mutual funds</option>
+              <option>Professional introduction</option>
+              <option>Projects and collaboration</option>
+              <option>Something else</option>
+            </select>
+          </label>
           <label className="mt-4 flex flex-col gap-1.5">
             <span className="text-xs font-medium uppercase tracking-widest text-muted-foreground">Message</span>
             <textarea
