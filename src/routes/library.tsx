@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { motion } from "framer-motion";
 import { BookOpen, Bookmark, LibraryBig } from "lucide-react";
 import { SiteChrome } from "@/components/portfolio/SiteChrome";
 
@@ -28,7 +29,7 @@ function LibraryPage() {
   return (
     <SiteChrome>
       <main className="mx-auto max-w-[1320px] pb-16 sm:pb-24">
-        <header className="relative overflow-hidden border-b border-border pb-10 pt-28 sm:pb-16 sm:pt-36">
+        <motion.header initial={{ opacity: 0, y: 22 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }} className="relative overflow-hidden border-b border-border pb-10 pt-28 sm:pb-16 sm:pt-36">
           <div className="pointer-events-none absolute -right-20 top-0 h-80 w-80 rounded-full bg-[color:var(--royal)] opacity-[0.08] blur-[110px]" />
           <div className="relative grid gap-10 lg:grid-cols-[1.1fr_.9fr] lg:items-end lg:gap-20">
             <div>
@@ -43,29 +44,29 @@ function LibraryPage() {
           <div className="mt-12 flex items-center justify-between border-t border-border pt-4 text-[9px] font-semibold uppercase tracking-[.2em] text-muted-foreground sm:mt-16">
             <span>Collected slowly</span><span>Read · Reflected · Remembered</span>
           </div>
-        </header>
+        </motion.header>
 
-        <section className="py-10 sm:py-14">
+        <motion.section initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.18 }} transition={{ duration: 0.65 }} className="py-10 sm:py-14">
           <p className="text-[10px] font-semibold uppercase tracking-[.22em] text-[color:var(--royal)]">The shelves</p>
           <h2 className="mt-2 font-display text-3xl tracking-[-.045em] sm:text-4xl">A few ways into the collection.</h2>
           <div className="mt-7 grid border-l border-t border-border md:grid-cols-3">
             {shelves.map((s) => {
               const Icon = s.icon;
-              return <article key={s.no} data-shelf-index={s.no} className="flex min-h-[250px] flex-col border-b border-r border-border p-6 sm:p-8">
+              return <motion.article key={s.no} data-shelf-index={s.no} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.55, delay: Number(s.no) * 0.09 }} whileHover={{ y: -5 }} className="flex min-h-[250px] flex-col border-b border-r border-border p-6 sm:p-8">
                 <div className="flex items-center justify-between"><span className="text-[10px] font-semibold tracking-[.18em] text-[color:var(--royal)]">{s.no}</span><Icon className="h-5 w-5 text-[color:var(--royal)]" /></div>
                 <div className="mt-auto pt-12"><h3 className="font-display text-2xl tracking-[-.035em]">{s.title}</h3><p className="mt-3 text-sm leading-7 text-muted-foreground">{s.note}</p></div>
-              </article>;
+              </motion.article>;
             })}
           </div>
-        </section>
+        </motion.section>
 
-        <section className="grid gap-6 border-y border-border py-8 sm:grid-cols-[.65fr_1.35fr] sm:py-10">
+        <motion.section initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.25 }} transition={{ duration: 0.65 }} className="grid gap-6 border-y border-border py-8 sm:grid-cols-[.65fr_1.35fr] sm:py-10">
           <div><p className="text-[10px] font-semibold uppercase tracking-[.22em] text-[color:var(--royal)]">Reading notes</p><h2 className="mt-2 font-display text-3xl tracking-[-.04em]">The books themselves.</h2></div>
           <div className="max-w-2xl">
             <p className="text-sm leading-7 text-muted-foreground">This shelf is being curated. I would rather add a book with a genuine note than fill the page with titles for appearance. Individual entries will include what stayed with me, what I questioned and who might find the book useful.</p>
             <p className="mt-5 inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[.17em] text-[color:var(--royal)]"><span className="h-1.5 w-1.5 rounded-full bg-[color:var(--royal)]" />First reading notes in preparation</p>
           </div>
-        </section>
+        </motion.section>
       </main>
     </SiteChrome>
   );
