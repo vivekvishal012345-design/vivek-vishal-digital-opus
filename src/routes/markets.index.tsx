@@ -27,11 +27,11 @@ const researchPillars = [
 function MarketsOverview() {
   return (
     <div className="markets-terminal mx-auto max-w-[1440px]">
-      <header className="terminal-hero relative overflow-hidden px-5 pb-12 pt-10 sm:px-8 sm:pb-16 sm:pt-14 lg:px-12 lg:pt-16">
+      <motion.header initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.65 }} className="terminal-hero relative overflow-hidden px-5 pb-12 pt-10 sm:px-8 sm:pb-16 sm:pt-14 lg:px-12 lg:pt-16">
         <div className="terminal-grid absolute inset-0 pointer-events-none" aria-hidden="true" />
         <div className="terminal-orbit terminal-orbit-one" aria-hidden="true" />
         <div className="terminal-orbit terminal-orbit-two" aria-hidden="true" />
-        <div className="relative z-10">
+        <motion.div initial="hidden" animate="visible" variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.1, delayChildren: 0.12 } } }} className="relative z-10">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[color:var(--world-line)] pb-4">
             <div className="flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.24em] text-[color:var(--royal)]">
               <span className="grid h-8 w-8 place-items-center border border-[color:var(--world-line)]"><Command className="h-4 w-4" /></span>
@@ -42,7 +42,7 @@ function MarketsOverview() {
             </div>
           </div>
 
-          <div className="mt-12 grid gap-12 lg:mt-16 lg:grid-cols-[1.25fr_.75fr] lg:items-end">
+          <motion.div variants={{ hidden: { opacity: 0, y: 22 }, visible: { opacity: 1, y: 0 } }} transition={{ duration: 0.65 }} className="mt-12 grid gap-12 lg:mt-16 lg:grid-cols-[1.25fr_.75fr] lg:items-end">
             <div>
               <p className="terminal-kicker">Independent market intelligence / 001</p>
               <h1 className="terminal-title mt-5 max-w-5xl">
@@ -81,18 +81,18 @@ function MarketsOverview() {
                 Timestamped evidence. Explicit uncertainty. No invented figures.
               </div>
             </aside>
-          </div>
+          </motion.div>
 
-          <div className="terminal-statusbar mt-14 grid grid-cols-2 gap-px border border-[color:var(--world-line)] sm:grid-cols-4">
+          <motion.div variants={{ hidden: { opacity: 0, y: 18 }, visible: { opacity: 1, y: 0 } }} transition={{ duration: 0.6 }} className="terminal-statusbar mt-14 grid grid-cols-2 gap-px border border-[color:var(--world-line)] sm:grid-cols-4">
             <div><span>Coverage</span><strong>Indian equities</strong></div>
             <div><span>Perspective</span><strong>Macro to micro</strong></div>
             <div><span>Method</span><strong>Evidence first</strong></div>
             <div><span>Cadence</span><strong>Two daily editions</strong></div>
-          </div>
-        </div>
-      </header>
+          </motion.div>
+        </motion.div>
+      </motion.header>
 
-      <section id="daily-editions" className="px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
+      <motion.section initial={{ opacity: 0, y: 26 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }} transition={{ duration: 0.65 }} id="daily-editions" className="px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="terminal-kicker">01 / The daily intelligence cycle</p>
@@ -108,7 +108,7 @@ function MarketsOverview() {
             const morning = t === "opening-brief";
             const href = morning ? "/markets/opening-brief" : "/markets/market-review";
             return (
-              <motion.div key={t} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.55, delay: index * 0.08 }}>
+              <motion.div key={t} initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.6, delay: index * 0.12 }} whileHover={{ y: -4 }}>
                 <Link to={href} className="terminal-edition group relative flex min-h-[26rem] flex-col overflow-hidden p-6 sm:p-8">
                   <div className="terminal-edition-mark" aria-hidden="true">{morning ? "01" : "02"}</div>
                   <div className="relative z-10 flex items-center justify-between border-b border-[color:var(--world-line)] pb-5">
@@ -139,9 +139,9 @@ function MarketsOverview() {
             );
           })}
         </div>
-      </section>
+      </motion.section>
 
-      <section className="terminal-research px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
+      <motion.section initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.1 }} transition={{ duration: 0.7 }} className="terminal-research px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
         <div className="grid gap-10 lg:grid-cols-[.72fr_1.28fr] lg:gap-16">
           <div>
             <p className="terminal-kicker">02 / The research architecture</p>
@@ -151,18 +151,18 @@ function MarketsOverview() {
           </div>
           <div className="terminal-pillar-grid">
             {researchPillars.map(([number, title, detail]) => (
-              <article key={number} className="terminal-pillar group">
+              <motion.article key={number} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.45, delay: Number(number) * 0.06 }} className="terminal-pillar group">
                 <span className="font-mono text-[10px] text-[color:var(--royal)]">{number}</span>
                 <h3 className="mt-5 text-lg font-semibold tracking-tight">{title}</h3>
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">{detail}</p>
                 <span className="terminal-pillar-line" aria-hidden="true" />
-              </article>
+              </motion.article>
             ))}
           </div>
         </div>
-      </section>
+      </motion.section>
 
-      <section className="px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
+      <motion.section initial={{ opacity: 0, y: 26 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }} transition={{ duration: 0.65 }} className="px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
         <div className="grid gap-8 lg:grid-cols-[.55fr_1.45fr] lg:gap-12">
           <div>
             <p className="terminal-kicker">03 / The record</p>
@@ -172,15 +172,15 @@ function MarketsOverview() {
           </div>
           <RecentReports />
         </div>
-      </section>
+      </motion.section>
 
-      <footer className="terminal-standard mx-5 mb-10 grid gap-4 p-5 sm:mx-8 sm:grid-cols-[auto_1fr] sm:p-7 lg:mx-12">
+      <motion.footer initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.55 }} className="terminal-standard mx-5 mb-10 grid gap-4 p-5 sm:mx-8 sm:grid-cols-[auto_1fr] sm:p-7 lg:mx-12">
         <Globe2 className="h-5 w-5 text-[color:var(--royal)]" />
         <div>
           <h2 className="text-sm font-semibold">The editorial standard</h2>
           <p className="mt-2 max-w-4xl text-sm leading-7 text-muted-foreground">Reports are prepared with AI assistance from public sources. Figures are timestamped and sourced; facts, estimates and interpretation are distinguished. Missing information is labelled rather than invented. These are research notes, not investment advice.</p>
         </div>
-      </footer>
+      </motion.footer>
     </div>
   );
 }
