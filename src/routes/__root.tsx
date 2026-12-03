@@ -105,7 +105,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     scripts: [
       {
         children:
-          "(function(){try{var t=localStorage.getItem('vv-theme')||'dark';document.documentElement.classList.add(t);document.documentElement.style.colorScheme=t;}catch(e){document.documentElement.classList.add('dark');}})();",
+          "(function(){var t='dark';try{var s=window.localStorage.getItem('vv-theme');if(s==='dark'||s==='light')t=s;}catch(e){}document.documentElement.classList.remove('dark','light');document.documentElement.classList.add(t);document.documentElement.style.colorScheme=t;})();",
       },
       {
         type: "module",
