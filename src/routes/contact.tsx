@@ -16,17 +16,6 @@ export const Route = createFileRoute("/contact")({
   component: ContactPage,
 });
 
-function StationeryArt() {
- return <svg viewBox="0 0 1000 420" className="h-full w-full" role="img" aria-label="Illustration of handwritten letter, fountain pen and wax seal">
-  <defs><linearGradient id="desk" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#554538"/><stop offset="1" stopColor="#272b25"/></linearGradient><linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#f0e5cd"/><stop offset="1" stopColor="#cdbb98"/></linearGradient></defs>
-  <rect width="1000" height="420" fill="url(#desk)"/><path d="M0 90H1000M0 300H1000" stroke="#b59a70" strokeOpacity=".15" strokeWidth="2"/>
-  <g transform="translate(250 35) rotate(-5 250 170)"><rect width="500" height="340" rx="4" fill="#151a16" opacity=".4" transform="translate(12 14)"/><rect width="500" height="340" rx="3" fill="url(#paper)"/><text x="48" y="54" fill="#725d43" fontSize="13" letterSpacing="5">PERSONAL CORRESPONDENCE</text><path d="M48 85H445M48 130H430M48 165H445M48 200H400M48 235H430M48 270H320" stroke="#8b795e" strokeOpacity=".35" strokeWidth="2"/><path d="M48 305H210" stroke="#8b795e" strokeWidth="2"/></g>
-  <g transform="translate(780 45) rotate(28)"><rect width="18" height="290" rx="8" fill="#252b28" stroke="#c4a36e" strokeWidth="3"/><path d="M0 0H18L9 -30Z" fill="#d8c4a0"/><path d="M0 270H18L9 315Z" fill="#b88b56"/></g>
-  <circle cx="180" cy="325" r="42" fill="#8e3d32" stroke="#caa878" strokeWidth="5"/><path d="M180 298 190 325 180 318 170 325Z" fill="#e8d3a8"/>
-  <text x="48" y="390" fill="#e8dcc5" fontSize="12" letterSpacing="5">A NOTE, A QUESTION, A CONVERSATION</text>
- </svg>;
-}
-
 function ContactPage() {
  return <SiteChrome>
   <main className="mx-auto max-w-[1320px]">
@@ -34,7 +23,7 @@ function ContactPage() {
     <div><p className="text-[10px] font-semibold uppercase tracking-[.24em] text-[color:var(--royal)]">Correspondence · Open channel</p><h1 className="mt-6 font-display text-[clamp(3.8rem,9vw,8rem)] leading-[.84] tracking-[-.075em]">Good things<br/><em className="font-normal text-muted-foreground">begin with hello.</em></h1></div>
     <p className="max-w-lg border-l border-[color:var(--royal)]/50 pl-5 font-display text-2xl leading-[1.3] sm:pl-7 sm:text-3xl">A thoughtful introduction, a useful question or a conversation worth having.</p>
    </motion.header>
-   <section className="my-8 overflow-hidden border border-[#9b805b]/40 bg-[#272b25] sm:my-12"><div className="aspect-[16/6] min-h-[180px]"><StationeryArt/></div></section>
+   <section className="my-8 overflow-hidden border border-[#9b805b]/40 bg-[#272b25] sm:my-12"><div className="relative aspect-[16/6] min-h-[180px]"><img src="https://images.unsplash.com/photo-1455390582262-044c8427e7d4?auto=format&fit=crop&w=2000&q=88" alt="A handwritten note and fountain pen on a warm wooden writing desk" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/><div className="absolute inset-0 bg-gradient-to-r from-[#27231e]/65 via-transparent to-[#27231e]/25"/></div></section>
    <section className="grid gap-8 pb-8 lg:grid-cols-[.65fr_1.35fr]">
     <aside className="h-fit border border-[#9b805b]/40 bg-[#eee5d4] p-6 text-[#43372b]"><Feather className="h-5 w-5 text-[#8e3d32]"/><p className="mt-5 font-display text-3xl italic">Dear reader,</p><p className="mt-3 text-sm leading-7 text-[#6f604d]">For introductions, referrals or a conversation about mutual funds and markets. Email works best — I usually reply within two business days.</p><div className="mt-6 space-y-3 border-t border-[#92734a]/35 pt-5 text-[9px] font-semibold uppercase tracking-[.17em]"><p className="flex items-center gap-3"><Mail className="h-4 w-4"/> Email is preferred</p><p className="flex items-center gap-3"><MessageCircle className="h-4 w-4"/> A human conversation</p></div></aside>
     <div className="border border-border bg-[color:var(--surface)] p-4 sm:p-7"><Contact/></div>
