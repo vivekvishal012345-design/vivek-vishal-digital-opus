@@ -1661,3 +1661,178 @@
   -webkit-backdrop-filter: saturate(190%) blur(26px);
   backdrop-filter: saturate(190%) blur(26px);
 }
+
+/* Markets Desk finishing pass: a navigable intelligence terminal with a clear reading hierarchy. */
+.world-markets .terminal-localnav-label {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  padding-bottom: .7rem;
+  color: var(--royal);
+  font: 600 9px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .17em;
+  text-transform: uppercase;
+}
+.world-markets .terminal-localnav-label span {
+  color: var(--muted-foreground);
+  font-weight: 400;
+  letter-spacing: .08em;
+}
+.world-markets .terminal-localnav a {
+  position: relative;
+  min-height: 2.9rem;
+  padding-inline: 1rem;
+  font-size: 11px;
+  letter-spacing: .025em;
+}
+.world-markets .terminal-localnav a[aria-current="page"] {
+  background: color-mix(in oklab, var(--royal) 7%, transparent);
+}
+.world-markets .terminal-localnav a[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  inset: auto .8rem -1px;
+  height: 2px;
+  background: var(--royal);
+}
+.world-markets .terminal-report {
+  position: relative;
+}
+.world-markets .terminal-report-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--world-line);
+  color: var(--muted-foreground);
+  font: 600 9px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.world-markets .terminal-report-topline a {
+  color: var(--royal);
+  text-decoration: none;
+}
+.world-markets .terminal-report-header {
+  padding-top: 2rem;
+  border-color: var(--world-line);
+}
+.world-markets .terminal-report-type {
+  color: var(--royal);
+  font: 600 9px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .17em;
+  text-transform: uppercase;
+}
+.world-markets .terminal-report-title {
+  max-width: 18ch;
+  line-height: 1.03;
+  letter-spacing: -.055em;
+}
+.world-markets .terminal-report-conclusion {
+  border-bottom: 1px solid var(--world-line);
+}
+.world-markets .terminal-report-sections details,
+.world-markets .terminal-report > section details {
+  transition: background .2s ease;
+}
+.world-markets .terminal-report-sections details[open],
+.world-markets .terminal-report > section details[open] {
+  background: color-mix(in oklab, var(--surface) 62%, transparent);
+}
+.world-markets .terminal-report-sections summary,
+.world-markets .terminal-report > section summary {
+  padding-inline: .65rem;
+}
+.world-markets .terminal-report-sections summary:hover,
+.world-markets .terminal-report > section summary:hover {
+  color: var(--royal);
+}
+.world-markets .terminal-report-metrics,
+.world-markets .terminal-report-sources {
+  border-color: var(--world-line);
+}
+.world-markets .terminal-report-metrics table th {
+  color: var(--royal);
+  font-size: 9px;
+  letter-spacing: .13em;
+}
+.world-markets .terminal-report-metrics table td {
+  padding-block: .9rem;
+}
+.world-markets .terminal-report-sources li {
+  padding-block: .35rem;
+  overflow-wrap: anywhere;
+}
+.world-markets .terminal-archive-hero {
+  padding: 1.25rem 0 2rem;
+  border-bottom: 1px solid var(--world-line);
+}
+.world-markets .terminal-archive-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border: 1px solid var(--world-line);
+  background: color-mix(in oklab, var(--surface) 72%, transparent);
+  padding: 1rem 1.1rem;
+}
+.world-markets .terminal-archive-day {
+  display: grid;
+  gap: 1rem;
+  border-top: 1px solid var(--world-line);
+  padding-block: 1.5rem;
+}
+.world-markets .terminal-archive-date span {
+  color: var(--royal);
+  font: 600 9px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.world-markets .terminal-archive-date h2 {
+  margin-top: .45rem;
+  font-size: 1.35rem;
+  font-weight: 550;
+}
+.world-markets .terminal-archive-date small {
+  color: var(--muted-foreground);
+  font: 10px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.world-markets .terminal-archive-items {
+  border-top: 1px solid var(--world-line);
+  border-bottom: 1px solid var(--world-line);
+}
+.world-markets .terminal-archive-items a {
+  min-height: 3.25rem;
+  align-items: center;
+  padding-inline: .75rem;
+  text-decoration: none;
+}
+.world-markets .terminal-archive-items a:hover {
+  background: color-mix(in oklab, var(--royal) 6%, transparent);
+}
+@media (min-width: 768px) {
+  .world-markets .terminal-archive-day {
+    grid-template-columns: 14rem minmax(0, 1fr);
+    gap: 2rem;
+  }
+}
+@media (max-width: 640px) {
+  .world-markets .terminal-archive-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .world-markets .terminal-report-topline {
+    font-size: 8px;
+    letter-spacing: .1em;
+  }
+  .world-markets .terminal-report-title {
+    font-size: clamp(2rem, 9vw, 3rem);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-markets .terminal-localnav a,
+  .world-markets .terminal-report-sections details,
+  .world-markets .terminal-report > section details,
+  .world-markets .terminal-archive-items a { transition: none; }
+}
+
