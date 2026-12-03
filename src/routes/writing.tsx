@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { motion } from "framer-motion";
 import { ArrowUpRight, BookOpen, ChartNoAxesCombined, Lightbulb } from "lucide-react";
 import { SiteChrome } from "@/components/portfolio/SiteChrome";
 
@@ -56,7 +57,7 @@ function WritingPage() {
   return (
     <SiteChrome>
       <div className="mx-auto max-w-[1320px] pb-16 sm:pb-24">
-        <header className="relative overflow-hidden border-b border-border pb-10 pt-28 sm:pb-16 sm:pt-36">
+        <motion.header initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }} className="relative overflow-hidden border-b border-border pb-10 pt-28 sm:pb-16 sm:pt-36">
           <div className="pointer-events-none absolute -right-24 -top-20 h-80 w-80 rounded-full bg-[color:var(--royal)] opacity-[0.10] blur-[110px]" />
           <div className="relative grid gap-10 lg:grid-cols-[1.2fr_.8fr] lg:items-end lg:gap-20">
             <div>
@@ -78,9 +79,9 @@ function WritingPage() {
             <span>Independent notes</span>
             <span>Published when ready · Never for the sake of a schedule</span>
           </div>
-        </header>
+        </motion.header>
 
-        <section className="py-10 sm:py-14">
+        <motion.section initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.18 }} transition={{ duration: 0.65 }} className="py-10 sm:py-14">
           <div className="mb-7 flex items-end justify-between gap-4">
             <div>
               <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[color:var(--royal)]">The subject matter</p>
@@ -92,23 +93,23 @@ function WritingPage() {
             {themes.map((theme) => {
               const Icon = theme.icon;
               return (
-                <article key={theme.number} data-entry-index={theme.number} className="flex min-h-[280px] flex-col border-b border-r border-border p-6 transition-colors hover:bg-[color:var(--surface)] sm:p-7 lg:p-8">
+                <motion.article key={theme.number} data-entry-index={theme.number} initial={{ opacity: 0, y: 26 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} transition={{ duration: 0.6, delay: Number(theme.number) * 0.1 }} whileHover={{ y: -6 }} className="group flex min-h-[280px] flex-col border-b border-r border-border p-6 transition-colors hover:bg-[color:var(--surface)] sm:p-7 lg:p-8">
                   <div className="flex items-center justify-between">
                     <span className="text-[10px] font-semibold tracking-[0.18em] text-[color:var(--royal)]">{theme.number}</span>
                     <Icon className="h-5 w-5 text-[color:var(--royal)]" />
                   </div>
                   <div className="mt-auto pt-12">
                     <p className="text-[9px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">{theme.note}</p>
-                    <h3 className="mt-3 font-display text-2xl tracking-[-.035em]">{theme.title}</h3>
+                    <h3 className="mt-3 font-display text-2xl tracking-[-.035em] transition-transform duration-300 group-hover:translate-x-1">{theme.title}</h3>
                     <p className="mt-3 text-sm leading-7 text-muted-foreground">{theme.description}</p>
                   </div>
-                </article>
+                </motion.article>
               );
             })}
           </div>
-        </section>
+        </motion.section>
 
-        <section className="relative overflow-hidden bg-[color:var(--surface)] p-6 sm:p-9 lg:p-12">
+        <motion.section initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.22 }} transition={{ duration: 0.7 }} className="relative overflow-hidden bg-[color:var(--surface)] p-6 sm:p-9 lg:p-12">
           <div className="pointer-events-none absolute -right-10 -top-16 font-display text-[15rem] italic leading-none text-[color:var(--royal)] opacity-[0.06]">W</div>
           <div className="relative grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
             <div>
@@ -120,10 +121,10 @@ function WritingPage() {
             </div>
             <div className="inline-flex items-center gap-2 border-b border-[color:var(--royal)] pb-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[color:var(--royal)]">
               <span className="h-1.5 w-1.5 rounded-full bg-[color:var(--royal)]" />
-              The notebook is taking shape
+              The notebook is taking shape <ArrowUpRight className="h-3.5 w-3.5" />
             </div>
           </div>
-        </section>
+        </motion.section>
       </div>
     </SiteChrome>
   );
