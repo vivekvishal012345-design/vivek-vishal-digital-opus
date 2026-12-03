@@ -73,7 +73,7 @@ function Home() {
           <div className="flex items-center justify-between border-b border-[#191a17]/20 py-4 text-[9px] font-semibold uppercase tracking-[.24em] text-[#55564f] sm:text-[10px]">
             <span>The personal edition · India</span><span>Vol. 01 — 2026 / Ongoing</span>
           </div>
-          <motion.section initial="hidden" animate="visible" variants={{ hidden: {}, visible: { transition: { staggerChildren: .12, delayChildren: .12 } }} className="relative grid gap-8 pb-12 pt-8 lg:grid-cols-[1.02fr_.98fr] lg:gap-12 lg:pb-20 lg:pt-12">
+          <motion.section initial="hidden" animate="visible" variants={{ hidden: {}, visible: { transition: { staggerChildren: .12, delayChildren: .12 } }}} className="relative grid gap-8 pb-12 pt-8 lg:grid-cols-[1.02fr_.98fr] lg:gap-12 lg:pb-20 lg:pt-12">
             <div className="relative z-10 flex flex-col justify-between">
               <motion.div variants={{ hidden: { opacity: 0, y: 14 }, visible: { opacity: 1, y: 0 } }} className="flex items-center justify-between text-[10px] font-semibold uppercase tracking-[.25em] text-[#77776d]">
                 <span>A life in several chapters</span><span className="hidden sm:inline">The independent journal</span>
