@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { computeChange, REPORT_META, type Metric, type Report, type ReportType } from "@/lib/markets/schema";
 import { formatDate, formatIST } from "@/lib/markets/reports";
@@ -83,7 +84,7 @@ export function ReportView({ report }: { report: Report }) {
   const meta = REPORT_META[report.type];
   const src = new Map(report.sources.map((s, i) => [s.id, i + 1]));
   return (
-    <article className="terminal-report mx-auto max-w-5xl">
+    <motion.article initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="terminal-report mx-auto max-w-5xl">
       <div className="terminal-report-topline"><span>Markets Intelligence / Research Note</span><Link to="/markets/archive">All editions ↗</Link></div>
       <header className="terminal-report-header border-b border-border pb-6">
         <div className="terminal-report-type">{meta.title}</div>
@@ -96,26 +97,26 @@ export function ReportView({ report }: { report: Report }) {
         </dl>
       </header>
 
-      <section className="terminal-report-conclusion py-8">
+      <motion.section initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.12 }} className="terminal-report-conclusion py-8">
         <h3 className="mb-3 text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">Executive conclusion</h3>
         <p className="whitespace-pre-line text-lg leading-relaxed text-foreground sm:text-xl">{report.conclusion}</p>
         <p className="mt-4 border-l-2 border-border pl-4 text-sm leading-relaxed text-muted-foreground">
           {report.session.status === "closed" ? "No Indian market session. " : "Session note: "}{report.session.note}{" "}
           <a href={`#src-${src.get(report.session.calendarSourceId)}`} className="underline">Calendar [{src.get(report.session.calendarSourceId)}]</a> · checked {formatIST(report.session.checkedAt)}
         </p>
-      </section>
+      </motion.section>
 
       {report.metrics.length > 0 && (
-        <section className="terminal-report-metrics pb-8">
+        <motion.section initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.15 }} transition={{ duration: 0.5 }} className="terminal-report-metrics pb-8">
           <h3 className="mb-3 text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">Market dashboard / Key levels</h3>
           <MetricsTable report={report} />
-        </section>
+        </motion.section>
       )}
 
       {report.sections.length > 0 && (
-        <section className="terminal-report-sections border-t border-border">
+        <motion.section initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }} transition={{ duration: 0.55 }} className="terminal-report-sections border-t border-border">
           {report.sections.map((s, i) => (
-            <details key={i} className="group border-b border-border">
+            <motion.details key={i} initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true, amount: 0.25 }} transition={{ duration: 0.35, delay: Math.min(i * 0.035, 0.2) }} className="group border-b border-border">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-4">
                 <span className="flex flex-wrap items-center gap-3">
                   <span className="w-28 shrink-0 text-[10px] font-medium uppercase tracking-[0.14em] text-muted-foreground">{KIND_LABEL[s.kind]}</span>
@@ -131,23 +132,23 @@ export function ReportView({ report }: { report: Report }) {
                   <p className="mt-2 flex flex-wrap gap-2 text-xs text-muted-foreground">Sources: {s.sourceIds.map((id) => <a key={id} href={`#src-${src.get(id)}`} className="underline">[{src.get(id)}]</a>)}</p>
                 ) : null}
               </div>
-            </details>
+            </motion.details>
           ))}
-        </section>
+        </motion.section>
       )}
 
-      {report.scenarios.length > 0 && <section className="mt-8 border-t border-border">
+      {report.scenarios.length > 0 && <motion.section initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }} transition={{ duration: 0.55 }} className="mt-8 border-t border-border">
         <h2 className="py-4 text-xs font-medium uppercase text-muted-foreground">Conditional outlook · estimates, not predictions</h2>
-        {report.scenarios.map((s, i) => <details key={i} className="group border-b border-border">
+        {report.scenarios.map((s, i) => <motion.details key={i} initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true, amount: 0.25 }} transition={{ duration: 0.35, delay: i * 0.06 }} className="group border-b border-border">
           <summary className="flex cursor-pointer items-center justify-between gap-4 py-4"><span>{s.horizon} · {s.subject} <StatusBadge status={s.status} /></span><ChevronDown className="h-4 w-4 shrink-0 group-open:rotate-180" /></summary>
           <dl className="space-y-3 pb-5 text-sm leading-relaxed">
             {[["Outlook", s.outlook], ["Confidence", s.confidence], ["Alternative", s.alternative], ["Confirmation", s.confirmation], ["Invalidation", s.invalidation]].map(([label, value]) => <div key={label}><dt className="text-muted-foreground">{label}</dt><dd className="whitespace-pre-line">{value}</dd></div>)}
             <div><dt className="text-muted-foreground">Sources</dt><dd className="flex gap-2">{s.sourceIds.map((id) => <a key={id} href={`#src-${src.get(id)}`} className="underline">[{src.get(id)}]</a>)}</dd></div>
           </dl>
-        </details>)}
-      </section>}
+        </motion.details>)}
+      </motion.section>}
 
-      <section className="terminal-report-sources pt-8">
+      <motion.section initial={{ opacity: 0, y: 14 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }} transition={{ duration: 0.5 }} className="terminal-report-sources pt-8">
         <h3 className="mb-3 text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">Source register / Audit trail</h3>
         <ol className="space-y-1.5 text-sm text-muted-foreground">
           {report.sources.map((s, i) => (
@@ -166,8 +167,8 @@ export function ReportView({ report }: { report: Report }) {
         <p className="mt-8 border-t border-border pt-4 text-xs leading-relaxed text-muted-foreground">
           Prepared with AI assistance from the cited sources. Figures may be delayed or revised; verify before relying on them. Not investment advice.
         </p>
-      </section>
-    </article>
+      </motion.section>
+    </motion.article>
   );
 }
 
