@@ -21,21 +21,6 @@ const themes = [
   { number: "03", icon: BookOpen, title: "Notes from the margins", description: "Observations from reading, learning and everyday life — the smaller questions that often lead to more interesting ones.", note: "Reading, curiosity, reflection", spine: "#8b7049" },
 ];
 
-function LibraryIllustration() {
-  return <svg viewBox="0 0 900 470" className="h-full w-full" role="img" aria-label="Illustration of an antique library bookshelf and reading desk">
-    <defs><linearGradient id="library-wall" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#47352b"/><stop offset="1" stopColor="#1f2925"/></linearGradient><linearGradient id="lamp-glow"><stop stopColor="#e6bd7c" stopOpacity=".55"/><stop offset="1" stopColor="#e6bd7c" stopOpacity="0"/></linearGradient></defs>
-    <rect width="900" height="470" fill="url(#library-wall)"/>
-    <path d="M25 35H875V330H25Z" fill="#171e1b" stroke="#a98a60" strokeWidth="8"/>
-    {[0,1,2].map((row)=><g key={row}><path d={`M35 ${125+row*96}H865`} stroke="#a98a60" strokeWidth="10"/>{Array.from({length:22},(_,i)=><rect key={i} x={48+i*36} y={48+row*96+(i%3)*5} width={18+(i%4)*3} height={68-(i%3)*8} rx="2" fill={["#7c4b39","#9c8056","#52675b","#b18c62","#5c4038"][i%5]} stroke="#d3b887" strokeOpacity=".35"/> )}</g>)}
-    <ellipse cx="470" cy="410" rx="380" ry="100" fill="url(#lamp-glow)"/>
-    <path d="M70 365H830L900 470H0Z" fill="#5b3f30" stroke="#b28c60" strokeWidth="5"/>
-    <path d="M520 350 610 260 660 285 590 370Z" fill="#d8c6a4"/><path d="M590 370 660 285 700 302 630 390Z" fill="#a78b63"/>
-    <path d="M170 355 215 245 275 245 315 355Z" fill="#b28c60"/><path d="M190 265H300L280 230H210Z" fill="#d8b879"/>
-    <path d="M242 228V185" stroke="#d8b879" strokeWidth="8"/><path d="M170 190Q240 125 315 190Z" fill="#d8b879"/><circle cx="242" cy="230" r="80" fill="url(#lamp-glow)"/>
-    <text x="50" y="445" fill="#f0dfc2" fontSize="12" letterSpacing="4">THE READING ROOM / A PLACE FOR IDEAS</text>
-  </svg>;
-}
-
 function WritingPage() {
   return <SiteChrome>
     <main className="mx-auto max-w-[1320px] pb-20 sm:pb-28">
@@ -43,7 +28,7 @@ function WritingPage() {
         <div className="grid gap-8 lg:grid-cols-[1fr_.75fr] lg:items-end"><div><p className="text-[10px] font-semibold uppercase tracking-[.25em] text-[#a17c4c]">The writing room · Volume I</p><h1 className="mt-6 font-display text-[clamp(3.8rem,9vw,8rem)] leading-[.82] tracking-[-.075em]">A room for<br/><em className="font-normal text-[#a17c4c]">thought.</em></h1></div><p className="max-w-md border-l border-[#a17c4c]/60 pl-5 font-display text-xl leading-[1.4] text-muted-foreground sm:text-2xl">Some ideas arrive quietly. The best ones ask us to stay a little longer.</p></div>
       </motion.header>
       <section className="relative my-8 overflow-hidden border border-[#9a7b51]/40 bg-[#292b24] shadow-[0_24px_65px_-40px_rgba(0,0,0,.65)] sm:my-12">
-        <div className="absolute inset-0 opacity-90"><LibraryIllustration/></div>
+        <img src="https://images.unsplash.com/photo-1455390582262-044c8427e7d4?auto=format&fit=crop&w=2200&q=88" alt="A writer's desk with an open notebook and pen in warm natural light" className="absolute inset-0 h-full w-full object-cover" loading="lazy"/>
         <div className="absolute inset-0 bg-gradient-to-r from-[#1d211d]/90 via-[#1d211d]/50 to-transparent"/>
         <div className="relative flex min-h-[320px] max-w-xl flex-col justify-end p-6 text-[#f2e6d1] sm:min-h-[390px] sm:p-10 lg:p-14"><LibraryBig className="mb-auto h-6 w-6 text-[#d2b17b]"/><p className="text-[9px] font-semibold uppercase tracking-[.25em] text-[#d2b17b]">The private library / Open shelves</p><h2 className="mt-3 font-display text-3xl leading-[1.05] tracking-[-.04em] sm:text-5xl">Read slowly.<br/><em>Think deeply.</em></h2><p className="mt-4 max-w-sm text-sm leading-6 text-[#e2d6c4]/80">A growing notebook on markets, organisations, strategy and the questions that keep returning.</p></div>
       </section>
