@@ -53,11 +53,11 @@ function Home() {
             <span>India · Est. 2026</span>
           </div>
 
-          <section className="relative pb-14 pt-10 sm:pb-20 sm:pt-14 lg:pb-24 lg:pt-16">
-            <div className="mb-5 flex items-center justify-between gap-4">
+          <motion.section initial="hidden" animate="visible" variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.12, delayChildren: 0.12 } } }} className="relative pb-14 pt-10 sm:pb-20 sm:pt-14 lg:pb-24 lg:pt-16">
+            <motion.div variants={{ hidden: { opacity: 0, y: 12 }, visible: { opacity: 1, y: 0 } }} transition={{ duration: 0.5 }} className="mb-5 flex items-center justify-between gap-4">
               <span className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#77776d]">The personal edition</span>
               <span className="hidden text-[10px] uppercase tracking-[0.22em] text-[#77776d] sm:block">Vol. 01 — An ongoing story</span>
-            </div>
+            </motion.div>
             <motion.h1
               initial={{ opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
@@ -68,7 +68,7 @@ function Home() {
               <span className="ml-[10vw] italic font-normal text-[#77776d] sm:ml-[15vw]">Vishal.</span>
             </motion.h1>
 
-            <div className="mt-12 grid gap-8 border-t border-[#191a17]/20 pt-6 sm:mt-16 sm:grid-cols-[1fr_1.15fr] lg:mt-20 lg:gap-20">
+            <motion.div variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0 } }} transition={{ duration: 0.65 }} className="mt-12 grid gap-8 border-t border-[#191a17]/20 pt-6 sm:mt-16 sm:grid-cols-[1fr_1.15fr] lg:mt-20 lg:gap-20">
               <div className="flex items-start gap-4">
                 <span className="mt-2 h-px w-10 shrink-0 bg-[#a24c37]" />
                 <p className="max-w-xs text-[11px] font-semibold uppercase leading-[1.8] tracking-[0.18em] text-[#55564f]">
@@ -88,10 +88,10 @@ function Home() {
                   </Link>
                 </div>
               </div>
-            </div>
-          </section>
+            </motion.div>
+          </motion.section>
 
-          <section className="border-t border-[#191a17]/25 py-8 sm:py-12">
+          <motion.section initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }} transition={{ duration: 0.7 }} className="border-t border-[#191a17]/25 py-8 sm:py-12">
             <div className="mb-7 flex items-end justify-between gap-4">
               <div>
                 <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#a24c37]">Inside this journal</p>
@@ -100,7 +100,8 @@ function Home() {
               <span className="hidden text-[10px] uppercase tracking-[0.18em] text-[#77776d] sm:block">Explore by interest ↘</span>
             </div>
 
-            <Link to="/markets" className="group mb-4 grid overflow-hidden bg-[#202c29] text-[#f3f0e8] transition-colors hover:bg-[#293b35] lg:grid-cols-[1.1fr_.9fr]">
+            <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.15 }} transition={{ duration: 0.7 }} className="mb-4">
+            <Link to="/markets" className="group grid overflow-hidden bg-[#202c29] text-[#f3f0e8] transition-colors hover:bg-[#293b35] lg:grid-cols-[1.1fr_.9fr]">
               <div className="flex min-h-[19rem] flex-col justify-between p-6 sm:p-9 lg:p-12">
                 <div className="flex items-center justify-between text-[10px] uppercase tracking-[0.2em] text-[#b8c7bb]">
                   <span>01 / Featured world</span>
@@ -121,12 +122,13 @@ function Home() {
                 <div className="absolute bottom-9 left-9 text-[9px] uppercase tracking-[0.24em] text-[#b8c7bb]">Observation · Context · Perspective</div>
               </div>
             </Link>
+            </motion.div>
 
             <div className="grid border-l border-t border-[#191a17]/20 sm:grid-cols-2 lg:grid-cols-4">
               {sections.filter((s) => !("featured" in s && s.featured)).map((s, i) => {
                 const Icon = s.icon;
                 return (
-                  <motion.div key={s.to} initial={{ opacity: 0, y: 12 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-20px" }} transition={{ duration: 0.35, delay: (i % 4) * 0.04 }}>
+                  <motion.div key={s.to} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.18 }} transition={{ duration: 0.5, delay: (i % 4) * 0.08 }} whileHover={{ y: -3 }}>
                     <Link to={s.to} className="group flex min-h-[190px] flex-col justify-between border-b border-r border-[#191a17]/20 p-5 transition-colors hover:bg-[#e9e5db] sm:min-h-[205px] sm:p-6">
                       <div className="flex items-center justify-between">
                         <span className="text-[9px] uppercase tracking-[0.18em] text-[#88877d]">0{i + 2}</span>
@@ -142,7 +144,7 @@ function Home() {
                 );
               })}
             </div>
-          </section>
+          </motion.section>
 
       </div>
       </div>
