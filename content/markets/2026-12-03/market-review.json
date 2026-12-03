@@ -1,0 +1,1091 @@
+{
+  "type": "market-review",
+  "date": "2026-12-03",
+  "asOf": "2026-12-03T18:04:03+05:30",
+  "generatedAt": "2026-12-03T18:04:03+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "A regular Indian trading session took place on Thursday, 3 December 2026. However, by the 18:04 IST research cut-off, a complete, internally reconcilable final NSE/BSE close pack covering index OHLC, breadth, sector returns, weighted constituent attribution, and same-day institutional flows was not available from the verified sources. Therefore this edition is explicitly a latest-complete-prior-session fallback: the market observations and company study retain their true data date of 2 December 2026. Partial 3 December intraday reports are identified separately and are not relabelled as closing data.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-03T18:04:03+05:30"
+  },
+  "conclusion": "LATEST AVAILABLE / PRIOR-SESSION REPORT. The latest complete, validated Indian market dataset available at the 3 December 2026 18:04 IST cut-off covers Wednesday, 2 December 2026, not Thursday's session. On that true data date, Nifty 50 fell 0.86% to 25,670, Sensex fell 1.01% to 83,630.69, breadth was weak at 1,359 advances versus 2,244 declines, and thirteen of sixteen sector indices declined. The risk-off mix included elevated oil, rupee weakness and higher US Treasury yields, while strong Q2 GDP growth was countered by October CPI above the RBI tolerance ceiling. Thursday 3 December reports available by cut-off showed the market reversing early gains ahead of Friday's RBI decision; Reuters reported Nifty 25,603.90 and Sensex 83,452.60 at 10:09 IST, while a CNBC-TV18 clip later showed Nifty 25,592.50 and Sensex 83,352.50 but did not provide a verifiable official closing record. These partial observations do not replace a complete closing dataset. Risk remains elevated; do not treat 2 December values as 3 December closes.",
+  "metrics": [
+    {
+      "label": "Nifty 50 close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 25892.68,
+      "baselineLabel": "1 Dec 2026 close",
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 25670,
+      "status": "stale",
+      "sourceId": "nifty",
+      "capturedAt": "2026-12-02T17:17:00+05:30",
+      "note": "Flash Finance's exchange-history page uses 25,892.68 as the prior close; Reuters and some other providers show 25,893.25, a 0.57-point source discrepancy. The reported percentage move is -0.86%. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "BSE Sensex close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 84483.08,
+      "baselineLabel": "1 Dec 2026 close",
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 83630.69,
+      "status": "stale",
+      "sourceId": "sensex",
+      "capturedAt": "2026-12-02T15:50:00+05:30",
+      "note": "Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "Nifty Bank close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 64170.57,
+      "baselineLabel": "1 Dec 2026 close",
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 63785.55,
+      "status": "stale",
+      "sourceId": "banknifty",
+      "capturedAt": "2026-12-02T17:17:00+05:30",
+      "note": "One cached provider snapshot showed a 2.52-point different prior close; this report uses the internally matched 2 Dec index-page series. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "Nifty Midcap 150 close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 22945,
+      "baselineLabel": "1 Dec 2026 close",
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 22715.55,
+      "status": "stale",
+      "sourceId": "midcap",
+      "capturedAt": "2026-12-02T17:17:00+05:30",
+      "note": "Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "Nifty Smallcap 250 close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 18098.55,
+      "baselineLabel": "1 Dec 2026 close",
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 18015.3,
+      "status": "stale",
+      "sourceId": "smallcap",
+      "capturedAt": "2026-12-02T17:17:00+05:30",
+      "note": "Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "Nifty IT close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 33293.01,
+      "baselineLabel": "1 Dec 2026 close",
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 32547.25,
+      "status": "stale",
+      "sourceId": "niftyit",
+      "capturedAt": "2026-12-02T17:17:00+05:30",
+      "note": "Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "NSE-wide advances",
+      "scope": "historical",
+      "unit": "stocks",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 1359,
+      "status": "stale",
+      "sourceId": "breadth",
+      "capturedAt": "2026-12-02T15:50:00+05:30",
+      "note": "Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "NSE-wide declines",
+      "scope": "historical",
+      "unit": "stocks",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 2244,
+      "status": "stale",
+      "sourceId": "breadth",
+      "capturedAt": "2026-12-02T15:50:00+05:30",
+      "note": "Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "NSE-wide unchanged",
+      "scope": "historical",
+      "unit": "stocks",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 122,
+      "status": "stale",
+      "sourceId": "breadth",
+      "capturedAt": "2026-12-02T15:50:00+05:30",
+      "note": "Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "FII/FPI cash-market net flow",
+      "scope": "historical",
+      "unit": "₹ crore",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 604.06,
+      "status": "stale",
+      "sourceId": "flows",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "Latest complete exchange-provisional combined cash-market observation available at cut-off is 1 Dec 2026. The 2 Dec figure was not yet verified. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "DII cash-market net flow",
+      "scope": "historical",
+      "unit": "₹ crore",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -119.36,
+      "status": "stale",
+      "sourceId": "flows",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "Latest complete exchange-provisional combined cash-market observation available at cut-off is 1 Dec 2026. The 2 Dec figure was not yet verified. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "FII index-futures net open interest",
+      "scope": "historical",
+      "unit": "contracts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -85117,
+      "status": "stale",
+      "sourceId": "derivatives",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "1 Dec 2026 close: 39,078 long versus 124,195 short. This is an open-interest position, not a cash flow or an unhedged directional forecast. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "DII index-futures net open interest",
+      "scope": "historical",
+      "unit": "contracts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 14403,
+      "status": "stale",
+      "sourceId": "derivatives",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "1 Dec 2026 close. Open-interest position; not a cash-market flow. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "India VIX",
+      "scope": "historical",
+      "unit": "VIX points",
+      "baseline": 15.77,
+      "baselineLabel": "1 Dec close",
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 16.08,
+      "status": "stale",
+      "sourceId": "vix",
+      "capturedAt": "2026-12-02T15:50:00+05:30",
+      "note": "Source reports +0.31 points and +1.93%; rounded displayed levels imply a slightly different percentage. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "USD/INR spot",
+      "scope": "historical",
+      "unit": "INR per USD",
+      "baseline": 92.5,
+      "baselineLabel": "previous session close",
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 92.98,
+      "status": "stale",
+      "sourceId": "rupee",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "Reuters reports the 2 Dec close at 92.98 versus 92.50, a 0.5% rupee depreciation. Reuters article publication time is not the exact FX observation time. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "Brent front-month futures",
+      "scope": "historical",
+      "unit": "USD per barrel",
+      "baseline": 94.79,
+      "baselineLabel": "previous settlement",
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 96.3,
+      "status": "stale",
+      "sourceId": "brent",
+      "capturedAt": "2026-12-02T16:35:00+05:30",
+      "note": "Reuters observation at 11:05 GMT / 16:35 IST; +$1.51 or about 1.6%. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "Spot gold",
+      "scope": "historical",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 3632.1,
+      "status": "stale",
+      "sourceId": "metals",
+      "capturedAt": "2026-12-02T16:05:00+05:30",
+      "note": "Reuters reported +0.7% at 10:35 GMT / 16:05 IST after an earlier intraday fall; the same report did not provide an exact matched previous spot close, so no absolute delta is asserted. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "Spot silver",
+      "scope": "historical",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 43.72,
+      "status": "stale",
+      "sourceId": "metals",
+      "capturedAt": "2026-12-02T16:05:00+05:30",
+      "note": "Reuters reported +1.3% at 10:35 GMT / 16:05 IST; the same report did not provide an exact matched previous spot close, so no absolute delta is asserted. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "Natural-gas futures",
+      "scope": "historical",
+      "unit": "USD per MMBtu",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "gas",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "No matched contract and same-time prior/current observation was verified; deliberately not substituting a different expiry."
+    },
+    {
+      "label": "Copper futures",
+      "scope": "historical",
+      "unit": "USD per pound",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "copper",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "No matched contract and same-time prior/current observation was verified."
+    },
+    {
+      "label": "India 10-year government yield",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": 7.288,
+      "baselineLabel": "vendor previous close",
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 7.322,
+      "changeBps": 3.4,
+      "status": "stale",
+      "sourceId": "india10y",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "Investing.com scoreboard displayed 7.322 versus 7.288 previous close. The returned timestamp's timezone was not specified and this is not confirmed as the FBIL/CCIL benchmark closing print. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "RBI policy repo rate",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": 5.25,
+      "baselineLabel": "before 7 Oct 2026 MPC decision",
+      "baselineAt": "2026-08-05T10:00:00+05:30",
+      "latest": 5.5,
+      "changeBps": 25,
+      "status": "stale",
+      "sourceId": "rbi-policy",
+      "capturedAt": "2026-10-07T10:00:00+05:30",
+      "note": "RBI raised the repo rate by 25 bps to 5.50% on 7 Oct 2026; the next MPC decision is due 4 Dec 2026. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "US 2-year Treasury par yield",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": 4.74,
+      "baselineLabel": "30 Nov 2026",
+      "baselineAt": "2026-11-30T16:00:00-05:00",
+      "latest": 4.84,
+      "changeBps": 10,
+      "status": "stale",
+      "sourceId": "treasury",
+      "capturedAt": "2026-12-01T16:00:00-05:00",
+      "note": "Official U.S. Treasury daily par-yield curve, latest completed U.S. session available at the cut-off: 1 Dec 2026. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "US 10-year Treasury par yield",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": 4.93,
+      "baselineLabel": "30 Nov 2026",
+      "baselineAt": "2026-11-30T16:00:00-05:00",
+      "latest": 5.06,
+      "changeBps": 13,
+      "status": "stale",
+      "sourceId": "treasury",
+      "capturedAt": "2026-12-01T16:00:00-05:00",
+      "note": "Official U.S. Treasury daily par-yield curve, latest completed U.S. session available at the cut-off: 1 Dec 2026. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "US 2s10s Treasury curve",
+      "scope": "historical",
+      "unit": "basis points",
+      "baseline": 19,
+      "baselineLabel": "30 Nov 2026 par-yield spread",
+      "baselineAt": "2026-11-30T16:00:00-05:00",
+      "latest": 22,
+      "changeBps": 3,
+      "status": "stale",
+      "sourceId": "treasury",
+      "capturedAt": "2026-12-01T16:00:00-05:00",
+      "note": "Calculated from official par yields: 4.93% minus 4.74% = 19 bps on 30 Nov; 5.06% minus 4.84% = 22 bps on 1 Dec. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    },
+    {
+      "label": "US dollar index DXY",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "metals",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "Reuters described the dollar as near a 21-month high but the retrieved report did not provide a matched prior/current DXY close."
+    },
+    {
+      "label": "Indian corporate credit spread",
+      "scope": "historical",
+      "unit": "basis points over sovereign",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "india-credit",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "No same-date matched AAA/AA corporate spread series was verified."
+    },
+    {
+      "label": "US investment-grade/high-yield credit spreads",
+      "scope": "historical",
+      "unit": "basis points over Treasury",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "global-credit",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "No same-date matched global credit-spread observation was verified."
+    },
+    {
+      "label": "RBI banking-system liquidity",
+      "scope": "historical",
+      "unit": "₹ crore surplus/deficit",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi-liquidity",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "No same-date RBI system-liquidity surplus/deficit observation was verified at the cut-off."
+    },
+    {
+      "label": "Infosys BSE share close",
+      "scope": "historical",
+      "unit": "₹ per share",
+      "baseline": 1177.6,
+      "baselineLabel": "1 Dec BSE close",
+      "baselineAt": "2026-12-01T15:30:00+05:30",
+      "latest": 1156,
+      "status": "stale",
+      "sourceId": "infosys-price",
+      "capturedAt": "2026-12-02T17:59:48+05:30",
+      "note": "MarketWatch reported the BSE share at ₹1,156, down 1.83%; previous BSE close ₹1,177.60. NSE and BSE prints differ slightly. Latest verified observation in this fallback is from the 2 December 2026 session or earlier; it is not a 3 December close."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-closes",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Indian equity-market snapshot",
+      "body": "MARKET SESSION / DATA DATE: 2026-12-02 (Wednesday), latest complete verified session. REPORT GENERATED: 2026-12-03T18:04:03+05:30. This is a prior-session fallback, not a 3 December close. Market session/data date: 2026-12-02 (Wednesday). Regular NSE/BSE cash session closed at 15:30 IST. Latest index snapshots were refreshed by Flash Finance at 17:17 IST, except Sensex and India VIX at 15:50 IST. Nifty 50: 25,670.00 versus 25,892.68 previous close, -222.68 points (-0.86%); open 25,800.70, high 25,813.85, low 25,536.80. Sensex: 83,630.69 versus 84,483.08, -852.39 (-1.01%); intraday open/high/low unavailable in the matched BSE snapshot. Bank Nifty: 63,785.55 versus 64,170.57, -385.02 (-0.60%); open 63,955.70, high 64,019.85, low 63,239.25. Nifty Midcap 150: 22,715.55 versus 22,945.00, -229.45 (-1.00%); open/high/low 22,924.75/22,924.75/22,607.20. Nifty Smallcap 250: 18,015.30 versus 18,098.55, -83.25 (-0.46%); open/high/low 18,093.85/18,103.40/17,971.05. Nifty IT: 32,547.25 versus 33,293.01, -745.76 (-2.24%); open/high/low 32,956.45/33,034.55/32,338.40. Reuters separately reported Nifty -0.86% and Sensex -1.01%. Provider baselines differ by 0.57 Nifty points and about 2.5 Bank Nifty points; the internally matched Flash Finance series is used for the table.",
+      "sourceIds": [
+        "reuters-equities",
+        "nifty",
+        "sensex",
+        "banknifty",
+        "midcap",
+        "smallcap",
+        "niftyit"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Stock returns versus index-point attribution",
+      "body": "Reuters reported Nifty IT down 2.2%, heavyweight financials down 0.7%, Paytm down 3.8% after a roughly US$240.13m block deal, and APL Apollo up 2.1% after Tata Steel dropped the proposed asset transfer. Financial Express reported TCS down about 3.9%, HCL Technologies down 2.7%, Tech Mahindra down 1.9%, Infosys down about 1.8%, IndiGo down more than 3%, Trent up 3.8%, Adani Ports up 2% and Max Healthcare/Hindalco up about 1.2%. These are individual stock percentage returns, not Nifty point contributions. The retrieved constituent contribution page still displayed 1 Dec data; verified 2 Dec free-float-weighted Nifty point attribution was therefore unavailable and is not inferred.",
+      "sourceIds": [
+        "reuters-equities",
+        "infosys-price"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Market breadth and participation",
+      "body": "At 15:50 IST, the all-NSE breadth snapshot showed 1,359 advances, 2,244 declines and 122 unchanged. Nifty 50 breadth was 10 advances, 39 declines and 1 unchanged; Bank Nifty 2/12/0; Nifty Midcap 150 28/122/0; Nifty Smallcap 250 70/180/1; Nifty IT 1/9/0. Tracked-index turnover snapshots: Nifty 50 ₹29,445 crore; Bank Nifty ₹8,433 crore; Nifty IT ₹3,432 crore; Midcap 150 ₹22,967 crore; Smallcap 250 ₹22,349 crore. These are index-constituent/index-series turnover snapshots, not total NSE cash-market turnover. Final 2 Dec all-NSE 52-week-high/low counts and total exchange turnover were not available in the retrieved closing data; the prior 1 Dec breadth page is not carried forward as current.",
+      "sourceIds": [
+        "breadth",
+        "nifty",
+        "banknifty",
+        "midcap",
+        "smallcap",
+        "niftyit"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Sector rotation",
+      "body": "At 17:17 IST, 13 of 16 tracked NSE sector indices were negative. Weakest sectors: IT -2.24%, FMCG -1.45%, Oil & Gas -1.35%, Infrastructure -1.20%, Consumer Durables -1.04%, Realty -1.02%, Energy -0.86%, Financial Services -0.65% and Bank -0.60%. Relative resilience: Pharma +0.03%, Healthcare +0.03%, Auto +0.08%; Media -0.04%, Chemicals -0.02%, Defence -0.20% and Metals -0.16%. The sector table also showed weak constituent breadth in IT (51 up/98 down), FMCG (53/93), infrastructure (109/173), Oil & Gas (15/31), Energy (5/28) and consumer durables (49/82). This is a broad risk-off session, with IT the clearest relative laggard.",
+      "sourceIds": [
+        "sectors",
+        "reuters-equities"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Macro, earnings and corporate developments",
+      "body": "Macro baseline: Q2 FY27 real GDP grew 7.9% year on year; H1 FY27 growth was also 7.9%; nominal Q2 GDP grew 12.5%; gross fixed capital formation grew 10.4%. October CPI was 6.09% (provisional), up from 5.54% in September; food CPI was 8.94% versus 7.74%. October WPI was 12.29% versus 11.39%; WPI fuel and power inflation was 32.84% versus 25.85%. November manufacturing PMI rose to 55.7 from 54.7, a nine-month high; services activity eased to 55.3 from 55.8 and composite PMI was 56.3. October merchandise exports were US$49.47bn and imports US$89.35bn, a US$39.88bn merchandise deficit. The RBI's current repo rate is 5.50%; its MPC meets 2–4 December and announces on 4 December. Business Standard's poll had 7/10 respondents expecting a 25-bp hike to 5.75%, while 3/10 expected 50 bps. Reuters said FX markets had priced a 50-bp move. These are expectations, not the RBI decision.",
+      "sourceIds": [
+        "gdp",
+        "cpi",
+        "wpi",
+        "pmi",
+        "trade",
+        "rbi-policy",
+        "rbi-calendar",
+        "rbi-poll"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "provisional",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Institutional flows and derivatives positioning",
+      "body": "Latest complete exchange-provisional combined cash-market figures available at the 17:59:48 IST cut-off were for 1 December: FII/FPI net +₹604.06 crore and DII net -₹119.36 crore. The 2 December provisional combined figures were not verified by the cut-off and are not represented as today's flows. The 1 December participant-wise index-futures snapshot showed FII net short 85,117 contracts (39,078 long and 124,195 short), DII net long 14,403 and clients net long 72,045. Futures open interest is not equivalent to cash flows; foreign index shorts may hedge cash portfolios. Do not interpret this as a standalone directional signal.",
+      "sourceIds": [
+        "flows",
+        "derivatives"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "company-deep-dive",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Rotating company study: Infosys Limited",
+      "body": "Infosys (NSE: INFY) is a global IT-services and consulting franchise spanning application development/maintenance, cloud, data, cybersecurity, enterprise platforms, business-process management and AI-led transformation. The industry is exposed to global enterprise technology budgets, US/Europe macro conditions, pricing pressure and AI-driven productivity/cannibalisation. Q2 FY27: revenue ₹49,244 crore (+10.7% reported YoY; +1.5% constant currency), net profit approximately ₹7,823–7,828 crore (+6.2%), operating margin 21.0%, EPS growth 8.7% in rupee terms. Large-deal TCV was US$5.2bn, 62% net new; AI-related services were 10.5% of revenue and grew 29% sequentially. Q2 free cash flow was US$928m / approximately ₹8,898 crore, about 113.5% of net profit. FY27 constant-currency revenue guidance was cut to 1–2% from 1.5–3%; operating-margin guidance remained 20–22%. FY26 consolidated revenue was ₹1,78,650 crore, PAT ₹29,474 crore and operating cash flow ₹33,986 crore; FY26 capex was ₹2,727 crore. At 31 March 2026 the group reported ₹22,201 crore cash and cash equivalents, ₹12,950 crore current investments and no outstanding borrowings. Top five customers represented 12.9% of FY26 revenue; top ten 20.5%. MarketWatch reported the BSE share at ₹1,156, down 1.83% on 2 Dec; Moneycontrol's 10:38 IST valuation snapshot showed TTM EPS ₹75.76, P/E 15.22x and P/B 4.73x. The Nifty IT aggregate P/E was 19.86x; vendor methodologies differ. Trailing-EPS sensitivity at ₹75.76: 14x=₹1,061; 16x=₹1,212; 18x=₹1,364; 20x=₹1,515. With an illustrative 6% forward EPS increase to ₹80.31, 16–18x implies roughly ₹1,285–1,446. This is a sensitivity, not a DCF or target. Main risks: slow discretionary spending, AI price compression, weaker US demand, wage/attrition costs, currency, execution and client concentration.",
+      "sourceIds": [
+        "infosys-q2",
+        "infosys-board",
+        "infosys-annual",
+        "infosys-price",
+        "infosys-valuation",
+        "niftyit"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "philosophy-fit",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Investment-philosophy assessment",
+      "body": "Quality case: global client relationships, scaled delivery, strong operating margins, high cash conversion, net-cash balance sheet, no outstanding borrowings at FY26 year-end and established capital-return capacity. The counter-case is growth quality: Q2 constant-currency revenue grew only 1.5% YoY and FY27 guidance was cut to 1–2%, while AI creates both a demand opportunity and a potential price/volume substitution risk. At roughly 15.2x trailing P/E in the retrieved Moneycontrol snapshot, the stock is below the Nifty IT aggregate multiple, but that discount may reflect weaker near-term growth rather than a mispricing. It fits a quality watchlist; it fails a strict high-growth screen until deal conversion, revenue acceleration and margin durability improve. The correct research focus is organic constant-currency growth, large-deal conversion, utilisation, subcontractor costs, FCF conversion and client concentration.",
+      "sourceIds": [
+        "infosys-q2",
+        "infosys-annual",
+        "infosys-price",
+        "infosys-valuation",
+        "niftyit"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Trailing 3-month, 6-month and 1-year performance",
+      "body": "Close-to-close price returns, dividends excluded, from the latest 2 Dec exchange-history snapshots: Nifty 50 +7.3% / +9.7% / -1.4%; Sensex +9.2% / +12.5% / -1.8%; Bank Nifty +11.6% / +17.7% / +7.6%; Nifty Midcap 150 -1.7% / +2.2% / +1.7%; Nifty Smallcap 250 -1.3% / +6.3% / +7.9%; Nifty IT +4.6% / +10.8% / -13.3% (3M / 6M / 1Y). India VIX level changes were +38.7% / -1.2% / +43.2% over 3M / 6M / 1Y; these are changes in an implied-volatility index, not investment returns. Matched 3M/6M/1Y returns for Brent, natural gas, gold, silver, USD/INR and corporate spreads were not verified; no contract stitching or proxy series is used.",
+      "sourceIds": [
+        "nifty",
+        "sensex",
+        "banknifty",
+        "midcap",
+        "smallcap",
+        "niftyit",
+        "vix"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Cross-asset dashboard",
+      "body": "Latest verified/usable observations: India VIX 16.08 at 15:50 IST, +0.31 points (source-reported +1.93%) from 15.77; USD/INR 92.98 versus 92.50 previous session, rupee weaker by 0.5%; Brent front-month futures US$96.30/bbl at 16:35 IST, +US$1.51 (+1.6%) from US$94.79; spot gold US$3,632.10/oz and spot silver US$43.72/oz at 16:05 IST, Reuters reported +0.7% and +1.3% respectively but did not provide matched prior spot closes. India 10Y vendor snapshot 7.322% versus 7.288% (+3.4 bps), timestamp/timezone not specified and not an official FBIL close. Official U.S. Treasury par yields for 1 Dec: 2Y 4.84% versus 4.74% on 30 Nov (+10 bps); 10Y 5.06% versus 4.93% (+13 bps); 2s10s curve 22 bps versus 19 bps (+3 bps). Natural gas, copper, exact DXY close, Indian/US corporate credit spreads and RBI system liquidity are unavailable on a matched basis. The US cash market had not opened at the India report cut-off; 1 Dec is the latest official Treasury curve.",
+      "sourceIds": [
+        "vix",
+        "rupee",
+        "brent",
+        "metals",
+        "india10y",
+        "treasury",
+        "gas",
+        "copper",
+        "india-credit",
+        "global-credit",
+        "rbi-liquidity"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Volatility regime",
+      "body": "India VIX closed at 16.08, up 0.31 points from 15.77. Its 3-month level change was +38.7% and one-year level change +43.2%, while the 6-month change was -1.2%. The combination of a falling Nifty and rising VIX indicates a higher near-term implied-volatility premium. VIX is an option-implied volatility measure, not a directional forecast and not a realised-return series.",
+      "sourceIds": [
+        "vix",
+        "nifty"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Currency and foreign-flow transmission",
+      "body": "Reuters reported USD/INR at 92.98 versus 92.50 previous session, a 0.5% rupee depreciation. Reported drivers included index-rebalancing dollar demand, foreign lender bids, state-run oil refiners returning to the FX market for part of their dollar needs and a stronger US dollar. The RBI had earlier supplied refiners through a special window; the change restores some market dollar demand. FII cash-flow figures for 1 Dec were positive, but the rupee weakened on 2 Dec, illustrating that portfolio flows are only one component of FX supply/demand. October merchandise trade deficit was US$39.88bn; this is not the current-account deficit.",
+      "sourceIds": [
+        "rupee",
+        "flows",
+        "trade",
+        "rbi-policy"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Energy, precious metals and industrial commodities",
+      "body": "Brent rose to US$96.30/bbl, up US$1.51 or 1.6% at 11:05 GMT / 16:35 IST as Strait of Hormuz shipping attacks increased the risk premium. Reuters noted the market is balancing near-term disruption against expected supply surplus in 2027. Spot gold was US$3,632.10/oz (+0.7%) and silver US$43.72/oz (+1.3%) at 10:35 GMT / 16:05 IST, with a firm dollar and expected Fed tightening limiting gains. Natural-gas and copper prices are marked unavailable because no matched contract/settlement series was verified. Avoid treating spot and futures as one continuous series.",
+      "sourceIds": [
+        "brent",
+        "metals",
+        "gas",
+        "copper"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "india-rates-liquidity",
+      "status": "estimate",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Indian rates, liquidity and credit",
+      "body": "RBI's latest confirmed policy repo rate is 5.50%, raised by 25 bps on 7 October 2026; the MPC's current stance is calibrated tightening and its 2–4 December meeting ends with the policy decision on 4 December. A third-party India 10Y scoreboard showed 7.322% versus 7.288% (+3.4 bps), but the returned timestamp timezone was unspecified and the observation is not confirmed as the FBIL/CCIL closing benchmark. Same-date AAA/AA corporate spreads and RBI system-liquidity surplus/deficit were not verified. These are material omissions because the repo rate alone does not capture term premia, credit risk or banking liquidity.",
+      "sourceIds": [
+        "rbi-policy",
+        "rbi-calendar",
+        "india10y",
+        "india-credit",
+        "rbi-liquidity"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "US rates, Federal Reserve and event risk",
+      "body": "The official U.S. Treasury 1 Dec par curve showed 2Y 4.84%, 10Y 5.06% and 30Y 5.41%; the 2s10s curve was +22 bps. The Federal Reserve's target range was 3.75–4.00% after the 17 September 25-bp increase. The next FOMC meeting is 8–9 December. Reuters reported market pricing of an 89% probability of a 25-bp hike and 11% of a 50-bp hike at the next meeting; this is market pricing, not Fed guidance. The US November Employment Situation is scheduled for 4 Dec at 08:30 ET. ADP's November employment report was scheduled for 2 Dec at 13:15 UTC / 18:45 IST, after this report's 17:59:48 IST cut-off, so its result is not included.",
+      "sourceIds": [
+        "treasury",
+        "fed-rate",
+        "fed-calendar",
+        "metals",
+        "bls-calendar",
+        "adp-calendar"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Corporate and global credit spreads",
+      "body": "No same-date, matched Indian AAA/AA corporate spread, US investment-grade spread or US high-yield spread observation was verified by the cut-off. These are explicitly unavailable; no inference is drawn from government yields, VIX or equity returns.",
+      "sourceIds": [
+        "india-credit",
+        "global-credit"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Transmission into Indian equities and earnings",
+      "body": "Oil → import bill/current account → dollar demand/INR → imported inflation and corporate input costs. A weaker rupee raises the rupee cost of crude and imported intermediates, while exporters may gain translation benefits depending on hedges and local costs. CPI/WPI pressure can keep RBI policy restrictive, raising deposit costs, lending rates and discount rates; effects arrive with lags as contracts reset. Higher US yields can strengthen the dollar and reduce the relative appeal of emerging-market risk assets, although Indian earnings and domestic liquidity can offset this. Wider corporate spreads raise borrowing costs even if sovereign yields are unchanged. Foreign cash flows support demand but can be outweighed by index rebalancing, oil-related dollar demand and hedging. Sector transmission is asymmetric: aviation, paints, chemicals and logistics are oil/FX-sensitive; exporters may benefit from INR weakness; banks are affected through deposit competition, credit growth, asset quality and bond-portfolio duration. Today's combination—Brent near US$96, rupee at 92.98, higher US yields and broad equity declines—is consistent with an external-risk repricing, but one session cannot establish causality.",
+      "sourceIds": [
+        "reuters-equities",
+        "rupee",
+        "brent",
+        "cpi",
+        "wpi",
+        "rbi-policy",
+        "treasury",
+        "flows"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "yield-vs-price",
+      "status": "confirmed",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "Bond-price versus yield mechanics",
+      "body": "For a fixed-coupon bond, price and yield generally move inversely: if market yields rise, the price of an existing bond falls; if yields fall, its price rises. A 10-bp rise in the US 10Y par yield from 4.93% to 5.06% is a yield change, not a 13-bp bond-price fall. The price impact depends on duration, coupon, convexity, cash flows and the specific security. Par-yield curve points are constant-maturity reference rates, not the same security trading continuously. India 10Y's 7.322% vendor observation is not treated as an official benchmark close. No bond-price return is asserted from these yield figures.",
+      "sourceIds": [
+        "treasury",
+        "india10y",
+        "rbi-policy"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "session-fallback",
+      "status": "provisional",
+      "asOf": "2026-12-03T18:04:03+05:30",
+      "title": "3 December session status and fallback decision",
+      "body": "The report's complete Indian market data remain dated 2 December 2026. Thursday 3 December market reporting was incomplete at the 18:04:03 IST cut-off. Reuters reported at 10:09 IST that Nifty was down 0.27% at 25,603.90 and Sensex down 0.22% at 83,452.60 after opening about 0.5% higher. A CNBC-TV18 video published 3 December later showed Nifty 25,592.50 (-0.30%) and Sensex 83,352.50 (-0.33%), but its description did not establish an official final close timestamp or provide a full reconciled close pack. These observations are context only, not closing values. Final OHLC, Bank Nifty, complete breadth, sector returns, weighted point attribution, final FII/DII flows and same-day derivatives positioning are not asserted. Preserve the prior session's actual data date rather than relabelling stale figures as current.",
+      "sourceIds": [
+        "reuters-3dec",
+        "cnbctv18-3dec"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reuters-equities",
+      "name": "Reuters — Indian equities close and sector context",
+      "url": "https://www.reuters.com/world/india/indian-shares-set-muted-start-higher-crude-us-yields-weigh-2026-12-02/",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "nifty",
+      "name": "Flash Finance — Nifty 50 official-index-data snapshot",
+      "url": "https://flashfinance.news/indices/nifty-50",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "sensex",
+      "name": "Flash Finance — BSE Sensex official-index-data snapshot",
+      "url": "https://flashfinance.news/indices/bse-sensex",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "banknifty",
+      "name": "Flash Finance — Nifty Bank official-index-data snapshot",
+      "url": "https://flashfinance.news/indices/nifty-bank",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "midcap",
+      "name": "Flash Finance — Nifty Midcap 150 official-index-data snapshot",
+      "url": "https://flashfinance.news/indices/nifty-midcap-150",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "smallcap",
+      "name": "Flash Finance — Nifty Smallcap 250 official-index-data snapshot",
+      "url": "https://flashfinance.news/indices/nifty-smallcap-250",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "niftyit",
+      "name": "Flash Finance — Nifty IT official-index-data snapshot",
+      "url": "https://flashfinance.news/indices/nifty-it",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "breadth",
+      "name": "Flash Finance — NSE-wide advance/decline snapshot",
+      "url": "https://flashfinance.news/market-breadth/",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "sectors",
+      "name": "Flash Finance — NSE sector index performance",
+      "url": "https://flashfinance.news/sectors/",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "flows",
+      "name": "INDmoney — exchange-provisional FII/DII cash-market flows",
+      "url": "https://www.indmoney.com/share-market-today/fii-dii-data",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "derivatives",
+      "name": "Flash Finance — NSE participant-wise open interest",
+      "url": "https://flashfinance.news/market-intelligence/participants/",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "rupee",
+      "name": "Reuters — USD/INR market report, 2 December",
+      "url": "https://www.reuters.com/world/india/firmer-dollar-rbis-partial-easing-fx-measures-may-temper-rupee-rally-2026-12-02/",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "brent",
+      "name": "Reuters — Brent and WTI futures, 2 December",
+      "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "metals",
+      "name": "Reuters — spot gold and silver, 2 December",
+      "url": "https://www.reuters.com/world/india/gold-drops-dollar-firms-us-jobs-data-focus-2026-12-02/",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "vix",
+      "name": "Flash Finance — India VIX official-index-data snapshot",
+      "url": "https://flashfinance.news/indices/india-vix",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "treasury",
+      "name": "U.S. Treasury — Daily Treasury Par Yield Curve Rates",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "india10y",
+      "name": "Investing.com — India 10-year government-bond yield scoreboard",
+      "url": "https://www.investing.com/rates-bonds/india-10-year-bond-yield-scoreboard",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "rbi-policy",
+      "name": "RBI — Governor's Statement and MPC decision, 7 October 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63744",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "rbi-calendar",
+      "name": "RBI — MPC meeting calendar for 2026-27",
+      "url": "https://www.rbi.org.in/Scripts/Annualpolicy.aspx",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "cpi",
+      "name": "MoSPI — October 2026 CPI press release",
+      "url": "https://www.mospi.gov.in/uploads/release_calendar/1794480152014_Press_Release_of_CPI_for_October_2026_.pdf",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "wpi",
+      "name": "Office of Economic Adviser — October 2026 WPI press release",
+      "url": "https://eaindustry.nic.in/press_release/press_release_202610.pdf",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "gdp",
+      "name": "MoSPI — Q2 FY27 GDP estimates, 30 November 2026",
+      "url": "https://mospi.gov.in/uploads/release_calendar/1796035887893_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "trade",
+      "name": "Department of Commerce — October 2026 foreign-trade release",
+      "url": "https://www.commerce.gov.in/files/2026-11/PIB%20Release-October%202026%20%281%29.pdf",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "pmi",
+      "name": "Economic Times — November 2026 manufacturing PMI",
+      "url": "https://economictimes.indiatimes.com/news/economy/indicators/india-manufacturing-pmi-hits-9-month-high-in-november/articleshow/136346327.cms",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "infosys-q2",
+      "name": "Infosys — Q2 FY27 IFRS results and outlook",
+      "url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/ifrs-usd-press-release.pdf",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "infosys-board",
+      "name": "Infosys — Q2 FY27 exchange filing and fact sheet",
+      "url": "https://www.infosys.com/investors/documents/exchange-filings/2026/outcome-board-meeting23oct2026.pdf",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "infosys-annual",
+      "name": "Infosys — FY26 consolidated annual financial statements",
+      "url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2025-26/consolidated.pdf",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "infosys-price",
+      "name": "MarketWatch — Infosys 2 December share-price performance",
+      "url": "https://www.marketwatch.com/story/infosys-slips-wednesday-underperforms-market-30ab5bcb-8be821c57cb6",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "infosys-valuation",
+      "name": "Moneycontrol — Infosys valuation snapshot",
+      "url": "https://www.moneycontrol.com/india/stockpricequote/computers-software/infosys/IT",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "fed-rate",
+      "name": "Federal Reserve — target federal funds rate history",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "fed-calendar",
+      "name": "Federal Reserve — FOMC calendar and upcoming dates",
+      "url": "https://www.federalreserve.gov/monetarypolicy.htm",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "bls-calendar",
+      "name": "U.S. Bureau of Labor Statistics — November 2026 Employment Situation release",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "adp-calendar",
+      "name": "ADP employment-report calendar, 2 December 2026",
+      "url": "https://www.financecalendar.com/event/us-adp-employment-report-december-2026/",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "nse-calendar",
+      "name": "NSE — 2026 trading-holiday circular",
+      "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "rbi-poll",
+      "name": "Business Standard — December 2026 RBI policy poll",
+      "url": "https://www.business-standard.com/economy/news/25-bps-rate-hike-seen-on-higher-prices-growth-business-standard-poll-126113001252_1.html",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "gas",
+      "name": "Investing.com — Natural gas market reference",
+      "url": "https://www.investing.com/commodities/natural-gas",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "copper",
+      "name": "Investing.com — Copper market reference",
+      "url": "https://www.investing.com/commodities/copper",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "rbi-liquidity",
+      "name": "RBI — Weekly Statistical Supplement / banking-system data portal",
+      "url": "https://www.rbi.org.in/Scripts/WSSView.aspx?Id=28612",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "india-credit",
+      "name": "FBIL — Indian fixed-income benchmark and valuation reference",
+      "url": "https://www.fbil.org.in/",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "global-credit",
+      "name": "FRED — U.S. high-yield option-adjusted spread series",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "reuters-3dec",
+      "name": "Reuters — Indian equities intraday update, 3 December 2026, 10:09 IST",
+      "url": "https://www.reuters.com/world/india/indian-shares-may-open-higher-after-2-day-losses-rbi-policy-awaited-2026-12-03/",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    },
+    {
+      "id": "cnbctv18-3dec",
+      "name": "CNBC-TV18 — intraday market update, 3 December 2026; clip description gives index levels but not a final-close timestamp",
+      "url": "https://www.youtube.com/watch?v=eprWiBL2Is0",
+      "accessedAt": "2026-12-03T18:04:03+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Prior-session conditional scenario carried from the complete 2 December research edition; scenario baseline is 2 December 2026, not a 3 December close. Conditional ranges from 25,670: bear 23,500–24,700; base 24,700–26,700; bull 26,700–28,000. Base assumes oil stabilises below US$100, RBI tightening is limited, and earnings breadth stops deteriorating.",
+      "confidence": "low",
+      "alternative": "A sharp oil supply shock or a larger-than-expected RBI/Fed tightening could push the index below the bear band; a rapid disinflation and renewed foreign inflows could produce a faster recovery.",
+      "confirmation": "Breadth improves above 50% of Nifty 500 constituents above their 50-DMA; Brent falls below US$90; INR stabilises; earnings revisions turn less negative.",
+      "invalidation": "Brent sustains above US$105, INR weakens through ₹96, India 10Y moves above 7.50%, or Nifty breaks 23,500 on expanding declines.",
+      "sourceIds": [
+        "reuters-equities",
+        "brent",
+        "rupee",
+        "rbi-policy",
+        "gdp"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Prior-session conditional scenario carried from the complete 2 December research edition; scenario baseline is 2 December 2026, not a 3 December close. Bear 22,800–24,500; base 24,500–28,000; bull 28,000–30,500. Base assumes 7.9% Q2 GDP momentum is sustained but policy rates and energy prices constrain valuation expansion.",
+      "confidence": "low",
+      "alternative": "A global AI/credit repricing or prolonged energy disruption could keep multiples compressed; stronger domestic consumption and investment could lift earnings faster than expected.",
+      "confirmation": "Two consecutive quarters of stable earnings revisions, breadth recovery, lower volatility and a stable rupee.",
+      "invalidation": "Broad earnings downgrades, a sustained 7.50%+ India 10Y yield, or a material deterioration in external balances.",
+      "sourceIds": [
+        "gdp",
+        "cpi",
+        "wpi",
+        "rbi-policy",
+        "treasury",
+        "rupee"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Prior-session conditional scenario carried from the complete 2 December research edition; scenario baseline is 2 December 2026, not a 3 December close. Bear 22,000–25,000; base 25,000–30,000; bull 30,000–33,000. Base assumes nominal growth translates into earnings, inflation moderates and the global rate shock does not become a credit event.",
+      "confidence": "low",
+      "alternative": "A productivity-led earnings surprise could justify a higher bull band; persistent stagflation or a global liquidity accident could drive the bear case.",
+      "confirmation": "FY28 earnings upgrades, durable FPI participation, improved mid/small-cap breadth and lower term premia.",
+      "invalidation": "A recessionary global slowdown, prolonged Brent above US$110 or a sustained break below the bear range with deteriorating earnings.",
+      "sourceIds": [
+        "gdp",
+        "pmi",
+        "cpi",
+        "wpi",
+        "brent",
+        "treasury"
+      ]
+    },
+    {
+      "horizon": "3M",
+      "subject": "Cross-assets: Brent, INR and sovereign yields",
+      "status": "estimate",
+      "outlook": "Prior-session conditional scenario carried from the complete 2 December research edition; scenario baseline is 2 December 2026, not a 3 December close. Base ranges: Brent US$85–105/bbl; USD/INR ₹92–96; India 10Y 7.15–7.55%; US 10Y 4.85–5.35%. Bear-for-India case: oil and yields remain at the upper end with INR weaker; relief case: de-escalation pushes Brent below US$90 and stabilises FX.",
+      "confidence": "low",
+      "alternative": "Hormuz shipping disruption can create a sharp upside oil gap; weaker US labour data can reverse Treasury yields and dollar strength quickly.",
+      "confirmation": "Brent settles below US$95, INR holds below ₹95 and US 10Y stabilises below 5.10%.",
+      "invalidation": "Brent above US$105, USD/INR above ₹96 or US 10Y above 5.35% on sustained closes.",
+      "sourceIds": [
+        "brent",
+        "rupee",
+        "treasury",
+        "rbi-policy",
+        "fed-rate"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Cross-assets: Brent, INR and sovereign yields",
+      "status": "estimate",
+      "outlook": "Prior-session conditional scenario carried from the complete 2 December research edition; scenario baseline is 2 December 2026, not a 3 December close. Base ranges: Brent US$80–105; USD/INR ₹92–97; India 10Y 7.00–7.60%; US 10Y 4.70–5.40%. The central risk is whether energy inflation forces a longer restrictive policy path.",
+      "confidence": "low",
+      "alternative": "A supply surplus could pull oil below US$80; renewed conflict could keep the risk premium elevated and weaken the rupee.",
+      "confirmation": "Inflation prints moderate, RBI signals a pause after its December decision, and Treasury yields stop making higher highs.",
+      "invalidation": "Two successive inflation surprises, sustained Brent above US$105 or a disorderly FX move.",
+      "sourceIds": [
+        "brent",
+        "cpi",
+        "wpi",
+        "rbi-policy",
+        "treasury",
+        "rupee"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Cross-assets: Brent, INR and sovereign yields",
+      "status": "estimate",
+      "outlook": "Prior-session conditional scenario carried from the complete 2 December research edition; scenario baseline is 2 December 2026, not a 3 December close. Base ranges: Brent US$75–110; USD/INR ₹91–99; India 10Y 6.90–7.70%; US 10Y 4.50–5.60%. Wide bands reflect geopolitical, fiscal and policy uncertainty rather than precision.",
+      "confidence": "low",
+      "alternative": "A normalisation in shipping and a global supply surplus could lower energy prices materially; a prolonged conflict or sovereign-duration repricing could push the upper bands higher.",
+      "confirmation": "Current-account pressure eases, RBI inflation expectations improve, and US rate expectations stabilise.",
+      "invalidation": "Persistent oil above US$110, USD/INR above ₹99 or a sustained sovereign-yield break above the upper band.",
+      "sourceIds": [
+        "brent",
+        "rupee",
+        "rbi-policy",
+        "treasury",
+        "gdp"
+      ]
+    },
+    {
+      "horizon": "3M",
+      "subject": "Infosys",
+      "status": "estimate",
+      "outlook": "Prior-session conditional scenario carried from the complete 2 December research edition; scenario baseline is 2 December 2026, not a 3 December close. Illustrative range ₹1,050–1,350. Bear case assumes weak discretionary spending and 14x trailing EPS; base assumes 16–17x and stable 20–22% margin guidance; bull case requires deal conversion and a revenue re-acceleration.",
+      "confidence": "low",
+      "alternative": "A large AI-led transformation win or faster cost take-out could lift the multiple; weaker US budgets could depress EPS and valuation simultaneously.",
+      "confirmation": "Constant-currency growth improves, large deals convert to revenue, operating margin holds near 21% and FCF conversion remains strong.",
+      "invalidation": "FY27 guidance is cut again, margins fall below 20%, or large-deal conversion disappoints for two quarters.",
+      "sourceIds": [
+        "infosys-q2",
+        "infosys-board",
+        "infosys-annual",
+        "infosys-valuation"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Infosys",
+      "status": "estimate",
+      "outlook": "Prior-session conditional scenario carried from the complete 2 December research edition; scenario baseline is 2 December 2026, not a 3 December close. Illustrative range ₹1,000–1,500. Base case uses roughly 6% EPS growth and 16–18x valuation; bear case assumes flat EPS and 14x; bull case assumes stronger AI-led demand and 19–20x.",
+      "confidence": "low",
+      "alternative": "AI may accelerate productivity and total addressable demand, or it may reduce billable effort and pricing faster than new work replaces it.",
+      "confirmation": "Q3/Q4 growth, utilisation, deal TCV conversion and operating margin show a sustained improvement.",
+      "invalidation": "Revenue growth remains near zero with falling margins, or top-customer/sector demand weakens materially.",
+      "sourceIds": [
+        "infosys-q2",
+        "infosys-annual",
+        "infosys-price",
+        "infosys-valuation"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Infosys",
+      "status": "estimate",
+      "outlook": "Prior-session conditional scenario carried from the complete 2 December research edition; scenario baseline is 2 December 2026, not a 3 December close. Illustrative range ₹1,060–1,610. Using TTM EPS ₹75.76, 6% forward EPS growth gives about ₹80.31; 14x/16x/18x/20x multiples imply roughly ₹1,124/₹1,285/₹1,446/₹1,606. The range is a sensitivity, not a formal target.",
+      "confidence": "low",
+      "alternative": "Sustained AI monetisation and strong deal conversion could justify a premium; structural pricing compression or a prolonged US slowdown could keep the stock at the lower multiple.",
+      "confirmation": "FY28 EPS estimates rise, AI revenue becomes material without cannibalising legacy work, and cash conversion remains above net profit.",
+      "invalidation": "Guidance is cut again, margins fall below 20%, or free cash flow deteriorates materially.",
+      "sourceIds": [
+        "infosys-q2",
+        "infosys-annual",
+        "infosys-price",
+        "infosys-valuation"
+      ]
+    }
+  ],
+  "revisions": [],
+  "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence"
+}
