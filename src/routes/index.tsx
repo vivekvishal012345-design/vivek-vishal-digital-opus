@@ -2,6 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import { ArrowDownRight, ArrowUpRight, BookOpen, BriefcaseBusiness, Camera, Compass, Mail, PenLine, TrendingUp, Wrench } from "lucide-react";
 import { SiteChrome } from "@/components/portfolio/SiteChrome";
+import portraitEditorialBase64 from "@/assets/portrait-vivek-editorial.webp.b64?raw";
+import portraitMagazineBase64 from "@/assets/portrait-vivek-magazine.webp.b64?raw";
 
 const sections = [
   { to: "/markets", label: "Markets Desk", line: "Independent-minded research on Indian markets, macro and risk.", icon: TrendingUp, note: "The research journal", featured: true },
@@ -39,32 +41,6 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-function EditorialPortrait() {
-  return (
-    <svg viewBox="0 0 620 760" role="img" aria-label="Abstract editorial portrait illustration placeholder" className="h-full w-full">
-      <defs>
-        <linearGradient id="portrait-bg" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#d6b69a"/><stop offset="1" stopColor="#805b4d"/></linearGradient>
-        <linearGradient id="portrait-coat" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#26312e"/><stop offset="1" stopColor="#101817"/></linearGradient>
-        <radialGradient id="portrait-light"><stop stopColor="#f5ddc4" stopOpacity=".8"/><stop offset="1" stopColor="#f5ddc4" stopOpacity="0"/></radialGradient>
-      </defs>
-      <rect width="620" height="760" fill="url(#portrait-bg)"/>
-      <circle cx="420" cy="170" r="240" fill="url(#portrait-light)"/>
-      <path d="M20 760 90 520 210 440 310 420 430 450 550 540 620 760Z" fill="url(#portrait-coat)"/>
-      <path d="M205 445 310 540 415 445 455 760 160 760Z" fill="#e9dfd0"/>
-      <path d="M190 235Q190 80 316 82Q445 86 438 250L423 385Q402 475 312 480Q222 470 198 375Z" fill="#332923"/>
-      <ellipse cx="315" cy="290" rx="112" ry="145" fill="#b87959"/>
-      <path d="M202 263Q190 110 320 108Q430 108 435 245Q390 192 337 187Q270 185 202 263Z" fill="#211d1b"/>
-      <path d="M238 300Q260 287 282 300M347 300Q370 286 391 300" fill="none" stroke="#30211d" strokeWidth="9" strokeLinecap="round"/>
-      <path d="M313 305 299 355 324 358" fill="none" stroke="#8d523f" strokeWidth="7" strokeLinecap="round"/>
-      <path d="M270 402Q312 423 357 399" fill="none" stroke="#6d352e" strokeWidth="8" strokeLinecap="round"/>
-      <path d="M185 248Q164 330 205 407L180 520 85 568 50 260Z" fill="#6d4437" opacity=".7"/>
-      <path d="M440 238Q472 355 420 420L466 536 555 565 580 270Z" fill="#47332e" opacity=".55"/>
-      <path d="M0 690Q160 650 310 690T620 680V760H0Z" fill="#101817" opacity=".3"/>
-      <text x="36" y="58" fill="#fff7eb" fontSize="12" letterSpacing="4">PORTRAIT STUDY / 01</text>
-    </svg>
-  );
-}
-
 function Home() {
   return (
     <SiteChrome>
@@ -89,13 +65,30 @@ function Home() {
               </motion.div>
             </div>
             <motion.div initial={{ opacity: 0, scale: .97, y: 18 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: .9, delay: .18, ease: [.2,.8,.2,1] }} className="relative min-h-[470px] overflow-hidden bg-[#a17b67] sm:min-h-[620px] lg:min-h-[760px]">
-              <div className="absolute inset-0"><EditorialPortrait/></div>
-              <div className="absolute inset-0 bg-gradient-to-t from-[#171c19]/65 via-transparent to-[#171c19]/10"/>
-              <div className="absolute left-5 top-5 border border-white/60 px-3 py-2 text-[9px] font-semibold uppercase tracking-[.22em] text-white">An editorial portrait placeholder</div>
-              <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between gap-4 text-[#fff8ef] sm:bottom-9 sm:left-9 sm:right-9">
-                <div><p className="text-[9px] uppercase tracking-[.25em] text-white/70">A personal journal</p><p className="mt-2 font-display text-3xl italic sm:text-4xl">In the making.</p></div>
-                <span className="text-right text-[9px] uppercase tracking-[.18em] text-white/75">Replace with<br/>your portrait</span>
+              <img
+                src={`data:image/webp;base64,${portraitEditorialBase64.trim()}`}
+                alt="Editorial portrait of Vivek in a dark tailored jacket against a warm terracotta backdrop"
+                className="absolute inset-0 h-full w-full object-cover object-[center_24%]"
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#171c19]/72 via-transparent to-[#171c19]/12"/>
+              <div className="absolute left-5 top-5 border border-white/55 bg-[#191a17]/15 px-3 py-2 text-[9px] font-semibold uppercase tracking-[.22em] text-white backdrop-blur-sm sm:left-7 sm:top-7">The person behind the pages</div>
+              <div className="absolute bottom-7 left-6 z-10 text-[#fff8ef] sm:bottom-9 sm:left-9">
+                <p className="text-[9px] uppercase tracking-[.25em] text-white/75">A personal journal</p>
+                <p className="mt-2 font-display text-3xl italic sm:text-4xl">In the making.</p>
               </div>
+              <figure className="absolute bottom-24 right-4 z-10 w-[54%] max-w-[20rem] overflow-hidden border-[5px] border-[#eee9df] bg-[#eee9df] shadow-[0_18px_55px_rgba(0,0,0,.28)] sm:bottom-28 sm:right-7 sm:w-[52%]">
+                <img
+                  src={`data:image/webp;base64,${portraitMagazineBase64.trim()}`}
+                  alt="Second editorial portrait of Vivek, seated with one hand thoughtfully at his chin"
+                  className="aspect-[16/9] w-full object-cover object-[center_35%]"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption className="px-3 py-2 text-[8px] font-semibold uppercase tracking-[.2em] text-[#55564f]">Portrait study / 02</figcaption>
+              </figure>
             </motion.div>
           </motion.section>
           <section className="border-y border-[#191a17]/25 py-5">
