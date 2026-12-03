@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { motion } from "framer-motion";
 import { formatDate, reportsByDate } from "@/lib/markets/reports";
 import { ReportListItem } from "@/components/markets/Report";
 import { marketsHead } from "@/lib/markets/head";
@@ -22,7 +23,7 @@ function ArchivePage() {
 
   return (
     <div className="terminal-archive mx-auto max-w-5xl">
-      <header className="terminal-archive-hero">
+      <motion.header initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="terminal-archive-hero">
         <div className="terminal-archive-kicker"><Archive className="h-4 w-4" /> Research library / Historical record</div>
         <div className="mt-6 grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
           <div>
@@ -31,9 +32,9 @@ function ArchivePage() {
           </div>
           <div className="terminal-archive-count"><strong>{count.toString().padStart(2, "0")}</strong><span>Published reports</span></div>
         </div>
-      </header>
+      </motion.header>
 
-      <section className="terminal-archive-toolbar mt-10" aria-label="Archive controls">
+      <motion.section initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.12 }} className="terminal-archive-toolbar mt-10" aria-label="Archive controls">
         <div className="flex items-center gap-3">
           <CalendarDays className="h-4 w-4 text-[color:var(--royal)]" />
           <div><p className="text-xs font-semibold uppercase tracking-[0.16em]">Browse by edition</p><p className="mt-1 text-xs text-muted-foreground">Newest first · Times in IST</p></div>
@@ -44,19 +45,19 @@ function ArchivePage() {
             <SelectContent><SelectItem value="all">All reports</SelectItem>{filterTypes.map((t) => <SelectItem key={t} value={t}>{REPORT_META[t].title}</SelectItem>)}</SelectContent>
           </Select>
         </div>
-      </section>
+      </motion.section>
 
       {groups.length === 0 ? (
-        <div className="terminal-archive-empty mt-8"><FileText className="mx-auto h-7 w-7 text-[color:var(--royal)]" /><p className="mt-4 font-display text-2xl">No editions in this view.</p><p className="mt-2 text-sm text-muted-foreground">Choose another publication type or return when a report is published.</p></div>
+        <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.45 }} className="terminal-archive-empty mt-8"><FileText className="mx-auto h-7 w-7 text-[color:var(--royal)]" /><p className="mt-4 font-display text-2xl">No editions in this view.</p><p className="mt-2 text-sm text-muted-foreground">Choose another publication type or return when a report is published.</p></motion.div>
       ) : (
         <div className="terminal-archive-list mt-8">
           {groups.map((g, index) => (
-            <section key={g.date} className="terminal-archive-day">
+            <motion.section key={g.date} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.12 }} transition={{ duration: 0.5, delay: Math.min(index * 0.04, 0.2) }} className="terminal-archive-day">
               <div className="terminal-archive-date"><span>Session {String(index + 1).padStart(2, "0")}</span><h2>{formatDate(g.date)}</h2><small>{g.date}</small></div>
               <div className="terminal-archive-items divide-y divide-[color:var(--world-line)]">
                 {g.items.map((r) => <ReportListItem key={r.type} report={r} />)}
               </div>
-            </section>
+            </motion.section>
           ))}
         </div>
       )}
