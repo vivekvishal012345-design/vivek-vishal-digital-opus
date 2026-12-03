@@ -4,6 +4,10 @@ type Theme = "dark" | "light";
 
 const STORAGE_KEY = "vv-theme";
 
+function isTheme(value: unknown): value is Theme {
+  return value === "dark" || value === "light";
+}
+
 function applyTheme(theme: Theme) {
   const root = document.documentElement;
   root.classList.remove("dark", "light");
@@ -16,9 +20,17 @@ export function useTheme() {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    const saved = (localStorage.getItem(STORAGE_KEY) as Theme | null) ?? "dark";
-    setTheme(saved);
-    applyTheme(saved);
+    let savedTheme: Theme = "dark";
+
+    try {
+      const saved = window.localStorage.getItem(STORAGE_KEY);
+      if (isTheme(saved)) savedTheme = saved;
+    } catch {
+      // Storage may be unavailable in private browsing or restricted contexts.
+    }
+
+    setTheme(savedTheme);
+    applyTheme(savedTheme);
     setMounted(true);
   }, []);
 
@@ -26,7 +38,12 @@ export function useTheme() {
     const next: Theme = theme === "dark" ? "light" : "dark";
     setTheme(next);
     applyTheme(next);
-    localStorage.setItem(STORAGE_KEY, next);
+
+    try {
+      window.localStorage.setItem(STORAGE_KEY, next);
+    } catch {
+      // The current page still changes theme even when persistence is unavailable.
+    }
   };
 
   return { theme, toggle, mounted };
