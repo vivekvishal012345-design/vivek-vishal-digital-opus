@@ -1,4 +1,5 @@
 import { createFileRoute, Link, Outlet, useRouterState } from "@tanstack/react-router";
+import { motion } from "framer-motion";
 import { SiteChrome } from "@/components/portfolio/SiteChrome";
 
 export const Route = createFileRoute("/markets")({
@@ -18,12 +19,12 @@ function MarketsLayout() {
   return (
     <SiteChrome>
       <div className="pt-24 sm:pt-28">
-        <div className="container-x">
+        <motion.div initial={{ opacity: 0, y: -8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.45 }} className="container-x">
           <div className="terminal-localnav-label">Research desk <span>/ Navigate the publication</span></div>
           <nav aria-label="Markets sections" className="terminal-localnav -mx-4 overflow-x-auto border-b border-border px-4 sm:mx-0 sm:px-0">
             <ul className="flex min-w-max gap-1">
               {tabs.map((t) => (
-                <li key={t.to}>
+                <motion.li key={t.to} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35, delay: tabs.indexOf(t) * 0.05 }}>
                   <Link
                     to={t.to}
                     aria-current={active(t.to) ? "page" : undefined}
@@ -35,11 +36,11 @@ function MarketsLayout() {
                   >
                     {t.label}
                   </Link>
-                </li>
+                </motion.li>
               ))}
             </ul>
           </nav>
-        </div>
+        </motion.div>
         <div className="container-x pb-24 pt-10 sm:pt-14">
           <Outlet />
         </div>
