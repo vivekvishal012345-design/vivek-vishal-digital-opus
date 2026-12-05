@@ -1895,3 +1895,211 @@
 @media (prefers-reduced-motion: reduce) {
   .project-rail-card, .gallery-rail > button { transition: none; transform: none; }
 }
+
+
+/* -------------------------------------------------------------------------
+   MOTION & GRAPHIC LAYER — slow, atmospheric movement for the inner worlds.
+   The homepage remains intentionally still and editorial.
+   ------------------------------------------------------------------------- */
+@keyframes vv-orbit-turn {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes vv-orbit-breathe {
+  0%, 100% { opacity: .24; translate: 0 0; }
+  50% { opacity: .42; translate: 0 -8px; }
+}
+@keyframes vv-rule-reveal {
+  from { transform: scaleX(0); transform-origin: left; }
+  to { transform: scaleX(1); transform-origin: left; }
+}
+@keyframes vv-soft-glow {
+  0%, 100% { opacity: .18; }
+  50% { opacity: .34; }
+}
+@keyframes vv-gallery-focus {
+  0%, 100% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--royal) 0%, transparent); }
+  50% { box-shadow: 0 0 0 7px color-mix(in oklab, var(--royal) 7%, transparent); }
+}
+
+/* A quiet orbital instrument sits behind each section, never over its content. */
+.world-shell:not(.world-gateway)::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 7.5rem;
+  right: clamp(-8rem, -4vw, -2rem);
+  width: clamp(15rem, 34vw, 34rem);
+  aspect-ratio: 1;
+  border: 1px solid var(--world-line);
+  border-radius: 50%;
+  opacity: .34;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at center, transparent 0 39%, var(--world-line) 39.15% 39.35%, transparent 39.5% 59%, var(--world-line) 59.15% 59.3%, transparent 59.5%),
+    repeating-conic-gradient(from 0deg, transparent 0deg 17.7deg, color-mix(in oklab, var(--royal) 25%, transparent) 18deg 18.25deg, transparent 18.6deg 36deg);
+  mask-image: radial-gradient(circle, #000 0 62%, transparent 72%);
+  animation: vv-orbit-turn 110s linear infinite;
+}
+.world-shell:not(.world-gateway) main {
+  position: relative;
+  z-index: 1;
+}
+.world-shell:not(.world-gateway) main > header {
+  isolation: isolate;
+}
+.world-shell:not(.world-gateway) main > header::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: 4%;
+  top: 24%;
+  width: clamp(5rem, 13vw, 12rem);
+  aspect-ratio: 1;
+  border: 1px solid var(--world-line);
+  border-radius: 50%;
+  opacity: .24;
+  pointer-events: none;
+  box-shadow: 0 0 0 1.2rem color-mix(in oklab, var(--royal) 3%, transparent), 0 0 0 2.4rem color-mix(in oklab, var(--royal) 2%, transparent);
+  animation: vv-orbit-breathe 9s ease-in-out infinite;
+}
+
+/* Writing room: an animated ink-ring and ruled-paper rhythm. */
+.world-writing main > header::after {
+  border-radius: 50% 48% 52% 46%;
+  border-style: dashed;
+  animation: vv-orbit-turn 48s linear infinite;
+}
+.world-writing .writing-folio-rail article {
+  transition: transform .55s cubic-bezier(.2,.8,.2,1), border-color .35s ease, box-shadow .45s ease;
+}
+.world-writing .writing-folio-rail article:hover {
+  transform: translateY(-7px);
+  border-color: color-mix(in oklab, var(--royal) 58%, var(--border));
+  box-shadow: 0 24px 65px -42px color-mix(in oklab, var(--royal) 55%, transparent);
+}
+.world-writing .writing-folio-rail article::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--royal);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .5s cubic-bezier(.2,.8,.2,1);
+}
+.world-writing .writing-folio-rail article:hover::after { transform: scaleX(1); }
+
+/* Library: shelf edges catch light as the visitor explores the catalogue. */
+.world-library main > header::after {
+  border-radius: .25rem;
+  transform: rotate(18deg);
+  background: repeating-linear-gradient(90deg, transparent 0 12px, color-mix(in oklab, var(--royal) 16%, transparent) 12px 13px);
+}
+.world-library .library-shelf-rail article {
+  transition: transform .5s cubic-bezier(.2,.8,.2,1), border-color .35s ease, box-shadow .45s ease;
+}
+.world-library .library-shelf-rail article:hover {
+  transform: translateY(-6px);
+  border-color: color-mix(in oklab, var(--royal) 58%, var(--border));
+  box-shadow: 0 22px 58px -40px color-mix(in oklab, var(--royal) 48%, transparent);
+}
+.world-library .library-shelf-rail article [data-shelf-spine] {
+  transition: filter .35s ease, transform .45s cubic-bezier(.2,.8,.2,1);
+}
+.world-library .library-shelf-rail article:hover [data-shelf-spine] {
+  filter: brightness(1.18);
+  transform: translateX(3px);
+}
+
+/* Photography: a gallery frame with a slow focus pulse, not a slideshow. */
+.world-photography main > header::after {
+  border-radius: 0;
+  transform: rotate(45deg);
+}
+.world-photography .gallery-rail > button[aria-pressed="true"] {
+  animation: vv-gallery-focus 4.8s ease-in-out infinite;
+}
+.world-photography .gallery-rail > button:hover {
+  transform: translateY(-5px);
+}
+
+/* Workshop: precise moving grid lines and a responsive card lift. */
+.world-projects main > header::after {
+  border-radius: 0;
+  transform: rotate(45deg);
+  background: linear-gradient(90deg, transparent 49.5%, var(--world-line) 50%, transparent 50.5%), linear-gradient(transparent 49.5%, var(--world-line) 50%, transparent 50.5%);
+}
+.world-projects .project-rail-card {
+  transition: transform .6s cubic-bezier(.2,.8,.2,1), box-shadow .5s ease, border-color .35s ease;
+}
+.world-projects .project-rail-card:hover {
+  border-color: color-mix(in oklab, var(--royal) 58%, var(--border));
+}
+
+/* Work: the professional timeline gains a live, restrained signal. */
+.world-work #experience article::before {
+  transition: background .3s ease, box-shadow .3s ease, transform .3s ease;
+}
+.world-work #experience article:hover::before {
+  background: var(--royal);
+  box-shadow: 0 0 0 5px color-mix(in oklab, var(--royal) 12%, transparent), 0 0 18px color-mix(in oklab, var(--royal) 38%, transparent);
+  transform: scale(1.12);
+}
+
+/* Correspondence: a subtle signal around the letter-writing panel. */
+.world-contact main > header::after {
+  border-radius: 50%;
+  border-style: dotted;
+  animation: vv-orbit-turn 72s linear infinite;
+}
+.world-contact #contact form button {
+  transition: transform .25s ease, box-shadow .3s ease, background .25s ease;
+}
+.world-contact #contact form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -18px var(--royal);
+}
+
+/* Navigation and links respond with a small, consistent physicality. */
+.world-shell:not(.world-gateway) main a:not([class*="terminal"]):not([class*="button"]) {
+  transition: color .22s ease, border-color .22s ease, text-decoration-color .22s ease;
+}
+.world-shell:not(.world-gateway) main a:focus-visible,
+.world-shell:not(.world-gateway) main button:focus-visible {
+  outline-offset: 4px;
+}
+.world-shell:not(.world-gateway) main section {
+  scroll-margin-top: 6rem;
+}
+
+/* Keep the graphics out of the way on small screens and low-motion devices. */
+@media (max-width: 640px) {
+  .world-shell:not(.world-gateway)::after {
+    top: 8rem;
+    right: -10rem;
+    width: 19rem;
+    opacity: .2;
+  }
+  .world-shell:not(.world-gateway) main > header::after {
+    right: 1rem;
+    top: 17%;
+    width: 5rem;
+    opacity: .14;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-shell:not(.world-gateway)::after,
+  .world-shell:not(.world-gateway) main > header::after,
+  .world-writing .writing-folio-rail article,
+  .world-library .library-shelf-rail article,
+  .world-photography .gallery-rail > button,
+  .world-projects .project-rail-card,
+  .world-contact #contact form button {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+  }
+}
