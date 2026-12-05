@@ -1,5 +1,6 @@
+import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { motion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowDownRight, ArrowUpRight, Clock3, Command, ShieldCheck, Activity, Globe2, Layers3 } from "lucide-react";
 import { ACTIVE_PUBLISHABLE_TYPES, HUB_NAME, REPORT_META } from "@/lib/markets/schema";
 import { formatDate, formatIST, latestByType } from "@/lib/markets/reports";
@@ -23,6 +24,69 @@ const researchPillars = [
   ["05", "Commodities", "Crude, precious metals and inputs shaping inflation and risk appetite."],
   ["06", "Global risk", "Overseas markets, policy signals, credit conditions and cross-asset correlations."],
 ] as const;
+
+type LensKey = "price" | "breadth" | "flows" | "macro";
+
+const marketLenses: { key: LensKey; number: string; label: string; title: string; detail: string; signal: string; path: string; accent: string }[] = [
+  { key: "price", number: "01", label: "Price", title: "What is the index telling us?", detail: "Price is the visible outcome. The research asks what is driving the move, whether leadership is concentrated, and whether the move is supported by underlying participation.", signal: "INDEX · LEADERSHIP · RELATIVE STRENGTH", path: "M20 154 C70 145 78 118 126 128 S190 144 230 94 S295 106 340 72 S410 82 480 34", accent: "var(--royal)" },
+  { key: "breadth", number: "02", label: "Breadth", title: "How widely is the move shared?", detail: "An index can rise while many constituents fall. Breadth checks participation across advances, declines, market-cap segments and sectors to distinguish broad strength from narrow leadership.", signal: "ADVANCES · DECLINES · PARTICIPATION", path: "M20 130 C75 126 85 82 130 90 S190 160 235 118 S300 88 345 108 S420 62 480 70", accent: "#9a8060" },
+  { key: "flows", number: "03", label: "Flows", title: "Who is supplying the capital?", detail: "Institutional activity, liquidity and positioning help explain the demand behind price. FPI and domestic flows are read in context, not treated as a standalone prediction.", signal: "FPI · DII · LIQUIDITY", path: "M20 150 C65 150 85 138 120 112 S180 100 220 116 S280 78 330 86 S400 42 480 54", accent: "#568b83" },
+  { key: "macro", number: "04", label: "Macro", title: "What is changing the risk backdrop?", detail: "Rates, currency, commodities and global conditions influence valuations, earnings expectations and risk appetite. The important question is how these forces connect.", signal: "RATES · CURRENCY · COMMODITIES", path: "M20 60 C70 72 95 110 140 100 S205 58 245 94 S310 140 355 112 S420 82 480 118", accent: "#a477a5" },
+];
+
+function MarketLensExplorer() {
+  const [activeKey, setActiveKey] = useState<LensKey>("price");
+  const reduceMotion = useReducedMotion();
+  const active = marketLenses.find((lens) => lens.key === activeKey) ?? marketLenses[0];
+
+  return (
+    <section className="market-lens-section px-5 py-12 sm:px-8 sm:py-16 lg:px-12" aria-labelledby="market-lens-title">
+      <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p className="terminal-kicker">01.5 / An interactive field guide</p>
+          <h2 id="market-lens-title" className="mt-3 max-w-2xl font-display text-3xl tracking-tight sm:text-4xl">Look beneath the surface.</h2>
+          <p className="mt-3 max-w-xl text-sm leading-7 text-muted-foreground">Choose a lens to see how one market move can have several different explanations.</p>
+        </div>
+        <span className="market-lens-note">Conceptual illustration · Not live market data</span>
+      </div>
+
+      <div className="market-lens-panel">
+        <div className="market-lens-tabs" role="tablist" aria-label="Market research lenses">
+          {marketLenses.map((lens) => (
+            <button key={lens.key} type="button" role="tab" aria-selected={activeKey === lens.key} aria-controls="market-lens-detail" id={`lens-tab-${lens.key}`} onClick={() => setActiveKey(lens.key)} className="market-lens-tab">
+              <span>{lens.number}</span>{lens.label}
+              {activeKey === lens.key && <motion.i layoutId="market-lens-active" transition={reduceMotion ? { duration: 0 } : { type: "spring", stiffness: 420, damping: 34 }} />}
+            </button>
+          ))}
+        </div>
+
+        <div className="market-lens-content">
+          <div className="market-lens-copy" id="market-lens-detail" role="tabpanel" aria-labelledby={`lens-tab-${active.key}`}>
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.div key={active.key} initial={reduceMotion ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={reduceMotion ? undefined : { opacity: 0, y: -8 }} transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}>
+                <span className="market-lens-index">{active.number} / 04</span>
+                <h3>{active.title}</h3>
+                <p>{active.detail}</p>
+                <span className="market-lens-signal">{active.signal}</span>
+              </motion.div>
+            </AnimatePresence>
+          </div>
+
+          <div className="market-lens-visual" aria-hidden="true">
+            <div className="market-lens-visual-top"><span>RESEARCH TRACE</span><span>{active.label.toUpperCase()}</span></div>
+            <svg viewBox="0 0 500 190" preserveAspectRatio="none">
+              {[35, 75, 115, 155].map((y) => <line key={y} x1="20" x2="480" y1={y} y2={y} className="market-lens-gridline" />)}
+              <motion.path key={active.key} d={active.path} fill="none" stroke={active.accent} strokeWidth="2.5" strokeLinecap="round" initial={reduceMotion ? false : { pathLength: 0, opacity: 0.3 }} animate={{ pathLength: 1, opacity: 1 }} transition={{ duration: reduceMotion ? 0 : 1.05, ease: [0.22, 1, 0.36, 1] }} />
+              <motion.circle key={`${active.key}-point`} cx="480" cy={active.key === "price" ? "34" : active.key === "breadth" ? "70" : active.key === "flows" ? "54" : "118"} r="5" fill={active.accent} initial={reduceMotion ? false : { scale: 0 }} animate={{ scale: 1 }} transition={{ type: "spring", stiffness: 360, damping: 18 }} />
+            </svg>
+            <div className="market-lens-axis"><span>CONTEXT</span><span>INTERPRETATION</span></div>
+          </div>
+        </div>
+        <div className="market-lens-foot"><span>SELECT A LENS</span><span>01—04 · RESEARCH FRAMEWORK</span></div>
+      </div>
+    </section>
+  );
+}
 
 function MarketsOverview() {
   return (
@@ -140,6 +204,8 @@ function MarketsOverview() {
           })}
         </div>
       </motion.section>
+
+      <MarketLensExplorer />
 
       <motion.section initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.1 }} transition={{ duration: 0.7 }} className="terminal-research px-5 py-12 sm:px-8 sm:py-16 lg:px-12">
         <div className="grid gap-10 lg:grid-cols-[.72fr_1.28fr] lg:gap-16">
