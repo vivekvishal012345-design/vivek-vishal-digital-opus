@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { useRouterState } from "@tanstack/react-router";
 import { Nav } from "./Nav";
 import { Footer } from "./Footer";
+import { WorldArtwork } from "./WorldArtwork";
 
 function worldFor(pathname: string) {
   if (pathname.startsWith("/markets")) return "markets";
@@ -33,6 +34,7 @@ export function SiteChrome({ children }: { children: ReactNode }) {
         Skip to content
       </a>
       <Nav />
+      <WorldArtwork world={worldFor(pathname)} />
       <motion.main
         id="main"
         key={pathname}
