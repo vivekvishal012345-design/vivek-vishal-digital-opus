@@ -3,6 +3,7 @@ import { motion, useReducedMotion } from "framer-motion";
 type WorldArtworkProps = { world: string };
 
 export function WorldArtwork({ world }: WorldArtworkProps) {
+  if (world === "gateway") return null;
   const reduceMotion = useReducedMotion();
   const spin = reduceMotion ? {} : { rotate: 360 };
   const line = { initial: { pathLength: 0, opacity: 0 }, animate: { pathLength: 1, opacity: 1 } };
