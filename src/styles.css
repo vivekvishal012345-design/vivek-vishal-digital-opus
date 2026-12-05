@@ -1922,47 +1922,29 @@
   50% { box-shadow: 0 0 0 7px color-mix(in oklab, var(--royal) 7%, transparent); }
 }
 
-/* A quiet orbital instrument sits behind each section, never over its content. */
-.world-shell:not(.world-gateway)::after {
-  content: "";
+/* Each section receives its own animated SVG instrument, drawn in its accent colour. */
+.world-shell:not(.world-gateway) { position: relative; overflow-x: clip; }
+.world-shell:not(.world-gateway) main { position: relative; z-index: 1; }
+.world-artwork {
   position: absolute;
   z-index: 0;
-  top: 7.5rem;
+  top: 5.5rem;
   right: clamp(-8rem, -4vw, -2rem);
-  width: clamp(15rem, 34vw, 34rem);
+  width: clamp(18rem, 43vw, 43rem);
   aspect-ratio: 1;
-  border: 1px solid var(--world-line);
-  border-radius: 50%;
-  opacity: .34;
+  color: var(--world-line);
+  opacity: .48;
   pointer-events: none;
-  background:
-    radial-gradient(circle at center, transparent 0 39%, var(--world-line) 39.15% 39.35%, transparent 39.5% 59%, var(--world-line) 59.15% 59.3%, transparent 59.5%),
-    repeating-conic-gradient(from 0deg, transparent 0deg 17.7deg, color-mix(in oklab, var(--royal) 25%, transparent) 18deg 18.25deg, transparent 18.6deg 36deg);
-  mask-image: radial-gradient(circle, #000 0 62%, transparent 72%);
-  animation: vv-orbit-turn 110s linear infinite;
+  mask-image: radial-gradient(circle, #000 0 54%, transparent 74%);
 }
-.world-shell:not(.world-gateway) main {
-  position: relative;
-  z-index: 1;
-}
-.world-shell:not(.world-gateway) main > header {
-  isolation: isolate;
-}
-.world-shell:not(.world-gateway) main > header::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  right: 4%;
-  top: 24%;
-  width: clamp(5rem, 13vw, 12rem);
-  aspect-ratio: 1;
-  border: 1px solid var(--world-line);
-  border-radius: 50%;
-  opacity: .24;
-  pointer-events: none;
-  box-shadow: 0 0 0 1.2rem color-mix(in oklab, var(--royal) 3%, transparent), 0 0 0 2.4rem color-mix(in oklab, var(--royal) 2%, transparent);
-  animation: vv-orbit-breathe 9s ease-in-out infinite;
-}
+.world-markets .world-artwork { opacity: .38; }
+.world-writing .world-artwork { opacity: .34; }
+.world-library .world-artwork { opacity: .32; }
+.world-photography .world-artwork { opacity: .4; }
+.world-projects .world-artwork { opacity: .34; }
+.world-work .world-artwork { opacity: .36; }
+.world-contact .world-artwork { opacity: .32; }
+.world-now .world-artwork, .world-principles .world-artwork { opacity: .28; }
 
 /* Writing room: an animated ink-ring and ruled-paper rhythm. */
 .world-writing main > header::after {
@@ -2101,5 +2083,63 @@
     animation: none !important;
     transition: none !important;
     transform: none !important;
+  }
+}
+
+
+/* Premium motion pass: layered reveal, controlled parallax-like hover and crisp focus. */
+.world-shell:not(.world-gateway) main > header {
+  position: relative;
+}
+.world-shell:not(.world-gateway) main > header > div {
+  position: relative;
+}
+.world-shell:not(.world-gateway) main > header h1 {
+  text-wrap: balance;
+}
+.world-writing .writing-folio-rail article,
+.world-library .library-shelf-rail article {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.world-writing .writing-folio-rail article:hover,
+.world-library .library-shelf-rail article:hover {
+  transform: translate3d(0,-8px,0);
+}
+.world-photography .gallery-rail > button[aria-pressed="true"] {
+  position: relative;
+  overflow: hidden;
+}
+.world-photography .gallery-rail > button[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 20%, color-mix(in oklab, white 18%, transparent) 48%, transparent 68%);
+  transform: translateX(-120%);
+  animation: vv-gallery-sheen 5.5s ease-in-out infinite;
+}
+@keyframes vv-gallery-sheen {
+  0%, 55% { transform: translateX(-120%); }
+  85%, 100% { transform: translateX(120%); }
+}
+.world-navigation-intro {
+  overflow: hidden;
+}
+.world-navigation-intro p:last-child {
+  max-width: 38rem;
+}
+@media (max-width: 640px) {
+  .world-artwork {
+    top: 6rem;
+    right: -11rem;
+    width: 26rem;
+    opacity: .2;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-artwork *, .world-photography .gallery-rail > button[aria-pressed="true"]::after {
+    animation: none !important;
+    transition: none !important;
   }
 }
