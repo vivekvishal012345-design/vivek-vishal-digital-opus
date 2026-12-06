@@ -1,0 +1,683 @@
+{
+  "type": "market-review",
+  "date": "2026-12-06",
+  "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
+  "asOf": "2026-12-06T17:59:32+05:30",
+  "generatedAt": "2026-12-06T17:59:32+05:30",
+  "provisional": true,
+  "session": {
+    "status": "closed",
+    "note": "Sunday 6 December 2026 is a regular non-trading day for NSE/BSE cash equities. This weekend edition preserves Friday 4 December as the latest Indian market observation date. No Sunday Indian prices, flows or breadth are represented as current; global observations are also labelled by their actual observation date.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-06T17:59:32+05:30"
+  },
+  "conclusion": "The Market Review — Sunday 6 December 2026. Indian markets are closed; latest Indian session is Friday 4 December. Nifty 50 closed 25,698.90 (+50.40, +0.20%) and Sensex 83,796.94 (+429.57, +0.52%) after RBI raised repo by 50 bps to 6.00%. The benchmark rebound was not broad: Nifty Total Market tracked breadth was 288 advances versus 457 declines across 746 names. Provisional Friday flows showed FII net selling ₹456.31 crore and DII net buying ₹743.19 crore. Global equities weakened Friday as AI-related technology shares fell; AP reported Nasdaq −2.4%. Near-term regime remains event-driven with elevated inflation and tighter domestic policy offset by resilient growth. HUL is the rotating company study; valuation is premium and volume growth needs to persist.",
+  "metrics": [
+    {
+      "label": "Nifty 50 close — last Indian session",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 25648.5,
+      "baselineLabel": "3 Dec 2026 close",
+      "baselineAt": "2026-12-03T15:30:00+05:30",
+      "latest": 25698.9,
+      "status": "stale",
+      "sourceId": "friday-wrap",
+      "capturedAt": "2026-12-04T15:30:00+05:30",
+      "note": "Friday close; Sunday has no Indian equity session. Change +50.40 points (+0.20%)."
+    },
+    {
+      "label": "Sensex close — last Indian session",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 83367.37,
+      "baselineLabel": "3 Dec 2026 close",
+      "baselineAt": "2026-12-03T15:30:00+05:30",
+      "latest": 83796.94,
+      "status": "stale",
+      "sourceId": "friday-wrap",
+      "capturedAt": "2026-12-04T15:30:00+05:30",
+      "note": "Friday close; Sunday has no Indian equity session. Change +429.57 points (+0.52%)."
+    },
+    {
+      "label": "Bank Nifty close — secondary source",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 63275.7,
+      "baselineLabel": "3 Dec 2026 close",
+      "baselineAt": "2026-12-03T15:30:00+05:30",
+      "latest": 64118.75,
+      "status": "stale",
+      "sourceId": "friday-wrap",
+      "capturedAt": "2026-12-04T16:00:00+05:30",
+      "note": "Secondary market-wrap figure, +843.05 points (+1.33%); exchange close not independently reconciled."
+    },
+    {
+      "label": "India VIX — Friday close",
+      "scope": "historical",
+      "unit": "VIX points",
+      "baseline": 15.31,
+      "baselineLabel": "3 Dec 2026 close",
+      "baselineAt": "2026-12-03T15:30:00+05:30",
+      "latest": 15.06,
+      "status": "stale",
+      "sourceId": "friday-wrap",
+      "capturedAt": "2026-12-04T15:52:00+05:30",
+      "note": "Friday close, down 0.25 points (−1.63%); no Sunday observation."
+    },
+    {
+      "label": "FBIL USD/INR reference",
+      "scope": "historical",
+      "unit": "INR per USD",
+      "baseline": 92.8649,
+      "baselineLabel": "3 Dec 2026 fixing",
+      "baselineAt": "2026-12-03T13:00:00+05:30",
+      "latest": 93.0431,
+      "status": "stale",
+      "sourceId": "fbil-reference",
+      "capturedAt": "2026-12-04T13:00:00+05:30",
+      "note": "FBIL reference rate; +0.1782 (+0.192%). Not a live spot close and no Sunday fixing."
+    },
+    {
+      "label": "RBI policy repo",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": 5.5,
+      "baselineLabel": "Pre-policy repo",
+      "baselineAt": "2026-12-03T17:00:00+05:30",
+      "latest": 6,
+      "changeBps": 50,
+      "status": "stale",
+      "sourceId": "rbi-policy",
+      "capturedAt": "2026-12-04T17:00:00+05:30",
+      "note": "RBI increased repo by 50 bps on 4 Dec; this is the latest policy decision, not a Sunday market quote."
+    },
+    {
+      "label": "Nifty Total Market tracked advances",
+      "scope": "historical",
+      "unit": "stocks",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 288,
+      "status": "stale",
+      "sourceId": "breadth-universe",
+      "capturedAt": "2026-12-04T16:00:00+05:30",
+      "note": "Nexus 746-stock tracked universe; not all NSE listings."
+    },
+    {
+      "label": "Nifty Total Market tracked declines",
+      "scope": "historical",
+      "unit": "stocks",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 457,
+      "status": "stale",
+      "sourceId": "breadth-universe",
+      "capturedAt": "2026-12-04T16:00:00+05:30",
+      "note": "Nexus 746-stock tracked universe; not all NSE listings."
+    },
+    {
+      "label": "HUL share price — NSE",
+      "scope": "historical",
+      "unit": "INR/share",
+      "baseline": 2167.4,
+      "baselineLabel": "3 Dec 2026 close",
+      "baselineAt": "2026-12-03T15:30:00+05:30",
+      "latest": 2207,
+      "status": "stale",
+      "sourceId": "hul-market",
+      "capturedAt": "2026-12-04T15:59:00+05:30",
+      "note": "4 Dec NSE close; +₹39.60 (+1.83%). Company-study reference only; not current Sunday trading."
+    },
+    {
+      "label": "HUL trailing P/E",
+      "scope": "historical",
+      "unit": "x",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 34.4,
+      "status": "stale",
+      "sourceId": "hul-market",
+      "capturedAt": "2026-12-04T16:00:00+05:30",
+      "note": "Value Research matched snapshot; Moneycontrol separately reported 34.33x. Vendor definitions may differ."
+    },
+    {
+      "label": "HUL price-to-book",
+      "scope": "historical",
+      "unit": "x",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 10.61,
+      "status": "stale",
+      "sourceId": "hul-market",
+      "capturedAt": "2026-12-04T16:00:00+05:30",
+      "note": "Value Research snapshot; Moneycontrol separately reported 10.62x."
+    },
+    {
+      "label": "Brent ICE front-month delayed snapshot",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 91,
+      "status": "stale",
+      "sourceId": "us-markets",
+      "capturedAt": "2026-12-04T14:59:00+05:30",
+      "note": "Delayed intraday snapshot carried from the Friday report; not final settlement and no matched baseline."
+    },
+    {
+      "label": "NYMEX natural gas delayed snapshot",
+      "scope": "global",
+      "unit": "USD/MMBtu",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 3.67,
+      "status": "stale",
+      "sourceId": "us-markets",
+      "capturedAt": "2026-12-04T14:59:00+05:30",
+      "note": "Delayed intraday snapshot; no matched baseline or final settlement."
+    },
+    {
+      "label": "COMEX gold delayed snapshot",
+      "scope": "global",
+      "unit": "USD/troy oz",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 3658.2,
+      "status": "stale",
+      "sourceId": "us-markets",
+      "capturedAt": "2026-12-04T14:59:00+05:30",
+      "note": "Delayed intraday futures snapshot, not final settlement."
+    },
+    {
+      "label": "COMEX silver delayed snapshot",
+      "scope": "global",
+      "unit": "USD/troy oz",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 43.43,
+      "status": "stale",
+      "sourceId": "us-markets",
+      "capturedAt": "2026-12-04T14:59:00+05:30",
+      "note": "Delayed intraday futures snapshot, not final settlement."
+    },
+    {
+      "label": "COMEX copper delayed snapshot",
+      "scope": "global",
+      "unit": "USD/lb",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 5.53,
+      "status": "stale",
+      "sourceId": "us-markets",
+      "capturedAt": "2026-12-04T14:59:00+05:30",
+      "note": "Delayed intraday futures snapshot; not LME copper."
+    },
+    {
+      "label": "Indian corporate credit spreads",
+      "scope": "historical",
+      "unit": "basis points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi-rates",
+      "capturedAt": "2026-12-06T17:59:32+05:30",
+      "note": "Matched AAA/AA spread over comparable sovereign maturity unavailable."
+    },
+    {
+      "label": "US credit spreads",
+      "scope": "global",
+      "unit": "basis points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "us-treasury",
+      "capturedAt": "2026-12-06T17:59:32+05:30",
+      "note": "Matched US investment-grade and high-yield OAS unavailable."
+    },
+    {
+      "label": "US Treasury 2-year par yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "us-treasury",
+      "capturedAt": "2026-12-06T17:59:32+05:30",
+      "note": "Official daily par curve observation not extracted and verified for this edition."
+    },
+    {
+      "label": "US Treasury 10-year par yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "us-treasury",
+      "capturedAt": "2026-12-06T17:59:32+05:30",
+      "note": "Official daily par curve observation not extracted and verified for this edition."
+    },
+    {
+      "label": "DXY US Dollar Index",
+      "scope": "global",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "us-treasury",
+      "capturedAt": "2026-12-06T17:59:32+05:30",
+      "note": "Matched Friday close unavailable."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "interpretation",
+      "topic": "index-closes",
+      "status": "stale",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Executive conclusion and session regime",
+      "body": "Sunday 6 December is a non-trading day. The latest Indian session remains Friday 4 December. Friday's RBI-led recovery lifted Nifty 50 by 50.40 points (+0.20%) to 25,698.90 and Sensex by 429.57 (+0.52%) to 83,796.94, but broad participation remained weak. RBI raised repo by 50 bps to 6.00% and retained calibrated tightening; its FY27 growth and inflation projections were 7.5% and 5.3%. US equities subsequently fell on Friday, led by AI-related technology weakness, making global risk appetite a near-term headwind. Risk regime: elevated and event-sensitive, not a confirmed broad-market uptrend.",
+      "sourceIds": [
+        "friday-wrap",
+        "rbi-policy",
+        "us-markets"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Verified index-point attribution",
+      "body": "No final, source-verified Nifty constituent index-point contribution/detractor table was located. Individual stock percentage returns and sector returns are reported separately and are not converted into index points.",
+      "sourceIds": [
+        "friday-wrap",
+        "sector-wrap"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "stale",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Market breadth and participation",
+      "body": "Friday breadth varies by universe and provider. Nexus tracked Nifty Total Market: 288 advances, 457 declines, 1 unchanged across 746 names; Nifty 50: 19 advances and 31 declines; Midcap 150: 54 advances and 94 declines; Smallcap 250: 97 advances, 150 declines and 1 unchanged. Another Nifty 500 dataset reports 188 advances and 311 declines. These universes are not interchangeable. Nexus reports total-market traded value ₹95,235 crore, but it is its tracked universe, not total NSE turnover. Derivatives positioning and final exchange-wide new highs/lows unavailable.",
+      "sourceIds": [
+        "breadth-universe",
+        "breadth-secondary"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "stale",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Sector rotation and stock performance",
+      "body": "Friday sector leaders in the market-wrap dataset: PSU Bank +1.94%, IT +1.94%, Private Bank +1.44%, FMCG +0.84%, Oil & Gas +0.50%, Financial Services +0.42%. Laggards included Consumer Durables −1.20%, Auto −0.62%, Energy −0.61%, Infrastructure −0.44%, Healthcare −0.42%, Metals −0.19% and Pharma −0.17%. Individual stock returns: HCL Technologies +4.37%, Wipro +2.59%, Axis Bank +2.52%, Kotak Mahindra Bank +2.44%, Tech Mahindra +2.00%; UltraTech Cement −2.90%, Bajaj Finance −2.80%, Trent −2.63%, Bajaj Finserv −2.28%, Max Healthcare −2.00%. These are stock/sector returns, not index-point attribution.",
+      "sourceIds": [
+        "friday-wrap",
+        "sector-wrap"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "stale",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Corporate developments and company study",
+      "body": "Rotating company study: Hindustan Unilever (HUL), avoiding repetition of the recent Infosys, SBI and ICICI Bank studies. Q2 FY27 turnover was ₹18,071 crore, underlying sales growth 15%, underlying volume growth 7%, EBITDA ₹4,089 crore (+8%), EBITDA margin 22.6%, and PAT before exceptional items grew 9%. Reported PAT was ₹2,796 crore and flat year-on-year due to a prior-period tax-related exceptional item. The company declared an interim dividend of ₹19 per share. Source is company-reported results for quarter ended 30 September 2026.",
+      "sourceIds": [
+        "hul-results"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "stale",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Institutional flows and positioning",
+      "body": "Friday 4 December provisional cash-market data: FII/FPI net selling ₹456.31 crore; DII net buying ₹743.19 crore; combined net buying ₹286.88 crore. These are provisional exchange cash-segment figures and can differ from final depository-based FPI data. Matched Friday derivatives participant positioning was not verified and is unavailable.",
+      "sourceIds": [
+        "flows"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "company-deep-dive",
+      "status": "stale",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Company deep dive: Hindustan Unilever",
+      "body": "HUL is a diversified consumer-staples company spanning home care, beauty and personal care, foods and refreshments, with brands, distribution, advertising scale and pricing/innovation capability as competitive assets. Q2 FY27 turnover ₹18,071 crore, underlying sales growth 15%, volume growth 7%, EBITDA ₹4,089 crore (+8%), margin 22.6%, PAT before exceptional items +9%. Peer context includes ITC, Godrej Consumer, Dabur and Nestlé India; product mix and category exposure differ. On 4 December Value Research reported price ₹2,207, TTM P/E 34.40x and P/B 10.61x; Moneycontrol reported P/E 34.33x and P/B 10.62x. Another provider's EPS/ratio set differs, so use the matched Value Research/Moneycontrol range rather than mixing datasets. Company result extract does not provide enough detail for matched operating cash-flow conversion, net cash/debt and full segment margin analysis; these are unavailable here. Premium valuation requires sustained volume growth, mix improvement and margin defence. Sensitivity: a lower P/E multiple can offset earnings growth; no target price is asserted.",
+      "sourceIds": [
+        "hul-results",
+        "hul-market",
+        "hul-profile"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "philosophy-fit",
+      "status": "confirmed",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Investment philosophy fit",
+      "body": "HUL fits a durable-franchise and cash-generative consumer business screen, supported by brand equity, distribution and a recent 7% underlying volume growth. It is not automatically attractive at any price: P/E around 34.3–34.4x and P/B around 10.6x leave limited room for execution disappointment. The recent quarter's volume growth is encouraging, but one quarter cannot establish a durable earnings re-acceleration. Prefer evidence of sustained volume-led growth, margin stability and cash conversion before treating the valuation premium as justified.",
+      "sourceIds": [
+        "hul-results",
+        "hul-market",
+        "hul-profile"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "unavailable",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Historical performance",
+      "body": "A matched, reproducible 3-month, 6-month and 1-year return series for the key Indian indices and sector indices was not verified for this edition. No figures are supplied rather than mixing endpoints, dividend treatments or providers. Yield changes, credit spreads and volatility-index changes must be shown as basis-point or volatility changes, not equity investment returns.",
+      "sourceIds": [
+        "friday-wrap",
+        "macro-context"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "stale",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Cross-asset dashboard",
+      "body": "Weekend markets are closed; latest available observations are Friday 4 December or the last published fixing. RBI/FBIL USD/INR reference: ₹93.0431 per USD at 13:00 IST on 4 December; no Sunday fixing. India VIX Friday close approximately 15.06 in DalalChart. Commodity delayed snapshot available in prior market capture was Friday 14:59 IST: Brent ICE $91.00/bbl, WTI NYMEX $82.81/bbl, NYMEX natural gas $3.67/MMBtu, COMEX gold $3,658.20/oz, silver $43.43/oz and COMEX copper $5.53/lb; these are not final settlements and no matched prior baseline is verified. RBI displayed individual government-security yields as of its latest published rate sheet: 6.20% GS 2029 at 6.9706%, 6.53% GS 2031 at 7.1727%, 6.94% GS 2036 at 7.2927%. Credit spreads and DXY unavailable.",
+      "sourceIds": [
+        "friday-wrap",
+        "rbi-rates",
+        "fbil-reference",
+        "macro-context"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "stale",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Indices and volatility",
+      "body": "Last Indian session Friday 4 December: Nifty 50 25,698.90 (+50.40, +0.20% versus 3 December); Sensex 83,796.94 (+429.57, +0.52%); Bank Nifty 64,118.75 (+843.05, +1.33%, secondary market-wrap source). India VIX 15.06, down 0.25 points or 1.63% in the same source. No Sunday close exists.",
+      "sourceIds": [
+        "friday-wrap",
+        "macro-context"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "stale",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Currency and foreign-flow transmission",
+      "body": "FBIL USD/INR reference was ₹93.0431 at 13:00 IST on 4 December. Friday provisional cash flows: FII −₹456.31 crore and DII +₹743.19 crore. No Sunday observation exists. A weaker rupee can increase imported inflation and unhedged foreign-currency costs, while supporting translated revenue for some exporters; one session does not establish causation.",
+      "sourceIds": [
+        "fbil-reference",
+        "flows"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "stale",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Energy, precious and industrial commodities",
+      "body": "No Sunday commodity session. Latest captured Friday 4 December 14:59 IST delayed futures snapshot: ICE Brent $91.00/barrel, NYMEX WTI $82.81/barrel, NYMEX natural gas $3.67/MMBtu, COMEX gold $3,658.20/oz, COMEX silver $43.43/oz and COMEX copper $5.53/lb. These are different contracts, exchanges and units; they are not treated as continuous spot series. Matched prior baselines and final settlements are unavailable.",
+      "sourceIds": [
+        "friday-wrap",
+        "us-markets"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "india-rates-liquidity",
+      "status": "stale",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Indian rates, RBI policy and liquidity",
+      "body": "RBI repo is 6.00%, up 50 bps from 5.50% on 4 December; SDF 5.75%, MSF and Bank Rate 6.25%. RBI described its stance as calibrated tightening. RBI current-rate page showed FBIL USD/INR 93.0431 at 13:00 IST on 4 December and individual government security yields including 6.53% GS 2031 at 7.1727%. The 10-year benchmark close, matched corporate spreads and Sunday banking liquidity are unavailable. RBI reported system liquidity averaged ₹1.4 lakh crore surplus since the prior MPC, but moderated in October-November.",
+      "sourceIds": [
+        "rbi-policy",
+        "rbi-rates",
+        "fbil-reference"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "stale",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "US rates, Treasury curve and Fed",
+      "body": "AP reported Friday US equity weakness: S&P 500 −1.5% to 7,297.07, Dow −0.8% to 50,760.79 and Nasdaq −2.4% to 24,186.78, with AI-related technology losses prominent. Treasury yields eased following a weaker-than-expected US employment report. Official US Treasury daily par-curve matched values were not independently extracted in this run; therefore no tenor-specific yield change is asserted. The next FOMC meeting is 8–9 December 2026.",
+      "sourceIds": [
+        "us-markets",
+        "us-treasury",
+        "fed-calendar"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Corporate and global credit spreads",
+      "body": "Matched Indian AAA/AA corporate spreads over comparable sovereign maturities, US investment-grade OAS, US high-yield OAS and global credit-spread changes were not verified for the same observation date. No spread is inferred from sovereign yields or equity volatility.",
+      "sourceIds": [
+        "us-treasury",
+        "rbi-rates"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "confirmed",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Transmission analysis",
+      "body": "A higher repo rate can transmit with lags into deposit pricing, floating-rate loan resets, money-market rates and corporate borrowing costs. Banks may reprice assets faster than deposits initially, but deposit competition can later compress NIM; higher debt service may affect borrower quality. Sustained oil weakness can lower India's import bill and inflation pressure; rupee depreciation can offset that benefit. Foreign selling may amplify currency/equity volatility, while domestic institutional buying can cushion it. US AI-sector valuation weakness can transmit through global risk appetite, technology multiples and foreign portfolio allocation. Hedging, repricing lags, inventory cycles and fiscal liquidity prevent simple one-day causal attribution.",
+      "sourceIds": [
+        "rbi-policy",
+        "fbil-reference",
+        "flows",
+        "us-markets"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "yield-vs-price",
+      "status": "confirmed",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Bond price versus yield",
+      "body": "For a conventional fixed-coupon bond, price and yield generally move inversely: yield up means existing bond price down; yield down means price up. Sensitivity depends on duration, coupon, convexity and curve point. A 50-bp repo hike is not a 50-bp move in the 10-year government yield. The matched post-policy Indian 10-year close and comparable credit-spread changes are unavailable, so no domestic bond-price move is asserted.",
+      "sourceIds": [
+        "rbi-policy",
+        "rbi-rates",
+        "us-treasury"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "macro-calendar",
+      "status": "confirmed",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Macro, policy and event calendar",
+      "body": "Sunday 6 December is a regular NSE/BSE non-trading day; next regular session is Monday 7 December. RBI policy dated 4 December: repo 6.00%, calibrated tightening; FY27 GDP projection 7.5%, CPI 5.3%. MoSPI's advance release calendar schedules November CPI for 12 December and November PLFS monthly bulletin for 15 December 2026. US FOMC meeting is scheduled for 8–9 December. The calendar should be rechecked for revisions before each release.",
+      "sourceIds": [
+        "nse-calendar",
+        "rbi-policy",
+        "mospi-calendar",
+        "fed-calendar"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "confirmed",
+      "asOf": "2026-12-06T17:59:32+05:30",
+      "title": "Next-session watchlist and learning notes",
+      "body": "For Monday 7 December, monitor Nifty's Friday low 25,457.15 and Friday high 25,800.40; these are reference levels, not predictions. Watch breadth, Bank Nifty confirmation, IT reaction to the US technology sell-off, India VIX, USD/INR, FII/DII flows, G-Sec yields and oil. Key terms: NIM is interest spread relative to earning assets; CASA is current/savings deposits; credit cost is loan-loss provisioning relative to loans; duration measures bond-price sensitivity to yields; one basis point is 0.01 percentage point; VIX measures implied volatility rather than direction.",
+      "sourceIds": [
+        "friday-wrap",
+        "breadth-universe",
+        "us-markets",
+        "rbi-rates"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE India — 2026 trading holidays and market timings",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays/",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "friday-wrap",
+      "name": "DalalChart — NSE Market Wrap, 4 December 2026",
+      "url": "https://dalalchart.com/market-wrap/2026-12-04",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "breadth-universe",
+      "name": "Nexus Systematic — Broad-index breadth, 4 December 2026",
+      "url": "https://nexus.sidewise.in/breadth/public/?date=2026-12-04&m=up&name=&tf=1D",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "breadth-secondary",
+      "name": "IndexBreadth — NSE breadth, 4 December 2026",
+      "url": "https://indexbreadth.com/learn/market-breadth-eod-4-december-2026/",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "rbi-policy",
+      "name": "Reserve Bank of India — Monetary Policy Statement, December 2026",
+      "url": "https://www.rbi.org.in/",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "rbi-rates",
+      "name": "Reserve Bank of India — Current rates and market trends",
+      "url": "https://www.rbi.org.in/home.aspx",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "fbil-reference",
+      "name": "FBIL reference rates reproduced by RBI, 4 December 2026",
+      "url": "https://www.rbi.org.in/?Id=121",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "us-markets",
+      "name": "Associated Press — How major US stock indexes fared Friday, 4 December 2026",
+      "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "mospi-calendar",
+      "name": "MoSPI — Advance Release Calendar 2026-27",
+      "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1779709510470-ADVANCE%20RELEASE%20CALENDAR%202026-27%20Updated%2025.05.2026.pdf",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "hul-results",
+      "name": "Hindustan Unilever — Q2 FY27 results, 28 October 2026",
+      "url": "https://www.hul.co.in/news/press-releases/2026/results-for-the-quarter-ended-30th-september-2026/",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "hul-market",
+      "name": "Value Research — Hindustan Unilever valuation and 4 December quote",
+      "url": "https://www.valueresearchonline.com/stocksreport/42436/hindustan-unilever-ltd/",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "hul-profile",
+      "name": "Moneycontrol — Hindustan Unilever financial and market snapshot",
+      "url": "https://www.moneycontrol.com/india/stockpricequote/personal-care/hindustanunilever/HU",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "flows",
+      "name": "DalalChart — Provisional FII/DII cash-market flows, 4 December 2026",
+      "url": "https://dalalchart.com/market-wrap/2026-12-04",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "sector-wrap",
+      "name": "FinMinutes — Indian market closing report, 4 December 2026",
+      "url": "https://finminutes.com/market-close/2026-12-04/",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "us-treasury",
+      "name": "US Treasury — Daily Treasury Par Yield Curve Rates",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "fed-calendar",
+      "name": "Federal Reserve — FOMC calendars and information",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    },
+    {
+      "id": "macro-context",
+      "name": "Tata Mutual Fund — Daily Market Monitor, 4 December 2026",
+      "url": "https://www.tatamutualfund.com/daily-market-monitor/archive-view",
+      "accessedAt": "2026-12-06T17:59:32+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Base case: 25,000–27,300, conditional on moderating inflation, orderly rates and stable earnings. Bear: 23,500–25,000 if inflation, FX and earnings risks compound. Bull: 27,300–28,500 if breadth and earnings upgrades broaden.",
+      "confidence": "low",
+      "alternative": "A sharper global technology valuation correction or renewed oil shock could dominate domestic growth resilience.",
+      "confirmation": "Nifty sustains above the Friday range with improving Nifty 500 breadth, stable INR and fewer earnings downgrades.",
+      "invalidation": "Sustained break below Friday's 25,457.15 low alongside worsening breadth and currency pressure.",
+      "sourceIds": [
+        "friday-wrap",
+        "rbi-policy",
+        "us-markets"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Base case: 25,000–28,500; bear: 22,800–25,000; bull: 28,500–30,500. These are judgmental scenario bands, not point forecasts.",
+      "confidence": "low",
+      "alternative": "Domestic consumption or capex may outperform even if global technology remains weak; alternatively higher real rates can compress multiples.",
+      "confirmation": "FY27 earnings growth remains resilient, inflation expectations ease and domestic participation improves.",
+      "invalidation": "Broad earnings cuts, sustained INR depreciation or persistent increase in sovereign and corporate funding costs.",
+      "sourceIds": [
+        "rbi-policy",
+        "mospi-calendar",
+        "us-markets"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Base case: 25,500–30,500; bear: 22,000–25,500; bull: 30,500–33,000. Outcome depends on earnings compounding, inflation and cost of capital.",
+      "confidence": "low",
+      "alternative": "A productivity-led capex cycle could lift earnings beyond base assumptions, while geopolitical disruption could produce a prolonged risk premium.",
+      "confirmation": "GDP and earnings remain resilient while inflation trends toward the RBI's projected path.",
+      "invalidation": "Persistent inflation above tolerance, material deterioration in credit quality or sustained global risk-off capital outflows.",
+      "sourceIds": [
+        "rbi-policy",
+        "us-markets",
+        "mospi-calendar"
+      ]
+    }
+  ],
+  "revisions": []
+}
