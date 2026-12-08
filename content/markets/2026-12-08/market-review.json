@@ -1,0 +1,616 @@
+{
+  "type": "market-review",
+  "date": "2026-12-08",
+  "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
+  "asOf": "2026-12-08T18:01:17+05:30",
+  "generatedAt": "2026-12-08T18:01:17+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Tuesday 8 December 2026 was a regular NSE equity trading session, not an exchange holiday. Report prepared after the close. Some final official exchange files and matched cross-asset settlements were not available at cut-off; individual observations are labelled provisional, stale or unavailable.",
+    "calendarSourceId": "nse-holidays-2026",
+    "checkedAt": "2026-12-08T18:01:17+05:30"
+  },
+  "conclusion": "Indian equities finished little changed ahead of the Federal Reserve decision. Reuters reported Nifty 50 +0.05% to 25,935.35 and Sensex −0.08% to 84,406.94. IT (+0.6%) and autos (+1.0%) offset weakness in high-weight financials (−0.1%); midcaps +0.8% and smallcaps +0.2% indicate selective participation. Brent hovered near $90 and the rupee reference strengthened to ₹92.5540 per dollar. The market regime is consolidation with selective risk appetite; event risk is elevated around the 8–9 December FOMC. Latest provisional institutional flows are for 7 December, not today's session. Avoid reading a flat index as a lack of rotation: sector dispersion and event-specific stock moves were meaningful.",
+  "metrics": [
+    {
+      "label": "Nifty 50 close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25921.2,
+      "baselineLabel": "7 Dec close",
+      "baselineAt": "2026-12-07T15:30:00+05:30",
+      "latest": 25935.35,
+      "status": "confirmed",
+      "sourceId": "reuters-india-close-20261208",
+      "capturedAt": "2026-12-08T17:44:00+05:30",
+      "note": "Reuters post-close report; prior close from RBI/Nippon market data."
+    },
+    {
+      "label": "Sensex close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 84478.13,
+      "baselineLabel": "7 Dec close",
+      "baselineAt": "2026-12-07T15:30:00+05:30",
+      "latest": 84406.94,
+      "status": "confirmed",
+      "sourceId": "reuters-india-close-20261208",
+      "capturedAt": "2026-12-08T17:44:00+05:30",
+      "note": "Reuters post-close report; prior close from RBI."
+    },
+    {
+      "label": "Bank Nifty close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 64265.6,
+      "baselineLabel": "7 Dec close",
+      "baselineAt": "2026-12-07T15:30:00+05:30",
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters-india-close-20261208",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "A matched 8 December official closing observation was not verified."
+    },
+    {
+      "label": "Nifty Midcap 100 daily return",
+      "scope": "india-session",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 0.8,
+      "status": "confirmed",
+      "sourceId": "reuters-india-close-20261208",
+      "capturedAt": "2026-12-08T17:44:00+05:30",
+      "note": "Reuters reported +0.8%; exact index close and points unavailable."
+    },
+    {
+      "label": "Nifty Smallcap 100 daily return",
+      "scope": "india-session",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 0.2,
+      "status": "confirmed",
+      "sourceId": "reuters-india-close-20261208",
+      "capturedAt": "2026-12-08T17:44:00+05:30",
+      "note": "Reuters reported +0.2%; exact index close and points unavailable."
+    },
+    {
+      "label": "India VIX intraday",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 14.96,
+      "baselineLabel": "7 Dec close",
+      "baselineAt": "2026-12-07T15:30:00+05:30",
+      "latest": 14.47,
+      "status": "provisional",
+      "sourceId": "india-vix-20261208",
+      "capturedAt": "2026-12-08T13:27:00+05:30",
+      "note": "Intraday observation only; not the final 8 December close."
+    },
+    {
+      "label": "FBIL USD/INR reference",
+      "scope": "india-session",
+      "unit": "INR per USD",
+      "baseline": 92.6882,
+      "baselineLabel": "7 Dec 13:00 reference",
+      "baselineAt": "2026-12-07T13:00:00+05:30",
+      "latest": 92.554,
+      "status": "confirmed",
+      "sourceId": "rbi-current-rates-20261208",
+      "capturedAt": "2026-12-08T13:00:00+05:30",
+      "note": "Matched 13:00 FBIL reference observations."
+    },
+    {
+      "label": "RBI policy repo rate",
+      "scope": "india-session",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 6,
+      "status": "confirmed",
+      "sourceId": "rbi-current-rates-20261208",
+      "capturedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "label": "6.20% GS 2029 yield",
+      "scope": "india-session",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 6.9434,
+      "status": "stale",
+      "sourceId": "rbi-current-rates-20261208",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "RBI displayed observation dated 7 December; matched prior value unavailable."
+    },
+    {
+      "label": "6.53% GS 2031 yield",
+      "scope": "india-session",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7.1482,
+      "status": "stale",
+      "sourceId": "rbi-current-rates-20261208",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "RBI displayed observation dated 7 December; matched prior value unavailable."
+    },
+    {
+      "label": "6.94% GS 2036 yield",
+      "scope": "india-session",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7.2792,
+      "status": "stale",
+      "sourceId": "rbi-current-rates-20261208",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "RBI displayed observation dated 7 December; matched prior value unavailable."
+    },
+    {
+      "label": "Brent front-month matched settlement",
+      "scope": "global",
+      "unit": "USD per barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "commodity-snapshot-20261208",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "Reuters said near $90; exact matched prior and latest settlements not reconciled."
+    },
+    {
+      "label": "Natural gas front-month matched settlement",
+      "scope": "global",
+      "unit": "USD per MMBtu",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "commodity-snapshot-20261208",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "Only a delayed morning quote was found; matched settlement unavailable."
+    },
+    {
+      "label": "Gold COMEX matched settlement",
+      "scope": "global",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "commodity-snapshot-20261208",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "Delayed morning quote only; matched settlement unavailable."
+    },
+    {
+      "label": "Silver COMEX matched settlement",
+      "scope": "global",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "commodity-snapshot-20261208",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "Delayed morning quote only; matched settlement unavailable."
+    },
+    {
+      "label": "Indian corporate credit spread",
+      "scope": "india-session",
+      "unit": "basis points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi-current-rates-20261208",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "No matched rating, tenor and government benchmark series verified."
+    },
+    {
+      "label": "US Treasury 10-year yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "fed-calendar-dec-2026",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "Matched latest observation and previous-session baseline unavailable."
+    },
+    {
+      "label": "US dollar index DXY",
+      "scope": "global",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "fed-calendar-dec-2026",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "Matched closing observation unavailable."
+    },
+    {
+      "label": "FII/FPI provisional net cash flow",
+      "scope": "india-session",
+      "unit": "INR crore",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 683.64,
+      "status": "provisional",
+      "sourceId": "fii-dii-provisional-20261207",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "Latest available is for 7 December, not 8 December."
+    },
+    {
+      "label": "DII provisional net cash flow",
+      "scope": "india-session",
+      "unit": "INR crore",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 3344.6,
+      "status": "provisional",
+      "sourceId": "fii-dii-provisional-20261207",
+      "capturedAt": "2026-12-08T18:01:17+05:30",
+      "note": "Latest available is for 7 December, not 8 December."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-closes",
+      "status": "confirmed",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Indian benchmark closes — 8 December",
+      "body": "Reuters' post-close report records Nifty 50 at 25,935.35, up 0.05%, and Sensex at 84,406.94, down 0.08%. Using the prior-session closes of 25,921.20 and 84,478.13 respectively, the derived point changes are +14.15 (+0.0546%) for Nifty and −71.19 (−0.0843%) for Sensex. The source's Nifty/Sensex levels are used consistently here; an alternative search result showed materially different Nifty values, so that feed is excluded. Bank Nifty's verified 8 December close and matched intraday OHLC were unavailable by cut-off. Midcaps rose 0.8% and smallcaps 0.2% according to Reuters; exact index point closes were not supplied.",
+      "sourceIds": [
+        "reuters-india-close-20261208",
+        "rbi-current-rates-20261208",
+        "nippon-market-note-20261208"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "confirmed",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Stock moves are not index-point attribution",
+      "body": "Reuters reported IT +0.6% and Auto +1.0%; Bharat Forge rose 6.8%, Data Patterns 9.6% and BEML 1.3% after their consortium project announcement. Wockhardt fell 4.2% after disclosing a ransomware-related cybersecurity incident. These are stock percentage moves. A verified constituent-weighted Nifty point-contribution table was not available, so no index-point attribution is asserted.",
+      "sourceIds": [
+        "reuters-india-close-20261208"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "confirmed",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Participation improved but remained selective",
+      "body": "Reuters reported eight of sixteen major sectors advanced, while midcaps rose 0.8% and smallcaps 0.2%. NSE's market-statistics page showed 3,207 stocks traded, 2,038 advances, 1,042 declines and 127 unchanged at 09:50 IST; these are an intraday snapshot, not final closing breadth. The same NSE snapshot showed 67 stocks at 52-week highs and 26 at lows. Final exchange-wide breadth and full-day turnover were not verified.",
+      "sourceIds": [
+        "reuters-india-close-20261208",
+        "nse-market-statistics-20261208"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "confirmed",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "IT and autos offset financial-sector weakness",
+      "body": "Reuters' sector summary: IT +0.6%, Auto +1.0%, Financials −0.1%, PSU banks −0.4% and private banks −0.2%. Eight of sixteen major sectors advanced. Brent near $90/barrel and the Fed decision kept macro sensitivity elevated. Sector-universe averages and official sector-index returns are not mixed.",
+      "sourceIds": [
+        "reuters-india-close-20261208"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "confirmed",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Defence consortium award; cybersecurity incident",
+      "body": "Bharat Forge, BEML and Data Patterns were reported as consortium partners on a project to develop India's fifth-generation fighter jets; the stocks rose 6.8%, 1.3% and 9.6% respectively. Wockhardt disclosed a ransomware-related cybersecurity incident and fell 4.2%. The project announcement is a potential business catalyst, not evidence that full contract revenue or margin has already been secured.",
+      "sourceIds": [
+        "reuters-india-close-20261208"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "provisional",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Latest available provisional institutional cash flows",
+      "body": "The latest matched NSE provisional cash-market figures available by the cut-off were for Monday 7 December: FII/FPI net purchases ₹683.64 crore and DII net purchases ₹3,344.60 crore. Combined net buying was ₹4,028.24 crore. Tuesday 8 December flows and participant-wise derivatives positioning were unavailable at cut-off; Monday flows must not be labelled Tuesday activity.",
+      "sourceIds": [
+        "fii-dii-provisional-20261207"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "company-deep-dive",
+      "status": "confirmed",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Bharat Forge — defence optionality alongside cyclical industrial exposure",
+      "body": "Bharat Forge manufactures forged and machined components for commercial vehicles, passenger vehicles, industrial applications, defence and aerospace. Q2 FY27 consolidated revenue was ₹4,870 crore (+21% YoY), EBITDA ₹778 crore (+9%) and EBITDA margin about 16%. Standalone revenue was ₹2,526 crore (+30%), EBITDA ₹655 crore (+20%) and margin 25.9%. Management reported net debt/equity of 0.45x and cash of about ₹4,158 crore after the QIP. Defence unexecuted order book was ₹10,950 crore as of September 2026. Overseas profitability was mixed: Europe revenue ₹931 crore and EBITDA ₹29 crore; US revenue ₹476 crore and EBITDA negative ₹6.7 crore. Management cited freight, energy and input-cost pressure and a lag in customer recovery. Current cash-flow conversion and a complete consolidated balance-sheet bridge were not verified. The 8 December intraday price/valuation feeds disagree materially: Livemint reported P/E 134.84x at 10:52 IST, while StockAnalysis reported 139.89x at 11:57; another provider showed a much lower ratio. Treat P/E as provider/earnings-denominator sensitive, not a single definitive multiple. At TTM EPS ₹14.28, mechanical 70x/90x/110x sensitivities imply ₹999.60/₹1,285.20/₹1,570.80; these are not fair-value targets and do not capture forward defence earnings. Key risks are execution, cyclicality in global commercial vehicles, overseas subsidiary margins, steel/energy costs, capex and valuation.",
+      "sourceIds": [
+        "bharat-forge-q2fy27-transcript",
+        "bharat-forge-q2fy27-nse-filing",
+        "bharat-forge-valuation-20261208",
+        "bharat-forge-alt-valuation-20261208"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "philosophy-fit",
+      "status": "estimate",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Quality, order visibility and valuation must be separated",
+      "body": "The business has differentiated forging capabilities, customer relationships and defence/aerospace optionality. Management's disclosed defence order book and new aerospace wins support long-duration opportunity, but contract conversion, delivery schedules, working capital and margins determine economic value. The reported valuation is demanding relative to current trailing earnings; the investment case therefore depends on earnings normalisation and execution rather than the headline order book alone. Peer comparisons with other forging and auto-component makers require consistent consolidated earnings, debt and segment definitions.",
+      "sourceIds": [
+        "bharat-forge-q2fy27-transcript",
+        "bharat-forge-valuation-20261208",
+        "bharat-forge-alt-valuation-20261208"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "unavailable",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Trailing returns not fully reconciled",
+      "body": "Matched 3-month, 6-month and 1-year closing series for Nifty, Sensex, Bank Nifty, sectors and cross-assets were not validated in this run. Nippon India's 8 December note gives Nifty/Sensex valuation snapshots and recent index context, but that does not substitute for a reproducible matched-price return calculation. Yield, VIX and credit-spread changes must be expressed in basis points or index points, not investment-return percentages.",
+      "sourceIds": [
+        "nippon-market-note-20261208"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "confirmed",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Currency reference, commodities and rates — observation dates matter",
+      "body": "RBI displayed the FBIL USD/INR reference at ₹92.5540 as at 13:00 IST on 8 December. Its government-security page showed individual-security yields dated 7 December: 6.20% GS 2029 at 6.9434%, 6.53% GS 2031 at 7.1482% and 6.94% GS 2036 at 7.2792%. These are distinct securities, not a continuous 10-year benchmark. Brent hovered near $90/barrel in Reuters' market report. Delayed commodity futures quotes exist but matched previous-session settlement baselines were not reliably reconciled; gold, silver and natural gas deltas are therefore unavailable. Corporate credit spreads and US Treasury tenor yields were also unavailable as matched observations.",
+      "sourceIds": [
+        "rbi-current-rates-20261208",
+        "reuters-india-close-20261208",
+        "commodity-snapshot-20261208"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "provisional",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "India VIX intraday observation",
+      "body": "Upstox reported India VIX at 14.47 at 13:27 IST, down 0.49 points or 3.28% from the prior close of 14.96. This is an intraday observation, not a confirmed final close. The lower VIX suggests lower option-implied near-term volatility, not a directional forecast.",
+      "sourceIds": [
+        "india-vix-20261208"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "confirmed",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Rupee reference and latest institutional flows",
+      "body": "FBIL's USD/INR reference was ₹92.5540 at 13:00 IST on 8 December. The comparable prior 13:00 reference was ₹92.6882 on 7 December, a rupee appreciation of ₹0.1342 per dollar (about 0.145%). The latest provisional FII/DII cash flows are still dated 7 December: FIIs +₹683.64 crore and DIIs +₹3,344.60 crore. Tuesday's institutional flows were not available at cut-off.",
+      "sourceIds": [
+        "rbi-current-rates-20261208",
+        "fii-dii-provisional-20261207"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "provisional",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Crude near $90; matched futures closes unavailable",
+      "body": "Reuters described Brent crude futures hovering near $90/barrel as supply-glut concerns offset shipping risks in the Strait of Hormuz. A separate delayed futures provider showed a 09:19 IST Brent quote of $89.56, WTI $81.20, gold $3,812.30/oz, silver $46.11/oz and natural gas $3.51/MMBtu. These are morning delayed snapshots, not closing settlements; matched same-contract previous baselines were not validated, so no daily change is published for them.",
+      "sourceIds": [
+        "reuters-india-close-20261208",
+        "commodity-snapshot-20261208"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "india-rates-liquidity",
+      "status": "stale",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "RBI policy and latest available domestic rates",
+      "body": "RBI's displayed policy rates are repo 6.00%, SDF 5.75%, MSF 6.25% and Bank Rate 6.25%. The listed government-security yields are dated 7 December, not 8 December closing yields. Banking-system liquidity and matched corporate credit spreads were not verified at the evening cut-off. No claim is made that a particular G-Sec yield moved in line with the repo change today.",
+      "sourceIds": [
+        "rbi-current-rates-20261208"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "confirmed",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "FOMC meeting begins 8 December",
+      "body": "The Federal Reserve calendar confirms a two-day FOMC meeting on 8–9 December and a press conference on 9 December. Reuters reported markets widely expected a 25-bp rate increase, while noting the decision and forward guidance remain the event risk. Matched latest US Treasury 2-year/10-year yields, curve changes and DXY close were unavailable.",
+      "sourceIds": [
+        "fed-calendar-dec-2026",
+        "reuters-india-close-20261208"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Corporate and global credit spreads",
+      "body": "Matched Indian AAA/AA corporate spread series and US investment-grade/high-yield option-adjusted spreads were not available from a source with consistent benchmark, tenor and timestamp. These are marked unavailable rather than inferred from government yields or equity performance.",
+      "sourceIds": [
+        "rbi-current-rates-20261208"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "estimate",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "How today's cross-asset signals transmit to Indian equities",
+      "body": "Near-$90 Brent raises the sensitivity of India's import bill, inflation expectations and current-account balance; a stronger rupee partly offsets imported inflation but may affect export translation. A Fed surprise can alter US yields, dollar strength and foreign portfolio allocation, then transmit into Indian valuation multiples and the rupee. Higher domestic yields raise discount rates and borrowing costs, with uneven effects across banks, leveraged consumers, utilities and capex businesses. IT and autos were positive today while financials were marginally negative; one session cannot establish a causal macro relationship.",
+      "sourceIds": [
+        "reuters-india-close-20261208",
+        "rbi-current-rates-20261208",
+        "fed-calendar-dec-2026"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "yield-vs-price",
+      "status": "confirmed",
+      "asOf": "2026-12-08T18:01:17+05:30",
+      "title": "Bond prices and yields move inversely",
+      "body": "For a conventional fixed-coupon bond, a rise in market yield generally means a fall in its price; a decline in yield generally means a rise in price. The sensitivity depends on duration, coupon, maturity and convexity. Repo changes do not mechanically translate one-for-one into the 10-year yield. The RBI's listed securities are separate ISIN-level benchmarks; no continuous-series inference is made.",
+      "sourceIds": [
+        "rbi-current-rates-20261208"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reuters-india-close-20261208",
+      "name": "Reuters — Indian shares pause ahead of Fed decision as IT, auto counter financials drop",
+      "url": "https://www.reuters.com/world/india/indian-shares-seen-higher-oil-slides-fed-focus-2026-12-08/",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "rbi-current-rates-20261208",
+      "name": "Reserve Bank of India — Current rates, FBIL reference rates and government securities yields",
+      "url": "https://www.rbi.org.in/",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "nse-market-statistics-20261208",
+      "name": "National Stock Exchange of India — Market statistics and turnover snapshot",
+      "url": "https://www.nseindia.com/",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "nse-holidays-2026",
+      "name": "National Stock Exchange of India — 2026 trading holidays",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "fed-calendar-dec-2026",
+      "name": "Federal Reserve — December 2026 FOMC calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "fii-dii-provisional-20261207",
+      "name": "Moneycontrol — FII/DII cash-market activity, December 2026",
+      "url": "https://www.moneycontrol.com/stocks/marketstats/fii_dii_activity/",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "bharat-forge-q2fy27-transcript",
+      "name": "Bharat Forge — Q2 & H1 FY27 earnings conference-call transcript, 5 November 2026",
+      "url": "https://www.bharatforge.com/assets/pdf/reports/conference/Q2FY27-Earnings-Concall-Transcript.pdf",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "bharat-forge-q2fy27-nse-filing",
+      "name": "Bharat Forge — Q2 FY27 results and conference-call filing",
+      "url": "https://www.bharatforge.com/investors/reports/analyst-conference-calls",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "bharat-forge-valuation-20261208",
+      "name": "Livemint — Bharat Forge market data, 8 December 2026",
+      "url": "https://www.livemint.com/market/market-stats/stocks-bharat-forge-share-price-nse-bse-s0003101",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "bharat-forge-alt-valuation-20261208",
+      "name": "StockAnalysis — Bharat Forge delayed market and valuation snapshot",
+      "url": "https://stockanalysis.com/quote/nse/BHARATFORG/",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "nippon-market-note-20261208",
+      "name": "Nippon India Mutual Fund — Markets For You, 8 December 2026",
+      "url": "https://mf.nipponindiaim.com/LearnAndInvest/MarketsForYou/markets-for-you-december-08-2026.html",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "india-vix-20261208",
+      "name": "Upstox — India VIX historical and intraday data",
+      "url": "https://upstox.com/indices/india-vix-share-price/",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "commodity-snapshot-20261208",
+      "name": "CompanyStockPrice — delayed commodity futures snapshot, 8 December 2026",
+      "url": "https://www.companystockprice.com/commodities",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "brent-market-context-20261208",
+      "name": "Reuters — Brent crude market context, 8 December 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-seen-higher-oil-slides-fed-focus-2026-12-08/",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    },
+    {
+      "id": "bharat-forge-defence-award-20261208",
+      "name": "Reuters — Bharat Forge consortium fifth-generation fighter aircraft development project",
+      "url": "https://www.reuters.com/world/india/indian-shares-seen-higher-oil-slides-fed-focus-2026-12-08/",
+      "accessedAt": "2026-12-08T18:01:17+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50 and Indian cross-assets",
+      "status": "estimate",
+      "outlook": "Base: consolidation with a modest positive bias if earnings remain resilient, Brent stays near or below current levels and Fed guidance does not reprice global yields sharply. Bull: disinflation and broader earnings upgrades support a retest of recent highs. Bear: oil/inflation or a hawkish Fed triggers foreign outflows and valuation compression.",
+      "confidence": "low",
+      "alternative": "A sharp global risk-on rally or a renewed oil/geopolitical shock could dominate the domestic earnings path.",
+      "confirmation": "Nifty holds its recent range, breadth improves beyond a handful of sectors, and foreign flows remain stable.",
+      "invalidation": "Sustained breakdown below recent swing support accompanied by rising VIX, rupee weakness and persistent foreign selling.",
+      "sourceIds": [
+        "reuters-india-close-20261208",
+        "rbi-current-rates-20261208",
+        "fed-calendar-dec-2026"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Nifty 50, domestic rates and earnings",
+      "status": "estimate",
+      "outlook": "Base: earnings growth and domestic flows absorb a still-elevated cost of capital; returns are more stock- and sector-specific than index-wide. Bull: inflation moderates and capex/consumption breadth improves. Bear: credit costs, margins and discount rates deteriorate together.",
+      "confidence": "low",
+      "alternative": "Domestic savings and policy support may offset foreign risk aversion more strongly than expected.",
+      "confirmation": "Corporate earnings revisions broaden, credit quality remains sound and government yields stabilise.",
+      "invalidation": "Repeated earnings downgrades, widening credit spreads and a sustained deterioration in market breadth.",
+      "sourceIds": [
+        "rbi-current-rates-20261208",
+        "nippon-market-note-20261208",
+        "reuters-india-close-20261208"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equities and macro cross-assets",
+      "status": "estimate",
+      "outlook": "Base: nominal growth and earnings expansion support a positive but uneven equity return profile; valuation discipline remains essential. Bull: productivity gains, AI adoption and private investment broaden margins and earnings. Bear: persistent imported inflation, global slowdown or domestic tightening compresses multiples and earnings.",
+      "confidence": "low",
+      "alternative": "A rapid fall in crude and global yields could produce a larger valuation rerating; a supply shock could reverse the outlook.",
+      "confirmation": "Sustained earnings growth, stable rupee, moderating inflation and improving participation over several quarters.",
+      "invalidation": "A durable break in earnings momentum, currency stress and rising funding spreads.",
+      "sourceIds": [
+        "rbi-current-rates-20261208",
+        "fed-calendar-dec-2026",
+        "reuters-india-close-20261208"
+      ]
+    }
+  ],
+  "revisions": []
+}
