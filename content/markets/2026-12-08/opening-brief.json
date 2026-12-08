@@ -1,0 +1,473 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-08",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-08T09:21:00+05:30",
+  "generatedAt": "2026-12-08T09:43:00+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Tuesday, 8 December 2026 is treated as a regular NSE/BSE equity session. The report uses Reuters' timestamped 09:21 IST snapshot; exact official opening prints were not independently verified in the cited report. Several cross-asset and Bank Nifty fields remain unavailable and are explicitly identified as such. This is not a synchronised live market board.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-08T09:43:00+05:30"
+  },
+  "conclusion": "Indian equities were virtually unchanged in Reuters' 09:21 IST snapshot: Nifty 50 was 25,919.65, down 1.55 points (-0.006%) from the 7 December close, while Sensex was 84,469.81, down 8.32 points (-0.010%). Reuters described the official opening as little changed but did not provide exact opening prints. Sector participation was more positive than the headline indices, with 11 of 16 major sectors advancing, mid- and small-cap indices up 0.5%, and IT down 1.5% after a 6.5% two-session rise. Bank Nifty, full constituent breadth, current Nifty point attribution and most cross-asset observations were not independently verified. Brent was reported at $89.60/barrel, down 0.3%.",
+  "metrics": [
+    {
+      "label": "Nifty 50 — previous close (7 Dec)",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 25921.2,
+      "status": "confirmed",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-07T15:30:00+05:30",
+      "note": "Previous-session close used as the baseline.",
+      "baselineLabel": "7 Dec close"
+    },
+    {
+      "label": "Nifty 50 — latest verified observation",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": 25921.2,
+      "baselineAt": "2026-12-07T15:30:00+05:30",
+      "latest": 25919.65,
+      "status": "confirmed",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:21:00+05:30",
+      "note": "Reuters snapshot at 09:21 IST; -1.55 points, approximately -0.006% versus previous close.",
+      "baselineLabel": "7 Dec close"
+    },
+    {
+      "label": "Nifty 50 — exact official opening print",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": 25921.2,
+      "baselineAt": "2026-12-07T15:30:00+05:30",
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:21:00+05:30",
+      "note": "Reuters described the open as little changed but did not provide an exact official opening print.",
+      "baselineLabel": "7 Dec close"
+    },
+    {
+      "label": "Sensex — previous close (7 Dec)",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 84478.13,
+      "status": "confirmed",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-07T15:30:00+05:30",
+      "note": "Previous-session close used as the baseline.",
+      "baselineLabel": "7 Dec close"
+    },
+    {
+      "label": "Sensex — latest verified observation",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": 84478.13,
+      "baselineAt": "2026-12-07T15:30:00+05:30",
+      "latest": 84469.81,
+      "status": "confirmed",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:21:00+05:30",
+      "note": "Reuters snapshot at 09:21 IST; -8.32 points, approximately -0.010% versus previous close.",
+      "baselineLabel": "7 Dec close"
+    },
+    {
+      "label": "Sensex — exact official opening print",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": 84478.13,
+      "baselineAt": "2026-12-07T15:30:00+05:30",
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:21:00+05:30",
+      "note": "Reuters described the open as little changed but did not provide an exact official opening print.",
+      "baselineLabel": "7 Dec close"
+    },
+    {
+      "label": "Bank Nifty — official open and latest observation",
+      "scope": "india-session",
+      "unit": "pts",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse-calendar",
+      "capturedAt": "2026-12-08T09:43:00+05:30",
+      "note": "No reliable timestamped Bank Nifty opening or current observation was available in the morning research."
+    },
+    {
+      "label": "Major sector indices advancing",
+      "scope": "india-session",
+      "unit": "count",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 11,
+      "status": "confirmed",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:21:00+05:30",
+      "note": "11 of 16 major sectors were advancing in Reuters' 09:21 IST snapshot."
+    },
+    {
+      "label": "Nifty Midcap index move",
+      "scope": "india-session",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 0.5,
+      "status": "confirmed",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:21:00+05:30",
+      "note": "Reuters reported approximately +0.5%; exact index level was not included."
+    },
+    {
+      "label": "Nifty Smallcap index move",
+      "scope": "india-session",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 0.5,
+      "status": "confirmed",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:21:00+05:30",
+      "note": "Reuters reported approximately +0.5%; exact index level was not included."
+    },
+    {
+      "label": "Nifty IT index move",
+      "scope": "india-session",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -1.5,
+      "status": "confirmed",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:21:00+05:30",
+      "note": "Reuters reported approximately -1.5%; the sector had gained 6.5% over the preceding two sessions."
+    },
+    {
+      "label": "Brent crude futures",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 89.6,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:21:00+05:30",
+      "note": "Reuters snapshot: down 0.3%; a matched previous settlement was not supplied in the report."
+    },
+    {
+      "label": "USD/INR",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:43:00+05:30",
+      "note": "No synchronised, timestamped USD/INR observation was verified."
+    },
+    {
+      "label": "Natural gas",
+      "scope": "global",
+      "unit": "USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:43:00+05:30",
+      "note": "No verified timestamped natural-gas observation was available."
+    },
+    {
+      "label": "Gold and silver",
+      "scope": "global",
+      "unit": "USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:43:00+05:30",
+      "note": "No synchronised gold or silver observation was verified."
+    },
+    {
+      "label": "India 10-year government bond yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:43:00+05:30",
+      "note": "No timestamped Indian 10-year G-sec yield was verified."
+    },
+    {
+      "label": "US 10-year Treasury yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:43:00+05:30",
+      "note": "No timestamped US 10-year Treasury yield was verified in the morning snapshot."
+    },
+    {
+      "label": "Nifty 50 trailing 3-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 9.01,
+      "status": "confirmed",
+      "sourceId": "strota-nifty",
+      "capturedAt": "2026-12-07T15:30:00+05:30",
+      "note": "Provider-reported trailing price return through 7 Dec close; dividends excluded."
+    },
+    {
+      "label": "Nifty 50 trailing 6-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 10.93,
+      "status": "confirmed",
+      "sourceId": "strota-nifty",
+      "capturedAt": "2026-12-07T15:30:00+05:30",
+      "note": "Provider-reported trailing price return through 7 Dec close; dividends excluded."
+    },
+    {
+      "label": "Nifty 50 trailing 1-year price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -1.01,
+      "status": "confirmed",
+      "sourceId": "strota-nifty",
+      "capturedAt": "2026-12-07T15:30:00+05:30",
+      "note": "Provider-reported trailing price return through 7 Dec close; dividends excluded."
+    },
+    {
+      "label": "Sensex trailing 3-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 10.88,
+      "status": "confirmed",
+      "sourceId": "indmoney-sensex",
+      "capturedAt": "2026-12-07T15:30:00+05:30",
+      "note": "Provider-reported trailing price return through 7 Dec close; dividends excluded."
+    },
+    {
+      "label": "Sensex trailing 6-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 13.97,
+      "status": "confirmed",
+      "sourceId": "indmoney-sensex",
+      "capturedAt": "2026-12-07T15:30:00+05:30",
+      "note": "Provider-reported trailing price return through 7 Dec close; dividends excluded."
+    },
+    {
+      "label": "Sensex trailing 1-year price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -1.53,
+      "status": "confirmed",
+      "sourceId": "indmoney-sensex",
+      "capturedAt": "2026-12-07T15:30:00+05:30",
+      "note": "Provider-reported trailing price return through 7 Dec close; dividends excluded."
+    },
+    {
+      "label": "Bank Nifty trailing 3-, 6- and 12-month returns",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-08T09:43:00+05:30",
+      "note": "No sufficiently verified, consistent Bank Nifty return series was available for this report."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-08T09:21:00+05:30",
+      "title": "Benchmark indices: virtually unchanged in the verified snapshot",
+      "body": "Previous closes: Nifty 50 25,921.20 and Sensex 84,478.13 (7 Dec). Reuters' 09:21 IST observations were 25,919.65 and 84,469.81 respectively: -1.55 points (-0.006%) and -8.32 points (-0.010%). Reuters described the official open as little changed but did not supply exact official opening prints. Bank Nifty's official open and latest value were not verified.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "confirmed",
+      "asOf": "2026-12-08T09:21:00+05:30",
+      "title": "Broader sectors positive; IT reversed",
+      "body": "Eleven of sixteen major sectors were advancing. Mid-cap and small-cap indices were each reported up about 0.5%, while IT was down about 1.5%. IT was correcting after a 6.5% rise over the preceding two sessions. These are sector/index percentage moves, not Nifty point contributions.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-08T09:21:00+05:30",
+      "title": "Constituent point attribution not verified",
+      "body": "A reliable timestamped list of Nifty constituent contributors and detractors with index-point impact was not available in the morning source set. Do not infer point attribution from stock percentage changes. The IT sector decline is a sector-level move, not a constituent contribution table.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-08T09:21:00+05:30",
+      "title": "Sector breadth available; constituent breadth and Bank Nifty unavailable",
+      "body": "Reuters reported 11 of 16 major sectors advancing. A complete Nifty constituent advance/decline count and timestamped Bank Nifty open/current quote were not verified. Sector breadth should not be confused with constituent market breadth.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-08T09:21:00+05:30",
+      "title": "Brent lower; other cross-asset fields unavailable",
+      "body": "Brent crude futures were reported at $89.60 per barrel, down 0.3% in the Reuters snapshot. No matched previous settlement was supplied. Timestamped USD/INR, natural gas, gold, silver, Indian 10-year G-sec and US 10-year Treasury observations were not verified and are left unavailable rather than carried forward.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2026-12-08T09:21:00+05:30",
+      "title": "Fed positioning, oil outlook and IT profit-taking",
+      "body": "Reuters highlighted positioning ahead of the US Federal Reserve's policy decision later in the week. It also cited the IEA's expectation that the global oil market could return to surplus this quarter as Middle Eastern exports recover faster than demand, despite shipping risks. IT's decline followed a 6.5% two-session gain; profit-taking is a plausible interpretation, not a confirmed causal attribution.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "confirmed",
+      "asOf": "2026-12-08T09:21:00+05:30",
+      "title": "Session watchlist",
+      "body": "Watch whether IT selling stabilises or spreads, whether positive mid- and small-cap participation persists, whether Brent's decline continues, and whether banking stocks confirm the broader market tone once reliable Bank Nifty data are available. Also monitor the dollar and global bond yields as the Fed decision approaches. Institutional cash-flow data were not verified in this opening snapshot.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "confirmed",
+      "asOf": "2026-12-08T09:21:00+05:30",
+      "title": "Trailing index returns through 7 December close",
+      "body": "Nifty 50: 3M +9.01%, 6M +10.93%, 1Y -1.01%. Sensex: 3M +10.88%, 6M +13.97%, 1Y -1.53%. These are provider-reported price returns, dividends excluded, and are not a single synchronised calculation. Bank Nifty trailing returns are unavailable in this report.",
+      "sourceIds": [
+        "strota-nifty",
+        "indmoney-sensex"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reuters-open",
+      "name": "Reuters — Indian shares seen higher; oil slides, Fed in focus (8 December 2026)",
+      "url": "https://www.reuters.com/world/india/indian-shares-seen-higher-oil-slides-fed-focus-2026-12-08/",
+      "accessedAt": "2026-12-08T09:43:00+05:30"
+    },
+    {
+      "id": "nse-calendar",
+      "name": "National Stock Exchange of India — Exchange trading holidays",
+      "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-08T09:43:00+05:30"
+    },
+    {
+      "id": "strota-nifty",
+      "name": "Strota — Nifty 50 historical performance",
+      "url": "https://strota.in/nifty-50",
+      "accessedAt": "2026-12-08T09:43:00+05:30"
+    },
+    {
+      "id": "indmoney-sensex",
+      "name": "INDmoney — Sensex historical performance",
+      "url": "https://www.indmoney.com/indices/sensex",
+      "accessedAt": "2026-12-08T09:43:00+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Indian equities / Nifty 50",
+      "status": "estimate",
+      "outlook": "Base case: consolidation with selective leadership if crude remains softer, earnings expectations hold and global rates do not tighten materially.",
+      "confidence": "low",
+      "alternative": "A wider correction if global yields and currency pressure rise or earnings expectations weaken.",
+      "confirmation": "Broader participation persists, earnings estimates stabilise and global yields remain orderly.",
+      "invalidation": "Persistent deterioration in market breadth, material earnings downgrades or renewed inflation/rate shock.",
+      "sourceIds": [
+        "reuters-open",
+        "strota-nifty"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian equities / Nifty 50",
+      "status": "estimate",
+      "outlook": "Base case: gradual recovery if earnings growth absorbs the higher cost of capital and domestic participation remains resilient.",
+      "confidence": "low",
+      "alternative": "Range-bound conditions if restrictive global financial conditions persist and valuations compress.",
+      "confirmation": "Earnings upgrades broaden beyond a few sectors and participation improves across large-, mid- and small-caps.",
+      "invalidation": "Broad earnings downgrades, sustained liquidity stress or a sharp deterioration in global risk appetite.",
+      "sourceIds": [
+        "reuters-open",
+        "strota-nifty"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equities / Nifty 50",
+      "status": "estimate",
+      "outlook": "Base case: constructive long-term direction if corporate earnings and nominal growth remain resilient and imported inflation moderates.",
+      "confidence": "low",
+      "alternative": "Valuation compression and weaker returns if inflation, funding costs or geopolitical risks remain elevated.",
+      "confirmation": "Sustained earnings growth, stable financial conditions and broad-based market participation.",
+      "invalidation": "Persistent inflation shock, falling earnings expectations or prolonged tightening in global liquidity.",
+      "sourceIds": [
+        "strota-nifty",
+        "indmoney-sensex"
+      ]
+    }
+  ],
+  "revisions": []
+}
