@@ -7,7 +7,7 @@ export function WorldArtwork({ world }: WorldArtworkProps) {
   const reduceMotion = useReducedMotion();
   const spin = reduceMotion ? {} : { rotate: 360 };
   const line = { initial: { pathLength: 0, opacity: 0 }, animate: { pathLength: 1, opacity: 1 } };
-  const paths: Record<string, string[]> = {
+  const paths: Record<string, string[]> = {\n    "fno-lab": ["M90 330 V210 H150 V330 M190 290 V145 H250 V290 M290 245 V90 H350 V245", "M65 360 H435", "M120 165 H120 M220 100 H220 M320 55 H320"],
     markets: ["M72 250 L145 214 L208 228 L274 145 L337 168 L420 72", "M72 286 H430", "M72 72 V286"],
     writing: ["M250 250 C130 240 130 95 250 82 C380 68 420 225 310 292 C200 360 95 280 110 170", "M250 250 C205 205 220 150 265 145 C320 140 340 205 300 230"],
     library: ["M105 95 H395 V330 H105 Z", "M145 135 H355", "M145 175 H355", "M145 215 H330", "M145 255 H355", "M180 95 V330", "M320 95 V330"],
