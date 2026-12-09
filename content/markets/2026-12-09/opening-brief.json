@@ -1,0 +1,340 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-09",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-09T09:43:24+05:30",
+  "generatedAt": "2026-12-09T09:43:24+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Wednesday, 9 December 2026 is a regular NSE cash-equity trading day; it is not listed in the 2026 equity holiday calendar. Opening observations below are the earliest timestamped market snapshot located (09:15 IST), not a synchronised 09:43 live screen. Exact exchange opening prints and later quotes could not be independently verified for every benchmark before this report cut-off.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-09T09:43:24+05:30"
+  },
+  "conclusion": "Indian equities began Wednesday with a near-flat Nifty and a firmer Sensex in the 09:15 IST Reuters snapshot. The signal is mixed rather than decisively risk-on: half of the 16 major sectors advanced, while investors remained cautious ahead of the US Federal Reserve decision. The key near-term test is whether early gains broaden beyond a narrow set of index heavyweights. Benchmark readings are asynchronous; Bank Nifty's official open and a later live quote were not verified by 09:43 IST.",
+  "metrics": [
+    {
+      "label": "Nifty 50 — 09:15 IST opening snapshot",
+      "scope": "india-session",
+      "unit": "points",
+      "baseline": 25935.35,
+      "baselineLabel": "8 Dec close",
+      "baselineAt": "2026-12-08T15:30:00+05:30",
+      "latest": 25937.9,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-09T09:15:00+05:30",
+      "note": "Reuters' 09:15 IST snapshot; +2.55 points (+0.01%) versus the 8 Dec close. Exact NSE official opening print and a later timestamped observation were not independently confirmed."
+    },
+    {
+      "label": "Sensex — 09:15 IST opening snapshot",
+      "scope": "india-session",
+      "unit": "points",
+      "baseline": 84406.94,
+      "baselineLabel": "8 Dec close",
+      "baselineAt": "2026-12-08T15:30:00+05:30",
+      "latest": 84692.28,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-09T09:15:00+05:30",
+      "note": "Reuters reported +285.34 points (+0.34%) at 09:15 IST versus the 8 Dec close. Exact BSE official opening print and a later timestamped observation were not independently confirmed."
+    },
+    {
+      "label": "Bank Nifty — official open / latest",
+      "scope": "india-session",
+      "unit": "points",
+      "baseline": 64155.65,
+      "baselineLabel": "8 Dec close",
+      "baselineAt": "2026-12-08T15:30:00+05:30",
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse-live",
+      "capturedAt": "2026-12-09T09:43:24+05:30",
+      "note": "Prior close is available from the NSE index snapshot; no defensible 9 Dec official opening print or timestamped post-open observation was verified by the report cut-off."
+    },
+    {
+      "label": "Major-sector breadth at the open",
+      "scope": "india-session",
+      "unit": "sectors",
+      "baseline": 16,
+      "baselineLabel": "Major sectors tracked",
+      "baselineAt": "2026-12-09T09:15:00+05:30",
+      "latest": 8,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-09T09:15:00+05:30",
+      "note": "Reuters reported half of 16 major sectors advanced at 09:15 IST. This is sector breadth, not constituent advance/decline breadth."
+    },
+    {
+      "label": "Brent crude futures",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": 90.75,
+      "baselineLabel": "Prior reference implied by reported percentage; not independently verified",
+      "baselineAt": "2026-12-08T23:59:00+05:30",
+      "latest": 90.53,
+      "status": "provisional",
+      "sourceId": "reuters-oil",
+      "capturedAt": "2026-12-09T09:43:24+05:30",
+      "note": "Reuters reported Brent down 0.24% to $90.53/bbl on Wednesday. Exact quote time and prior settlement were not specified in the accessible report; baseline is not presented as an official settlement."
+    },
+    {
+      "label": "USD/INR spot",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "macro-snapshot",
+      "capturedAt": "2026-12-09T09:43:24+05:30",
+      "note": "No sufficiently timestamped 9 Dec spot observation could be reconciled across independent providers by the cut-off."
+    },
+    {
+      "label": "Gold and silver benchmarks",
+      "scope": "global",
+      "unit": "varies by benchmark",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "commodity-snapshot",
+      "capturedAt": "2026-12-09T09:43:24+05:30",
+      "note": "A delayed 02:55 IST futures snapshot exists, but it is not a synchronised 09:43 observation; omitted from the current pulse rather than presented as live."
+    },
+    {
+      "label": "India 10-year G-sec yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "macro-snapshot",
+      "capturedAt": "2026-12-09T09:43:24+05:30",
+      "note": "No verified current-session FBIL/RBI/CCIL benchmark observation was located."
+    },
+    {
+      "label": "US 10-year Treasury yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "macro-snapshot",
+      "capturedAt": "2026-12-09T09:43:24+05:30",
+      "note": "No independently cross-checked timestamped 9 Dec yield observation was located."
+    },
+    {
+      "label": "Nifty 50 trailing 3M / 6M / 1Y price returns",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse-live",
+      "capturedAt": "2026-12-09T09:43:24+05:30",
+      "note": "Consistent adjusted-close series for all three horizons was not independently verified at the report cut-off; dividends excluded from the intended measure."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-09T09:15:00+05:30",
+      "title": "A mixed opening: Nifty almost flat, Sensex higher",
+      "body": "Reuters' 09:15 IST snapshot put Nifty 50 at 25,937.90, up 2.55 points (+0.01%) against Tuesday's 25,935.35 close. Sensex was 84,692.28, up 285.34 points (+0.34%) against Tuesday's 84,406.94 close. These are timestamped opening snapshots, not independently verified official exchange opening prints. Bank Nifty's official open and later quote were unavailable by 09:43 IST.",
+      "sourceIds": [
+        "reuters-open",
+        "nse-live",
+        "financial-express"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "provisional",
+      "asOf": "2026-12-09T09:15:00+05:30",
+      "title": "Sector participation was balanced",
+      "body": "Half of 16 major sectors advanced in the opening snapshot. A sector-level breadth count is not the same as Nifty constituent breadth; no verified constituent advance/decline count or sector-by-sector percentage table was available at the cut-off.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-09T09:43:24+05:30",
+      "title": "Nifty point contributors and detractors not verified",
+      "body": "No reliable current-session index-point contribution table was verified. Individual stock percentage moves must not be substituted for their weighted contribution to index points. Avoid attributing the opening move to specific constituents without a timestamped, index-weighted source.",
+      "sourceIds": [
+        "nse-live",
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-09T09:15:00+05:30",
+      "title": "Sector breadth available; constituent breadth and Bank Nifty open missing",
+      "body": "Eight of 16 major sectors advanced at 09:15 IST. A reliable Nifty constituent advance/decline count and Bank Nifty opening print were not verified. Tuesday's Bank Nifty close was 64,155.65; it is shown only as the baseline, not as today's observation.",
+      "sourceIds": [
+        "reuters-open",
+        "nse-live"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-09T09:43:24+05:30",
+      "title": "Oil eased; other cross-asset readings remain incomplete",
+      "body": "Reuters reported Brent down 0.24% at $90.53 per barrel on Wednesday, following reports of larger US crude and product inventory builds. The exact quote timestamp was not available in the accessible report. USD/INR, natural gas, gold/silver and Indian/US 10-year yields could not be reconciled to a common current cut-off and are therefore left unavailable. A delayed commodity snapshot should not be mistaken for a live synchronized pulse.",
+      "sourceIds": [
+        "reuters-oil",
+        "commodity-snapshot",
+        "macro-snapshot"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "confirmed",
+      "asOf": "2026-12-09T09:43:24+05:30",
+      "title": "Fed decision dominates the global policy calendar",
+      "body": "Investors are cautious ahead of the US Federal Reserve's policy decision due later in the US session (early Thursday India time). Reuters' pre-market coverage noted that a 25-basis-point increase was widely expected, making the guidance and rate path important for the dollar, Treasury yields and emerging-market risk appetite. This is a market expectation, not a confirmed policy outcome.",
+      "sourceIds": [
+        "reuters-open",
+        "reuters-preview"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2026-12-09T09:43:24+05:30",
+      "title": "Watch breadth, banks and the response to global rates",
+      "body": "The near-flat Nifty alongside a stronger Sensex argues against reading the open as a broad-based breakout. Watch whether more sectors and constituents join the advance; whether Bank Nifty confirms the broader tone; and whether higher US yields or a stronger dollar after the Fed decision pressure foreign flows. A sustained move with improving breadth would strengthen the constructive case; narrow participation and bank weakness would weaken it.",
+      "sourceIds": [
+        "reuters-open",
+        "reuters-preview",
+        "financial-express"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "unavailable",
+      "asOf": "2026-12-09T09:43:24+05:30",
+      "title": "Trailing 3-, 6- and 12-month returns not verified",
+      "body": "A consistent benchmark close series was not independently verified for all requested horizons by the report cut-off. Returns are omitted rather than estimated. When available, these will be price returns through the last completed session close, with dividends excluded and the end date stated.",
+      "sourceIds": [
+        "nse-live",
+        "financial-express"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE India — 2026 equity trading holidays",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-09T09:43:24+05:30"
+    },
+    {
+      "id": "nse-live",
+      "name": "NSE India — live equity market and index data (latest page snapshot available)",
+      "url": "https://www.nseindia.in/market-data/live-equity-market",
+      "accessedAt": "2026-12-09T09:43:24+05:30"
+    },
+    {
+      "id": "reuters-open",
+      "name": "Reuters — Indian shares inch higher ahead of Fed rate decision, 9 Dec 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-set-positive-start-ahead-fed-rate-decision-2026-12-09/",
+      "accessedAt": "2026-12-09T09:43:24+05:30"
+    },
+    {
+      "id": "financial-express",
+      "name": "Financial Express — India market live updates, 9 Dec 2026",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-stock-market-updates-2-4404851/",
+      "accessedAt": "2026-12-09T09:43:24+05:30"
+    },
+    {
+      "id": "reuters-preview",
+      "name": "Reuters — Indian shares set for positive start ahead of Fed rate decision, 9 Dec 2026",
+      "url": "https://in.marketscreener.com/news/indian-shares-set-for-positive-start-ahead-of-fed-rate-decision-ce7850dadf8ef124",
+      "accessedAt": "2026-12-09T09:43:24+05:30"
+    },
+    {
+      "id": "reuters-oil",
+      "name": "Reuters — Oil edges lower as US crude and fuel inventories rise, 9 Dec 2026",
+      "url": "https://www.reuters.com/business/energy/oil-edges-lower-us-crude-fuel-inventories-rise-2026-12-09/",
+      "accessedAt": "2026-12-09T09:43:24+05:30"
+    },
+    {
+      "id": "commodity-snapshot",
+      "name": "CompanyStockPrice — delayed front-month commodity futures snapshot, 9 Dec 2026",
+      "url": "https://www.companystockprice.com/commodities",
+      "accessedAt": "2026-12-09T09:43:24+05:30"
+    },
+    {
+      "id": "macro-snapshot",
+      "name": "India Monitor — delayed macro/index snapshot, 9 Dec 2026",
+      "url": "https://www.india-monitor.com/markets",
+      "accessedAt": "2026-12-09T09:43:24+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Indian equities — near-term trend",
+      "status": "estimate",
+      "outlook": "Base case: range-bound to mildly constructive if earnings expectations hold, domestic institutional demand remains supportive and the Fed's rate path does not trigger a sustained rise in global yields. No precise index target is assigned because the current valuation and return series were not verified in this opening run.",
+      "confidence": "low",
+      "alternative": "A hawkish Fed surprise, stronger dollar, persistent foreign selling or earnings downgrades could extend consolidation or produce a deeper correction.",
+      "confirmation": "Broader sector and constituent participation, Bank Nifty confirmation, stable USD/INR and easing global yields.",
+      "invalidation": "Repeated failed rallies with weak breadth, sustained bank underperformance, sharp rupee depreciation or a material rise in US yields.",
+      "sourceIds": [
+        "reuters-open",
+        "reuters-preview",
+        "financial-express"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian equities — medium-term conditions",
+      "status": "estimate",
+      "outlook": "Base case: performance remains earnings- and liquidity-led, with domestic flows cushioning volatility but not guaranteeing index gains. Relative returns will depend on earnings delivery, valuations and global capital costs.",
+      "confidence": "low",
+      "alternative": "A stronger global risk-off cycle or domestic earnings disappointment could overwhelm local liquidity support; alternatively, improving earnings breadth could support a more durable advance.",
+      "confirmation": "Upward earnings revisions across sectors, breadth improvement, stable credit conditions and sustained domestic demand.",
+      "invalidation": "Broad earnings downgrades, persistent foreign outflows, deteriorating credit spreads or sustained tightening in financial conditions.",
+      "sourceIds": [
+        "reuters-preview",
+        "financial-express",
+        "reuters-oil"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equities — long-term balance of risks",
+      "status": "estimate",
+      "outlook": "Base case: structurally positive domestic growth can support equities over a year, but realised returns remain sensitive to starting valuations, earnings growth and global rates. No point target is justified by the evidence available in this opening snapshot.",
+      "confidence": "low",
+      "alternative": "A prolonged global rate shock, energy-supply disruption or weaker domestic earnings could lead to subdued or negative price returns; stronger productivity and earnings growth could produce upside.",
+      "confirmation": "Sustained earnings growth, stable inflation and rates, resilient currency and broad-based market participation.",
+      "invalidation": "Persistent inflation, higher-for-longer global rates, worsening external balances or a broad deterioration in corporate profitability.",
+      "sourceIds": [
+        "reuters-preview",
+        "reuters-oil",
+        "financial-express"
+      ]
+    }
+  ],
+  "revisions": []
+}
