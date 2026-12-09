@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as FnoLabRouteImport } from './routes/fno-lab'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as LibraryRouteImport } from './routes/library'
 import { Route as MarketsRouteImport } from './routes/markets'
@@ -34,6 +35,11 @@ import { Route as MarketsArchiveDateTypeRouteImport } from './routes/markets.arc
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FnoLabRoute = FnoLabRouteImport.update({
+  id: '/fno-lab',
+  path: '/fno-lab',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -139,6 +145,7 @@ const MarketsArchiveDateTypeRoute = MarketsArchiveDateTypeRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/fno-lab': typeof FnoLabRoute
   '/contact': typeof ContactRoute
   '/library': typeof LibraryRoute
   '/markets': typeof MarketsRouteWithChildren
@@ -161,6 +168,7 @@ export interface FileRoutesByFullPath {
   '/markets/archive/$date/$type': typeof MarketsArchiveDateTypeRoute
 }
 export interface FileRoutesByTo {
+  '/fno-lab': typeof FnoLabRoute
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
   '/library': typeof LibraryRoute
@@ -183,6 +191,7 @@ export interface FileRoutesByTo {
   '/markets/archive/$date/$type': typeof MarketsArchiveDateTypeRoute
 }
 export interface FileRoutesById {
+  '/fno-lab': typeof FnoLabRoute
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
@@ -210,6 +219,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/fno-lab'
     | '/contact'
     | '/library'
     | '/markets'
@@ -232,6 +242,7 @@ export interface FileRouteTypes {
     | '/markets/archive/$date/$type'
   fileRoutesByTo: FileRoutesByTo
   to:
+    | '/fno-lab'
     | '/'
     | '/contact'
     | '/library'
@@ -253,6 +264,7 @@ export interface FileRouteTypes {
     | '/markets/archive'
     | '/markets/archive/$date/$type'
   id:
+    | '/fno-lab'
     | '__root__'
     | '/'
     | '/contact'
@@ -290,6 +302,7 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   WorkRoute: typeof WorkRoute
   WritingRoute: typeof WritingRoute
+  FnoLabRoute: typeof FnoLabRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -299,6 +312,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fno-lab': {
+      id: '/fno-lab'
+      path: '/fno-lab'
+      fullPath: '/fno-lab'
+      preLoaderRoute: typeof FnoLabRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -484,6 +504,7 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   WorkRoute: WorkRoute,
   WritingRoute: WritingRoute,
+  FnoLabRoute: FnoLabRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
