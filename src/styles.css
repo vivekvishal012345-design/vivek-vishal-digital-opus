@@ -2143,3 +2143,34 @@
     transition: none !important;
   }
 }
+
+
+/* F&O Lab — a focused practice terminal with a distinct, quiet identity. */
+.world-fno-lab {
+  --royal: oklch(0.72 0.15 82);
+  --world-glow: oklch(0.58 0.12 82 / 16%);
+  --world-line: color-mix(in oklab, var(--royal) 24%, var(--border));
+}
+.world-fno-lab::before {
+  background:
+    linear-gradient(var(--world-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--world-line) 1px, transparent 1px),
+    radial-gradient(ellipse at 78% 0%, var(--world-glow), transparent 54%);
+  background-size: 64px 64px, 64px 64px, auto;
+  mask-image: linear-gradient(to bottom, black, transparent 78%);
+  opacity: .22;
+}
+.world-fno-lab .world-artwork { opacity: .12; }
+.world-fno-lab h1, .world-fno-lab h2, .world-fno-lab h3 { font-family: var(--font-sans); letter-spacing: -.045em; }
+.fno-lab { position: relative; }
+.fno-panel { border: 1px solid var(--world-line); background: color-mix(in oklab, var(--surface) 86%, transparent); }
+.fno-scenario { min-height: 112px; border: 1px solid var(--world-line); padding: 16px; background: color-mix(in oklab, var(--surface) 65%, transparent); transition: border-color .2s ease, background .2s ease, transform .2s ease; }
+.fno-scenario:hover { transform: translateY(-2px); border-color: var(--royal); }
+.fno-scenario.is-selected { border-color: var(--royal); background: color-mix(in oklab, var(--royal) 10%, var(--surface)); }
+.fno-icon-button { display: inline-flex; height: 36px; min-width: 36px; align-items: center; justify-content: center; border: 1px solid var(--world-line); padding: 0 10px; font-size: 16px; transition: background .2s ease; }
+.fno-icon-button:hover { background: color-mix(in oklab, var(--royal) 12%, var(--surface)); }
+.fno-play-button { display: inline-flex; height: 36px; align-items: center; gap: 8px; background: var(--royal); color: #101713; padding: 0 14px; font-size: 11px; font-weight: 700; }
+.fno-trade-buy, .fno-trade-sell { border: 1px solid var(--world-line); padding: 10px 14px; font-size: 11px; font-weight: 700; transition: background .2s ease; }
+.fno-trade-buy { background: color-mix(in oklab, #21976d 20%, var(--surface)); color: var(--foreground); }
+.fno-trade-sell { background: color-mix(in oklab, #c65c53 18%, var(--surface)); color: var(--foreground); }
+.fno-trade-buy:hover, .fno-trade-sell:hover { border-color: var(--royal); }
