@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
-import { Activity, BookOpen, ChartCandlestick, CircleHelp, Gauge, Pause, Play, RotateCcw, ShieldCheck, Wallet } from "lucide-react";
+import { BookOpen, ChartCandlestick, CircleHelp, Gauge, Pause, Play, RotateCcw, ShieldCheck, Wallet } from "lucide-react";
 import { SiteChrome } from "@/components/portfolio/SiteChrome";
 
 export const Route = createFileRoute("/fno-lab")({
