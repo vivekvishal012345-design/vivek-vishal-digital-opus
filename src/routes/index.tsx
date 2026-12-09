@@ -6,7 +6,8 @@ import portraitEditorialBase64 from "@/assets/portrait-vivek-editorial.webp.b64?
 import portraitMagazineBase64 from "@/assets/portrait-vivek-magazine.webp.b64?raw";
 
 const sections = [
-  { to: "/markets", label: "Markets Desk", line: "Independent-minded research on Indian markets, macro and risk.", icon: TrendingUp, note: "The research journal", featured: true },\n  { to: "/fno-lab", label: "F&O Lab", line: "Learn derivatives through historical replay and virtual practice.", icon: TrendingUp, note: "Futures & options practice" },
+  { to: "/markets", label: "Markets Desk", line: "Independent-minded research on Indian markets, macro and risk.", icon: TrendingUp, note: "The research journal", featured: true },
+  { to: "/fno-lab", label: "F&O Lab", line: "Learn derivatives through historical replay and virtual practice.", icon: TrendingUp, note: "Futures & options practice" },
   { to: "/writing", label: "Writing", line: "Notes, essays and ideas worth spending time with.", icon: PenLine, note: "Words & observations" },
   { to: "/work", label: "Work", line: "The experience, education and craft behind the work.", icon: BriefcaseBusiness, note: "A professional record" },
   { to: "/projects", label: "Projects", line: "Experiments, tools and things taking shape.", icon: Wrench, note: "Made and making" },
