@@ -2481,3 +2481,13 @@
   .aob-modal-backdrop, .aob-wardrobe-modal { animation: none; }
   .aob-garment { animation: none; }
 }
+
+.aob-add-item-form {
+  margin-top: 18px;
+  border: 1px solid rgb(184 149 99 / 24%);
+  background: rgb(0 0 0 / 12%);
+  padding: 13px;
+}
+.aob-add-item-form .aob-modal-label { margin-bottom: 7px; }
+.aob-add-item-form .aob-modal-input { min-width: 0; }
+.aob-add-item-form .aob-modal-action { min-width: 62px; }
