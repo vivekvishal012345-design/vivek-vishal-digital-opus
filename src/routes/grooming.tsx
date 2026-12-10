@@ -106,7 +106,6 @@ function GroomingWardrobe() {
   const [scene, setScene] = useState("Studio");
   const [mode, setMode] = useState<"2D" | "3D">("2D");
   const [activeView, setActiveView] = useState("Cabinet");
-  const [activeCategory, setActiveCategory] = useState("uppers");
   const [upper, setUpper] = useState<Piece | null>(findPiece("leather-jacket"));
   const [lower, setLower] = useState<Piece | null>(findPiece("charcoal-trousers"));
   const [shoe, setShoe] = useState<Piece | null>(findPiece("black-derby"));
@@ -248,11 +247,6 @@ function GroomingWardrobe() {
 
   const currentLook: Outfit = { id: "current", name: "Current look", upper, lower, shoe, bag, accessories };
   const ownedCount = owned.length;
-  const itemList = useMemo(() => {
-    if (activeCategory === "accessories") return accessoryGroups.flatMap((group) => group.items.map((item) => ({ ...item, group: group.label }))).filter((item) => owned.includes(item.id));
-    return (pieces[activeCategory] ?? []).filter((item) => owned.includes(item.id));
-  }, [activeCategory, owned]);
-
   const selectPiece = (piece: Piece) => {
     if (piece.category === "uppers") setUpper(piece);
     else if (piece.category === "lowers") setLower(piece);
