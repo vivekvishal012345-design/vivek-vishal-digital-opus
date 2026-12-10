@@ -3,10 +3,10 @@
   "date": "2026-12-10",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-10T17:55:00+05:30",
-  "generatedAt": "2026-12-10T17:57:08+05:30",
+  "generatedAt": "2026-12-10T18:16:00+05:30",
   "provisional": true,
   "session": {
-    "status": "closed",
+    "status": "open",
     "note": "Thursday 10 Dec 2026 cash session completed. Index closes 15:30 IST; NSE statistics updated 16:00 IST. Cross-asset observations are asynchronous; stale data retain true dates.",
     "calendarSourceId": "nse",
     "checkedAt": "2026-12-10T17:57:08+05:30"
@@ -559,5 +559,10 @@
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-10T18:16:00+05:30",
+      "note": "Correction: session.status now records that an Indian trading session occurred; the session itself is completed. The previous closed value incorrectly invoked the no-session validation rule and blocked publication. Market observations and report date are unchanged."
+    }
+  ]
 }
