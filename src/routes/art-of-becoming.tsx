@@ -87,7 +87,7 @@ function ArtOfBecoming() {
   const saveReflection = () => setSavedReflection(reflection.trim());
 
   return <SiteChrome>
-    <main className="aob mx-auto max-w-[1440px] px-4 pb-20 sm:px-7 lg:px-12">
+    <div className="aob mx-auto max-w-[1440px] px-4 pb-20 sm:px-7 lg:px-12">
       <header className="aob-masthead relative overflow-hidden pt-28 sm:pt-36">
         <div className="aob-grain" aria-hidden="true" />
         <div className="relative z-10 flex items-center justify-between border-y border-[#b9a98e]/35 py-3 text-[9px] uppercase tracking-[.22em] text-[#c8b99e] sm:text-[10px]">
@@ -162,6 +162,6 @@ function ArtOfBecoming() {
 
       <section className="aob-closing mt-16 overflow-hidden p-6 sm:mt-24 sm:p-12"><div className="relative z-10 max-w-3xl"><p className="aob-kicker">A note to self</p><h2 className="mt-5 font-display text-4xl leading-[1.03] tracking-[-.05em] text-[#f0e8db] sm:text-6xl">The goal is not to look like a finished person.</h2><p className="mt-5 max-w-xl font-display text-xl italic leading-relaxed text-[#d1b487]">It is to keep becoming someone whose actions, knowledge and presence are worth trusting.</p><a href="#the-practice" className="mt-8 inline-flex items-center gap-2 text-[9px] font-semibold uppercase tracking-[.18em] text-[#f0e8db]">Return to the practice <ArrowUpRight className="h-4 w-4"/></a></div></section>
       <p className="mt-5 text-center text-[9px] uppercase tracking-[.17em] text-muted-foreground">The Art of Becoming · A living project by Vivek Vishal</p>
-    </main>
+    </div>
   </SiteChrome>;
 }
