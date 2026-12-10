@@ -8,6 +8,7 @@ import { WorldArtwork } from "./WorldArtwork";
 function worldFor(pathname: string) {
   if (pathname.startsWith("/markets")) return "markets";
   if (pathname.startsWith("/fno-lab")) return "fno-lab";
+  if (pathname.startsWith("/art-of-becoming")) return "art-of-becoming";
   if (pathname.startsWith("/writing")) return "writing";
   if (pathname.startsWith("/library")) return "library";
   if (pathname.startsWith("/photography")) return "photography";
