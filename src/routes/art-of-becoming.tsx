@@ -43,7 +43,6 @@ const principles = [
   ["Stay a student", "Expertise should deepen curiosity, not end it."],
 ];
 
-const wardrobePlans=[{id:"01",name:"The Foundation",mood:"A versatile everyday wardrobe",description:"A restrained starting point built around fit, repeatability and easy combinations. Start with what you own; fill genuine gaps only.",items:["White or light-blue Oxford shirt","Well-fitting dark navy or charcoal trousers","Neutral chinos","Dark, well-fitting jeans","Clean minimal everyday sneakers","Brown or black leather shoes","A versatile belt matching your shoes","One simple layer: overshirt, knit or jacket"]},{id:"02",name:"The Relaxed Classic",mood:"Comfort with considered detail",description:"A relaxed daily uniform with softer fabrics, practical layers and understated footwear without looking careless.",items:["Two plain, well-fitting crew-neck T-shirts","One textured polo or casual shirt","Relaxed but tailored chinos","Dark straight-leg jeans","Clean low-profile sneakers","Suede or leather casual shoes","Lightweight overshirt","One weather-appropriate outer layer"]},{id:"03",name:"The Refined Wardrobe",mood:"Polished work and occasion dressing",description:"A formal capsule for professional settings, dinners and occasions. Buy slowly and prioritise alterations and construction.",items:["White formal shirt","Blue formal shirt","Charcoal or navy tailored trousers","Unstructured blazer","Dark leather formal shoes","Classic leather belt","Simple watch","Subtle pocket square or tie when appropriate"]}];
 const archetypeTeasers=[["The Classicist","Timeless shapes, restrained colours and pieces that age well."],["The Modern Minimalist","Simplicity, clean lines, versatility and low visual noise."],["The Creative Individualist","Colour, texture and distinctive details as personal expression."],["The Contemporary Professional","Polish, practicality and context-aware presentation."]];
 
 
@@ -98,8 +97,9 @@ const storageKey = "vv-art-of-becoming-v1";
 
 function ArtOfBecoming() {
   const [activePillar, setActivePillar] = useState("gentleman");
-  const [activeWardrobe,setActiveWardrobe]=useState("01");
-  const [ownedWardrobeItems,setOwnedWardrobeItems]=useState<string[]>([]);\n  const [activeFamily,setActiveFamily]=useState("black");\n  const [activeCategory,setActiveCategory]=useState("shirts");
+  const [ownedWardrobeItems,setOwnedWardrobeItems]=useState<string[]>([]);
+  const [activeFamily,setActiveFamily]=useState("black");
+  const [activeCategory,setActiveCategory]=useState("shirts");
   const [completed, setCompleted] = useState<string[]>([]);
   const [reflection, setReflection] = useState("");
   const [savedReflection, setSavedReflection] = useState("");
@@ -218,7 +218,7 @@ function ArtOfBecoming() {
    <div className="mt-5 h-1.5 overflow-hidden bg-black/10"><motion.div className="h-full" style={{backgroundColor:family.accent}} initial={false} animate={{width:pct+"%"}} transition={{duration:.45}}/></div>
    <p className="mt-2 text-[9px] uppercase tracking-[.14em] text-muted-foreground">{pct}% assembled · {items.length-owned} pieces left to explore · No points, no streaks, no pressure</p>
    <div className="mt-7 grid gap-4 lg:grid-cols-[1.15fr_.85fr]">
-    <div className="aob-cabinet" style={{["--cabinet-tone" as string]:family.tone,["--cabinet-accent" as string]:family.accent}}>
+    <div className="aob-cabinet" style={{backgroundColor:family.tone}}>
      <div className="aob-cabinet-top"><span>YOUR PERSONAL WARDROBE</span><span>COLLECTION {family.id.toUpperCase()}</span></div>
      <div className="aob-cabinet-grid">
       <div className="aob-cabinet-rail"><div className="aob-cabinet-label">01 / CLOTHING RAIL</div><div className="aob-hanger-row">{family.categories.filter(entry=>["shirts","tops","layers","clothing"].includes(entry.id)).flatMap(entry=>entry.items.slice(0,5)).slice(0,8).map((item,index)=><div key={item} className="aob-hanger" title={item}><span className="aob-hanger-hook"/><span className={"aob-garment garment-"+(index%5)}/><span className="aob-garment-name">{item}</span></div>)}</div></div>
