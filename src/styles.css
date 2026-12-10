@@ -2557,3 +2557,33 @@
 @media (prefers-reduced-motion: reduce) {
   .aob-garment { animation: none !important; }
 }
+
+
+/* Empty category catalogue state for pre-launch affiliate testing. */
+.aob-empty-catalogue {
+  min-height: 190px;
+  margin-top: 18px;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 10px;
+  border: 1px dashed rgba(190,160,112,.32);
+  background: linear-gradient(145deg, rgba(255,255,255,.025), rgba(0,0,0,.12));
+  color: #c9c1b3;
+  text-align: center;
+  font-size: 12px;
+}
+.aob-empty-catalogue-mark {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid rgba(190,160,112,.38);
+  border-radius: 50%;
+  color: #c6a879;
+  font-family: Georgia, serif;
+}
+.aob-modal-input:disabled {
+  cursor: not-allowed;
+  opacity: .48;
+}
