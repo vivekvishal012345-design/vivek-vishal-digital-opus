@@ -43,10 +43,12 @@ const principles = [
   ["Stay a student", "Expertise should deepen curiosity, not end it."],
 ];
 
-const storageKey = "vv-art-of-becoming-v1";
+const wardrobePlans=[{id:"01",name:"The Foundation",mood:"A versatile everyday wardrobe",description:"A restrained starting point built around fit, repeatability and easy combinations. Start with what you own; fill genuine gaps only.",items:["White or light-blue Oxford shirt","Well-fitting dark navy or charcoal trousers","Neutral chinos","Dark, well-fitting jeans","Clean minimal everyday sneakers","Brown or black leather shoes","A versatile belt matching your shoes","One simple layer: overshirt, knit or jacket"]},{id:"02",name:"The Relaxed Classic",mood:"Comfort with considered detail",description:"A relaxed daily uniform with softer fabrics, practical layers and understated footwear without looking careless.",items:["Two plain, well-fitting crew-neck T-shirts","One textured polo or casual shirt","Relaxed but tailored chinos","Dark straight-leg jeans","Clean low-profile sneakers","Suede or leather casual shoes","Lightweight overshirt","One weather-appropriate outer layer"]},{id:"03",name:"The Refined Wardrobe",mood:"Polished work and occasion dressing",description:"A formal capsule for professional settings, dinners and occasions. Buy slowly and prioritise alterations and construction.",items:["White formal shirt","Blue formal shirt","Charcoal or navy tailored trousers","Unstructured blazer","Dark leather formal shoes","Classic leather belt","Simple watch","Subtle pocket square or tie when appropriate"]}];
+const archetypeTeasers=[["The Classicist","Timeless shapes, restrained colours and pieces that age well."],["The Modern Minimalist","Simplicity, clean lines, versatility and low visual noise."],["The Creative Individualist","Colour, texture and distinctive details as personal expression."],["The Contemporary Professional","Polish, practicality and context-aware presentation."]];
+\nconst storageKey = "vv-art-of-becoming-v1";
 
 function ArtOfBecoming() {
-  const [activePillar, setActivePillar] = useState("gentleman");
+  const [activePillar, setActivePillar] = useState("gentleman");\n  const [activeWardrobe,setActiveWardrobe]=useState("01");\n  const [ownedWardrobeItems,setOwnedWardrobeItems]=useState<string[]>([]);
   const [completed, setCompleted] = useState<string[]>([]);
   const [reflection, setReflection] = useState("");
   const [savedReflection, setSavedReflection] = useState("");
@@ -58,8 +60,8 @@ function ArtOfBecoming() {
     try {
       const saved = window.localStorage.getItem(storageKey);
       if (saved) {
-        const parsed = JSON.parse(saved) as { completed?: string[]; reflection?: string };
-        setCompleted(Array.isArray(parsed.completed) ? parsed.completed : []);
+        const parsed = JSON.parse(saved) as { completed?: string[]; reflection?: string; ownedWardrobeItems?: string[] };
+        setCompleted(Array.isArray(parsed.completed) ? parsed.completed : []);\n        setOwnedWardrobeItems(Array.isArray(parsed.ownedWardrobeItems)?parsed.ownedWardrobeItems:[]);
         setSavedReflection(typeof parsed.reflection === "string" ? parsed.reflection : "");
         setReflection(typeof parsed.reflection === "string" ? parsed.reflection : "");
       }
@@ -72,11 +74,11 @@ function ArtOfBecoming() {
   useEffect(() => {
     if (!hydrated) return;
     try {
-      window.localStorage.setItem(storageKey, JSON.stringify({ completed, reflection: savedReflection }));
+      window.localStorage.setItem(storageKey, JSON.stringify({ completed, reflection: savedReflection, ownedWardrobeItems }));
     } catch {
       // The tracker remains usable for this visit if browser storage is unavailable.
     }
-  }, [completed, savedReflection, hydrated]);
+  }, [completed, savedReflection, ownedWardrobeItems, hydrated]);
 
   const selected = pillars.find((p) => p.id === activePillar) ?? pillars[0];
   const totalPractices = pillars.reduce((sum, p) => sum + p.practices.length, 0);
@@ -155,8 +157,20 @@ function ArtOfBecoming() {
         {filteredLessons.length === 0 && <p className="border border-dashed border-[#a58b64]/40 p-8 text-center text-sm text-muted-foreground">No film ideas match that search. Try another phrase.</p>}
       </section>
 
-      <section className="aob-section pt-16 sm:pt-24">
-        <div className="aob-section-heading"><div><p className="aob-kicker">04 / The code</p><h2 className="aob-heading">Principles for<br/><em>the long game.</em></h2></div><p className="max-w-sm text-sm leading-7 text-muted-foreground">A working philosophy, open to revision. These principles should shape the process, not become slogans.</p></div>
+      <section id="the-collection" className="aob-section pt-16 sm:pt-24">
+<div className="aob-section-heading"><div><p className="aob-kicker">04 / The considered collection</p><h2 className="aob-heading">A wardrobe with<br/><em>a point of view.</em></h2></div><p className="max-w-sm text-sm leading-7 text-muted-foreground">Starting frameworks, not shopping orders. Choose one, combine two, or build your own. Understand what you need before spending money.</p></div>
+<div className="mt-8 grid gap-3 md:grid-cols-3">{wardrobePlans.map(plan=><button key={plan.id} type="button" onClick={()=>setActiveWardrobe(plan.id)} aria-pressed={activeWardrobe===plan.id} className={"aob-pillar-card text-left "+(activeWardrobe===plan.id?"is-active":"")}><span className="font-mono text-[9px] tracking-[.18em] text-[#a58b64]">WARDROBE {plan.id}</span><h3 className="mt-5 font-display text-2xl">{plan.name}</h3><p className="mt-2 text-[9px] font-semibold uppercase tracking-[.13em] text-[#a58b64]">{plan.mood}</p><p className="mt-4 text-xs leading-6 text-muted-foreground">{plan.description}</p><span className="mt-5 inline-flex items-center gap-2 text-[9px] uppercase tracking-[.16em] text-[#a58b64]">Explore <ChevronRight className="h-3.5 w-3.5"/></span></button>)}</div>
+{wardrobePlans.filter(plan=>plan.id===activeWardrobe).map(plan=><div key={plan.id} className="aob-detail mt-5 grid gap-7 p-5 sm:p-8 lg:grid-cols-[.8fr_1.2fr]"><div><p className="aob-kicker">Your selected starting point</p><h3 className="mt-4 font-display text-3xl">{plan.name}</h3><p className="mt-4 text-sm leading-7 text-muted-foreground">{plan.description}</p><p className="mt-5 text-xs leading-6 text-muted-foreground">Tick what you already own. Your checklist is saved locally in this browser on this device. You can combine items from different wardrobes.</p><div className="mt-5 flex items-end gap-2"><strong className="font-display text-4xl text-[#a58b64]">{plan.items.filter(item=>ownedWardrobeItems.includes(item)).length}/{plan.items.length}</strong><span className="pb-1 text-[9px] uppercase tracking-[.15em] text-muted-foreground">items already owned</span></div></div><div><div className="flex items-center justify-between border-b border-[#a58b64]/25 pb-3"><p className="aob-kicker">The wardrobe checklist</p><span className="text-[9px] text-muted-foreground">No purchase required</span></div><div className="mt-2 space-y-1">{plan.items.map(item=><label key={item} className="aob-check-row"><input type="checkbox" checked={ownedWardrobeItems.includes(item)} onChange={()=>setOwnedWardrobeItems(old=>old.includes(item)?old.filter(entry=>entry!==item):[...old,item])}/><span className={ownedWardrobeItems.includes(item)?"is-done":""}>{item}</span><Check className="h-4 w-4 text-[#a58b64]"/></label>)}</div></div></div>)}
+<div className="mt-6 border border-[#a58b64]/30 bg-[#e9e1d4] p-5 text-[#292a25] sm:p-7"><p className="text-[9px] font-semibold uppercase tracking-[.18em] text-[#90734e]">Our buying promise</p><h3 className="mt-3 font-display text-2xl sm:text-3xl">Useful advice first. Buying links second.</h3><p className="mt-3 max-w-3xl text-sm leading-7 text-[#5d5a50]">Each future recommendation will explain why it earns a place, what to check and what alternatives exist. Links may be affiliate links: the seller may pay this publication a commission at no additional charge to you. You remain free to shop elsewhere. Prices, availability and seller terms can change, so every link must be checked before publication.</p><p className="mt-3 text-[9px] uppercase tracking-[.13em] text-[#90734e]">No obligation to buy · Clear disclosures · Alternatives where practical</p></div>
+</section>
+<section id="style-archetypes" className="aob-section pt-16 sm:pt-24">
+<div className="aob-section-heading"><div><p className="aob-kicker">05 / Personal expression</p><h2 className="aob-heading">Find your own<br/><em>style language.</em></h2></div><p className="max-w-sm text-sm leading-7 text-muted-foreground">Archetypes will be a reflective styling tool, not a psychological diagnosis or fixed label. Preferences, context, comfort and practical needs guide the result.</p></div>
+<div className="mt-8 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">{archetypeTeasers.map(([name,description],index)=><article key={name} className="aob-film-card"><span className="font-mono text-[9px] tracking-[.18em] text-[#a58b64]">STYLE STUDY / 0{index+1}</span><h3 className="mt-5 font-display text-2xl">{name}</h3><p className="mt-3 text-xs leading-6 text-muted-foreground">{description}</p></article>)}</div>
+<div className="mt-5 border border-[#a58b64]/35 p-5 sm:p-7"><p className="aob-kicker">Planned interactive guide</p><p className="mt-3 max-w-3xl text-sm leading-7 text-muted-foreground">A future assessment will consider style preferences, daily environment, budget, fit priorities, grooming preferences and the image a person wants to communicate. Guidance will focus on fit, proportion, colour, hairstyle, eyewear and grooming — never ranking people's worth or treating one body type as ideal.</p><span className="mt-4 inline-flex items-center gap-2 text-[9px] uppercase tracking-[.15em] text-[#a58b64]">In development <ArrowUpRight className="h-3.5 w-3.5"/></span></div>
+</section>
+
+<section className="aob-section pt-16 sm:pt-24">
+        <div className="aob-section-heading"><div><p className="aob-kicker">06 / The code</p><h2 className="aob-heading">Principles for<br/><em>the long game.</em></h2></div><p className="max-w-sm text-sm leading-7 text-muted-foreground">A working philosophy, open to revision. These principles should shape the process, not become slogans.</p></div>
         <div className="mt-7 grid gap-0 border-y border-[#a58b64]/35 md:grid-cols-2">{principles.map(([title, description], index) => <article key={title} className={"aob-principle " + (index === 4 ? "md:col-span-2" : "")}><span className="font-mono text-[9px] text-[#a58b64]">0{index + 1}</span><div><h3 className="font-display text-xl sm:text-2xl">{title}</h3><p className="mt-2 max-w-lg text-xs leading-6 text-muted-foreground">{description}</p></div></article>)}</div>
       </section>
 
