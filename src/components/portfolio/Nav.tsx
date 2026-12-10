@@ -7,6 +7,7 @@ import { useTheme } from "@/hooks/use-theme";
 export const navLinks = [
   { to: "/", label: "Home" },
   { to: "/markets", label: "Markets Desk" },
+  { to: "/fno-lab", label: "F&O Lab" },
   { to: "/writing", label: "Writing" },
   { to: "/work", label: "Work" },
   { to: "/library", label: "The Library" },
@@ -17,7 +18,7 @@ export const navLinks = [
   { to: "/contact", label: "Correspondence" },
 ] as const;
 
-const primaryLinks = ["/", "/markets", "/writing", "/work"];
+const primaryLinks = ["/", "/markets", "/fno-lab", "/writing", "/work"];
 
 export function Nav() {
   const { theme, toggle, mounted } = useTheme();
@@ -57,6 +58,7 @@ export function Nav() {
   const isMarketsWorld = pathname.startsWith("/markets");
   const worldIdentity = (() => {
     if (pathname.startsWith("/markets")) return { name: "Intelligence Terminal", index: "01", mode: "Research" };
+    if (pathname.startsWith("/fno-lab")) return { name: "F&O Lab", index: "02", mode: "Practice" };
     if (pathname.startsWith("/writing")) return { name: "The Notebook", index: "02", mode: "Editorial" };
     if (pathname.startsWith("/work")) return { name: "Professional Studio", index: "03", mode: "Career" };
     if (pathname.startsWith("/library")) return { name: "The Reading Room", index: "04", mode: "Archive" };
@@ -68,9 +70,9 @@ export function Nav() {
     return { name: "Personal Index", index: "00", mode: "Home" };
   })();
   const worldOrder: Record<string, string> = {
-    "/": "00", "/markets": "01", "/writing": "02", "/work": "03",
-    "/library": "04", "/photography": "05", "/projects": "06",
-    "/now": "07", "/principles": "08", "/contact": "09",
+    "/": "00", "/markets": "01", "/fno-lab": "02", "/writing": "03", "/work": "04",
+    "/library": "05", "/photography": "06", "/projects": "07",
+    "/now": "08", "/principles": "09", "/contact": "10",
   };
   const isActive = (to: string) =>
     to === "/" ? pathname === "/" : pathname === to || pathname.startsWith(to + "/");

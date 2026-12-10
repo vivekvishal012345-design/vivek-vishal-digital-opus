@@ -19,6 +19,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/principles", priority: "0.6" },
           { path: "/contact", priority: "0.7" },
           { path: "/markets", priority: "0.8" },
+          { path: "/fno-lab", priority: "0.8" },
           { path: "/markets/opening-brief", priority: "0.8" },
           { path: "/markets/market-review", priority: "0.8" },
           { path: "/markets/archive", priority: "0.6" },
