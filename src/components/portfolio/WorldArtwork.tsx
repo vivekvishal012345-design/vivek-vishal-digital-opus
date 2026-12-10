@@ -8,6 +8,7 @@ export function WorldArtwork({ world }: WorldArtworkProps) {
   const spin = reduceMotion ? {} : { rotate: 360 };
   const line = { initial: { pathLength: 0, opacity: 0 }, animate: { pathLength: 1, opacity: 1 } };
   const paths: Record<string, string[]> = {
+    "art-of-becoming": ["M250 72 C348 72 428 152 428 250 C428 348 348 428 250 428 C152 428 72 348 72 250 C72 152 152 72 250 72 Z", "M250 115 C325 115 385 175 385 250 C385 325 325 385 250 385 C175 385 115 325 115 250 C115 175 175 115 250 115 Z", "M250 72 V115 M428 250 H385 M250 428 V385 M72 250 H115", "M250 250 L250 178 M250 250 L310 290"],
     "fno-lab": ["M90 330 V210 H150 V330 M190 290 V145 H250 V290 M290 245 V90 H350 V245", "M65 360 H435", "M120 165 H120 M220 100 H220 M320 55 H320"],
     markets: ["M72 250 L145 214 L208 228 L274 145 L337 168 L420 72", "M72 286 H430", "M72 72 V286"],
     writing: ["M250 250 C130 240 130 95 250 82 C380 68 420 225 310 292 C200 360 95 280 110 170", "M250 250 C205 205 220 150 265 145 C320 140 340 205 300 230"],
