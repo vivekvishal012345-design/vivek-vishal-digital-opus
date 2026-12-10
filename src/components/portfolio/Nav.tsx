@@ -8,6 +8,8 @@ export const navLinks = [
   { to: "/", label: "Home" },
   { to: "/markets", label: "Markets Desk" },
   { to: "/fno-lab", label: "F&O Lab" },
+  { to: "/fno-lab/learn", label: "F&O Academy" },
+  { to: "/fno-lab/strategies", label: "F&O Strategy Library" },
   { to: "/art-of-becoming", label: "The Art of Becoming" },
   { to: "/writing", label: "Writing" },
   { to: "/work", label: "Work" },
