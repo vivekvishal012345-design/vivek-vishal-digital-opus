@@ -144,3 +144,32 @@ The wardrobe is not the only entry point. The product has three connected destin
 - Use secure authentication and database row-level security for personal inventory. Keep private member data separate from public catalogue data and affiliate analytics.
 - Do not expose service-role keys in client code. Before accounts launch, provide clear consent, export and deletion controls and privacy-by-default behaviour.
 - The current PR is a front-end/product prototype only; real affiliate catalogue ingestion, merchant verification, secure member accounts, cross-device sync and production recommendation services remain future implementation work.
+
+
+## Wardrobe AI — visual identity, modal behaviour and performance
+
+### Visual direction
+- The wardrobe experience should evoke the tactile, focused feeling of 2005–2010-era Flash dress-up, room-organisation and inventory games, reinterpreted as a refined, modern professional product.
+- Preserve the cabinet metaphor: visible rails, shelves, drawers, compartments, item thumbnails and a clear sense of selecting objects from a personal collection.
+- Keep the aesthetic restrained and mature: considered materials, subtle depth, warm cabinet interior, understated typography and crisp item illustrations. Nostalgia is in the interaction model and composition, not childish colours, loud effects or novelty UI.
+- Animation must be minimal, professional and almost unnoticeable: short opacity transitions, slight drawer/panel movement and subtle hover/focus feedback. No bouncing, spinning, parallax, constant motion, excessive transitions or sound effects. Respect reduced-motion preferences.
+
+### Single-window interaction model
+- There is exactly one active modal/pop-up at a time across desktop and mobile.
+- Opening a new category, product detail, collection or wardrobe action replaces/closes the current modal. Never stack modal windows or show multiple floating pop-ups.
+- When a modal opens, dim and softly blur the rest of the page/wardrobe behind it. Keep the underlying context recognisable.
+- Modal surfaces should visually belong to the wardrobe: cabinet-inspired frame, material texture used sparingly, restrained border/shadow, clear hierarchy and readable content.
+- Desktop: a centred, appropriately sized dialog with internal scrolling when necessary.
+- Mobile: a near-full-screen sheet/dialog with safe-area spacing, clear close affordance and internal scrolling. Keep the same one-modal-at-a-time rule.
+- Support close button, Escape key on desktop and backdrop dismissal where safe. Avoid accidental dismissal when a user has unsaved edits; confirm or preserve draft state where appropriate.
+- Manage focus correctly: move focus into the dialog, keep keyboard focus inside while open, return focus to the invoking control on close, and provide accessible labels and roles.
+
+### Performance and efficiency
+- The interface must remain responsive with many wardrobes and a large catalogue. The user's mention of 50 tabs means the design should tolerate 50 wardrobe/category contexts being available without rendering 50 full interactive views simultaneously.
+- Render only the active wardrobe and active modal contents. Keep inactive wardrobes as lightweight data, not mounted DOM trees or running animation components.
+- Use lazy loading for images and catalogue sections; virtualise long product/item lists where needed; paginate or incrementally load large catalogues.
+- Avoid polling, continuous animation loops, expensive blur/filter layers over large areas, unnecessary global state updates and repeated full-catalogue scans on every interaction.
+- Use CSS transitions and transform/opacity for small UI effects; keep motion off the main thread where possible. Respect reduced-motion settings.
+- Keep data access and filtering indexed/efficient; memoise derived results only where profiling shows value. Avoid premature complexity.
+- Measure on mid-range mobile devices as well as desktop. Set performance budgets and test opening/switching/closing wardrobes, searching, filtering and scrolling large collections.
+- The intended experience is instant-feeling and stable, not a benchmark promise: verify with profiling and real-device testing before claiming it can handle a particular scale.
