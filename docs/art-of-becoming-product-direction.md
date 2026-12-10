@@ -185,3 +185,11 @@ The wardrobe is not the only entry point. The product has three connected destin
 - Catalogue panels currently contain starter category ideas only. There are no verified products, live search results, affiliate URLs, seller integrations, product availability feeds or affiliate tracking yet.
 - The recommendation engine is specified but not yet implemented as a live product-matching service. Current prototype does not claim to algorithmically rank products or guarantee wardrobe compatibility.
 - Current experience is a front-end prototype under PR #20. It has not been merged or deployed to production. Backend accounts, cross-device sync, catalogue administration, merchant verification and production performance profiling remain future work.
+
+
+## Personal wardrobe inventory extension (10 Dec 2026)
+- Visitors can add their own named items to a wardrobe/category, in addition to the starter category ideas. This supports items purchased elsewhere and items not represented in a preset list.
+- Custom entries can be marked owned or saved, appear in the consolidated My Collection overview, and can be deleted from the category panel.
+- Wardrobe progress totals include custom entries as well as starter items. Custom wardrobe deletion also removes its local inventory entries and related owned/saved states.
+- The prototype currently limits custom item entries to 500 per browser profile to protect the local-storage experience. This is a prototype guardrail, not the future database schema limit.
+- All such information remains in browser localStorage. It is not synced, backed up to an account, or stored on the server.
