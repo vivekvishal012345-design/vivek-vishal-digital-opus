@@ -68,3 +68,17 @@ Each department should combine the founder's example with a visitor implementati
 - Archetype section is a clearly labelled preview, not a functioning assessment.
 - Product links are intentionally absent until actual products and sellers can be researched and verified.
 - Authentication, server database, member accounts, payments and public community features are not implemented.
+
+
+## Interactive wardrobe cabinet
+The wardrobe is a visual, cabinet-like experience rather than a points game.
+- Visualise a full cabinet with a large clothing rail, lower shoe storage, side accessory compartments and a separate bag/carry compartment.
+- Animate garments subtly on hangers; respect reduced-motion preferences.
+- Families begin with Black Leather, Brown Leather, Tan & Light Leather, Nylon & Technical, School & Student, and Sports & Active.
+- Within each family, organise items into meaningful compartments such as shirts/tops, trousers, coats/jackets, shoes, accessories, bags/carry and activity-specific essentials.
+- Each item has a simple owned/added marker. Marking an item increases a transparent "pieces in your wardrobe" count and fills the progress indicator. No points, coins, streaks, badges, artificial rewards or purchase pressure.
+- Visitors can switch between families and categories; the same item can be independently selected in each family. In a future signed-in version, these selections belong to the member's account and synchronise across devices.
+- The cabinet illustration is a visual preview of the selected wardrobe family; the item inventory remains the source of truth.
+- The first black collection should demonstrate black leather shoes + black leather belt + an appropriate work bag, while teaching when a briefcase, messenger/side bag or backpack is practical.
+- Brown and tan collections should teach tonal coordination rather than insist on identical leather dye shades.
+- Nylon/technical, school/student and sports collections must be treated as purpose-built categories, not forced into formal leather rules.
