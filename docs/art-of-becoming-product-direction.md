@@ -173,3 +173,15 @@ The wardrobe is not the only entry point. The product has three connected destin
 - Keep data access and filtering indexed/efficient; memoise derived results only where profiling shows value. Avoid premature complexity.
 - Measure on mid-range mobile devices as well as desktop. Set performance budgets and test opening/switching/closing wardrobes, searching, filtering and scrolling large collections.
 - The intended experience is instant-feeling and stable, not a benchmark promise: verify with profiling and real-device testing before claiming it can handle a particular scale.
+
+
+## Current front-end prototype status (10 Dec 2026)
+- The cabinet prototype now supports six starter wardrobe templates and up to 25 total wardrobes in the current browser-local experience. Visitors can create a custom-named wardrobe from a starter structure and delete custom wardrobes.
+- Category compartments open one wardrobe-styled modal at a time. The background is dimmed and blurred; dialogs support close button, backdrop dismissal, Escape, focus containment/return and mobile near-full-screen layout.
+- Category modals separate explicitly owned items from saved ideas. Visitors can switch to the category catalogue/idea view without stacking a second modal.
+- Explore has an independent category entry point, with an optional path to continue using a selected wardrobe.
+- My Collection provides an overview of owned and saved items across the wardrobes.
+- These selections and custom wardrobes are saved in localStorage on the current browser/device. They do not sync across devices, are not an account, and can be lost if browser storage is cleared.
+- Catalogue panels currently contain starter category ideas only. There are no verified products, live search results, affiliate URLs, seller integrations, product availability feeds or affiliate tracking yet.
+- The recommendation engine is specified but not yet implemented as a live product-matching service. Current prototype does not claim to algorithmically rank products or guarantee wardrobe compatibility.
+- Current experience is a front-end prototype under PR #20. It has not been merged or deployed to production. Backend accounts, cross-device sync, catalogue administration, merchant verification and production performance profiling remain future work.
