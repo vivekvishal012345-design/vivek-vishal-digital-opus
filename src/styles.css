@@ -2491,3 +2491,69 @@
 .aob-add-item-form .aob-modal-label { margin-bottom: 7px; }
 .aob-add-item-form .aob-modal-input { min-width: 0; }
 .aob-add-item-form .aob-modal-action { min-width: 62px; }
+
+
+/* Cabinet atelier refinement — tactile materials, clearer compartments, quieter motion. */
+.aob-cabinet {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid rgba(190, 160, 112, .48);
+  border-radius: 5px;
+  background:
+    linear-gradient(90deg, rgba(10,12,11,.52), transparent 8%, transparent 92%, rgba(10,12,11,.42)),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.018) 0 1px, transparent 1px 5px),
+    linear-gradient(145deg, #514234 0%, #302820 34%, #211e19 100%);
+  box-shadow: inset 0 0 0 7px rgba(12,12,10,.28), inset 0 0 34px rgba(0,0,0,.5), 0 20px 45px rgba(0,0,0,.22);
+}
+.aob-cabinet::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  z-index: -1;
+  border: 1px solid rgba(219,190,145,.28);
+  pointer-events: none;
+}
+.aob-cabinet-rail {
+  background: linear-gradient(180deg, rgba(225,207,171,.95), #8f7653 45%, #4c3d2c 100%);
+  box-shadow: 0 2px 5px rgba(0,0,0,.45), 0 0 0 1px rgba(18,16,13,.7);
+}
+.aob-garment {
+  filter: drop-shadow(0 5px 4px rgba(0,0,0,.3));
+  transform-origin: 50% 0;
+  animation: aob-garment-rest 7s ease-in-out infinite;
+}
+.aob-garment:nth-child(2n) { animation-delay: -2.2s; }
+.aob-garment:nth-child(3n) { animation-delay: -4.1s; }
+@keyframes aob-garment-rest {
+  0%, 100% { transform: rotate(-.35deg) translateY(0); }
+  50% { transform: rotate(.35deg) translateY(1px); }
+}
+.aob-cabinet-side, .aob-cabinet-shoes, .aob-cabinet-bags {
+  background: linear-gradient(145deg, rgba(13,14,12,.28), rgba(0,0,0,.12));
+  border-color: rgba(208,180,137,.24);
+  box-shadow: inset 0 1px rgba(255,255,255,.035), inset 0 -8px 16px rgba(0,0,0,.12);
+}
+.aob-accessory-slot, .aob-shoe-slot, .aob-bag-slot {
+  border: 1px solid rgba(211,185,147,.17);
+  background: linear-gradient(145deg, rgba(232,214,184,.075), rgba(8,9,8,.12));
+  border-radius: 3px;
+}
+.aob-accessory-symbol, .aob-shoe-shape, .aob-bag-shape {
+  color: #d2b487;
+  text-shadow: 0 2px 5px rgba(0,0,0,.55);
+}
+.aob-cabinet-foot {
+  border-top: 1px solid rgba(214,185,142,.28);
+  background: rgba(10,11,9,.35);
+}
+.aob-wardrobe-modal {
+  border: 1px solid rgba(190,160,112,.55);
+  background:
+    repeating-linear-gradient(0deg, rgba(255,255,255,.012) 0 1px, transparent 1px 4px),
+    linear-gradient(145deg, #24231f, #171916 72%);
+  box-shadow: 0 28px 90px rgba(0,0,0,.62), inset 0 0 0 5px rgba(192,160,112,.045);
+}
+@media (prefers-reduced-motion: reduce) {
+  .aob-garment { animation: none !important; }
+}
