@@ -72,9 +72,19 @@ function FnoLab() {
     setPositions((old) => [...old, { label: String(selected.strike) + " " + side, qty: direction === "BUY" ? 1 : -1, entry: premium, current: premium }]);
     setBalance((old) => old + (direction === "BUY" ? -premium : premium));
   };
-  const chartPoints = prices.slice(0, step + 1).map((p, i) => {
-    const min = Math.min(...prices) - 30, max = Math.max(...prices) + 30;
-    return (i / (prices.length - 1) * 760) + "," + (210 - (p - min) / (max - min) * 180);
+  const closePosition = (index: number) => {
+    const position = positions[index];
+    if (!position) return;
+    setBalance((old) => old + position.current * position.qty);
+    setPositions((old) => old.filter((_, i) => i !== index));
+  };
+  // Scale only against observations revealed so far; future prices must not affect the replay display.
+  const visiblePrices = prices.slice(0, step + 1);
+  const visibleMin = Math.min(...visiblePrices) - 30;
+  const visibleMax = Math.max(...visiblePrices) + 30;
+  const chartPoints = visiblePrices.map((p, i) => {
+    const x = step === 0 ? 0 : i / (prices.length - 1) * 760;
+    return x + "," + (210 - (p - visibleMin) / (visibleMax - visibleMin) * 180);
   }).join(" ");
 
   return <SiteChrome>
@@ -111,7 +121,7 @@ function FnoLab() {
         <section className="fno-panel">
           <div className="flex items-center justify-between border-b border-[color:var(--world-line)] px-4 py-3"><div><p className="text-[9px] uppercase tracking-[.18em] text-muted-foreground">Virtual account</p><p className="mt-1 font-mono text-2xl tabular-nums">₹{fmt(equity)}</p></div><Wallet className="h-5 w-5 text-[color:var(--royal)]"/></div>
           <div className="grid grid-cols-2 gap-px bg-[color:var(--world-line)]"><div className="bg-[color:var(--surface)] p-4"><span className="text-[9px] uppercase tracking-[.15em] text-muted-foreground">Available cash</span><strong className="mt-2 block font-mono text-lg">₹{fmt(balance)}</strong></div><div className="bg-[color:var(--surface)] p-4"><span className="text-[9px] uppercase tracking-[.15em] text-muted-foreground">Open P&L</span><strong className="mt-2 block font-mono text-lg">₹{fmt(pnl)}</strong></div></div>
-          <div className="p-4"><div className="flex items-center justify-between"><span className="text-[9px] uppercase tracking-[.17em] text-muted-foreground">Your positions</span><span className="text-[10px] text-muted-foreground">{positions.length} open</span></div>{positions.length ? <div className="mt-3 space-y-2">{positions.map((p, i) => <div key={i} className="flex justify-between border-b border-[color:var(--world-line)] pb-2 text-xs"><span>{p.qty > 0 ? "LONG" : "SHORT"} · {p.label}</span><span className="font-mono">₹{fmt((p.current - p.entry) * p.qty)}</span></div>)}</div> : <p className="mt-3 text-xs text-muted-foreground">No positions yet. Select a contract in the option chain to practise.</p>}</div>
+          <div className="p-4"><div className="flex items-center justify-between"><span className="text-[9px] uppercase tracking-[.17em] text-muted-foreground">Your positions</span><span className="text-[10px] text-muted-foreground">{positions.length} open</span></div>{positions.length ? <div className="mt-3 space-y-2">{positions.map((p, i) => <div key={i} className="flex items-center justify-between gap-3 border-b border-[color:var(--world-line)] pb-2 text-xs"><span>{p.qty > 0 ? "LONG" : "SHORT"} · {p.label}</span><span className="ml-auto font-mono">₹{fmt((p.current - p.entry) * p.qty)}</span><button onClick={() => closePosition(i)} className="text-[10px] text-[color:var(--royal)] underline underline-offset-2">Close</button></div>)}</div> : <p className="mt-3 text-xs text-muted-foreground">No positions yet. Select a contract in the option chain to practise.</p>}</div>
         </section>
       </div>
 
