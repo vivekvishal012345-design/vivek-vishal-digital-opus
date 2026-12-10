@@ -4,10 +4,11 @@ import { useRouterState } from "@tanstack/react-router";
 import { Nav } from "./Nav";
 import { Footer } from "./Footer";
 import { WorldArtwork } from "./WorldArtwork";
+import { productForPath } from "@/products/registry";
 
 function worldFor(pathname: string) {
-  if (pathname.startsWith("/markets")) return "markets";
-  if (pathname.startsWith("/fno-lab")) return "fno-lab";
+  const product = productForPath(pathname);
+  if (product) return product.world;
   if (pathname.startsWith("/writing")) return "writing";
   if (pathname.startsWith("/library")) return "library";
   if (pathname.startsWith("/photography")) return "photography";
