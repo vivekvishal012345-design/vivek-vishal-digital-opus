@@ -139,7 +139,27 @@ function ArtOfBecoming() {
     }
   }, [completed, savedReflection, ownedWardrobeItems, savedWardrobeItems, customWardrobes, hydrated]);
 
-  useEffect(() => { if (!activeWardrobeDialog) return; const onKeyDown = (event: KeyboardEvent) => { if (event.key === "Escape") setActiveWardrobeDialog(null); }; window.addEventListener("keydown", onKeyDown); return () => window.removeEventListener("keydown", onKeyDown); }, [activeWardrobeDialog]);
+  useEffect(() => {
+    if (!activeWardrobeDialog) return;
+    const previousFocus = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const dialog = document.querySelector(".aob-wardrobe-modal");
+    const getFocusable = () => Array.from(dialog?.querySelectorAll<HTMLElement>('button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])') ?? []);
+    getFocusable()[0]?.focus();
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") { event.preventDefault(); setActiveWardrobeDialog(null); }
+      if (event.key === "Tab") {
+        const focusable = getFocusable();
+        if (!focusable.length) return;
+        const first = focusable[0], last = focusable[focusable.length - 1];
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => { window.removeEventListener("keydown", onKeyDown); document.body.style.overflow = previousOverflow; previousFocus?.focus(); };
+  }, [activeWardrobeDialog]);
 
   const selected = pillars.find((p) => p.id === activePillar) ?? pillars[0];
   const totalPractices = pillars.reduce((sum, p) => sum + p.practices.length, 0);
@@ -148,6 +168,7 @@ function ArtOfBecoming() {
   const allWardrobeViews = useMemo(() => [...wardrobeFamilies, ...customWardrobes.map(custom => { const template = wardrobeFamilies.find(item => item.id === custom.templateId) ?? wardrobeFamilies[0]; return { ...template, id: custom.id, name: custom.name, subtitle: "A wardrobe you created" }; })], [customWardrobes]);
   const collectionRecords = useMemo(() => allWardrobeViews.flatMap(family => family.categories.flatMap(category => category.items.map(item => { const id = family.id + ":" + item; return { id, name: item, wardrobe: family.name, category: category.label, owned: ownedWardrobeItems.includes(id), saved: savedWardrobeItems.includes(id) }; }))).filter(item => item.owned || item.saved), [allWardrobeViews, ownedWardrobeItems, savedWardrobeItems]);
   const closeWardrobeDialog = () => setActiveWardrobeDialog(null);
+  const deleteCustomWardrobe = (id:string) => { if (!id.startsWith("custom-")) return; setCustomWardrobes(old=>old.filter(item=>item.id!==id)); setOwnedWardrobeItems(old=>old.filter(item=>!item.startsWith(id+":"))); setSavedWardrobeItems(old=>old.filter(item=>!item.startsWith(id+":"))); setActiveFamily("black"); setActiveCategory("shirts"); };
   const createWardrobe = () => { const name = newWardrobeName.trim(); if (!name || allWardrobeViews.length >= 25) return; const id = "custom-" + Date.now().toString(36); setCustomWardrobes(old => [...old, { id, name, templateId: newWardrobeTemplate }]); setActiveFamily(id); const template = wardrobeFamilies.find(item => item.id === newWardrobeTemplate) ?? wardrobeFamilies[0]; setActiveCategory(template.categories[0].id); setNewWardrobeName(""); closeWardrobeDialog(); };
 
   const togglePractice = (key: string) => setCompleted((old) => old.includes(key) ? old.filter((item) => item !== key) : [...old, key]);
@@ -227,7 +248,7 @@ function ArtOfBecoming() {
  <div className="mt-8 flex flex-wrap items-stretch gap-2"><div className="grid flex-1 grid-cols-2 gap-2 sm:grid-cols-3 xl:grid-cols-6">{allWardrobeViews.map(family=><button key={family.id} type="button" onClick={()=>{setActiveFamily(family.id);setActiveCategory(family.categories[0].id);}} aria-pressed={activeFamily===family.id} className={"aob-pillar-card text-left "+(activeFamily===family.id?"is-active":"")}><span className="block h-1.5 w-10 rounded-full" style={{backgroundColor:family.tone}}/><span className="mt-4 block font-display text-lg leading-tight">{family.name}</span><span className="mt-2 block text-[9px] leading-4 text-muted-foreground">{family.subtitle}</span></button>)}</div><button type="button" disabled={allWardrobeViews.length>=25} onClick={()=>setActiveWardrobeDialog({mode:"create",familyId:activeFamily,categoryId:activeCategory})} className="aob-button self-stretch disabled:opacity-40">＋ Create wardrobe <span className="ml-1 text-[9px] opacity-70">{allWardrobeViews.length}/25</span></button></div>
  {allWardrobeViews.filter(family=>family.id===activeFamily).map(family=>{const items=family.categories.flatMap(category=>category.items.map(item=>({category:category.label,id:family.id+":"+item,label:item})));const owned=items.filter(item=>ownedWardrobeItems.includes(item.id)).length;const pct=Math.round(owned/items.length*100);const category=family.categories.find(entry=>entry.id===activeCategory)??family.categories[0];return <div key={family.id} className="mt-5">
   <div className="aob-detail overflow-hidden p-4 sm:p-7">
-   <div className="flex flex-wrap items-start justify-between gap-4 border-b border-[#a58b64]/25 pb-5"><div><p className="aob-kicker">The collection / {family.name}</p><h3 className="mt-3 font-display text-3xl sm:text-4xl">{family.name} wardrobe</h3><p className="mt-2 max-w-2xl text-sm leading-6 text-muted-foreground">{family.principle}</p></div><div className="min-w-[120px] text-right"><strong className="font-display text-4xl" style={{color:family.accent}}>{owned}<span className="text-xl text-muted-foreground">/{items.length}</span></strong><p className="text-[9px] uppercase tracking-[.15em] text-muted-foreground">pieces in your wardrobe</p></div></div>
+   <div className="flex flex-wrap items-start justify-between gap-4 border-b border-[#a58b64]/25 pb-5"><div><p className="aob-kicker">The collection / {family.name}</p><h3 className="mt-3 font-display text-3xl sm:text-4xl">{family.name} wardrobe</h3><p className="mt-2 max-w-2xl text-sm leading-6 text-muted-foreground">{family.principle}</p></div><div className="min-w-[120px] text-right"><strong className="font-display text-4xl" style={{color:family.accent}}>{owned}<span className="text-xl text-muted-foreground">/{items.length}</span></strong><p className="text-[9px] uppercase tracking-[.15em] text-muted-foreground">pieces in your wardrobe</p>{family.id.startsWith("custom-")&&<button type="button" onClick={()=>deleteCustomWardrobe(family.id)} className="mt-3 text-[8px] uppercase tracking-[.12em] text-[#c6a879] underline underline-offset-4">Delete this wardrobe</button>}</div></div>
    <div className="mt-5 h-1.5 overflow-hidden bg-black/10"><motion.div className="h-full" style={{backgroundColor:family.accent}} initial={false} animate={{width:pct+"%"}} transition={{duration:.45}}/></div>
    <p className="mt-2 text-[9px] uppercase tracking-[.14em] text-muted-foreground">{pct}% assembled · {items.length-owned} pieces left to explore · No points, no streaks, no pressure</p>
    <div className="mt-7 grid gap-4 lg:grid-cols-[1.15fr_.85fr]">
