@@ -82,3 +82,65 @@ The wardrobe is a visual, cabinet-like experience rather than a points game.
 - The first black collection should demonstrate black leather shoes + black leather belt + an appropriate work bag, while teaching when a briefcase, messenger/side bag or backpack is practical.
 - Brown and tan collections should teach tonal coordination rather than insist on identical leather dye shades.
 - Nylon/technical, school/student and sports collections must be treated as purpose-built categories, not forced into formal leather rules.
+
+
+## Wardrobe collections, product discovery and style intelligence
+
+### Core experience
+The wardrobe is not the only entry point. The product has three connected destinations:
+1. **My Wardrobes** — user-created wardrobes and their category inventories.
+2. **Explore & Discover** — independent discovery of editorial guides, product categories and curated affiliate catalogue items, without requiring a wardrobe first.
+3. **My Collection** — a consolidated library of owned items, saved products, recommendations and optional wardrobe gaps.
+
+### Category collection panel
+- Clicking a cabinet compartment/category (for example Bags & Carry) opens an in-page modal/drawer panel for that category and the currently selected wardrobe.
+- The panel shows items the member already owns, saved items and relevant recommendations, with clear status labels.
+- Owned items can be added manually even when they were purchased elsewhere; no affiliate click or purchase is required.
+- The panel includes **Add new to collection**, which opens the relevant curated catalogue, filtered to the selected wardrobe/category and compatible style/use context.
+- Members can record an item they own, save an item for later, or follow an external merchant link. Ownership is never inferred from an affiliate click.
+- A category can contain multiple items of the same type (for example, several bags); it is an inventory, not a one-item-per-slot checklist.
+- Each item may include user-defined nickname, product/brand, colour, material, use, purchase/owned status, purchase date (optional), notes and image (optional). Keep private notes private.
+
+### Multi-wardrobe model
+- Support at least 25 user-created wardrobes in the initial product design, with no hard-coded ceiling in the data model.
+- Starter templates may include professional/formal, smart casual, everyday casual, travel, sports/gym, school/student and occasion wardrobes. These are optional starting points, not restrictive preset identities.
+- Members can create, name, edit, duplicate, archive and delete wardrobes; combine selected items across wardrobes; and create fully custom wardrobes.
+- A single owned item can be associated with multiple wardrobes through a many-to-many relationship. Do not duplicate the underlying item record when it is reused.
+- Each wardrobe has its own context, purpose, preferred palette, formality, climate/use case and optional budget guidance.
+- Category panels must retain context about which wardrobe the member opened them from.
+
+### Explore without opening a wardrobe
+- Main Explore pages expose categories and curated product discovery directly.
+- From a category/product detail, provide two distinct paths: **Explore products** (independent browsing) and **Explore with my wardrobe** (contextual compatibility and collection building).
+- If the visitor chooses wardrobe-aware exploration, let them select one of their wardrobes or create a new one. Never force account creation or wardrobe setup just to read editorial content.
+- Visitors may browse public catalogue content while signed out. Saving personal collections requires local persistence initially and a secure account in the future.
+
+### Curated affiliate catalogue
+- Catalogue items are curated and tagged by category, subcategory, use, formality, style, material, colour, price band, seller, availability/market, product URL, image rights/source and editorial rationale.
+- Example bag taxonomy: formal/professional, smart casual, everyday casual, backpacks, messenger/side bags, travel/duffel, school/student, sports/gym, occasion/premium and minimal/compact.
+- A curator may assign any number of products to a category; a suggested ten-per-category allocation is an editorial planning target, not a hard-coded limit or promise of availability.
+- Search and filters should narrow the catalogue by category, intended use, budget, material, colour, size/capacity, seller and availability.
+- Affiliate links are optional outbound links. Disclose commissions, distinguish editorial recommendations from sponsored placements, verify seller/product/availability/terms, and do not imply that clicking or purchasing automatically adds an item to the member's owned inventory.
+- Support alternative merchants and non-affiliate options where practical. Catalogue quality and suitability take priority over commission rate.
+
+### Collection overview
+- Provide distinct states: **Owned**, **Saved**, **Recommended** and **Optional gap**.
+- Owned means the member explicitly records possession; Saved means they are considering it; Recommended is a contextual editorial suggestion; Optional gap identifies a category the member may want to consider, never a required purchase.
+- Show what they already have alongside possible additions, with rationale explaining versatility, compatibility, duplication and likely use.
+- Recommendations may explicitly say that no purchase is needed and that an existing item already fulfils the role.
+- Allow a product to be added to one or several wardrobes without duplicating the catalogue product record.
+
+### Style compatibility and automatic recommendations
+- Build a transparent recommendation engine from explicit member preferences and wardrobe context, not opaque personality labels.
+- Inputs may include selected style direction, use case, dress code/formality, colour preferences, climate, fit/comfort priorities, material preferences, budget, owned items and the member's own feedback.
+- Recommend compatible combinations and explain why they work (for example, formality, colour family, material, silhouette, function and versatility).
+- Apply the site's philosophy: substance before appearance, evidence before certainty, consistency before intensity, respect and practicality. Avoid status pressure, body shaming, rigid gender stereotypes, arbitrary attractiveness scoring or pushing unnecessary purchases.
+- Recommendations should have confidence/fit explanations, allow the member to dismiss or correct them, and learn from explicit feedback. Do not infer sensitive attributes.
+- Keep style guidance advisory and adaptable; present alternatives rather than a single compulsory look.
+
+### Data and implementation boundaries
+- The current static prototype may demonstrate interactions using browser-local storage, but local data is device/browser-specific and is not a secure account system or cross-device sync.
+- Design the future backend around users, wardrobes, inventory items, wardrobe-item associations, catalogue products, category taxonomy, saved products, recommendation feedback and affiliate link metadata.
+- Use secure authentication and database row-level security for personal inventory. Keep private member data separate from public catalogue data and affiliate analytics.
+- Do not expose service-role keys in client code. Before accounts launch, provide clear consent, export and deletion controls and privacy-by-default behaviour.
+- The current PR is a front-end/product prototype only; real affiliate catalogue ingestion, merchant verification, secure member accounts, cross-device sync and production recommendation services remain future implementation work.
