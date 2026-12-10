@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
-import { ArrowDownRight, ArrowUpRight, BookOpen, BriefcaseBusiness, Camera, Compass, Mail, PenLine, TrendingUp, Wrench } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, BookOpen, BriefcaseBusiness, Camera, Compass, Mail, PenLine, TrendingUp, Wrench, Sparkles } from "lucide-react";
 import { SiteChrome } from "@/components/portfolio/SiteChrome";
 import portraitEditorialBase64 from "@/assets/portrait-vivek-editorial.webp.b64?raw";
 import portraitMagazineBase64 from "@/assets/portrait-vivek-magazine.webp.b64?raw";
@@ -8,6 +8,7 @@ import portraitMagazineBase64 from "@/assets/portrait-vivek-magazine.webp.b64?ra
 const sections = [
   { to: "/markets", label: "Markets Desk", line: "Independent-minded research on Indian markets, macro and risk.", icon: TrendingUp, note: "The research journal", featured: true },
   { to: "/fno-lab", label: "F&O Lab", line: "Learn derivatives through historical replay and virtual practice.", icon: TrendingUp, note: "Futures & options practice" },
+  { to: "/art-of-becoming", label: "The Art of Becoming", line: "A lifelong study of character, knowledge, presence and the deliberate life.", icon: Sparkles, note: "A personal learning project" },
   { to: "/writing", label: "Writing", line: "Notes, essays and ideas worth spending time with.", icon: PenLine, note: "Words & observations" },
   { to: "/work", label: "Work", line: "The experience, education and craft behind the work.", icon: BriefcaseBusiness, note: "A professional record" },
   { to: "/projects", label: "Projects", line: "Experiments, tools and things taking shape.", icon: Wrench, note: "Made and making" },
