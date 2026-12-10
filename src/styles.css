@@ -2174,3 +2174,89 @@
 .fno-trade-buy { background: color-mix(in oklab, #21976d 20%, var(--surface)); color: var(--foreground); }
 .fno-trade-sell { background: color-mix(in oklab, #c65c53 18%, var(--surface)); color: var(--foreground); }
 .fno-trade-buy:hover, .fno-trade-sell:hover { border-color: var(--royal); }
+
+
+/* The Art of Becoming — a warm editorial world for lifelong learning. */
+.world-art-of-becoming {
+  --royal: #b89563;
+  --world-line: color-mix(in oklab, #b89563 32%, var(--border));
+  --world-glow: rgb(184 149 99 / 12%);
+  background: #171a17;
+  color: #eee7db;
+}
+.world-art-of-becoming .world-artwork { color: #c6a879; opacity: .11; }
+.world-art-of-becoming .world-artwork svg { filter: drop-shadow(0 0 22px rgb(184 149 99 / 12%)); }
+.aob { position: relative; color: #e9e1d4; }
+.aob-masthead { margin-inline: -1rem; padding-inline: 1rem; background: #20241f; color: #eee7db; }
+.aob-grain { position: absolute; inset: 0; pointer-events: none; opacity: .08; background-image: radial-gradient(#e8dcc7 .55px, transparent .55px); background-size: 5px 5px; mask-image: linear-gradient(to bottom, black, transparent 90%); }
+.aob-hero-image { box-shadow: 0 28px 70px -48px #000; }
+.aob-section { scroll-margin-top: 5rem; }
+.aob-section-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; border-bottom: 1px solid rgb(184 149 99 / 35%); padding-bottom: 1.4rem; }
+.aob-kicker { color: #b89563; font-size: 9px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+.aob-heading { margin-top: 1rem; font-family: var(--font-display); font-size: clamp(2.7rem, 6vw, 5.1rem); line-height: .95; letter-spacing: -.055em; color: #eee7db; }
+.aob-heading em { color: #b89563; font-weight: 400; }
+.aob-pillar-card { min-height: 290px; border: 1px solid rgb(184 149 99 / 28%); background: rgb(255 255 255 / 2%); padding: 1.25rem; transition: border-color .25s ease, background .25s ease, transform .25s ease; }
+.aob-pillar-card:hover { transform: translateY(-4px); border-color: #b89563; background: rgb(184 149 99 / 7%); }
+.aob-pillar-card.is-active { border-color: #c6a879; background: linear-gradient(145deg, rgb(184 149 99 / 13%), rgb(255 255 255 / 2%)); box-shadow: inset 0 0 0 1px rgb(184 149 99 / 12%); }
+.aob-detail { border: 1px solid rgb(184 149 99 / 35%); background: #242821; }
+.aob-check-row { display: flex; min-height: 52px; align-items: center; gap: 12px; border-bottom: 1px solid rgb(184 149 99 / 18%); padding: 9px 2px; color: #ded6c8; font-size: 12px; line-height: 1.5; cursor: pointer; }
+.aob-check-row input { width: 16px; height: 16px; accent-color: #b89563; flex: 0 0 auto; }
+.aob-check-row span { flex: 1; }
+.aob-check-row span.is-done { color: #9caa9a; text-decoration: line-through; text-decoration-color: #b89563; }
+.aob-check-row svg { opacity: 0; }
+.aob-check-row:has(input:checked) svg { opacity: 1; }
+.aob-progress-section { border: 1px solid rgb(198 168 121 / 40%); background: #242a25; color: #eee7db; }
+.aob-reflection-input { min-height: 110px; border: 1px solid rgb(198 168 121 / 35%); background: rgb(0 0 0 / 16%); padding: 13px; color: #eee7db; font-size: 13px; line-height: 1.7; outline: none; }
+.aob-reflection-input:focus { border-color: #c6a879; }
+.aob-button { display: inline-flex; align-items: center; gap: 8px; background: #c6a879; padding: 10px 14px; color: #22251f; font-size: 10px; font-weight: 700; transition: filter .2s ease; }
+.aob-button:hover { filter: brightness(1.08); }
+.aob-studio-feature { border: 1px solid rgb(184 149 99 / 38%); }
+.aob-search-input { height: 36px; width: 180px; border: 1px solid rgb(184 149 99 / 40%); background: var(--surface); padding-right: 10px; color: var(--foreground); font-size: 11px; outline: none; }
+.aob-search-input:focus { border-color: #b89563; }
+.aob-filter-button { height: 36px; border: 1px solid rgb(184 149 99 / 40%); padding: 0 12px; color: #b89563; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; }
+.aob-film-card { min-height: 205px; border: 1px solid rgb(184 149 99 / 30%); background: color-mix(in oklab, var(--surface) 85%, transparent); padding: 1.25rem; transition: transform .25s ease, border-color .25s ease; }
+.aob-film-card:hover { transform: translateY(-3px); border-color: #b89563; }
+.aob-principle { display: grid; grid-template-columns: 36px 1fr; gap: 12px; border-bottom: 1px solid rgb(184 149 99 / 20%); padding: 22px 10px 22px 0; }
+.aob-closing { position: relative; border: 1px solid rgb(184 149 99 / 40%); background: radial-gradient(ellipse at 85% 15%, rgb(184 149 99 / 17%), transparent 48%), #20241f; }
+@media (min-width: 640px) {
+  .aob-masthead { margin-inline: -1.75rem; padding-inline: 1.75rem; }
+  .aob-principle { grid-template-columns: 45px 1fr; gap: 18px; padding: 27px 18px 27px 0; }
+}
+@media (max-width: 700px) {
+  .aob-section-heading { align-items: start; flex-direction: column; gap: 1rem; }
+  .aob-pillar-card { min-height: 260px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aob *, .aob *::before, .aob *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+
+/* F&O Lab — a focused practice terminal with a distinct, quiet identity. */
+.world-fno-lab {
+  --royal: oklch(0.72 0.15 82);
+  --world-glow: oklch(0.58 0.12 82 / 16%);
+  --world-line: color-mix(in oklab, var(--royal) 24%, var(--border));
+}
+.world-fno-lab::before {
+  background:
+    linear-gradient(var(--world-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--world-line) 1px, transparent 1px),
+    radial-gradient(ellipse at 78% 0%, var(--world-glow), transparent 54%);
+  background-size: 64px 64px, 64px 64px, auto;
+  mask-image: linear-gradient(to bottom, black, transparent 78%);
+  opacity: .22;
+}
+.world-fno-lab .world-artwork { opacity: .12; }
+.world-fno-lab h1, .world-fno-lab h2, .world-fno-lab h3 { font-family: var(--font-sans); letter-spacing: -.045em; }
+.fno-lab { position: relative; }
+.fno-panel { border: 1px solid var(--world-line); background: color-mix(in oklab, var(--surface) 86%, transparent); }
+.fno-scenario { min-height: 112px; border: 1px solid var(--world-line); padding: 16px; background: color-mix(in oklab, var(--surface) 65%, transparent); transition: border-color .2s ease, background .2s ease, transform .2s ease; }
+.fno-scenario:hover { transform: translateY(-2px); border-color: var(--royal); }
+.fno-scenario.is-selected { border-color: var(--royal); background: color-mix(in oklab, var(--royal) 10%, var(--surface)); }
+.fno-icon-button { display: inline-flex; height: 36px; min-width: 36px; align-items: center; justify-content: center; border: 1px solid var(--world-line); padding: 0 10px; font-size: 16px; transition: background .2s ease; }
+.fno-icon-button:hover { background: color-mix(in oklab, var(--royal) 12%, var(--surface)); }
+.fno-play-button { display: inline-flex; height: 36px; align-items: center; gap: 8px; background: var(--royal); color: #101713; padding: 0 14px; font-size: 11px; font-weight: 700; }
+.fno-trade-buy, .fno-trade-sell { border: 1px solid var(--world-line); padding: 10px 14px; font-size: 11px; font-weight: 700; transition: background .2s ease; }
+.fno-trade-buy { background: color-mix(in oklab, #21976d 20%, var(--surface)); color: var(--foreground); }
+.fno-trade-sell { background: color-mix(in oklab, #c65c53 18%, var(--surface)); color: var(--foreground); }
+.fno-trade-buy:hover, .fno-trade-sell:hover { border-color: var(--royal); }

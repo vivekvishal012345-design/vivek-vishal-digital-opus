@@ -30,6 +30,7 @@ const routes = [
   "/contact",
   "/markets",
   "/fno-lab",
+  "/art-of-becoming",
   "/markets/opening-brief",
   "/markets/market-review",
   // retired formats: still prerendered so existing links work (noindex, not in sitemap)

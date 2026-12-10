@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ArtOfBecomingRouteImport } from './routes/art-of-becoming'
 import { Route as FnoLabRouteImport } from './routes/fno-lab'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as LibraryRouteImport } from './routes/library'
@@ -40,6 +41,11 @@ const IndexRoute = IndexRouteImport.update({
 const FnoLabRoute = FnoLabRouteImport.update({
   id: '/fno-lab',
   path: '/fno-lab',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArtOfBecomingRoute = ArtOfBecomingRouteImport.update({
+  id: '/art-of-becoming',
+  path: '/art-of-becoming',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -145,6 +151,7 @@ const MarketsArchiveDateTypeRoute = MarketsArchiveDateTypeRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/art-of-becoming': typeof ArtOfBecomingRoute
   '/fno-lab': typeof FnoLabRoute
   '/contact': typeof ContactRoute
   '/library': typeof LibraryRoute
@@ -168,6 +175,7 @@ export interface FileRoutesByFullPath {
   '/markets/archive/$date/$type': typeof MarketsArchiveDateTypeRoute
 }
 export interface FileRoutesByTo {
+  '/art-of-becoming': typeof ArtOfBecomingRoute
   '/fno-lab': typeof FnoLabRoute
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
@@ -219,6 +227,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/art-of-becoming'
     | '/fno-lab'
     | '/contact'
     | '/library'
@@ -242,6 +251,7 @@ export interface FileRouteTypes {
     | '/markets/archive/$date/$type'
   fileRoutesByTo: FileRoutesByTo
   to:
+    | '/art-of-becoming'
     | '/fno-lab'
     | '/'
     | '/contact'
@@ -291,6 +301,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ArtOfBecomingRoute: typeof ArtOfBecomingRoute
   ContactRoute: typeof ContactRoute
   LibraryRoute: typeof LibraryRoute
   MarketsRoute: typeof MarketsRouteWithChildren
@@ -319,6 +330,13 @@ declare module '@tanstack/react-router' {
       path: '/fno-lab'
       fullPath: '/fno-lab'
       preLoaderRoute: typeof FnoLabRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/art-of-becoming': {
+      id: '/art-of-becoming'
+      path: '/art-of-becoming'
+      fullPath: '/art-of-becoming'
+      preLoaderRoute: typeof ArtOfBecomingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -493,6 +511,7 @@ const MarketsRouteWithChildren =
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ArtOfBecomingRoute: ArtOfBecomingRoute,
   ContactRoute: ContactRoute,
   LibraryRoute: LibraryRoute,
   MarketsRoute: MarketsRouteWithChildren,

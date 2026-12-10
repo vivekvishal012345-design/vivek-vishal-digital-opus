@@ -8,6 +8,7 @@ export const navLinks = [
   { to: "/", label: "Home" },
   { to: "/markets", label: "Markets Desk" },
   { to: "/fno-lab", label: "F&O Lab" },
+  { to: "/art-of-becoming", label: "The Art of Becoming" },
   { to: "/writing", label: "Writing" },
   { to: "/work", label: "Work" },
   { to: "/library", label: "The Library" },
@@ -18,7 +19,7 @@ export const navLinks = [
   { to: "/contact", label: "Correspondence" },
 ] as const;
 
-const primaryLinks = ["/", "/markets", "/fno-lab", "/writing", "/work"];
+const primaryLinks = ["/", "/markets", "/fno-lab", "/art-of-becoming", "/writing", "/work"];
 
 export function Nav() {
   const { theme, toggle, mounted } = useTheme();
@@ -59,20 +60,21 @@ export function Nav() {
   const worldIdentity = (() => {
     if (pathname.startsWith("/markets")) return { name: "Intelligence Terminal", index: "01", mode: "Research" };
     if (pathname.startsWith("/fno-lab")) return { name: "F&O Lab", index: "02", mode: "Practice" };
-    if (pathname.startsWith("/writing")) return { name: "The Notebook", index: "02", mode: "Editorial" };
-    if (pathname.startsWith("/work")) return { name: "Professional Studio", index: "03", mode: "Career" };
-    if (pathname.startsWith("/library")) return { name: "The Reading Room", index: "04", mode: "Archive" };
-    if (pathname.startsWith("/photography")) return { name: "Visual Journal", index: "05", mode: "Gallery" };
-    if (pathname.startsWith("/projects")) return { name: "The Workshop", index: "06", mode: "Experiments" };
-    if (pathname.startsWith("/now")) return { name: "Field Journal", index: "07", mode: "Current" };
-    if (pathname.startsWith("/principles")) return { name: "The Manifesto", index: "08", mode: "Beliefs" };
-    if (pathname.startsWith("/contact")) return { name: "Correspondence", index: "09", mode: "Open channel" };
+    if (pathname.startsWith("/art-of-becoming")) return { name: "The Art of Becoming", index: "03", mode: "Personal study" };
+    if (pathname.startsWith("/writing")) return { name: "The Notebook", index: "04", mode: "Editorial" };
+    if (pathname.startsWith("/work")) return { name: "Professional Studio", index: "05", mode: "Career" };
+    if (pathname.startsWith("/library")) return { name: "The Reading Room", index: "06", mode: "Archive" };
+    if (pathname.startsWith("/photography")) return { name: "Visual Journal", index: "07", mode: "Gallery" };
+    if (pathname.startsWith("/projects")) return { name: "The Workshop", index: "08", mode: "Experiments" };
+    if (pathname.startsWith("/now")) return { name: "Field Journal", index: "09", mode: "Current" };
+    if (pathname.startsWith("/principles")) return { name: "The Manifesto", index: "10", mode: "Beliefs" };
+    if (pathname.startsWith("/contact")) return { name: "Correspondence", index: "11", mode: "Open channel" };
     return { name: "Personal Index", index: "00", mode: "Home" };
   })();
   const worldOrder: Record<string, string> = {
-    "/": "00", "/markets": "01", "/fno-lab": "02", "/writing": "03", "/work": "04",
-    "/library": "05", "/photography": "06", "/projects": "07",
-    "/now": "08", "/principles": "09", "/contact": "10",
+    "/": "00", "/markets": "01", "/fno-lab": "02", "/art-of-becoming": "03", "/writing": "04", "/work": "05",
+    "/library": "06", "/photography": "07", "/projects": "08",
+    "/now": "09", "/principles": "10", "/contact": "11",
   };
   const isActive = (to: string) =>
     to === "/" ? pathname === "/" : pathname === to || pathname.startsWith(to + "/");
