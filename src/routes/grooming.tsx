@@ -111,15 +111,15 @@ function GroomingWardrobe() {
   const [shoe, setShoe] = useState<Piece | null>(findPiece("black-derby"));
   const [bag, setBag] = useState<Piece | null>(findPiece("messenger-bag"));
   const [accessories, setAccessories] = useState<Piece[]>([findPiece("steel-watch")!, findPiece("black-belt")!]);
-  const [savedLooks, setSavedLooks] = useState<Outfit[]>(() => loadSaved("vv-grooming-looks", []));
+  const [savedLooks, setSavedLooks] = useState<Outfit[]>([]);\n  const [hydrated, setHydrated] = useState(false);
   const [showInsights, setShowInsights] = useState(false);
   const [showProfile, setShowProfile] = useState(false);
   const [toast, setToast] = useState("");
   const [categoryPanel, setCategoryPanel] = useState<string | null>(null);
 
-  useEffect(() => { try { localStorage.setItem("vv-grooming-owned", JSON.stringify(owned)); } catch { /* local persistence is optional */ } }, [owned]);
-  useEffect(() => { try { localStorage.setItem("vv-grooming-looks", JSON.stringify(savedLooks)); } catch { /* local persistence is optional */ } }, [savedLooks]);
-  useEffect(() => { try { localStorage.setItem("vv-grooming-profile", JSON.stringify({ build, complexion })); } catch { /* local persistence is optional */ } }, [build, complexion]);
+  useEffect(() => {\n    setOwned(loadSaved("vv-grooming-owned", defaultOwned));\n    setSavedLooks(loadSaved("vv-grooming-looks", []));\n    const profile = loadSaved("vv-grooming-profile", { build: "Athletic", complexion: 2 });\n    setBuild(profile.build);\n    setComplexion(profile.complexion);\n    setHydrated(true);\n  }, []);\n  useEffect(() => { if (!hydrated) return; try { localStorage.setItem("vv-grooming-owned", JSON.stringify(owned)); } catch { /* local persistence is optional */ } }, [owned, hydrated]);
+  useEffect(() => { if (!hydrated) return; try { localStorage.setItem("vv-grooming-looks", JSON.stringify(savedLooks)); } catch { /* local persistence is optional */ } }, [savedLooks, hydrated]);
+  useEffect(() => { if (!hydrated) return; try { localStorage.setItem("vv-grooming-profile", JSON.stringify({ build, complexion })); } catch { /* local persistence is optional */ } }, [build, complexion, hydrated]);
 
   const currentLook: Outfit = { id: "current", name: "Current look", upper, lower, shoe, bag, accessories };
   const ownedCount = owned.length;
