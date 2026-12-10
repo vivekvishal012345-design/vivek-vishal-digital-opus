@@ -2305,3 +2305,179 @@
  .aob-cabinet-foot, .aob-cabinet-top { font-size: 7px; }
 }
 @media (prefers-reduced-motion: reduce) { .aob-garment { animation: none; } }
+
+
+/* Wardrobe AI — restrained Flash-era cabinet interactions, modern single-window UI. */
+.aob-modal-backdrop {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgb(8 10 8 / 68%);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  animation: aob-modal-fade .16s ease-out both;
+}
+.aob-wardrobe-modal {
+  display: flex;
+  width: min(720px, 100%);
+  max-height: min(82vh, 820px);
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgb(198 168 121 / 58%);
+  outline: 5px solid rgb(23 26 23 / 92%);
+  background:
+    linear-gradient(135deg, rgb(255 255 255 / 3%), transparent 38%),
+    #252a24;
+  color: #eee7db;
+  box-shadow: 0 28px 90px rgb(0 0 0 / 58%), inset 0 0 0 1px rgb(255 255 255 / 5%);
+  animation: aob-modal-arrive .18s ease-out both;
+}
+.aob-modal-header {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid rgb(184 149 99 / 28%);
+  padding: 20px 22px 16px;
+  background: linear-gradient(90deg, rgb(184 149 99 / 9%), transparent 72%);
+}
+.aob-modal-close {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgb(198 168 121 / 42%);
+  color: #d9c7a5;
+  font-size: 23px;
+  line-height: 1;
+  transition: background .14s ease, color .14s ease;
+}
+.aob-modal-close:hover { background: rgb(184 149 99 / 13%); color: #fff2d9; }
+.aob-modal-content {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 20px 22px 24px;
+  scrollbar-color: #8e7856 #20241f;
+  scrollbar-width: thin;
+}
+.aob-modal-footer {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid rgb(184 149 99 / 24%);
+  padding: 12px 22px;
+  background: #20241f;
+  color: #a99b83;
+  font-size: 9px;
+  letter-spacing: .04em;
+}
+.aob-modal-footer button {
+  border: 1px solid rgb(198 168 121 / 38%);
+  padding: 7px 12px;
+  color: #e6d4b4;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+.aob-modal-tabs { display: flex; gap: 7px; border-bottom: 1px solid rgb(184 149 99 / 24%); }
+.aob-modal-tabs button {
+  border-bottom: 2px solid transparent;
+  padding: 0 4px 10px;
+  color: #b9ad99;
+  font-size: 10px;
+  letter-spacing: .08em;
+}
+.aob-modal-tabs button.is-active { border-color: #c6a879; color: #f0e5d2; }
+.aob-modal-item {
+  display: flex;
+  min-height: 62px;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid rgb(184 149 99 / 19%);
+  background: rgb(0 0 0 / 13%);
+  padding: 9px 10px;
+  font-size: 11px;
+}
+.aob-modal-item strong { color: #e9e0d2; font-weight: 500; }
+.aob-modal-action {
+  flex: 0 0 auto;
+  border: 1px solid rgb(198 168 121 / 34%);
+  padding: 7px 9px;
+  color: #d8c6a4;
+  font-size: 9px;
+  transition: background .14s ease, border-color .14s ease;
+}
+.aob-modal-action:hover, .aob-modal-action.is-selected {
+  border-color: #c6a879;
+  background: rgb(198 168 121 / 13%);
+  color: #f2e6d0;
+}
+.aob-modal-label {
+  display: block;
+  margin-bottom: 8px;
+  color: #c6a879;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+.aob-modal-input {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid rgb(198 168 121 / 35%);
+  background: #1c211d;
+  padding: 9px 11px;
+  color: #eee7db;
+  font-size: 12px;
+  outline: none;
+}
+.aob-modal-input:focus { border-color: #c6a879; }
+.aob-catalogue-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #d7c5a3;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.aob-modal-backdrop ~ * { pointer-events: none; }
+.aob-garment { animation-duration: 8s; }
+.aob-wardrobe-modal button:focus-visible,
+.aob-wardrobe-modal input:focus-visible,
+.aob-wardrobe-modal select:focus-visible {
+  outline: 2px solid #d4b782;
+  outline-offset: 3px;
+}
+@keyframes aob-modal-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes aob-modal-arrive { from { opacity: .7; transform: translateY(5px) scale(.995); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@media (max-width: 640px) {
+  .aob-modal-backdrop { padding: 0; align-items: end; }
+  .aob-wardrobe-modal {
+    width: 100%;
+    max-height: 94dvh;
+    min-height: 78dvh;
+    border-right: 0;
+    border-bottom: 0;
+    border-left: 0;
+    outline: 0;
+  }
+  .aob-modal-header { padding: 17px 16px 13px; }
+  .aob-modal-content { padding: 16px; }
+  .aob-modal-footer { padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); }
+  .aob-modal-item { flex-wrap: wrap; }
+  .aob-modal-item > div:first-child { flex-basis: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aob-modal-backdrop, .aob-wardrobe-modal { animation: none; }
+  .aob-garment { animation: none; }
+}
