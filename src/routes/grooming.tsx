@@ -118,7 +118,8 @@ function GroomingWardrobe() {
   const [categoryPanel, setCategoryPanel] = useState<string | null>(null);
 
   useEffect(() => { try { localStorage.setItem("vv-grooming-owned", JSON.stringify(owned)); } catch { /* local persistence is optional */ } }, [owned]);
-  useEffect(() => { try { localStorage.setItem("vv-grooming-looks", JSON.stringify(savedLooks)); } catch { /* local persistence is optional */ } }, [savedLooks]);\n  useEffect(() => { try { localStorage.setItem("vv-grooming-profile", JSON.stringify({ build, complexion })); } catch { /* local persistence is optional */ } }, [build, complexion]);
+  useEffect(() => { try { localStorage.setItem("vv-grooming-looks", JSON.stringify(savedLooks)); } catch { /* local persistence is optional */ } }, [savedLooks]);
+  useEffect(() => { try { localStorage.setItem("vv-grooming-profile", JSON.stringify({ build, complexion })); } catch { /* local persistence is optional */ } }, [build, complexion]);
 
   const currentLook: Outfit = { id: "current", name: "Current look", upper, lower, shoe, bag, accessories };
   const ownedCount = owned.length;
