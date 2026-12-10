@@ -193,3 +193,14 @@ The wardrobe is not the only entry point. The product has three connected destin
 - Wardrobe progress totals include custom entries as well as starter items. Custom wardrobe deletion also removes its local inventory entries and related owned/saved states.
 - The prototype currently limits custom item entries to 500 per browser profile to protect the local-storage experience. This is a prototype guardrail, not the future database schema limit.
 - All such information remains in browser localStorage. It is not synced, backed up to an account, or stored on the server.
+
+
+## Pre-launch catalogue setup (10 Dec 2026)
+- The founder will supply editorial explanations and product-selection rationale later. Do not invent or publish product explanations, reviews, buying advice or recommendation copy before the founder provides it.
+- The catalogue is intentionally empty before launch. Category entry points remain clickable and open their relevant category catalogue/search view; the current view displays zero products.
+- Search/filter controls may be present as a testable shell but must not imply live search or return invented results while the catalogue is empty.
+- All product/merchant destinations remain dummy placeholders until the founder supplies an affiliate programme and approves the link strategy. Do not send visitors to ordinary non-commission merchant pages.
+- Do not add untracked external shopping links, fabricated affiliate URLs, product prices, seller availability or claims of commission tracking.
+- When affiliate setup begins, first inspect the programme's official rules and available link-generation methods. Some programmes support account-level tracking IDs and deep-link generation from merchant URLs/product IDs; others require dashboard-generated links, approved APIs or individually created product links. Confirm before automating.
+- The founder may provide a programme name, approved tracking identifier, documentation and (if needed) API access through an appropriate secure secrets mechanism. Never request or store account passwords in source code or browser-visible settings.
+- The current prototype is for founder testing before public marketing. It should be navigable and deployable with an empty catalogue, clear non-live states and no live affiliate claims.
