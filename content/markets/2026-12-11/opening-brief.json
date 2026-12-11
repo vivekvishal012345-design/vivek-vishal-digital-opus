@@ -1,0 +1,455 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-11",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-11T09:45:00+05:30",
+  "generatedAt": "2026-12-11T09:47:00+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Friday regular NSE/BSE cash-equity session. This report is cut off at 09:45 IST. The newest verified live-market observation located is Reuters' reported 09:15 IST snapshot; no later synchronized benchmark quote or exchange-confirmed official opening print was verified before publication. Session is in progress.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-11T09:47:00+05:30"
+  },
+  "conclusion": "Indian equities opened under broad pressure after a global technology-led selloff and renewed concern that US inflation and a hawkish Federal Reserve could keep rates higher. Reuters' 09:15 IST snapshot put Nifty 50 at 25,590.35 (-0.50%) and Sensex at 83,547.40 (-0.35%). These are reported 09:15 observations, not represented here as official exchange opening prints or as live 09:45 quotes. Bank Nifty's current-session open and latest observation, constituent point attribution, and several cross-asset indicators could not be verified at the cut-off. Treat the early risk-off signal as provisional until breadth, banks and global yields stabilise.",
+  "metrics": [
+    {
+      "label": "Nifty 50 — previous close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 25719.45,
+      "status": "confirmed",
+      "sourceId": "nifty-eod",
+      "capturedAt": "2026-12-10T15:30:00+05:30",
+      "note": "Official-session close for 10 Dec 2026; reference close, not today's observation."
+    },
+    {
+      "label": "Nifty 50 — 09:15 reported observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25719.45,
+      "baselineLabel": "10 Dec previous close",
+      "baselineAt": "2026-12-10T15:30:00+05:30",
+      "latest": 25590.35,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-11T09:15:00+05:30",
+      "note": "Reuters reported 25,590.35 at 09:15 IST, down 129.10 points (-0.50%) from 10 Dec close. This is a reported 09:15 observation, not independently verified as the official exchange open. No later timestamped quote verified by 09:45."
+    },
+    {
+      "label": "Sensex — previous close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 83839.77,
+      "status": "confirmed",
+      "sourceId": "sensex-eod",
+      "capturedAt": "2026-12-10T15:30:00+05:30",
+      "note": "BSE close on 10 Dec 2026."
+    },
+    {
+      "label": "Sensex — 09:15 reported observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 83839.77,
+      "baselineLabel": "10 Dec previous close",
+      "baselineAt": "2026-12-10T15:30:00+05:30",
+      "latest": 83547.4,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-11T09:15:00+05:30",
+      "note": "Reuters reported 83,547.40 at 09:15 IST, down 292.37 points (-0.35%) from 10 Dec close. Not verified as official BSE open; no later timestamped quote located by cut-off."
+    },
+    {
+      "label": "Bank Nifty — previous close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 63869.55,
+      "status": "confirmed",
+      "sourceId": "banknifty-eod",
+      "capturedAt": "2026-12-10T15:30:00+05:30",
+      "note": "10 Dec 2026 close. Current-session official open and latest quote were not verified by the 09:45 cut-off."
+    },
+    {
+      "label": "Bank Nifty — current-session observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "banknifty-eod",
+      "capturedAt": "2026-12-11T09:47:00+05:30",
+      "note": "No defensible timestamped 11 Dec open or intraday value located by report cut-off; no change calculated."
+    },
+    {
+      "label": "Nifty 50 — 3-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 9.55,
+      "status": "confirmed",
+      "sourceId": "nifty-returns",
+      "capturedAt": "2026-12-10T15:30:00+05:30",
+      "note": "Price return to 10 Dec 2026 close; dividends excluded."
+    },
+    {
+      "label": "Nifty 50 — 6-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 10.79,
+      "status": "confirmed",
+      "sourceId": "nifty-returns",
+      "capturedAt": "2026-12-10T15:30:00+05:30",
+      "note": "Price return to 10 Dec 2026 close; dividends excluded."
+    },
+    {
+      "label": "Nifty 50 — 1-year price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -0.15,
+      "status": "confirmed",
+      "sourceId": "nifty-returns",
+      "capturedAt": "2026-12-10T15:30:00+05:30",
+      "note": "Price return to 10 Dec 2026 close; dividends excluded."
+    },
+    {
+      "label": "Sensex — 3-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 13.01,
+      "status": "confirmed",
+      "sourceId": "sensex-returns",
+      "capturedAt": "2026-12-10T15:30:00+05:30",
+      "note": "Price return to 10 Dec 2026 close; source-reported; dividends excluded."
+    },
+    {
+      "label": "Sensex — 6-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 14.23,
+      "status": "confirmed",
+      "sourceId": "sensex-returns",
+      "capturedAt": "2026-12-10T15:30:00+05:30",
+      "note": "Price return to 10 Dec 2026 close; source-reported; dividends excluded."
+    },
+    {
+      "label": "Sensex — 1-year price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -0.36,
+      "status": "confirmed",
+      "sourceId": "sensex-returns",
+      "capturedAt": "2026-12-10T15:30:00+05:30",
+      "note": "Price return to 10 Dec 2026 close; source-reported; dividends excluded."
+    },
+    {
+      "label": "USD/INR spot",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "fx-check",
+      "capturedAt": "2026-12-11T09:47:00+05:30",
+      "note": "No sufficiently timestamped 11 Dec spot observation independently verified by cut-off; INR conversion basis unavailable."
+    },
+    {
+      "label": "India 10-year government bond yield",
+      "scope": "india-session",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rates-check",
+      "capturedAt": "2026-12-11T09:47:00+05:30",
+      "note": "No matched, timestamped 11 Dec benchmark-yield observation verified by cut-off."
+    },
+    {
+      "label": "US 10-year Treasury yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rates-check",
+      "capturedAt": "2026-12-11T09:47:00+05:30",
+      "note": "No reliable timestamped current observation verified in this run; no stale value substituted."
+    },
+    {
+      "label": "Brent crude",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "commodities-check",
+      "capturedAt": "2026-12-11T09:47:00+05:30",
+      "note": "No matched contract and timestamped current observation verified; USD/INR conversion and indicative INR/litre reference therefore unavailable."
+    },
+    {
+      "label": "Gold",
+      "scope": "global",
+      "unit": "USD/troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "commodities-check",
+      "capturedAt": "2026-12-11T09:47:00+05:30",
+      "note": "No timestamped benchmark observation verified by cut-off; INR equivalent unavailable."
+    },
+    {
+      "label": "Silver",
+      "scope": "global",
+      "unit": "USD/troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "commodities-check",
+      "capturedAt": "2026-12-11T09:47:00+05:30",
+      "note": "No timestamped benchmark observation verified by cut-off; INR equivalent unavailable."
+    },
+    {
+      "label": "Natural gas",
+      "scope": "global",
+      "unit": "USD/MMBtu",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "commodities-check",
+      "capturedAt": "2026-12-11T09:47:00+05:30",
+      "note": "No timestamped contract observation verified by cut-off; INR equivalent unavailable."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-11T09:15:00+05:30",
+      "title": "Benchmarks opened lower — 09:15 snapshot, not official open",
+      "body": "Reuters reported Nifty 50 at 25,590.35, down 129.10 points (-0.50%) from the 10 Dec close of 25,719.45, and Sensex at 83,547.40, down 292.37 points (-0.35%) from 83,839.77. These are reported 09:15 IST observations; an exchange-confirmed opening print and a later synchronized quote were not verified by 09:45. Bank Nifty's 10 Dec close was 63,869.55; today's open/current level unavailable.",
+      "sourceIds": [
+        "reuters-open",
+        "nifty-eod",
+        "sensex-eod",
+        "banknifty-eod"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "provisional",
+      "asOf": "2026-12-11T09:15:00+05:30",
+      "title": "Broad sector weakness at the open",
+      "body": "Reuters reported all 16 major sectors lower in the early session; mid-cap and small-cap indices were each down about 0.6% at 09:15 IST. Sector-by-sector percentage moves were not independently verified. These are stock/index percentage moves, not Nifty point contributions.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-11T09:45:00+05:30",
+      "title": "Constituent point contributors and detractors",
+      "body": "No current-session constituent-level Nifty point attribution with a timestamp and reproducible methodology was verified by 09:45 IST. Individual stock percentage moves must not be confused with index-point contribution. No names or contribution values are inferred.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-11T09:15:00+05:30",
+      "title": "Risk-off breadth; Bank Nifty confirmation missing",
+      "body": "The early Reuters snapshot showed all 16 major sectors declining and mid/small-cap indices down around 0.6%. A verified NSE advance/decline count was unavailable. Bank Nifty's 11 Dec opening and latest observation were also unavailable, so financial-sector confirmation cannot yet be assessed.",
+      "sourceIds": [
+        "reuters-open",
+        "banknifty-eod"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "unavailable",
+      "asOf": "2026-12-11T09:45:00+05:30",
+      "title": "Cross-asset pulse — incomplete at cut-off",
+      "body": "Timestamp-matched USD/INR, Brent, natural gas, gold, silver, India 10-year G-sec and US 10-year Treasury observations could not be verified for this cut-off. No foreign-currency Indian-equivalent conversions are shown without a contemporaneous verified FX rate. These fields are explicitly unavailable rather than carried forward.",
+      "sourceIds": [
+        "fx-check",
+        "rates-check",
+        "commodities-check"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2026-12-11T09:15:00+05:30",
+      "title": "Overnight catalysts: US inflation, Fed repricing and AI risk",
+      "body": "Reuters attributed the weak open to persistent US inflation and a hawkish Federal Reserve, which reinforced concern that rates could remain higher. US November CPI was reported at 3.7% year over year. Asian risk assets were weak: South Korea's KOSPI and Japan's Nikkei fell about 3%, while Taiwan equities fell about 4%; Nasdaq had declined more than 3% in the prior US session. Reuters also cited a financing-related pause in work on an Nvidia-backed data-centre project as a sign of pressure in the AI investment theme.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2026-12-11T09:45:00+05:30",
+      "title": "What to watch through the session",
+      "body": "1) Verify whether Nifty can reclaim and hold the 10 Dec close at 25,719.45; 2) look for breadth improvement beyond a narrow rebound; 3) watch Bank Nifty once a reliable quote is available; 4) monitor US rate expectations and the global technology selloff; 5) distinguish a gap-down stabilisation from a genuine reversal confirmed by price and participation. Avoid treating the 09:15 Reuters snapshot as the 09:45 live level.",
+      "sourceIds": [
+        "reuters-open",
+        "nifty-eod",
+        "banknifty-eod"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "confirmed",
+      "asOf": "2026-12-10T15:30:00+05:30",
+      "title": "Trailing index performance to 10 December close",
+      "body": "Nifty 50 price returns: 3M +9.55%, 6M +10.79%, 1Y -0.15%. Sensex price returns: 3M +13.01%, 6M +14.23%, 1Y -0.36%. Dividends excluded. Bank Nifty trailing 3M/6M/1Y figures were not sufficiently cross-checked in this run and are omitted.",
+      "sourceIds": [
+        "nifty-returns",
+        "sensex-returns"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE — 2026 equity trading holidays",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-11T09:47:00+05:30"
+    },
+    {
+      "id": "reuters-open",
+      "name": "Reuters — Indian shares open lower as US rate worries weigh; AI unwind drags Asia (11 Dec 2026)",
+      "url": "https://www.reuters.com/world/india/indian-shares-set-open-lower-us-rate-worries-weigh-ai-unwind-drags-asia-2026-12-11/",
+      "accessedAt": "2026-12-11T09:47:00+05:30"
+    },
+    {
+      "id": "nifty-eod",
+      "name": "Strota — Nifty 50, NSE end-of-day index data to 10 Dec 2026",
+      "url": "https://strota.in/nifty-50",
+      "accessedAt": "2026-12-11T09:47:00+05:30"
+    },
+    {
+      "id": "nifty-returns",
+      "name": "Plenitude — Nifty 50 index and historical returns to 10 Dec 2026",
+      "url": "https://www.plenitude.co.in/pages/nifty-50-index",
+      "accessedAt": "2026-12-11T09:47:00+05:30"
+    },
+    {
+      "id": "sensex-eod",
+      "name": "INDmoney — Sensex BSE close, 10 Dec 2026",
+      "url": "https://www.indmoney.com/indices/sensex-share-price",
+      "accessedAt": "2026-12-11T09:47:00+05:30"
+    },
+    {
+      "id": "sensex-returns",
+      "name": "INDmoney — Sensex trailing price returns to 10 Dec 2026",
+      "url": "https://www.indmoney.com/indices/sensex-share-price",
+      "accessedAt": "2026-12-11T09:47:00+05:30"
+    },
+    {
+      "id": "banknifty-eod",
+      "name": "Plenitude — Bank Nifty 10 Dec 2026 close",
+      "url": "https://www.plenitude.co.in/pages/market-wrap/2026-12-10",
+      "accessedAt": "2026-12-11T09:47:00+05:30"
+    },
+    {
+      "id": "fx-check",
+      "name": "FX source check — no verified timestamped USD/INR observation selected",
+      "url": "https://www.rbi.org.in/",
+      "accessedAt": "2026-12-11T09:47:00+05:30"
+    },
+    {
+      "id": "rates-check",
+      "name": "RBI and US Treasury source check — no matched timestamped yield selected",
+      "url": "https://www.rbi.org.in/",
+      "accessedAt": "2026-12-11T09:47:00+05:30"
+    },
+    {
+      "id": "commodities-check",
+      "name": "Commodity source check — no matched timestamped benchmark selected",
+      "url": "https://www.cmegroup.com/markets/energy.html",
+      "accessedAt": "2026-12-11T09:47:00+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Base case: volatile consolidation with a mild recovery bias if global yields stabilise, earnings expectations hold and domestic breadth improves. No numerical target is assigned because the opening data are incomplete.",
+      "confidence": "low",
+      "alternative": "A persistent US rates repricing or further AI/technology de-risking could extend foreign outflows and push Indian equities into a deeper correction.",
+      "confirmation": "Several sessions of improving advance/decline breadth, Nifty reclaiming and holding the 10 Dec close, and easing global yield pressure.",
+      "invalidation": "Sustained closes below recent swing support alongside deteriorating breadth, renewed INR pressure and rising global yields.",
+      "sourceIds": [
+        "reuters-open",
+        "nifty-eod"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian equities",
+      "status": "estimate",
+      "outlook": "Base case: earnings delivery and domestic flows may support a gradual, uneven recovery, provided inflation and funding costs do not re-accelerate.",
+      "confidence": "low",
+      "alternative": "Higher-for-longer US rates, energy shocks or weaker corporate earnings could compress valuations and delay recovery.",
+      "confirmation": "Broadening earnings upgrades, resilient domestic flows, stable currency and improving sector participation.",
+      "invalidation": "Repeated earnings downgrades, persistent broad-based outflows or a sustained rise in domestic funding stress.",
+      "sourceIds": [
+        "reuters-open",
+        "nifty-returns",
+        "sensex-returns"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equities",
+      "status": "estimate",
+      "outlook": "Base case: long-run returns remain dependent on nominal growth, productivity and earnings compounding; valuation discipline matters after the recent volatility.",
+      "confidence": "low",
+      "alternative": "A prolonged global risk-off cycle or domestic earnings disappointment could leave broad indices flat-to-negative despite structural growth themes.",
+      "confirmation": "Sustained earnings growth across sectors, stable macro conditions and broad market participation.",
+      "invalidation": "A material deterioration in credit conditions, inflation persistence, earnings breadth or external financing conditions.",
+      "sourceIds": [
+        "nifty-returns",
+        "sensex-returns",
+        "reuters-open"
+      ]
+    }
+  ],
+  "revisions": []
+}
