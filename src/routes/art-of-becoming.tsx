@@ -252,8 +252,35 @@ function ArtOfBecoming() {
   <div className="aob-section-heading"><div><p className="aob-kicker">04 / The grooming atelier</p><h2 className="aob-heading">One wardrobe.<br/><em>Your own dressing room.</em></h2></div><p className="max-w-sm text-sm leading-7 text-muted-foreground">A single, considered wardrobe entrance. Step inside to explore your clothes, build outfits and see combinations on your personal avatar.</p></div>
   <a href="/grooming" className="group mt-8 grid overflow-hidden border border-[#b89563]/45 bg-[linear-gradient(110deg,#171411,#302114_52%,#100e0c)] transition duration-300 hover:-translate-y-1 hover:border-[#d6b77f] hover:shadow-[0_22px_60px_-35px_rgba(198,163,108,.55)] md:grid-cols-[.9fr_1.1fr]">
     <div className="relative flex min-h-[270px] items-center justify-center overflow-hidden p-8 sm:min-h-[340px]">
-      <div className="relative h-[250px] w-[190px] rounded-t-[100px] border-[9px] border-[#4a321d] bg-[linear-gradient(90deg,#2a1b10,#8a6036_48%,#2b1b10)] shadow-[inset_0_0_0_2px_rgba(220,183,122,.5),inset_0_0_35px_#000,0_20px_45px_#0009] sm:h-[300px] sm:w-[220px]">
-        <div className="absolute inset-x-5 top-8 bottom-5 border border-[#d5ad70]/35"><div className="absolute left-1/2 top-0 bottom-0 w-px bg-[#d5ad70]/35"/><div className="absolute left-5 right-5 top-12 h-1 bg-[#f2bd70] shadow-[0_0_18px_#e6a44f]"/><div className="absolute left-7 right-7 top-16 flex h-28 items-end justify-center gap-2">{["#20201e","#4a4740","#d5d0c6","#343b43"].map((color,i)=><span key={i} className="h-24 w-8 rounded-t-lg border border-white/10 shadow-lg" style={{background:color,clipPath:"polygon(28% 0,44% 7%,56% 7%,72% 0,100% 17%,82% 36%,75% 29%,78% 100%,22% 100%,25% 29%,18% 36%,0 17%)"}}/>)}</div><span className="absolute bottom-7 left-1/2 -translate-x-1/2 font-display text-4xl text-[#e1c18c]">V</span></div>
+      <div className="relative h-[238px] w-[226px] sm:h-[286px] sm:w-[260px]" aria-label="An open, double-door wooden wardrobe with hanging clothes, shelves, drawers and shoes" role="img">
+        <div className="absolute inset-x-1 top-0 h-3 rounded-sm border border-[#d9b77c]/60 bg-[linear-gradient(180deg,#b58a53,#55391f)] shadow-[0_3px_8px_#0009]"/>
+        <div className="absolute inset-x-0 top-2 bottom-2 border-[7px] border-[#694522] bg-[linear-gradient(90deg,#2a1b10,#8a6036_48%,#2b1b10)] shadow-[inset_0_0_0_1px_rgba(230,193,137,.65),inset_0_0_32px_#000,0_18px_35px_#000b]">
+          <div className="absolute inset-x-2 top-2 bottom-2 border border-[#d5ad70]/45 bg-[linear-gradient(90deg,#21160e,#704b29_48%,#21160e)]">
+            <div className="absolute left-0 right-0 top-[43%] h-[2px] bg-[#d8b47a]/65 shadow-[0_0_8px_#e6a44f66]"/>
+            <div className="absolute left-2 right-2 top-2 h-[2px] bg-[#d8b47a]/55"/>
+            <div className="absolute left-3 right-3 top-5 flex h-[38%] items-end justify-center gap-2 border-b border-[#d5ad70]/35">
+              <div className="absolute left-0 right-0 top-0 h-[3px] bg-[#e2c18c] shadow-[0_0_9px_#e6a44f]"/>
+              {["#242321","#55504a","#e6dfd2","#34404b"].map((color,i)=><div key={i} className="relative h-[82%] w-7 sm:w-8">
+                <span className="absolute left-1/2 top-0 h-2 w-2 -translate-x-1/2 rounded-full border border-[#d8c39d]"/>
+                <span className="absolute inset-x-0 top-2 bottom-0 rounded-b-sm border border-white/10 shadow-lg" style={{background:color,clipPath:"polygon(28% 0,44% 7%,56% 7%,72% 0,100% 17%,82% 36%,75% 29%,78% 100%,22% 100%,25% 29%,18% 36%,0 17%)"}}/>
+              </div>)}
+            </div>
+            <div className="absolute left-2 right-2 bottom-2 flex h-[19%] items-stretch gap-1">
+              <div className="flex-1 border border-[#d7b57e]/55 bg-[linear-gradient(180deg,#76502c,#3b2717)] shadow-inner"><div className="mx-auto mt-2 h-1 w-4 rounded-full bg-[#d9b77c]"/></div>
+              <div className="flex-1 border border-[#d7b57e]/55 bg-[linear-gradient(180deg,#76502c,#3b2717)] shadow-inner"><div className="mx-auto mt-2 h-1 w-4 rounded-full bg-[#d9b77c]"/></div>
+              <div className="flex-1 border border-[#d7b57e]/55 bg-[linear-gradient(180deg,#76502c,#3b2717)] shadow-inner"><div className="mx-auto mt-2 h-1 w-4 rounded-full bg-[#d9b77c]"/></div>
+            </div>
+          </div>
+          <div className="absolute -left-5 top-3 bottom-3 w-5 origin-right -skew-y-2 border border-[#d8b47a]/65 bg-[linear-gradient(90deg,#24170e,#8a6138)] shadow-[-7px_7px_15px_#0009]">
+            <div className="absolute right-1/3 top-1/2 h-5 w-1 rounded-full bg-[#d9b77c]"/>
+            <div className="absolute inset-1 border border-[#e0bd82]/30"/>
+          </div>
+          <div className="absolute -right-5 top-3 bottom-3 w-5 origin-left skew-y-2 border border-[#d8b47a]/65 bg-[linear-gradient(90deg,#8a6138,#24170e)] shadow-[7px_7px_15px_#0009]">
+            <div className="absolute left-1/3 top-1/2 h-5 w-1 rounded-full bg-[#d9b77c]"/>
+            <div className="absolute inset-1 border border-[#e0bd82]/30"/>
+          </div>
+        </div>
+        <div className="absolute inset-x-0 bottom-0 h-3 border border-[#d9b77c]/55 bg-[linear-gradient(180deg,#9b7040,#3d2817)] shadow-[0_8px_12px_#0009]"/>
       </div>
     </div>
     <div className="flex flex-col justify-center p-7 text-[#eee5d7] sm:p-10"><p className="text-[9px] uppercase tracking-[.24em] text-[#c9a873]">The Art of Becoming / Grooming</p><h3 className="mt-4 font-display text-4xl sm:text-5xl">My Wardrobe</h3><p className="mt-4 max-w-lg text-sm leading-7 text-[#c9bdac]">Your clothes, footwear, accessories and bags — brought together in one immersive dressing room, with a personal try-on preview and saved looks.</p><span className="mt-7 inline-flex w-fit items-center gap-3 border border-[#d2ae75]/55 bg-[#c6a36c] px-5 py-3 text-[10px] font-semibold uppercase tracking-[.14em] text-[#21170e] transition group-hover:bg-[#e2c18d]">Enter your wardrobe <span aria-hidden="true">→</span></span></div>
