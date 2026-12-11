@@ -73,33 +73,46 @@ function Avatar({ upper, lower, shoe, complexion, build }: { upper: Piece | null
   const top = upper?.color ?? "#282827";
   const bottom = lower?.color ?? "#383735";
   const footwear = shoe?.color ?? "#171615";
-  return <svg className={"gw-avatar gw-build-" + build.toLowerCase()} viewBox="0 0 300 650" role="img" aria-label="Your 2D outfit preview">
+  const tailored = upper?.id.includes("jacket") || upper?.id.includes("blazer");
+  const shirt = upper?.id.includes("oxford") || upper?.id.includes("shirt");
+  return <svg className={"gw-avatar gw-build-" + build.toLowerCase()} viewBox="0 0 360 720" role="img" aria-label="Your personalised full-length outfit preview">
     <defs>
-      <linearGradient id="gw-skin" x1="0" y1="0" x2="1" y2="1"><stop stopColor={skin}/><stop offset="1" stopColor="#754b37"/></linearGradient>
-      <linearGradient id="gw-cloth" x1="0" y1="0" x2="1" y2="1"><stop stopColor={top}/><stop offset="1" stopColor="#101110"/></linearGradient>
-      <linearGradient id="gw-trouser" x1="0" y1="0" x2="1" y2="0"><stop stopColor={bottom}/><stop offset=".5" stopColor={bottom}/><stop offset="1" stopColor="#171817"/></linearGradient>
+      <linearGradient id="gw-skin" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#f3c8a5"/><stop offset=".48" stopColor={skin}/><stop offset="1" stopColor="#744b39"/></linearGradient>
+      <linearGradient id="gw-face" x1="0" y1="0" x2=".9" y2="1"><stop stopColor="#f1c5a0"/><stop offset=".65" stopColor={skin}/><stop offset="1" stopColor="#9b6248"/></linearGradient>
+      <linearGradient id="gw-shirt" x1="0" y1="0" x2="1" y2=".2"><stop stopColor={top}/><stop offset=".48" stopColor={top}/><stop offset="1" stopColor="#111210"/></linearGradient>
+      <linearGradient id="gw-trouser" x1="0" y1="0" x2="1" y2=".2"><stop stopColor="#65615a"/><stop offset=".22" stopColor={bottom}/><stop offset=".72" stopColor={bottom}/><stop offset="1" stopColor="#171817"/></linearGradient>
+      <linearGradient id="gw-leather" x1="0" y1="0" x2="1" y2="1"><stop stopColor="#ffffff" stopOpacity=".18"/><stop offset=".25" stopColor={top}/><stop offset="1" stopColor="#080909"/></linearGradient>
+      <linearGradient id="gw-shoe" x1="0" y1="0" x2="0" y2="1"><stop stopColor={footwear}/><stop offset="1" stopColor="#080909"/></linearGradient>
+      <radialGradient id="gw-face-light" cx="38%" cy="25%" r="78%"><stop stopColor="#fff" stopOpacity=".24"/><stop offset="1" stopColor="#4a2519" stopOpacity=".14"/></radialGradient>
     </defs>
-    <ellipse cx="150" cy="628" rx="83" ry="10" fill="#000" opacity=".38"/>
-    <path d="M119 119 L119 95 L181 95 L181 122 L197 137 L218 177 L201 270 L184 278 L180 366 L120 366 L116 278 L99 270 L82 177 L103 137Z" fill="url(#gw-cloth)" stroke="#8e7755" strokeOpacity=".45" strokeWidth="2"/>
-    <path d="M119 119 L150 137 L181 119 L175 95 L125 95Z" fill={top}/>
-    <path d="M121 121 L150 145 L179 121 L190 137 L169 170 L150 151 L131 170 L110 137Z" fill="#d4c7b2" opacity=".16"/>
-    <path d="M107 139 Q82 142 78 178 L67 278 Q66 296 83 300 L102 292 L119 188Z M193 139 Q218 142 222 178 L233 278 Q234 296 217 300 L198 292 L181 188Z" fill="url(#gw-skin)"/>
-    <path d="M77 278 Q68 289 79 310 L91 321 L103 310 L99 289Z M223 278 Q232 289 221 310 L209 321 L197 310 L201 289Z" fill="url(#gw-skin)"/>
-    <path d="M120 350 L180 350 L184 400 L176 487 L168 582 L139 582 L137 493 L131 412 L125 493 L126 582 L98 582 L103 486 L96 400Z" fill="url(#gw-trouser)" stroke="#8e7755" strokeOpacity=".35" strokeWidth="1.5"/>
-    <path d="M94 602 Q111 595 140 600 L140 614 L84 614 Q80 607 94 602Z M161 600 Q190 595 210 602 Q224 607 216 614 L160 614Z" fill={footwear} stroke="#947c59" strokeWidth="1.5"/>
-    <path d="M127 91 L127 118 L150 140 L173 118 L173 91Z" fill="url(#gw-skin)"/>
-    <ellipse cx="150" cy="61" rx="43" ry="52" fill="url(#gw-skin)"/>
-    <path d="M108 59 Q104 11 148 8 Q195 6 194 58 L183 40 Q173 25 151 28 Q127 26 116 45Z" fill="#171614"/>
-    <path d="M113 63 Q111 86 122 99 L116 68Z M187 62 Q189 85 178 99 L184 67Z" fill="#171614"/>
-    <path d="M131 62 Q138 57 144 62 M157 62 Q164 57 171 62" stroke="#3d2a20" strokeWidth="3" strokeLinecap="round"/>
-    <path d="M140 82 Q150 88 160 82" stroke="#704332" strokeWidth="2" fill="none" strokeLinecap="round"/>
-    <path d="M137 95 Q150 103 163 95" stroke="#5c382a" strokeWidth="3" fill="none" strokeLinecap="round"/>
-    {upper?.id.includes("jacket") || upper?.id.includes("blazer") ? <g fill="none" stroke="#c5a675" strokeWidth="2" opacity=".9"><path d="M119 122 L143 168 L131 198 L107 139 M181 122 L157 168 L169 198 L193 139"/><path d="M143 168 L150 210 L157 168"/></g> : null}
-    <path d="M150 150 L150 350" stroke="#bca47d" strokeOpacity=".24" strokeWidth="2"/>
-    <path d="M115 360 L185 360" stroke="#bca47d" strokeOpacity=".25" strokeWidth="2"/>
+    <ellipse cx="180" cy="692" rx="100" ry="13" fill="#000" opacity=".42"/>
+    <path d="M145 119 Q180 133 215 119 L225 153 Q253 162 270 206 L251 341 Q242 363 220 354 L214 304 L214 405 L146 405 L146 304 L140 354 Q118 363 109 341 L90 206 Q107 162 135 153Z" fill="url(#gw-shirt)" stroke="#8d7655" strokeOpacity=".38" strokeWidth="2"/>
+    <path d="M145 125 Q180 150 215 125 L207 161 L180 184 L153 161Z" fill={shirt ? "#e8e3d8" : "#171817"} opacity={shirt ? ".95" : ".72"}/>
+    {tailored && <g fill="url(#gw-leather)" stroke="#b79a70" strokeOpacity=".55" strokeWidth="1.4"><path d="M145 125 L180 153 L157 222 L128 170Z"/><path d="M215 125 L180 153 L203 222 L232 170Z"/><path d="M145 125 L132 151 L119 202 L138 263 L158 222 L180 153Z"/><path d="M215 125 L228 151 L241 202 L222 263 L202 222 L180 153Z"/></g>}
+    {shirt && <path d="M180 153 L180 393 M168 174 L180 188 L192 174" stroke="#bcb5a8" strokeOpacity=".6" strokeWidth="2" fill="none"/>}
+    <path d="M180 184 L180 390" stroke="#d8c5a4" strokeOpacity=".2" strokeWidth="1.5"/>
+    <path d="M145 393 L215 393 L222 451 L211 548 L202 657 L174 657 L171 548 L166 459 L158 548 L157 657 L128 657 L137 548 L127 451Z" fill="url(#gw-trouser)" stroke="#a18c6b" strokeOpacity=".35" strokeWidth="1.5"/>
+    <path d="M180 407 L180 650 M145 452 L166 459 M215 452 L194 459" stroke="#c4b18f" strokeOpacity=".2" strokeWidth="1.5" fill="none"/>
+    <path d="M128 650 Q143 644 159 650 L160 671 L111 674 Q106 665 115 658Z M202 650 Q218 644 233 650 L246 658 Q253 666 246 674 L198 671Z" fill="url(#gw-shoe)" stroke="#8d7655" strokeWidth="1.5"/>
+    <path d="M113 671 Q135 676 160 671 M199 671 Q224 676 247 671" stroke="#bba27a" strokeOpacity=".6" strokeWidth="2" fill="none"/>
+    <path d="M135 147 Q111 151 103 183 L85 300 Q81 326 96 338 L112 345 L128 326 L135 240 L151 185Z M225 147 Q249 151 257 183 L275 300 Q279 326 264 338 L248 345 L232 326 L225 240 L209 185Z" fill="url(#gw-skin)" stroke="#81563f" strokeOpacity=".25" strokeWidth="1.5"/>
+    <path d="M96 327 Q89 342 102 361 L117 372 L130 357 L112 330Z M264 327 Q271 342 258 361 L243 372 L230 357 L248 330Z" fill="url(#gw-skin)"/>
+    <path d="M146 105 L146 139 Q180 164 214 139 L214 105Z" fill="url(#gw-face)"/>
+    <path d="M145 115 Q128 92 135 58 Q141 16 181 15 Q224 16 226 62 Q230 93 212 117 L205 74 Q188 51 158 64Z" fill="#171513"/>
+    <ellipse cx="180" cy="76" rx="43" ry="54" fill="url(#gw-face)"/>
+    <path d="M138 67 Q133 28 165 22 Q205 10 222 48 Q228 62 220 78 L213 56 Q194 36 165 43 Q148 47 138 67Z" fill="#171513"/>
+    <path d="M138 70 Q133 92 145 111 L137 100Z M222 70 Q227 92 215 111 L223 100Z" fill="#171513"/>
+    <path d="M153 73 Q163 68 171 73 M190 73 Q198 68 207 73" stroke="#493127" strokeWidth="3.4" strokeLinecap="round" fill="none"/>
+    <path d="M154 83 Q162 87 170 83 M190 83 Q198 87 206 83" stroke="#241b17" strokeWidth="2" strokeLinecap="round" fill="none"/>
+    <path d="M180 82 Q176 96 180 100" stroke="#9b6249" strokeWidth="2" fill="none" strokeLinecap="round"/>
+    <path d="M166 111 Q180 120 195 110" stroke="#754332" strokeWidth="2.5" fill="none" strokeLinecap="round"/>
+    <path d="M151 95 Q155 108 165 111 M209 95 Q205 108 195 111" stroke="#c98c6c" strokeOpacity=".55" strokeWidth="2" fill="none"/>
+    <ellipse cx="180" cy="76" rx="43" ry="54" fill="url(#gw-face-light)"/>
+    <path d="M140 184 Q150 204 151 235 M220 184 Q210 204 209 235" stroke="#fff" strokeOpacity=".12" strokeWidth="3" fill="none"/>
+    {tailored && <g fill="none" stroke="#d3b27e" strokeWidth="1.6" opacity=".8"><path d="M145 129 L168 180 L158 207 M215 129 L192 180 L202 207"/><path d="M168 180 L180 222 L192 180"/></g>}
+    <path d="M149 395 L211 395" stroke="#b79c72" strokeOpacity=".45" strokeWidth="2"/>
   </svg>;
 }
-
 function GroomingWardrobe() {
   const [owned, setOwned] = useState<string[]>(defaultOwned);
   const [build, setBuild] = useState("Athletic");
@@ -172,8 +185,9 @@ function GroomingWardrobe() {
         <section className="gw-panel gw-cabinet-panel">
           <div className="gw-toolbar"><div className="gw-tabs">{["Cabinet","Grid","Outfits","Try On"].map((tab)=><button key={tab} className={activeView===tab?"active":""} onClick={()=>setActiveView(tab)}>{tab}</button>)}</div><span className="gw-kicker">Your collection</span></div>
           <div className="gw-cabinet">
-            <div className="gw-compartment gw-upper"><div className="gw-comp-title"><span>Uppers</span><span>{owned.filter((id)=>wardrobe.uppers.some((item)=>item.id===id)).length} items</span></div><div className="gw-rail">{wardrobe.uppers.filter((item)=>owned.includes(item.id)).slice(0,8).map((item)=><button key={item.id} className="gw-hanger" onClick={()=>selectPiece(item)} title={item.name}><span className="gw-hook"/><span className="gw-garment" style={{background:item.color}}/><span className="sr-only">{item.name}</span></button>)}</div></div>
-            <div className="gw-compartment gw-lower"><div className="gw-comp-title"><span>Lowers</span><span>{owned.filter((id)=>wardrobe.lowers.some((item)=>item.id===id)).length} items</span></div><div className="gw-lower-row">{wardrobe.lowers.filter((item)=>owned.includes(item.id)).map((item)=><button key={item.id} className="gw-pant" style={{background:item.color}} title={item.name} onClick={()=>selectPiece(item)}/>)}</div></div>
+            {ownedCount===0 && <div className="gw-empty-wardrobe" role="status" aria-label="Your wardrobe is empty"><div className="gw-empty-door gw-empty-door-left"/><div className="gw-empty-door gw-empty-door-right"/><div className="gw-empty-glow"/><div className="gw-empty-message"><span className="gw-empty-kicker">A fresh beginning</span><strong>Your wardrobe awaits.</strong><span>Start with one considered piece.</span><button onClick={()=>setCategoryPanel("uppers")}>Add your first garment <Plus size={13}/></button></div></div>}
+            <div className="gw-compartment gw-upper"><div className="gw-comp-title"><span>Uppers</span><span>{owned.filter((id)=>wardrobe.uppers.some((item)=>item.id===id)).length} items</span><button className="gw-comp-add" onClick={()=>setCategoryPanel("uppers")}>Add <Plus size={11}/></button></div><div className="gw-rail">{wardrobe.uppers.filter((item)=>owned.includes(item.id)).slice(0,8).map((item)=><button key={item.id} className="gw-hanger" onClick={()=>selectPiece(item)} title={item.name}><span className="gw-hook"/><span className="gw-garment" style={{background:item.color}}/><span className="sr-only">{item.name}</span></button>)}</div></div>
+            <div className="gw-compartment gw-lower"><div className="gw-comp-title"><span>Lowers</span><span>{owned.filter((id)=>wardrobe.lowers.some((item)=>item.id===id)).length} items</span><button className="gw-comp-add" onClick={()=>setCategoryPanel("lowers")}>Add <Plus size={11}/></button></div><div className="gw-lower-row">{wardrobe.lowers.filter((item)=>owned.includes(item.id)).map((item)=><button key={item.id} className="gw-pant" style={{background:item.color}} title={item.name} onClick={()=>selectPiece(item)}/>)}</div></div>
             <div className="gw-compartment gw-footwear"><div className="gw-comp-title"><span>Footwear</span><span>{owned.filter((id)=>wardrobe.footwear.some((item)=>item.id===id)).length} / {wardrobe.footwear.length}</span></div><div className="gw-shoe-row">{wardrobe.footwear.filter((item)=>owned.includes(item.id)).map((item)=><button key={item.id} onClick={()=>selectPiece(item)}><span className="gw-shoe">⌁</span><span>{item.name}</span></button>)}<button onClick={()=>setCategoryPanel("footwear")} className="gw-add"><Plus size={14}/> Add</button></div></div>
             <div className="gw-compartment gw-side"><div className="gw-side-top"><div className="gw-comp-title"><span>Accessories</span><span>Always here</span></div><div className="gw-accessories">{accessories.map((group)=>{const count=group.items.filter((item)=>owned.includes(item.id)).length;const Icon=group.icon;return <button key={group.id} className="gw-accessory" onClick={()=>setCategoryPanel(group.id)}><Icon size={18}/><span>{group.label}</span><small>{count} owned {count===0?"· Add":""}</small></button>;})}</div></div></div>
             <div className="gw-compartment gw-bags"><div className="gw-comp-title"><span>Bags</span><span>{owned.filter((id)=>wardrobe.bags.some((item)=>item.id===id)).length} items</span></div><div className="gw-bag-row">{wardrobe.bags.filter((item)=>owned.includes(item.id)).slice(0,3).map((item)=><button key={item.id} onClick={()=>selectPiece(item)}><span className="gw-bag"><BriefcaseBusiness size={22}/></span><span>{item.name}</span></button>)}<button onClick={()=>setCategoryPanel("bags")} className="gw-add"><Plus size={14}/> Add</button></div></div>
@@ -181,7 +195,7 @@ function GroomingWardrobe() {
           {activeView==="Grid" && <div className="mt-3 grid grid-cols-2 gap-2">{[...wardrobe.uppers,...wardrobe.lowers,...wardrobe.footwear,...wardrobe.bags].filter((item)=>owned.includes(item.id)).map((item)=><button key={item.id} onClick={()=>selectPiece(item)} className="gw-accessory">{item.name}<small>{item.category}</small></button>)}</div>}
           {activeView==="Outfits" && <div className="mt-3 grid grid-cols-2 gap-2">{savedLooks.length?savedLooks.map((look)=><button key={look.id} onClick={()=>applySavedLook(look)} className="gw-accessory">{look.name}<small>Saved look</small></button>):<p className="gw-kicker p-4">Saved outfits will appear here after you save a look.</p>}</div>}
           {activeView==="Try On" && <p className="mt-3 gw-kicker">Select any owned item to preview it on your character.</p>}
-          {categoryPanel && <div className="mt-3 rounded-xl border border-[#c6a36c55] bg-[#100e0b] p-3"><div className="flex items-center justify-between"><strong className="text-sm">{accessories.find((group)=>group.id===categoryPanel)?.label ?? (categoryPanel==="bags"?"Bags":"Footwear")}</strong><button onClick={()=>setCategoryPanel(null)} aria-label="Close category"><X size={16}/></button></div><div className="mt-2 grid grid-cols-2 gap-2">{(categoryPanel==="bags"?wardrobe.bags:categoryPanel==="footwear"?wardrobe.footwear:accessories.find((group)=>group.id===categoryPanel)?.items ?? []).map((item)=><div key={item.id} className="flex items-center justify-between gap-2 rounded-lg border border-[#c6a36c33] p-2 text-[10px]"><span>{item.name}</span><button className="gw-add" onClick={()=>addOwned(item)}>{owned.includes(item.id)?"Added":<Plus size={13}/>}</button></div>)}</div></div>}
+          {categoryPanel && <div className="mt-3 rounded-xl border border-[#c6a36c55] bg-[#100e0b] p-3"><div className="flex items-center justify-between"><strong className="text-sm">{accessories.find((group)=>group.id===categoryPanel)?.label ?? (categoryPanel==="bags"?"Bags":categoryPanel==="footwear"?"Footwear":categoryPanel==="uppers"?"Uppers":categoryPanel==="lowers"?"Lowers":"Collection")}</strong><button onClick={()=>setCategoryPanel(null)} aria-label="Close category"><X size={16}/></button></div><div className="mt-2 grid grid-cols-2 gap-2">{(categoryPanel==="bags"?wardrobe.bags:categoryPanel==="footwear"?wardrobe.footwear:categoryPanel==="uppers"?wardrobe.uppers:categoryPanel==="lowers"?wardrobe.lowers:accessories.find((group)=>group.id===categoryPanel)?.items ?? []).map((item)=><div key={item.id} className="flex items-center justify-between gap-2 rounded-lg border border-[#c6a36c33] p-2 text-[10px]"><span>{item.name}</span><button className="gw-add" onClick={()=>addOwned(item)}>{owned.includes(item.id)?"Added":<Plus size={13}/>}</button></div>)}</div></div>}
         </section>
         <section className={"gw-panel gw-avatar-panel " + sceneClass}>
           <div className="gw-avatar-toolbar"><div className="gw-switch"><button className={mode==="2D"?"active":""} onClick={()=>setMode("2D")}>2D</button><button title="3D preview is planned for a later stage" onClick={()=>setToast("3D preview is planned for a later stage")}>3D</button></div><div className="gw-kicker">{scene}</div></div>
