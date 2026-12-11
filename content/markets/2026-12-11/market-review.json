@@ -1,0 +1,510 @@
+{
+  "type": "market-review",
+  "date": "2026-12-11",
+  "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
+  "asOf": "2026-12-11T19:25:00+05:30",
+  "generatedAt": "2026-12-11T19:25:00+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Friday 11 December 2026 was a normal Indian cash-equity trading session and is completed/closed for the day. Indian cash observations are from the 15:30 IST close or later published market-statistics timestamps; international observations retain their source timezone where shown.",
+    "calendarSourceId": "nse",
+    "checkedAt": "2026-12-11T19:25:00+05:30"
+  },
+  "conclusion": "Indian benchmarks recovered on Friday: Nifty 50 +0.79% and Bank Nifty +1.07%, while reported Nifty 500 breadth remained negative at 234 advances versus 262 declines. Sensex closing sources conflict and is retained provisionally. The rupee was marginally firmer on the FBIL reference fixing. Cross-asset coverage remains incomplete; oil, precious metals, gas and current-day institutional flows are not verified. The market regime is a selective recovery, not a confirmed broad risk-on move.",
+  "metrics": [
+    {
+      "label": "Nifty 50 close",
+      "scope": "india-session",
+      "unit": "points",
+      "baseline": 25719.45,
+      "baselineLabel": "10 Dec close",
+      "baselineAt": "2026-12-10T15:30:00+05:30",
+      "latest": 25921.8,
+      "status": "confirmed",
+      "sourceId": "marketlens",
+      "capturedAt": "2026-12-11T15:30:00+05:30",
+      "note": "NSE close reported by Market Lens and cross-checked against Research & Invest and Terminal365. All sources agree on 25,921.80; prior close 25,719.45. Exchange-native download not independently retrieved in this run; source corroboration is secondary."
+    },
+    {
+      "label": "Sensex close",
+      "scope": "india-session",
+      "unit": "points",
+      "baseline": 83839.77,
+      "baselineLabel": "10 Dec close",
+      "baselineAt": "2026-12-10T15:30:00+05:30",
+      "latest": 84605.19,
+      "status": "provisional",
+      "sourceId": "researchinvest",
+      "capturedAt": "2026-12-11T15:30:00+05:30",
+      "note": "Research & Invest and Terminal365 report 84,605.19; Market Lens reports 84,298.19, a material conflict. Use 84,605.19 provisionally, not as exchange-confirmed. Official BSE close file not retrieved; no delta is asserted as final."
+    },
+    {
+      "label": "Nifty Bank close",
+      "scope": "india-session",
+      "unit": "points",
+      "baseline": 63869.55,
+      "baselineLabel": "10 Dec close",
+      "baselineAt": "2026-12-10T15:30:00+05:30",
+      "latest": 64552.9,
+      "status": "provisional",
+      "sourceId": "researchinvest",
+      "capturedAt": "2026-12-11T15:30:00+05:30",
+      "note": "Research & Invest and Market Lens report 64,552.90; Terminal365 also reports the same level. NSE official close file not directly retrieved. Secondary cross-source agreement; provisional."
+    },
+    {
+      "label": "India VIX close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 14.52,
+      "baselineLabel": "10 Dec close",
+      "baselineAt": "2026-12-10T15:30:00+05:30",
+      "latest": 14.85,
+      "status": "provisional",
+      "sourceId": "researchinvest",
+      "capturedAt": "2026-12-11T15:30:00+05:30",
+      "note": "Research & Invest reports 14.85 (+2.27%) and prior 14.52. Secondary market-data observation; NSE official closing file not retrieved. No currency conversion applies."
+    },
+    {
+      "label": "USD/INR FBIL reference",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": 92.7148,
+      "baselineLabel": "10 Dec 13:00 FBIL reference",
+      "baselineAt": "2026-12-10T13:00:00+05:30",
+      "latest": 92.7024,
+      "status": "confirmed",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-11T13:00:00+05:30",
+      "note": "RBI page attributes the 11 Dec 13:00 reference to FBIL. RBI page and prior-session FBIL reference series provide the comparison. Lower INR/USD means a marginally firmer rupee. This is a reference fixing, not a live spot quote."
+    },
+    {
+      "label": "6.53% GS 2031 yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": 7.1004,
+      "baselineLabel": "9 Dec observation",
+      "baselineAt": "2026-12-09T00:00:00+05:30",
+      "latest": 7.0999,
+      "status": "stale",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-10T00:00:00+05:30",
+      "note": "RBI dashboard's latest dated observation is 10 Dec; page does not provide a precise observation time. Retained as last available, not a 11 Dec close. Comparable RBI prior reading 9 Dec. Yield change is -0.05 bp; time-of-day comparability is limited."
+    },
+    {
+      "label": "US Treasury 10-year par yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineLabel": "matched prior observation not used",
+      "baselineAt": null,
+      "latest": 4.93,
+      "status": "stale",
+      "sourceId": "treasury",
+      "capturedAt": "2026-12-10T20:48:00Z",
+      "note": "US Treasury daily curve observation dated 10 Dec, published 10 Dec 20:48 UTC. AhaSignals cross-checks 4.93% for 10 Dec and 4.92% for 9 Dec, but primary table extraction did not expose the 10Y cell in this run. Preserve as last available, not 11 Dec live. Original publication time retained in UTC."
+    },
+    {
+      "label": "Brent front-month",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineLabel": "matched settlement unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "marketlens",
+      "capturedAt": "2026-12-11T19:25:00+05:30",
+      "note": "No same-contract, timestamped 11 Dec observation and comparable settlement were verified. USD-to-INR equivalent and ₹/litre reference therefore unavailable; no inferred conversion."
+    },
+    {
+      "label": "Henry Hub natural gas",
+      "scope": "global",
+      "unit": "USD/MMBtu",
+      "baseline": null,
+      "baselineLabel": "matched contract settlement unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "treasury",
+      "capturedAt": "2026-12-11T19:25:00+05:30",
+      "note": "No contract-specific 11 Dec Henry Hub observation or comparable settlement verified. INR equivalent unavailable."
+    },
+    {
+      "label": "Gold benchmark",
+      "scope": "global",
+      "unit": "USD/oz",
+      "baseline": null,
+      "baselineLabel": "matched benchmark unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-11T19:25:00+05:30",
+      "note": "No matched LBMA or MCX benchmark observation with timestamp retrieved. INR equivalent unavailable."
+    },
+    {
+      "label": "Silver benchmark",
+      "scope": "global",
+      "unit": "USD/oz",
+      "baseline": null,
+      "baselineLabel": "matched benchmark unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-11T19:25:00+05:30",
+      "note": "No matched LBMA or MCX benchmark observation with timestamp retrieved. INR equivalent unavailable."
+    },
+    {
+      "label": "FPI net cash flow",
+      "scope": "india-session",
+      "unit": "₹ crore",
+      "baseline": null,
+      "baselineLabel": "11 Dec daily flow not verified",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nippon",
+      "capturedAt": "2026-12-11T19:25:00+05:30",
+      "note": "No authoritative 11 Dec provisional exchange/depository flow record verified. Do not carry forward 10 Dec flows as today's data."
+    },
+    {
+      "label": "DII net cash flow",
+      "scope": "india-session",
+      "unit": "₹ crore",
+      "baseline": null,
+      "baselineLabel": "11 Dec daily flow not verified",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nippon",
+      "capturedAt": "2026-12-11T19:25:00+05:30",
+      "note": "No authoritative 11 Dec provisional exchange/depository flow record verified. Do not carry forward 10 Dec flows as today's data."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-closes",
+      "status": "confirmed",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Indian benchmark closes",
+      "body": "Nifty 50 closed at 25,921.80, up 202.35 points (+0.79%) from 25,719.45. Bank Nifty closed at 64,552.90, up 683.35 (+1.07%) from 63,869.55. Sensex is provisional at 84,605.19 (+765.42, +0.91%) against 83,839.77; a second market source reported 84,298.19, so the Sensex close requires official BSE reconciliation.",
+      "sourceIds": [
+        "nse",
+        "marketlens",
+        "researchinvest",
+        "terminal365"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "provisional",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Indices and volatility",
+      "body": "India VIX was reported at 14.85, up 2.27% from 14.52. The Nifty 50 and Bank Nifty closing levels agree across multiple secondary reports. Sensex remains discrepant across providers; do not treat it as fully reconciled.",
+      "sourceIds": [
+        "researchinvest",
+        "marketlens",
+        "terminal365"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "confirmed",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Market breadth and participation",
+      "body": "Research & Invest reports Nifty 500 breadth of 234 advances, 262 declines and 4 unchanged; 48.4% of its tracked constituents were above their 200-day average and 58.9% above their 50-day average. This is a defined Nifty 500 universe, not all listed shares. Another provider reports 244 of 495 stocks rising, a different universe; do not combine the counts.",
+      "sourceIds": [
+        "researchinvest",
+        "nse",
+        "marketlens"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "provisional",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Sector rotation",
+      "body": "Market Lens reports Hotels & Restaurants +1.69%, Auto +1.58%, Real Estate +1.02%, Financial Services +0.26% and Banks +0.25%; IT -1.02%, Metals & Mining -0.69% and Chemicals -0.63%. Research & Invest also identifies Auto, Financial Services and Realty among positive sectors and IT/Smallcap weakness. Provider sector universes differ; use the directional picture rather than combining unlike classifications.",
+      "sourceIds": [
+        "marketlens",
+        "researchinvest"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "provisional",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Stock returns versus index contribution",
+      "body": "A current-session constituent point-contribution file was not retrieved. Do not substitute individual stock percentage returns for index-point attribution. Available market summaries identify gainers and losers, but this report does not claim verified Nifty point contributors/detractors.",
+      "sourceIds": [
+        "researchinvest",
+        "marketlens"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "unavailable",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Institutional flows",
+      "body": "11 Dec FPI/DII cash flows were not verified. The latest reliable secondary figure found is for 10 Dec: FPI +₹4,985.56 crore and DII +₹3,944.39 crore, but those are previous-session values and are not presented as 11 Dec flows. Exchange/depository confirmation remains outstanding.",
+      "sourceIds": [
+        "nippon",
+        "researchinvest"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "confirmed",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Corporate and policy developments",
+      "body": "The immediate global backdrop remains the post-FOMC repricing following the Federal Reserve's 9 Dec 25 bp rate increase to a 4.00%–4.25% target range. The Fed statement described activity as expanding strongly while inflation remained elevated. This keeps global discount-rate sensitivity relevant for Indian equities.",
+      "sourceIds": [
+        "treasury",
+        "marketlens"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "company-deep-dive",
+      "status": "provisional",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Company study: InterGlobe Aviation",
+      "body": "InterGlobe Aviation (IndiGo) is a scale-led low-cost airline. Stock Analysis records a 11 Dec close of ₹5,690.50, up 0.47%, with an intraday range ₹5,617.50–₹5,728.00; this is a secondary historical-price source. Airline economics depend on passenger yield, load factor, aircraft utilisation, fuel, USD-linked lease/fleet costs and currency. A current verified financial statement set and lease-adjusted valuation inputs were not retrieved; no P/E, EV/EBITDAR or fair-value target is asserted.",
+      "sourceIds": [
+        "stockanalysis",
+        "marketlens"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "philosophy-fit",
+      "status": "confirmed",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Investment philosophy fit",
+      "body": "IndiGo offers scale, network density and operating leverage, but has structurally high fixed costs, fuel and FX exposure, aircraft lease obligations and cyclically constrained pricing power. A quality assessment must track unit revenue, cost per available seat kilometre, load factor, lease-adjusted leverage and free cash flow after fleet commitments. Without verified current financials and valuation, it remains a research case rather than a valuation-backed recommendation.",
+      "sourceIds": [
+        "stockanalysis"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "unavailable",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Historical performance",
+      "body": "Comparable adjusted-close 3M, 6M and 1Y series for the benchmark set were not retrieved in a sufficiently consistent form in this run. No trailing returns are inferred from isolated market snapshots. Yield changes must be shown in basis points, not investment-return percentages.",
+      "sourceIds": [
+        "nse",
+        "marketlens"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Cross-asset dashboard",
+      "body": "USD/INR FBIL reference was ₹92.7024 per USD at 13:00 IST on 11 Dec (RBI/FBIL). The corresponding ₹ conversion is already the Indian quote convention. The 6.53% GS 2031 yield is 7.0999%, last dated 10 Dec. US 10Y Treasury is last available at 4.93% for 10 Dec (published 20:48 UTC). Brent, Henry Hub gas, gold and silver lack matched timestamped benchmarks and remain unavailable; no foreign-currency conversion is fabricated.",
+      "sourceIds": [
+        "rbi",
+        "treasury",
+        "treasurycheck"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "confirmed",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Currency and external flows",
+      "body": "The FBIL reference moved from ₹92.7148/USD on 10 Dec to ₹92.7024/USD on 11 Dec at 13:00 IST, a 0.0124 rupee decline per dollar (approximately 0.0134%); this indicates marginal rupee appreciation on the reference fixing. It is not a live spot quote. 11 Dec institutional flows remain unverified.",
+      "sourceIds": [
+        "rbi",
+        "nippon"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "unavailable",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Commodity transmission",
+      "body": "No matched same-contract Brent settlement, Henry Hub contract, LBMA gold or silver benchmark was verified at the report cutoff. The oil-import/current-account/inflation transmission channel remains important for India, but today's price move is not quantified here.",
+      "sourceIds": [
+        "marketlens"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "india-rates-liquidity",
+      "status": "stale",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Indian rates and liquidity",
+      "body": "RBI's 10 Dec dashboard shows 6.53% GS 2031 at 7.0999%; call rates for 10 Dec were 4.80%–5.95%. These are last available dated observations, not 11 Dec closing yields. Repo rate is 6.00%, SDF 5.75%, and MSF/Bank Rate 6.25%. No matched corporate spread series was retrieved.",
+      "sourceIds": [
+        "rbi"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "stale",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "US rates and policy",
+      "body": "The Federal Reserve target range is 4.00%–4.25% following its 9 Dec 25 bp increase. The US Treasury 10Y par yield was last observed at 4.93% on 10 Dec; Treasury's official daily curve is the primary source and a secondary series cross-check reports the same figure. No 11 Dec US close was available at this report cutoff.",
+      "sourceIds": [
+        "treasury",
+        "treasurycheck"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Credit spreads",
+      "body": "Matched Indian rating-bucket corporate spreads and US investment-grade/high-yield option-adjusted spreads were not retrieved. Sovereign yields and policy rates are not substitutes for corporate credit spreads.",
+      "sourceIds": [
+        "rbi",
+        "treasury"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "confirmed",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Transmission into Indian markets",
+      "body": "A stronger rupee can modestly reduce the INR cost of imported energy and USD-linked aircraft/lease obligations, all else equal. A higher US yield can raise global discount rates and alter foreign portfolio allocation; the effect on India depends on growth, earnings, currency hedging and relative valuations. Oil affects the import bill, inflation and current account, with pass-through lags. These are transmission mechanisms, not single-factor explanations for today's equity move.",
+      "sourceIds": [
+        "rbi",
+        "treasury",
+        "marketlens"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "yield-vs-price",
+      "status": "confirmed",
+      "asOf": "2026-12-11T17:56:00+05:30",
+      "title": "Bond price versus yield",
+      "body": "For a conventional fixed-coupon bond, price and yield generally move inversely: a rise in yield lowers the price of existing bonds, while a fall in yield raises it. Duration measures sensitivity. Policy repo changes do not mechanically dictate the 10-year yield; inflation expectations, supply, term premium, liquidity and global rates also matter.",
+      "sourceIds": [
+        "rbi",
+        "treasury"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse",
+      "name": "NSE India market data and market statistics",
+      "url": "https://www.nseindia.com/market-data/live-equity-market",
+      "accessedAt": "2026-12-11T19:25:00+05:30"
+    },
+    {
+      "id": "marketlens",
+      "name": "India Market Lens — 11 December closing report",
+      "url": "https://www.indiamarketlens.com/market-report/2026-12-11-sensex-nifty-closing-report",
+      "accessedAt": "2026-12-11T19:25:00+05:30"
+    },
+    {
+      "id": "researchinvest",
+      "name": "Research & Invest — 11 December market data",
+      "url": "https://researchandinvest.com/share-market-today",
+      "accessedAt": "2026-12-11T19:25:00+05:30"
+    },
+    {
+      "id": "terminal365",
+      "name": "Terminal365 — 11 December market close",
+      "url": "https://www.terminal365.in/stock-market-today",
+      "accessedAt": "2026-12-11T19:25:00+05:30"
+    },
+    {
+      "id": "rbi",
+      "name": "Reserve Bank of India current rates and FBIL reference data",
+      "url": "https://www.rbi.org.in/?id=22675",
+      "accessedAt": "2026-12-11T19:25:00+05:30"
+    },
+    {
+      "id": "treasury",
+      "name": "US Department of the Treasury — Daily Treasury Rates",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=2&type=daily_treasury_yield_curve",
+      "accessedAt": "2026-12-11T19:25:00+05:30"
+    },
+    {
+      "id": "treasurycheck",
+      "name": "AhaSignals — US Treasury curve history cross-check",
+      "url": "https://ahasignals.com/10y-treasury-yield-tracker/",
+      "accessedAt": "2026-12-11T19:25:00+05:30"
+    },
+    {
+      "id": "stockanalysis",
+      "name": "Stock Analysis — InterGlobe Aviation historical prices",
+      "url": "https://stockanalysis.com/quote/nse/INDIGO/history/",
+      "accessedAt": "2026-12-11T19:25:00+05:30"
+    },
+    {
+      "id": "nippon",
+      "name": "Nippon India Mutual Fund — Markets For You, 11 December 2026",
+      "url": "https://mf.nipponindiaim.com/LearnAndInvest/MarketsForYou/markets-for-you-december-11-2026.html",
+      "accessedAt": "2026-12-11T19:25:00+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50 and domestic risk appetite",
+      "status": "estimate",
+      "outlook": "Base case: volatile consolidation with selective recovery if earnings breadth improves, domestic liquidity remains orderly and global yields stabilise. No precise target is assigned.",
+      "confidence": "low",
+      "alternative": "Renewed global rate repricing, earnings downgrades or an energy shock could extend valuation compression.",
+      "confirmation": "Broader Nifty 500 participation, improving earnings revisions, stable INR and sustained sector leadership beyond a few heavyweights.",
+      "invalidation": "Persistent negative breadth, material earnings downgrades, disorderly currency weakness or widening credit stress.",
+      "sourceIds": [
+        "nse",
+        "marketlens",
+        "rbi"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian equities and cross-asset conditions",
+      "status": "estimate",
+      "outlook": "Base case: uneven earnings-led returns with large differences across sectors; banks and domestic cyclicals depend on credit quality, funding costs and earnings delivery.",
+      "confidence": "low",
+      "alternative": "Higher global yields and commodity inflation could pressure multiples and margins simultaneously.",
+      "confirmation": "Stable domestic yields, contained imported inflation, positive earnings revisions and sustained market breadth.",
+      "invalidation": "Rising credit costs, deteriorating cash conversion, persistent outflows and broad earnings cuts.",
+      "sourceIds": [
+        "rbi",
+        "treasury",
+        "researchinvest"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equity market regime",
+      "status": "estimate",
+      "outlook": "Base case: long-run returns depend on nominal growth, earnings compounding and valuation discipline rather than short-term index momentum.",
+      "confidence": "low",
+      "alternative": "A prolonged global tightening cycle or domestic earnings disappointment could produce a flat-to-negative return environment.",
+      "confirmation": "Earnings growth translating into free cash flow, stable balance sheets and participation across large, mid and small caps.",
+      "invalidation": "Falling return on capital, leverage accumulation, persistent negative breadth and material external funding stress.",
+      "sourceIds": [
+        "nse",
+        "rbi",
+        "treasury"
+      ]
+    }
+  ]
+}
