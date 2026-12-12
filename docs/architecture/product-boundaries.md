@@ -17,12 +17,16 @@ The repository currently contains one TanStack Start application, one global sty
 
 The src/products/registry.ts file is the ownership catalogue for these three active product routes. It records each product's route, visual world, current shell and implementation locations. It deliberately marks every product as not extraction-ready.
 
+## F&O Lab extraction progress
+
+The first domain-boundary step moves generated replay scenarios, price-path fixtures, strike offsets and number formatting into `src/products/fno-lab/model.ts`. The route consumes these through a product-owned module instead of defining its domain fixtures inline. The route still owns presentation, interaction state and the shared SiteChrome adapter; this is an intentional incremental seam, not a claim of independent build or deployment.
+
 ## Product boundaries
 
 | Product | Route | Current implementation ownership | Current shell |
 |---|---|---|---|
 | Markets Desk | /markets | src/routes/markets.tsx and nested market routes; market-specific components, libraries and content | Shared SiteChrome |
-| F&O Lab | /fno-lab | src/routes/fno-lab.tsx; F&O styles and world artwork integration | Shared SiteChrome |
+| F&O Lab | /fno-lab | src/products/fno-lab/model.ts for fixtures/helpers; src/routes/fno-lab.tsx for screen and interaction; F&O styles and world artwork integration | Shared SiteChrome |
 | The Art of Becoming | /art-of-becoming | src/routes/art-of-becoming.tsx; .aob styles and shared navigation/world artwork integration | Shared SiteChrome |
 
 ## Rules for new work
