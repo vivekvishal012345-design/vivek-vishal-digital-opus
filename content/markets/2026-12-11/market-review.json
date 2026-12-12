@@ -3,7 +3,7 @@
   "date": "2026-12-11",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-11T17:56:00+05:30",
-  "generatedAt": "2026-12-11T19:21:38+05:30",
+  "generatedAt": "2026-12-12T19:11:37+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -505,6 +505,12 @@
         "rbi",
         "treasury"
       ]
+    }
+  ],
+  "revisions": [
+    {
+      "at": "2026-12-12T19:11:37+05:30",
+      "note": "Post-publication metadata correction: generatedAt is advanced to the actual correction/publication time because the original artifact contained source/session checks captured at 19:25 IST on 11 Dec, later than its original 19:21:38 IST generatedAt. Original market data cutoff, observations, values and source timestamps are unchanged."
     }
   ]
 }
