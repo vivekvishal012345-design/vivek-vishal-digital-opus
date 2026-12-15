@@ -1,0 +1,644 @@
+{
+  "type": "market-review",
+  "date": "2026-12-15",
+  "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
+  "asOf": "2026-12-15T17:55:00+05:30",
+  "generatedAt": "2026-12-15T18:00:00.192+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Tuesday 15 December 2026 was a normal Indian cash-equity trading session, completed/closed for the day. NSE market statistics at 16:00 IST; index dashboard 15:40 IST; Brent timestamp retained in GMT.",
+    "calendarSourceId": "cal",
+    "checkedAt": "2026-12-15T18:00:00.192+05:30"
+  },
+  "conclusion": "Indian equities closed mildly lower on 15 December: Nifty 50 -0.12%, Sensex -0.17%, Bank Nifty -0.48%. NSE breadth was negative at 1,733 advances versus 1,882 declines; 10 of 16 major sectors declined while pharma and auto outperformed. The interim US-India trade agreement supported export-linked names but did not create a broad index rally. India VIX eased to 14.21. Risk is moderate; monitor tariff implementation, inflation, banking leadership and breadth. GAIL fell 7.08% after a JPMorgan downgrade citing margin pressure. 15 Dec daily institutional flows unavailable; 14 Dec provisional flows showed net buying by both FPI and DII.",
+  "metrics": [
+    {
+      "label": "Nifty 50 close",
+      "scope": "india-session",
+      "unit": "points",
+      "baseline": 25931.5,
+      "baselineLabel": "14 Dec close",
+      "baselineAt": "2026-12-14T15:40:00+05:30",
+      "latest": 25900.6,
+      "status": "confirmed",
+      "sourceId": "nseidx",
+      "capturedAt": "2026-12-15T15:40:00+05:30",
+      "note": "NSE dashboard and Reuters agree. Change -30.90 points (-0.1192%). Open 26017.20, high 26050.20, low 25815.25."
+    },
+    {
+      "label": "Sensex close",
+      "scope": "india-session",
+      "unit": "points",
+      "baseline": 84602.55,
+      "baselineLabel": "14 Dec close",
+      "baselineAt": "2026-12-14T15:42:00+05:30",
+      "latest": 84459.91,
+      "status": "provisional",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-15T15:42:00+05:30",
+      "note": "Reuters close; direct BSE-native close file not retrieved. Change -142.64 points (-0.1686%)."
+    },
+    {
+      "label": "Bank Nifty close",
+      "scope": "india-session",
+      "unit": "points",
+      "baseline": 64391.65,
+      "baselineLabel": "14 Dec close",
+      "baselineAt": "2026-12-14T15:40:00+05:30",
+      "latest": 64081.75,
+      "status": "provisional",
+      "sourceId": "secondary",
+      "capturedAt": "2026-12-15T15:52:00+05:30",
+      "note": "Secondary close, -309.90 points (-0.4813%); direct downloadable NSE close file not captured."
+    },
+    {
+      "label": "Nifty Midcap 100 close",
+      "scope": "india-session",
+      "unit": "points",
+      "baseline": 62346.75,
+      "baselineLabel": "14 Dec close",
+      "baselineAt": "2026-12-14T15:40:00+05:30",
+      "latest": 62353.2,
+      "status": "provisional",
+      "sourceId": "secondary",
+      "capturedAt": "2026-12-15T15:52:00+05:30",
+      "note": "Secondary series; +6.45 points (+0.0103%)."
+    },
+    {
+      "label": "Nifty Smallcap 100 close",
+      "scope": "india-session",
+      "unit": "points",
+      "baseline": 19834.55,
+      "baselineLabel": "14 Dec close",
+      "baselineAt": "2026-12-14T15:40:00+05:30",
+      "latest": 19825.35,
+      "status": "provisional",
+      "sourceId": "secondary",
+      "capturedAt": "2026-12-15T15:52:00+05:30",
+      "note": "Secondary series; -9.20 points (-0.0464%)."
+    },
+    {
+      "label": "India VIX close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 14.97,
+      "baselineLabel": "14 Dec close",
+      "baselineAt": "2026-12-14T15:30:00+05:30",
+      "latest": 14.21,
+      "status": "provisional",
+      "sourceId": "vix",
+      "capturedAt": "2026-12-15T15:47:00+05:30",
+      "note": "HDFC SKY reports -0.76 (-5.08%); NSE native close not independently retrieved."
+    },
+    {
+      "label": "USD/INR FBIL reference",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": 92.1225,
+      "baselineLabel": "14 Dec 13:00 FBIL",
+      "baselineAt": "2026-12-14T13:00:00+05:30",
+      "latest": 92.213,
+      "status": "confirmed",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-15T13:00:00+05:30",
+      "note": "+0.0905 INR/USD (+0.0982%), slight rupee weakening. Not live spot. Conversion reference for USD values: 92.2130 at 15 Dec 13:00 IST."
+    },
+    {
+      "label": "Brent futures",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineLabel": "matched prior settlement unavailable",
+      "baselineAt": null,
+      "latest": 84.17,
+      "status": "provisional",
+      "sourceId": "oil",
+      "capturedAt": "2026-12-15T09:10:00Z",
+      "note": "Reuters at 09:10 GMT reports -0.72%; matched contract settlement unavailable. No absolute delta or INR/litre equivalent."
+    },
+    {
+      "label": "6.53% GS 2031 yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": 7.081,
+      "baselineLabel": "RBI dashboard 10 Dec observation",
+      "baselineAt": "2026-12-10T00:00:00+05:30",
+      "latest": 7.077,
+      "status": "stale",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-15T13:00:00+05:30",
+      "note": "RBI page shows 7.0770%; exact security timestamp unclear. Comparison -0.4bp to last listed 10 Dec value is indicative, not a confirmed daily move."
+    },
+    {
+      "label": "US Treasury 10Y par yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": 4.88,
+      "baselineLabel": "11 Dec official daily par yield",
+      "baselineAt": "2026-12-11T00:00:00Z",
+      "latest": 4.86,
+      "status": "stale",
+      "sourceId": "ust",
+      "capturedAt": "2026-12-14T20:53:00Z",
+      "note": "Latest official retrieved curve 14 Dec, published 20:53 UTC; -2bp versus 11 Dec. No 15 Dec curve row retrieved."
+    },
+    {
+      "label": "Henry Hub natural gas",
+      "scope": "global",
+      "unit": "USD/MMBtu",
+      "baseline": null,
+      "baselineLabel": "matched contract unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "oil",
+      "capturedAt": "2026-12-15T18:00:00.192+05:30",
+      "note": "No matched Henry Hub contract observation retrieved."
+    },
+    {
+      "label": "Gold benchmark",
+      "scope": "global",
+      "unit": "USD/troy ounce",
+      "baseline": null,
+      "baselineLabel": "matched benchmark unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-15T18:00:00.192+05:30",
+      "note": "No matched LBMA/MCX observation; INR equivalent unavailable."
+    },
+    {
+      "label": "Silver benchmark",
+      "scope": "global",
+      "unit": "USD/troy ounce",
+      "baseline": null,
+      "baselineLabel": "matched benchmark unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-15T18:00:00.192+05:30",
+      "note": "No matched LBMA/MCX observation; INR equivalent unavailable."
+    },
+    {
+      "label": "US dollar index",
+      "scope": "global",
+      "unit": "index points",
+      "baseline": null,
+      "baselineLabel": "matched close unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "ust",
+      "capturedAt": "2026-12-15T18:00:00.192+05:30",
+      "note": "No matched index-administrator close retrieved."
+    },
+    {
+      "label": "Corporate credit spreads",
+      "scope": "global",
+      "unit": "basis points",
+      "baseline": null,
+      "baselineLabel": "matched rating/tenor unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-15T18:00:00.192+05:30",
+      "note": "No comparable rating/tenor spread series retrieved."
+    },
+    {
+      "label": "Banking system liquidity",
+      "scope": "global",
+      "unit": "INR crore",
+      "baseline": null,
+      "baselineLabel": "comparable RBI daily series unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-15T18:00:00.192+05:30",
+      "note": "No verified daily system liquidity surplus/deficit value retrieved."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-closes",
+      "status": "confirmed",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Indian benchmark closes",
+      "body": "Nifty 50 closed at 25,900.60, down 30.90 points (-0.12%) from 25,931.50. Open 26,017.20; high 26,050.20; low 25,815.25. Sensex closed at 84,459.91, down 142.64 points (-0.17%) from 84,602.55 (Reuters). Bank Nifty closed at 64,081.75, down 309.90 points (-0.48%) from 64,391.65 (secondary series). Midcap 100 +6.45 points (+0.01%); Smallcap 100 -9.20 (-0.05%). Nifty dashboard updated 15:40 IST; other feeds around 15:52 IST.",
+      "sourceIds": [
+        "nseidx",
+        "reuters",
+        "secondary"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "confirmed",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Breadth and participation",
+      "body": "NSE at 16:00 IST: 3,732 stocks traded; 1,733 advances, 1,882 declines, 117 unchanged; 99 52-week highs and 147 lows. Cash turnover ₹1,10,222.30 crore; volume 514.14 crore shares. Equity derivatives turnover ₹1,55,098.21 crore and 2.87 crore open-interest contracts at 15:45 IST. A separate Nifty 500 sample shows 214 advances and 282 declines; universes differ.",
+      "sourceIds": [
+        "nse",
+        "wrap"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "provisional",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Sector rotation",
+      "body": "NSE dashboard: Auto +0.81%, FMCG -0.46%, IT -0.21%. Reuters reports Pharma +1.2%, Auto +0.8%, and 10 of 16 major sectors lower. Source universes differ; no composite return is calculated.",
+      "sourceIds": [
+        "nseidx",
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "provisional",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Stock returns versus index-point attribution",
+      "body": "Reuters reports export-linked textiles, seafood, auto components and jewellery gained after the interim US-India trade agreement; GAIL fell about 7.1% after a JPMorgan downgrade. Secondary wrap reports Swiggy +5.78% and CMPDI +8.35%. These are stock percentage moves, not index-point contributions. Verified constituent-weighted Nifty point attribution unavailable.",
+      "sourceIds": [
+        "reuters",
+        "wrap",
+        "gailn"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "confirmed",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Trade and corporate developments",
+      "body": "Reuters reports an interim US-India trade agreement, with Indian exports expected to face a 17% US tariff and a stated ambition to double bilateral trade to $500bn by 2030 (about ₹46.11 lakh crore at FBIL USD/INR 92.2130, 15 Dec 13:00 IST). Final implementation text requires official confirmation. GAIL's downgrade cites gas trading, petrochemical and LPG margin concerns.",
+      "sourceIds": [
+        "reuters",
+        "gailn",
+        "rbi"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "provisional",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Institutional flows",
+      "body": "15 Dec daily FPI/DII cash flows unavailable in retrieved exchange/secondary daily table. Latest date-labelled figures: 14 Dec FPI net buyers ₹1,741.99 crore; DII net buyers ₹812.33 crore, secondary provisional values. Reuters estimates $2bn cumulative December foreign buying (≈₹18,442.60 crore at FBIL USD/INR 92.2130, 15 Dec 13:00 IST); this is not a daily exchange flow. 15 Dec participant futures positioning unverified.",
+      "sourceIds": [
+        "flows",
+        "flowsx",
+        "reuters",
+        "rbi"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "company-deep-dive",
+      "status": "provisional",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Company study: GAIL (India) Limited",
+      "body": "GAIL operates gas transmission/marketing, petrochemicals, LPG/LHC, E&P, city-gas interests and renewables. FY26 standalone revenue ₹1,38,697 crore vs ₹1,37,288 crore; EBITDA ₹13,119 crore vs ₹19,168 crore; PAT ₹6,968 crore vs ₹11,312 crore. Consolidated FY26 revenue ₹1,42,094 crore, EBITDA ₹14,524 crore, PAT ₹7,582 crore. FY26 capex ₹9,594 crore. Investor presentation: pipeline network 18,000+ km, transmission share about 65%. FY26 gas transmission 122.18 MMSCMD vs 127.32; gas marketing 104.21 vs 101.49 MMSCMD. Share close ₹186.65, -₹14.23 (-7.08%) from ₹200.88; open/high ₹197.30, low ₹186.65, volume about 2.94 crore shares. Secondary valuation: TTM P/E 9.7, P/B 1.27; FY26-only P/E 16.2, different earnings basis. FY26 EBITDA/PAT contracted despite near-flat revenue; brokerage downgrade flags possible negative spreads in part of trading business and weaker petrochemical/LPG profits. No fair-value target assigned: segment forecasts, net debt, regulated return assumptions and normalised commodity spreads are insufficient. Bull sensitivity: stronger transmission utilisation and trading spreads; bear: persistently weak spreads and petrochemical realisations; capex returns and cash conversion are key tests.",
+      "sourceIds": [
+        "gail",
+        "gailp",
+        "gailn",
+        "gailq"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "philosophy-fit",
+      "status": "confirmed",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Investment philosophy fit",
+      "body": "GAIL has strategic pipeline infrastructure and scale, but integrated trading and petrochemicals introduce commodity-spread cyclicality. It may fit an infrastructure/utility thesis only when regulated transmission returns are separated from volatile marketing earnings. FY26 EBITDA and PAT fell while capex remained material. Require segment ROCE, working-capital conversion, project IRRs and debt trajectory. Low P/E alone does not establish undervaluation.",
+      "sourceIds": [
+        "gail",
+        "gailp"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "unavailable",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Historical performance",
+      "body": "Matched adjusted-close series for consistent 3M, 6M and 1Y index/sector/cross-asset returns not retrieved. No trailing returns inferred from isolated prices. Treasury yield changes are in basis points; VIX changes are volatility readings, not investment returns.",
+      "sourceIds": [
+        "nse",
+        "ust"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Cross-asset dashboard",
+      "body": "FBIL USD/INR 92.2130 at 13:00 IST 15 Dec vs 92.1225 at 13:00 IST 14 Dec, +0.0905 (+0.0982%), rupee weaker on reference fixing. Brent $84.17/barrel at 09:10 GMT, -0.72%; matched prior settlement unavailable, so no absolute delta or ₹/litre conversion. RBI lists 6.53% GS 2031 yield 7.0770%; exact security observation time unclear. US Treasury 10Y latest official daily par yield 4.86% on 14 Dec vs 4.88% on 11 Dec (-2bp), published 14 Dec 20:53 UTC; stale at cutoff. Henry Hub, gold, silver, dollar index, credit spreads and daily banking liquidity unavailable. RBI repo 6.00%, SDF 5.75%, MSF 6.25%.",
+      "sourceIds": [
+        "rbi",
+        "oil",
+        "ust",
+        "ustx"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "provisional",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Indices and volatility",
+      "body": "India VIX 14.21 on 15 Dec, down 0.76 points (-5.08%) from 14.97 on 14 Dec. Intraday range 12.53–15.10; open 14.96. HDFC SKY update 15:47 IST. NSE-native closing file not independently retrieved.",
+      "sourceIds": [
+        "vix",
+        "nse"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "confirmed",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Currency and foreign flows",
+      "body": "FBIL USD/INR reference rose from 92.1225 to 92.2130 per USD between 14 and 15 Dec 13:00 IST (+0.0905, +0.0982%), a small rupee weakening. Reuters' $2bn cumulative December foreign equity buying estimate equals approximately ₹18,442.60 crore at 92.2130; explanatory conversion only, not daily exchange flow.",
+      "sourceIds": [
+        "rbi",
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "provisional",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Commodities",
+      "body": "Reuters reports Brent $84.17/barrel, down 0.72% at 09:10 GMT on 15 Dec; expected global supply surplus outweighed Saudi output cuts and shipping threats. Exact contract-month settlement and matched baseline unavailable. No INR/barrel or ₹/litre conversion because no FX observation matched to the GMT timestamp. Natural gas, gold, silver and industrial commodity contracts unavailable.",
+      "sourceIds": [
+        "oil"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "india-rates-liquidity",
+      "status": "stale",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Indian rates and liquidity",
+      "body": "RBI page lists repo 6.00%, SDF 5.75%, MSF/Bank Rate 6.25%, CRR 3.00%. 6.53% GS 2031 yield shown at 7.0770%, but security observation time and matched previous settlement unclear. No daily corporate spread or banking-system surplus/deficit series retrieved.",
+      "sourceIds": [
+        "rbi"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "stale",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "US rates and policy",
+      "body": "US Treasury official latest retrieved daily curve is 14 Dec: 10Y 4.86% versus 4.88% on 11 Dec (-2bp), published 14 Dec 20:53 UTC. No 15 Dec curve row retrieved. Current Fed policy-rate decision/path not independently refreshed in this run.",
+      "sourceIds": [
+        "ust",
+        "ustx"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Credit spreads",
+      "body": "Matched Indian corporate spreads by rating/tenor and US investment-grade/high-yield option-adjusted spreads unavailable. Policy repo and government yields are not substitutes.",
+      "sourceIds": [
+        "rbi",
+        "ust"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "confirmed",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Transmission into Indian equities",
+      "body": "Trade agreement clarity can improve export visibility, but tariff schedules, origin rules and implementation determine realised margins. Rupee depreciation raises import costs but may aid exporters' INR translation. Lower oil can reduce India's import bill/inflation if sustained. Higher global yields raise discount rates and compete for capital. Domestic G-sec yields are benchmarks; credit spreads and bank funding determine actual borrowing costs. FPI flows influence marginal liquidity, but cumulative buying does not prove same-day causation. Lags arise from hedges, contracts, inventories, taxes and regulated prices.",
+      "sourceIds": [
+        "reuters",
+        "rbi",
+        "oil"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "yield-vs-price",
+      "status": "confirmed",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Bond price versus yield",
+      "body": "Conventional fixed-coupon bond prices and yields generally move inversely: yield up means existing bond price down; yield down means price up. Duration determines sensitivity. Repo does not mechanically set the 10Y yield; inflation expectations, supply, term premium, liquidity and global rates matter.",
+      "sourceIds": [
+        "rbi",
+        "ust"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "macro-events",
+      "status": "confirmed",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Macro, policy and event calendar",
+      "body": "The interim US-India trade agreement is the main new policy catalyst. Reuters reports an expected 17% US tariff on Indian exports and bilateral trade ambition of $500bn by 2030. Inflation has exceeded RBI tolerance for a second month according to Reuters. Watch Indian CPI/WPI and trade data, US inflation/jobs/PMIs, RBI liquidity, Fed communication and BoE/ECB/BoJ decisions. Exact future release times not verified.",
+      "sourceIds": [
+        "reuters",
+        "rbi"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "valuation-regime",
+      "status": "provisional",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Valuation and regime",
+      "body": "Nifty -0.12%, negative breadth and 10 of 16 major sectors lower indicate a soft/selective regime. Current reliable index P/E and forward earnings consensus unavailable; no broad fair-value target. GAIL's secondary P/E 9.7 and P/B 1.27 are company-specific and period-sensitive; test cyclicality, cash conversion and capital intensity.",
+      "sourceIds": [
+        "reuters",
+        "nse",
+        "gailq"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "next-session-watchlist",
+      "status": "confirmed",
+      "asOf": "2026-12-15T17:55:00+05:30",
+      "title": "Next-session watchlist and learning notes",
+      "body": "Next cash session Wednesday 16 Dec 2026, subject to NSE calendar. Monitor Nifty 25,815.25 session low and 26,050.20 high, breadth, Bank Nifty relative weakness, VIX, trade-agreement detail, FPI provisional flows, Brent supply narrative and GAIL near ₹186.65. These are reference levels, not guaranteed support/resistance. One basis point is 0.01 percentage point; stock percentage return differs from index-point contribution; bond prices and yields generally move inversely.",
+      "sourceIds": [
+        "nseidx",
+        "nse",
+        "reuters",
+        "gailq",
+        "cal"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse",
+      "name": "NSE market statistics 15 Dec 2026",
+      "url": "https://www.nseindia.in/?seqId=27614",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "nseidx",
+      "name": "NSE index dashboard 15 Dec 2026",
+      "url": "https://www.nseindia.in/?seqId=4450",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters India market close 15 Dec 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-likely-open-higher-us-trade-deal-boosts-sentiment-2026-12-15/",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "wrap",
+      "name": "Sofhour daily market wrap 15 Dec 2026",
+      "url": "https://finance.sofhour.com/research/daily/2026-12-15",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "secondary",
+      "name": "Research & Invest index data 15 Dec 2026",
+      "url": "https://researchandinvest.com/share-market-today",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "vix",
+      "name": "HDFC SKY India VIX 15 Dec 2026",
+      "url": "https://hdfcsky.com/news/india-vix-falls-5-08percent-to-14-21-amid-trade-deal-optimism-and-afternoon-market-recovery-dec-15-2026",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "rbi",
+      "name": "RBI / FBIL current rates 15 Dec 2026",
+      "url": "https://rbi.org.in/home.aspx/financialeducation/financialeducation/commonman/Home.aspx/Scripts/Scripts/Publications.aspx?publication=Bimonthly",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "ust",
+      "name": "US Treasury daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "ustx",
+      "name": "Treasury curve cross-check",
+      "url": "https://rateworkbench.com/treasury/yield-curve/",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "flows",
+      "name": "Moneycontrol FII DII daily data",
+      "url": "https://www.moneycontrol.com/markets/fii-dii-data/",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "flowsx",
+      "name": "StockMojo provisional institutional flows",
+      "url": "https://stockmojo.in/fii-dii-data-summary",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "oil",
+      "name": "Reuters oil market 15 Dec 2026",
+      "url": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "gail",
+      "name": "GAIL FY26 audited results",
+      "url": "https://www.gailonline.com/PressRelease_210526.html",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "gailp",
+      "name": "GAIL FY26 investor presentation",
+      "url": "https://gailebank.gail.co.in/InvestorsZone/Investors_Presentation_FY_26_new.pdf",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "gailn",
+      "name": "Moneycontrol GAIL downgrade 15 Dec 2026",
+      "url": "https://www.moneycontrol.com/news/business/markets/gail-shares-plunge-6-5-as-jpmorgan-downgrades-stock-to-neutral-icici-securities-retains-buy-14104351.html",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "gailq",
+      "name": "Samco GAIL share price 15 Dec 2026",
+      "url": "https://www.samco.in/stocks/gail-india-limited-share-price",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    },
+    {
+      "id": "cal",
+      "name": "NSE trading calendar",
+      "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-15T18:00:00.192+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50 and Indian risk appetite",
+      "status": "estimate",
+      "outlook": "Base case: broad range with modest earnings-led upside only if tariff implementation is clear, inflation moderates and breadth improves; no precise target.",
+      "confidence": "low",
+      "alternative": "Inflation surprise, crude rebound or global yield repricing causes valuation compression.",
+      "confirmation": "Improving advance/decline, positive earnings revisions, stable INR and contained Brent.",
+      "invalidation": "Persistent breadth deterioration, renewed INR weakness, oil shock or broad earnings downgrades.",
+      "sourceIds": [
+        "reuters",
+        "nse",
+        "rbi"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian equities, rates and corporate profits",
+      "status": "estimate",
+      "outlook": "Base case: uneven returns with export and domestic cyclicals differentiated by tariff exposure and margins; no multiple expansion assumed.",
+      "confidence": "low",
+      "alternative": "High global yields and wider credit spreads offset domestic earnings resilience.",
+      "confirmation": "Stable domestic yields, better cash conversion and broader mid/small-cap participation.",
+      "invalidation": "Inflation persistence, credit deterioration or weak capex returns.",
+      "sourceIds": [
+        "reuters",
+        "rbi",
+        "ust"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian growth, currency and cross-asset regime",
+      "status": "estimate",
+      "outlook": "Base case: nominal earnings growth remains primary equity return source; FX and oil stability matter. No price target.",
+      "confidence": "low",
+      "alternative": "Global slowdown or trade-policy reversal weakens exports and investment while energy/currency volatility raises costs.",
+      "confirmation": "Trade agreement translates into orders, operating cash flow tracks earnings and domestic liquidity remains orderly.",
+      "invalidation": "Export disruption, falling ROCE, persistent inflation or global credit event.",
+      "sourceIds": [
+        "reuters",
+        "rbi",
+        "oil",
+        "ust"
+      ]
+    }
+  ],
+  "revisions": []
+}
