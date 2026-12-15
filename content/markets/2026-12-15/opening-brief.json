@@ -1,0 +1,359 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-15",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-15T09:21:00+05:30",
+  "generatedAt": "2026-12-15T09:44:30+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Tuesday is a regular NSE cash-equity trading day; 15 December is not on the official 2026 NSE equity holiday list. The market has opened. The latest independently timestamped benchmark snapshot located for this report is Reuters' 09:21 IST observation; exact official exchange opening prints and a later synchronized live snapshot were not independently verified.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-15T09:44:30+05:30"
+  },
+  "conclusion": "The first verified post-open Reuters snapshot showed Nifty 50 and Sensex each about 0.3% higher, with 12 of 16 major sectors advancing. The India–US trade agreement is a positive sentiment catalyst, but its final tariff details remain unresolved; Asian weakness linked to renewed AI-investment concerns and above-target Indian inflation argue against treating the opening strength as a confirmed trend. Bank Nifty, official opening prints, current constituent point attribution and several cross-asset observations remain unverified.",
+  "metrics": [
+    {
+      "label": "Nifty 50 — latest reported observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25931.5,
+      "baselineLabel": "14 Dec 2026 official-session close",
+      "baselineAt": "2026-12-14T15:30:00+05:30",
+      "latest": 26016.75,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-15T09:21:00+05:30",
+      "note": "Reuters reported 26,016.75 at 09:21 IST, about +0.33% versus the independently reported 14 Dec close. This is a post-open reported observation, not the official NSE opening print. NSE live/official quote endpoint was not independently verified in this run."
+    },
+    {
+      "label": "Sensex — latest reported observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 84602.55,
+      "baselineLabel": "14 Dec 2026 official-session close",
+      "baselineAt": "2026-12-14T15:30:00+05:30",
+      "latest": 84886.94,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-15T09:21:00+05:30",
+      "note": "Reuters reported 84,886.94 at 09:21 IST, about +0.34% versus the 14 Dec close. This is not a verified official BSE opening print. BSE live/official quote fallback was not verified."
+    },
+    {
+      "label": "Bank Nifty — latest observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 64391.65,
+      "baselineLabel": "14 Dec 2026 close",
+      "baselineAt": "2026-12-14T15:30:00+05:30",
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "alice-index",
+      "capturedAt": "2026-12-15T09:21:00+05:30",
+      "note": "No defensible 15 Dec opening or intraday Bank Nifty value was located. 64,391.65 is the prior-session close only and is retained as baseline, not presented as today's value. NSE index source and independent live fallback were attempted but no current quote was verified."
+    },
+    {
+      "label": "USD/INR spot — indicative",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": 92.18,
+      "baselineLabel": "Reuters-reported 14 Dec close",
+      "baselineAt": "2026-12-14T15:30:00+05:30",
+      "latest": 91.97,
+      "status": "provisional",
+      "sourceId": "reuters-rupee",
+      "capturedAt": "2026-12-15T09:09:00+05:30",
+      "note": "Reuters reported the rupee at 91.97 per USD in early Tuesday trade (approximately 0.23% stronger versus 92.18). Mecklai's earlier 07:38 IST snapshot showed 92.18 bid/92.19 ask; this is a time-separated discrepancy, not an equivalent simultaneous quote. Reuters' later observation selected. This is market spot/indicative, not RBI/FBIL reference fixing."
+    },
+    {
+      "label": "India 10-year government bond yield — last available",
+      "scope": "global",
+      "unit": "%",
+      "baseline": 7.231,
+      "baselineLabel": "11 Dec 2026 close",
+      "baselineAt": "2026-12-11T15:30:00+05:30",
+      "latest": 7.208,
+      "status": "stale",
+      "sourceId": "india-10y",
+      "capturedAt": "2026-12-14T16:00:00+05:30",
+      "note": "Last available provider close is 7.208% for 14 Dec, down 2.3 bps versus 7.231% on 11 Dec. RBI/FBIL/CCIL exact benchmark print and a 15 Dec observation were not verified; do not treat this as live."
+    },
+    {
+      "label": "US 10-year Treasury yield — last available official daily observation",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineLabel": "",
+      "baselineAt": null,
+      "latest": 5.01,
+      "status": "stale",
+      "sourceId": "fed-h15",
+      "capturedAt": "2026-12-14T16:00:00+05:30",
+      "note": "Federal Reserve H.15 daily selected-rate table reports 5.01% for 14 Dec 2026. This is a daily published observation, not a 15 Dec intraday yield. US Treasury curve series was not separately retrieved in this run."
+    },
+    {
+      "label": "Nifty 50 trailing 3-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 10.45,
+      "status": "confirmed",
+      "sourceId": "nifty-returns",
+      "capturedAt": "2026-12-14T16:00:00+05:30",
+      "note": "Provider-reported price return through 14 Dec 2026 close; dividends excluded."
+    },
+    {
+      "label": "Nifty 50 trailing 6-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nifty-returns",
+      "capturedAt": "2026-12-14T16:00:00+05:30",
+      "note": "No defensible matched 6-month return was available in the consulted series; omitted rather than interpolated."
+    },
+    {
+      "label": "Nifty 50 trailing 1-year price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -0.44,
+      "status": "confirmed",
+      "sourceId": "nifty-returns",
+      "capturedAt": "2026-12-14T16:00:00+05:30",
+      "note": "Provider-reported price return through 14 Dec 2026 close; dividends excluded."
+    },
+    {
+      "label": "Brent front-month futures",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 84.3,
+      "status": "estimate",
+      "sourceId": "fe-live",
+      "capturedAt": "2026-12-15T09:00:00+05:30",
+      "note": "Financial Express live coverage cited $84.30/barrel but did not expose a precise quote timestamp or matched settlement baseline. Indicative mathematical reference only: about ₹48.8/litre using USD/INR 91.97 from Reuters at 09:09 IST and 1 barrel = 158.987 litres; not an MCX quote, landed cost or retail fuel price. ICE/Reuters timestamped fallback not independently verified."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-15T09:21:00+05:30",
+      "title": "Opening reaction: positive reported snapshot, official opens not independently verified",
+      "body": "Nifty 50 was reported at 26,016.75 at 09:21 IST versus the 14 Dec close of 25,931.50: +85.25 points (+0.33%). Sensex was reported at 84,886.94 versus 84,602.55: +284.39 points (+0.34%). Reuters described the indices as having opened higher, but the exact official NSE/BSE opening prints were not independently obtained. Bank Nifty's current open/latest quote is unavailable; its last available 14 Dec close was 64,391.65. These index observations are a Reuters 09:21 snapshot, not a synchronized 09:45 live feed.",
+      "sourceIds": [
+        "reuters-open",
+        "alice-index"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "provisional",
+      "asOf": "2026-12-15T09:21:00+05:30",
+      "title": "Sector breadth: early participation positive",
+      "body": "Reuters reported 12 of 16 major sectors higher at 09:21 IST. Small-cap shares were up about 0.1% and mid-caps about 0.3% in the same report. Individual sector index returns and the exact four lagging sectors were not provided in the verified snapshot, so no sector ranking is inferred.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-15T09:21:00+05:30",
+      "title": "Nifty constituent point attribution unavailable",
+      "body": "No verified 15 December constituent point-contribution series was located. Do not confuse individual stock percentage changes with index-point contribution. For prior-session context only, 14 December coverage identified Sun Pharma as a leading gainer (+3.32%) and Trent as a leading laggard (-1.89%); these are stock percentage moves from the prior session, not today's movers or Nifty point contributions.",
+      "sourceIds": [
+        "etnow-live",
+        "upstox-close"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-15T09:21:00+05:30",
+      "title": "Breadth and banking confirmation",
+      "body": "The 12-of-16 sector advance and modest mid/small-cap gains suggest early participation beyond the headline indices. However, Bank Nifty's 15 December quote and constituent breadth could not be verified. The banking complex therefore remains an important confirmation test rather than an established leader.",
+      "sourceIds": [
+        "reuters-open",
+        "alice-index"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-15T09:21:00+05:30",
+      "title": "Cross-asset pulse: rupee firmer; rates and commodity coverage incomplete",
+      "body": "Reuters reported USD/INR at 91.97 in early Tuesday trade; its 14 December close reference was 92.18. Mecklai's earlier 07:38 IST snapshot showed 92.18 bid/92.19 ask, so the later Reuters value is retained without blending timestamps. Brent was cited at $84.30/barrel in Financial Express live coverage, without a precise observation time; a mathematical reference is approximately ₹48.8/litre using USD/INR 91.97 and 158.987 litres/barrel, not an Indian tradable benchmark. India 10-year G-sec yield last available: 7.208% on 14 Dec (stale). US 10-year: 5.01% in the Federal Reserve H.15 daily table for 14 Dec (stale). Natural gas, gold and silver lack a defensible timestamped observation in this run and are unavailable.",
+      "sourceIds": [
+        "reuters-rupee",
+        "mecklai-fx",
+        "fe-live",
+        "india-10y",
+        "fed-h15"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2026-12-15T09:21:00+05:30",
+      "title": "Overnight and domestic catalysts",
+      "body": "The main positive catalyst is the India–US trade agreement signed at the G20 summit. Reuters reported President Trump valued the deal at at least $500 billion, while final tariff rates and other details remain unresolved. Preferential access is described for labour-intensive exports including textiles, apparel, leather, footwear, gems and jewellery, subject to conditions. Counterweights: Asian shares fell about 1.4% to a three-week low amid renewed concerns about AI spending sustainability, and India's November inflation was above the central bank's upper tolerance limit for a second consecutive month.",
+      "sourceIds": [
+        "reuters-open",
+        "reuters-rupee"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2026-12-15T09:21:00+05:30",
+      "title": "What to watch through the session",
+      "body": "1) Obtain the official Nifty, Sensex and Bank Nifty opening prints and watch whether the 09:21 gains hold. 2) Check Bank Nifty participation; banking confirmation matters more than a headline-only advance. 3) Track textile, apparel, leather, footwear, gems and jewellery exporters, while separating announced trade-deal headlines from final tariff schedules. 4) Watch the rupee around 92/USD and whether the early strength persists. 5) Monitor crude, bond yields and global technology sentiment; a reversal in any of these could challenge the opening optimism. 6) Reassess breadth: a positive index with weakening sector participation would reduce confidence in the move.",
+      "sourceIds": [
+        "reuters-open",
+        "reuters-rupee",
+        "fe-live"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "provisional",
+      "asOf": "2026-12-14T16:00:00+05:30",
+      "title": "Trailing performance: Nifty series only",
+      "body": "Nifty 50 provider-reported price returns through 14 December close: 3 months +10.45%; 1 year -0.44%; 6-month value unavailable in the retrieved series. Dividends are excluded. Matched 3M/6M/1Y returns for Sensex and Bank Nifty were not independently established and are omitted.",
+      "sourceIds": [
+        "nifty-returns"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE India — 2026 equity trading holidays",
+      "url": "https://www.nseindiaindia.com/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-15T09:44:30+05:30"
+    },
+    {
+      "id": "reuters-open",
+      "name": "Reuters — Indian shares likely to open higher as US trade deal boosts sentiment, 15 Dec 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-likely-open-higher-us-trade-deal-boosts-sentiment-2026-12-15/",
+      "accessedAt": "2026-12-15T09:44:30+05:30"
+    },
+    {
+      "id": "reuters-rupee",
+      "name": "Reuters — Rupee climbs to two-week high on US-India trade deal boost, 15 Dec 2026",
+      "url": "https://www.reuters.com/world/india/rupee-climbs-two-week-high-us-india-trade-deal-boost-2026-12-15/",
+      "accessedAt": "2026-12-15T09:44:30+05:30"
+    },
+    {
+      "id": "alice-index",
+      "name": "Alice Blue — Indian indices, last complete 14 Dec 2026 snapshot",
+      "url": "https://aliceblueonline.com/indices/indian-indices",
+      "accessedAt": "2026-12-15T09:44:30+05:30"
+    },
+    {
+      "id": "etnow-live",
+      "name": "ET Now — 15 Dec live blog, prior-session constituent movers",
+      "url": "https://www.etnownews.com/markets/sensex-nifty-50-stock-today-market-live-updates-15-december-2026-sensex-nifty-today-share-price-action-gainers-losers-and-sector-performance-liveblog-156674656/amp",
+      "accessedAt": "2026-12-15T09:44:30+05:30"
+    },
+    {
+      "id": "upstox-close",
+      "name": "Upstox — 14 Dec 2026 market wrap",
+      "url": "https://upstox.com/news/market-news/trading/market-wrap-dec-14-sensex-falls-174-points-nifty-50-settles-at-25-886-ps-bs-it-fmcg-drag/article-205005/",
+      "accessedAt": "2026-12-15T09:44:30+05:30"
+    },
+    {
+      "id": "mecklai-fx",
+      "name": "Mecklai Financial — USD/INR market data, 15 Dec 2026 07:38 IST",
+      "url": "https://www.mecklai.com/Digital/%28X%281%29S%28v4wyvfff0mk1r35x1ijqm4sz%29%29/MarketData/Markets_LiveTab.aspx?AspxAutoDetectCookieSupport=1",
+      "accessedAt": "2026-12-15T09:44:30+05:30"
+    },
+    {
+      "id": "fe-live",
+      "name": "Financial Express — 15 Dec 2026 market live updates, Brent reference",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-interim-trade-deal-stock-market-updates-4410101/",
+      "accessedAt": "2026-12-15T09:44:30+05:30"
+    },
+    {
+      "id": "india-10y",
+      "name": "Investing.com India — India 10-year bond historical data",
+      "url": "https://in.investing.com/rates-bonds/india-10-year-bond-yield-historical-data",
+      "accessedAt": "2026-12-15T09:44:30+05:30"
+    },
+    {
+      "id": "fed-h15",
+      "name": "Federal Reserve — H.15 Selected Interest Rates, 14 Dec 2026",
+      "url": "https://www.federalreserve.gov/releases/H15/",
+      "accessedAt": "2026-12-15T09:44:30+05:30"
+    },
+    {
+      "id": "nifty-returns",
+      "name": "Equity Timer — Nifty 50 historical index performance through 14 Dec 2026",
+      "url": "https://equitytimer.com/market-data/index-performance/",
+      "accessedAt": "2026-12-15T09:44:30+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Indian large-cap equities and domestic breadth",
+      "status": "estimate",
+      "outlook": "Medium confidence: constructive but volatile consolidation if the trade agreement translates into clearer tariff access, earnings remain resilient and the rupee stays orderly. Early breadth needs to persist beyond a single opening snapshot.",
+      "confidence": "medium",
+      "alternative": "Renewed correction if final tariff terms disappoint, inflation keeps monetary conditions tight, global technology risk aversion deepens or foreign flows reverse.",
+      "confirmation": "Broader advance/decline participation, sustained banking confirmation, improving earnings revisions and a stable rupee around current levels.",
+      "invalidation": "Repeated failed rallies, persistent breadth deterioration, sharp rupee weakness or a renewed rise in domestic/global yields.",
+      "sourceIds": [
+        "reuters-open",
+        "reuters-rupee",
+        "nifty-returns"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Earnings, rates and export transmission",
+      "status": "estimate",
+      "outlook": "Low-to-medium confidence: market direction increasingly depends on whether export-order visibility and investment sentiment improve while domestic inflation and bond yields stabilise.",
+      "confidence": "low",
+      "alternative": "Valuation compression and sideways-to-lower markets if tariff implementation is delayed, inflation remains sticky or global funding costs rise.",
+      "confirmation": "Published tariff schedules, export order growth, positive earnings revisions, stable domestic 10-year yields and breadth beyond a few large caps.",
+      "invalidation": "Trade-deal implementation setbacks, earnings downgrades, persistent inflation surprises or sustained foreign selling.",
+      "sourceIds": [
+        "reuters-open",
+        "reuters-rupee",
+        "india-10y"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "India equity risk premium and structural earnings",
+      "status": "estimate",
+      "outlook": "Low confidence: a positive long-horizon outcome requires durable earnings growth, capital formation and demonstrable export gains from the trade agreement; the agreement alone is not sufficient evidence.",
+      "confidence": "low",
+      "alternative": "A prolonged valuation reset if global risk appetite weakens, trade benefits fail to materialise or domestic real rates stay restrictive.",
+      "confirmation": "Measured export gains, investment and productivity data, sustained corporate earnings growth and stable financial conditions.",
+      "invalidation": "No material trade-flow improvement, repeated earnings disappointments, worsening external balances or persistently tighter global liquidity.",
+      "sourceIds": [
+        "reuters-open",
+        "reuters-rupee",
+        "nifty-returns"
+      ]
+    }
+  ],
+  "revisions": []
+}
