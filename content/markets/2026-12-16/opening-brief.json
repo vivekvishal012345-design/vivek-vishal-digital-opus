@@ -3,7 +3,7 @@
   "date": "2026-12-16",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-16T09:42:19+05:30",
-  "generatedAt": "2026-12-16T09:42:19+05:30",
+  "generatedAt": "2026-12-16T19:18:46+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -55,14 +55,13 @@
       "label": "USD/INR spot — Mecklai bid/ask midpoint reference",
       "scope": "global",
       "unit": "INR per USD",
-      "baseline": 92.19,
-      "baselineLabel": "Mecklai previous-session close",
-      "baselineAt": "2026-12-15T09:03:36+05:30",
+      "baseline": null,
+      "baselineAt": null,
       "latest": 91.95,
       "status": "provisional",
       "sourceId": "mecklai-fx",
       "capturedAt": "2026-12-16T09:03:36+05:30",
-      "note": "Mecklai shows bid 91.9450 and ask 91.9550 at 09:03:36 IST; 91.9500 is their midpoint. The page also lists previous-session USD/INR 92.1900. This is a market spot indication, not the RBI/FBIL reference rate. RBI's latest visible FBIL USD rate was ₹92.2130 as at 13:00 IST on 15 Dec; it is a separate reference fixing."
+      "note": "Mecklai shows bid 91.9450 and ask 91.9550 at 09:03:36 IST; 91.9500 is their midpoint. This is a market spot indication, not the RBI/FBIL reference rate. The page lists 92.1900 as previous-session close, but a separately timestamped comparable closing observation was not verified; baseline and daily delta are therefore omitted. RBI's latest visible FBIL USD rate was ₹92.2130 as at 13:00 IST on 15 Dec; it is a separate reference fixing."
     },
     {
       "label": "ICE Brent front-month futures",
@@ -446,6 +445,12 @@
         "banknifty-et",
         "reuters-open"
       ]
+    }
+  ],
+  "revisions": [
+    {
+      "at": "2026-12-16T19:18:46+05:30",
+      "note": "Post-publication QA correction: set generatedAt to the actual correction-generation time while preserving the original 09:42:19 IST data cutoff; removed the USD/INR previous-session baseline and implied daily comparison because the source page-refresh timestamp did not independently establish the prior close's observation time. All original market observations and prior report content are retained."
     }
   ]
 }
