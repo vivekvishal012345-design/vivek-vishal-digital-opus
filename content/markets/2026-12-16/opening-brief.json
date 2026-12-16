@@ -1,0 +1,451 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-16",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-16T09:42:19+05:30",
+  "generatedAt": "2026-12-16T09:42:19+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Wednesday, 16 December 2026 is a regular NSE cash-equity trading day (09:15–15:30 IST); the session is in progress at the report cutoff. The 09:15 index observations below are Reuters-reported opening snapshots, not independently verified official exchange opening prints. Later synchronized intraday index quotes were not verifiable in the available source snapshots.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-16T09:42:19+05:30"
+  },
+  "conclusion": "Indian equities opened lower in the Reuters-reported 09:15 snapshot: Nifty 50 was 109.45 points (-0.42%) below its 15 December close and Sensex was 335.34 points (-0.40%) lower. Reuters reported 15 of 16 major sectors lower, with financials and IT leading the weakness. This is an opening snapshot, not a live 09:42 market mark: verified later Nifty, Sensex and Bank Nifty observations and official exchange open prints were unavailable at the cutoff. The 26,000 Nifty area remains the immediate reclaim level; 25,800 and then 25,500 are the downside reference levels discussed by market strategists, not guaranteed support.",
+  "metrics": [
+    {
+      "label": "Nifty 50 — Reuters-reported 09:15 opening observation (not official exchange open)",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25900.6,
+      "baselineLabel": "15 Dec 2026 official close",
+      "baselineAt": "2026-12-15T15:30:00+05:30",
+      "latest": 25791.15,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-16T09:15:00+05:30",
+      "note": "Change versus 15 Dec close: -109.45 points (-0.42%). Reuters reports this as the 09:15 observation; it is not labelled an official NSE opening print. NSE live quote/API and an independent timestamped intraday fallback were not verified by 09:42; no later quote is substituted."
+    },
+    {
+      "label": "Sensex — Reuters-reported 09:15 opening observation (not official exchange open)",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 84459.91,
+      "baselineLabel": "15 Dec 2026 official close",
+      "baselineAt": "2026-12-15T15:30:00+05:30",
+      "latest": 84124.57,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-16T09:15:00+05:30",
+      "note": "Change versus 15 Dec close: -335.34 points (-0.40%). Reuters 09:15 snapshot, not independently confirmed BSE official open. BSE live source and a later independent intraday quote were not verified by cutoff."
+    },
+    {
+      "label": "Bank Nifty — last available close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 64081.75,
+      "status": "stale",
+      "sourceId": "banknifty-et",
+      "capturedAt": "2026-12-15T15:40:00+05:30",
+      "note": "Last available observation is the 15 Dec close; no defensible 16 Dec official open or later live quote was located. Do not interpret this as today's current level. The 15 Dec move versus its independently reported prior close 64,391.65 was -309.90 points (-0.48%), but that is prior-session context only."
+    },
+    {
+      "label": "USD/INR spot — Mecklai bid/ask midpoint reference",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": 92.19,
+      "baselineLabel": "Mecklai previous-session close",
+      "baselineAt": "2026-12-15T09:03:36+05:30",
+      "latest": 91.95,
+      "status": "provisional",
+      "sourceId": "mecklai-fx",
+      "capturedAt": "2026-12-16T09:03:36+05:30",
+      "note": "Mecklai shows bid 91.9450 and ask 91.9550 at 09:03:36 IST; 91.9500 is their midpoint. The page also lists previous-session USD/INR 92.1900. This is a market spot indication, not the RBI/FBIL reference rate. RBI's latest visible FBIL USD rate was ₹92.2130 as at 13:00 IST on 15 Dec; it is a separate reference fixing."
+    },
+    {
+      "label": "ICE Brent front-month futures",
+      "scope": "global",
+      "unit": "USD per barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 82.18,
+      "status": "provisional",
+      "sourceId": "commodities",
+      "capturedAt": "2026-12-16T07:17:00+05:30",
+      "note": "Yahoo Finance-delayed front-month snapshot via CompanyStockPrice at 07:17 IST. The page reports +0.40 USD (+0.49%), but a matching prior settlement baseline was not independently available; no baseline or derived delta is stored. Indicative mathematical reference: about ₹47.53/litre using USD/INR 91.95 (Mecklai 09:03:36 IST) and 158.987 litres/barrel; this is not an Indian tradable benchmark or retail/landed price."
+    },
+    {
+      "label": "NYMEX Henry Hub natural gas front-month",
+      "scope": "global",
+      "unit": "USD per MMBtu",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 3.92,
+      "status": "provisional",
+      "sourceId": "commodities",
+      "capturedAt": "2026-12-16T07:17:00+05:30",
+      "note": "Yahoo Finance-delayed front-month snapshot via CompanyStockPrice at 07:17 IST. The page reports +1.74%; no independently verified matching prior settlement baseline, so no absolute delta is calculated. Indicative conversion at USD/INR 91.95 (Mecklai 09:03:36 IST): approximately ₹360.42 per MMBtu; not an Indian gas-market quote."
+    },
+    {
+      "label": "COMEX gold front-month futures",
+      "scope": "global",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 3700.5,
+      "status": "provisional",
+      "sourceId": "commodities",
+      "capturedAt": "2026-12-16T07:17:00+05:30",
+      "note": "Yahoo Finance-delayed front-month snapshot via CompanyStockPrice at 07:17 IST; source reports -1.01%. No comparable independently observed prior settlement was verified, so no baseline/delta is inferred. Indicative mathematical equivalent at USD/INR 91.95 (Mecklai 09:03:36 IST): about ₹3.40 lakh per troy ounce; not MCX gold."
+    },
+    {
+      "label": "COMEX silver front-month futures",
+      "scope": "global",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 42.34,
+      "status": "provisional",
+      "sourceId": "commodities",
+      "capturedAt": "2026-12-16T07:17:00+05:30",
+      "note": "Yahoo Finance-delayed front-month snapshot via CompanyStockPrice at 07:17 IST; source reports -2.31%. No independently verified comparable prior settlement was available. Indicative mathematical equivalent at USD/INR 91.95 (Mecklai 09:03:36 IST): about ₹3,893 per troy ounce; not MCX silver."
+    },
+    {
+      "label": "India 10-year government bond yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7.192,
+      "status": "provisional",
+      "sourceId": "worldgov-india10y",
+      "capturedAt": "2026-12-16T05:45:00+05:30",
+      "note": "WorldGovernmentBonds last update 00:15 GMT (05:45 IST) on 16 Dec: 7.192%. Independent fallback Investing.com shows 7.192% for 15 Dec close; CountryEconomy also shows 7.19% for 15 Dec. FBIL/RBI current intraday benchmark observation was not found. No same-instrument current-day baseline/delta is asserted."
+    },
+    {
+      "label": "US 10-year Treasury yield — last unambiguous close",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 4.82,
+      "status": "stale",
+      "sourceId": "us10y-investing",
+      "capturedAt": "2026-12-15T00:00:00Z",
+      "note": "Investing.com historical table reports 15 Dec 2026 at 4.820%; its 16 Dec 4.833% row carries a 21:25:29 time without a clearly identified timezone and cannot be safely assigned to this 09:42 IST cutoff. The last unambiguous date-only close is retained as stale; US Treasury/FRED same-cutoff cross-check not obtained."
+    },
+    {
+      "label": "Nifty 50 trailing 3-month price return to 15 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 12.03,
+      "status": "confirmed",
+      "sourceId": "strota-nifty",
+      "capturedAt": "2026-12-15T16:15:00+05:30",
+      "note": "Closing-level price return, dividends excluded; Strota series independently aligns with Economic Times. Not an intraday return."
+    },
+    {
+      "label": "Nifty 50 trailing 6-month price return to 15 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 8.58,
+      "status": "confirmed",
+      "sourceId": "strota-nifty",
+      "capturedAt": "2026-12-15T16:15:00+05:30",
+      "note": "Closing-level price return, dividends excluded; Strota series independently aligns with Economic Times. Not an intraday return."
+    },
+    {
+      "label": "Nifty 50 trailing 1-year price return to 15 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -0.49,
+      "status": "confirmed",
+      "sourceId": "strota-nifty",
+      "capturedAt": "2026-12-15T16:15:00+05:30",
+      "note": "Closing-level price return, dividends excluded; Strota series independently aligns with Economic Times. Not an intraday return."
+    },
+    {
+      "label": "Bank Nifty trailing 3-month price return to 15 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 14.85,
+      "status": "confirmed",
+      "sourceId": "banknifty-et",
+      "capturedAt": "2026-12-15T16:15:00+05:30",
+      "note": "Economic Times historical price return to 15 Dec close; dividends excluded."
+    },
+    {
+      "label": "Bank Nifty trailing 6-month price return to 15 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 12.03,
+      "status": "confirmed",
+      "sourceId": "banknifty-et",
+      "capturedAt": "2026-12-15T16:15:00+05:30",
+      "note": "Economic Times historical price return to 15 Dec close; dividends excluded."
+    },
+    {
+      "label": "Bank Nifty trailing 1-year price return to 15 Dec close",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7.77,
+      "status": "confirmed",
+      "sourceId": "banknifty-et",
+      "capturedAt": "2026-12-15T16:15:00+05:30",
+      "note": "Economic Times historical price return to 15 Dec close; dividends excluded."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-16T09:15:00+05:30",
+      "title": "A lower reported open; live confirmation incomplete",
+      "body": "Reuters' 09:15 IST snapshot put Nifty 50 at 25,791.15, 109.45 points (-0.42%) below the 15 Dec close of 25,900.60, and Sensex at 84,124.57, 335.34 points (-0.40%) below its 15 Dec close of 84,459.91. These are reported 09:15 observations, not exchange-verified official opening prints. Official opens and later timestamped quotes were unavailable at the 09:42:19 IST cutoff. Bank Nifty's last defensible mark is its 15 Dec close of 64,081.75, down 309.90 points (-0.48%) on that prior session.",
+      "sourceIds": [
+        "reuters-open",
+        "strota-nifty",
+        "sensex-upstox",
+        "banknifty-et"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "provisional",
+      "asOf": "2026-12-16T09:15:00+05:30",
+      "title": "Financials and IT led broad opening weakness",
+      "body": "Reuters reported 15 of 16 major sectors lower at the open. Heavyweight financials were down 0.5% and IT stocks down 0.7% in that 09:15 snapshot; mid-cap and small-cap indices were each down 0.3%. These are sector/index percentage moves, not Nifty point contributions. A later timestamped sector table was not verified.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-16T09:42:19+05:30",
+      "title": "Constituent point attribution not verified",
+      "body": "No reliable 16 Dec Nifty constituent point-contribution table with a matching timestamp was available by cutoff. Alphave's 09:15 stock movers list shows Nifty constituents L&T +1.38%, Maruti Suzuki +0.71% and Eternal +0.67%; these are stock percentage moves only and must not be presented as index-point contributions. Verified top detractor percentages and point attribution remain unavailable.",
+      "sourceIds": [
+        "alphave-movers",
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-16T09:15:00+05:30",
+      "title": "Nifty breadth was weak; Bank Nifty live mark missing",
+      "body": "Alphave reported 9 Nifty 50 advances and 39 declines at 09:15, leaving two unchanged by arithmetic. Across the Nifty 500 it reported 173 advances, 316 declines and 11 unchanged. Reuters separately reported 15 of 16 major sectors lower. Bank Nifty's 16 Dec opening/current level was not independently verified; its 64,081.75 observation is the 15 Dec close only.",
+      "sourceIds": [
+        "alphave-movers",
+        "reuters-open",
+        "banknifty-et"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-16T09:03:36+05:30",
+      "title": "Rupee spot firmer; oil and precious metals mixed",
+      "body": "Mecklai's 09:03:36 IST USD/INR spot bid/ask was 91.9450/91.9550 (midpoint 91.9500), versus its previous-session 92.1900 close. This is spot indication, not the FBIL reference fixing; RBI's latest visible FBIL USD reference was 92.2130 as at 13:00 IST on 15 Dec. At 07:17 IST, delayed front-month futures were Brent $82.18 (≈₹47.53/litre mathematical reference), natural gas $3.92/MMBtu (≈₹360.42/MMBtu), gold $3,700.50/troy oz (≈₹3.40 lakh/oz) and silver $42.34/troy oz (≈₹3,893/oz), using USD/INR 91.95 from Mecklai at 09:03:36 IST. The conversions are explanatory only, use a later FX snapshot than the commodity observation, and are not Indian tradable/retail prices. India 10Y last available is 7.192% at 05:45 IST (WorldGovernmentBonds; fallback Investing.com 15 Dec close 7.192%). US 10Y last unambiguous close is 4.820% for 15 Dec; a 16 Dec provider row has an unlabelled timezone and is excluded.",
+      "sourceIds": [
+        "mecklai-fx",
+        "rbi-fbil",
+        "commodities",
+        "worldgov-india10y",
+        "india10y-investing",
+        "us10y-investing"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2026-12-16T09:15:00+05:30",
+      "title": "Global risk-off tone outweighed the oil tailwind",
+      "body": "Reuters linked the weaker opening to recent Wall Street losses after hotter-than-expected US wholesale inflation revived concern about further Federal Reserve rate increases next year. Asian equities were broadly lower. The same Reuters report noted that both Indian benchmarks had risen in six of the previous seven weeks but were down about 0.5% and 0.6% so far this week. Financial Express' pre-open coverage also cited weaker Asian markets and GIFT Nifty indication; GIFT Nifty is a futures signal, not the cash-market open.",
+      "sourceIds": [
+        "reuters-open",
+        "financialexpress-preopen"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2026-12-16T09:42:19+05:30",
+      "title": "The 26,000 reclaim versus 25,800 defence",
+      "body": "Watch whether Nifty can recover and hold 26,000; repeated failure to hold above that round-number area has been cited as a source of caution. Moneycontrol's 15 Dec technical setup identifies 25,800 as an immediate downside reference and 25,500 below it; these are analyst levels, not guaranteed support. Monitor financials and IT for breadth repair, USD/INR spot versus the separate FBIL fixing, and whether oil's softer trend persists. Confirmation requires timestamped live index levels and improving advance/decline breadth; a sustained move below 25,800 would weaken the range-bound thesis and put 25,500 into focus.",
+      "sourceIds": [
+        "moneycontrol-setup",
+        "reuters-open",
+        "mecklai-fx"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "confirmed",
+      "asOf": "2026-12-15T16:15:00+05:30",
+      "title": "Trailing returns remain positive for Nifty over three and six months",
+      "body": "To 15 Dec close, Nifty 50 price returns were +12.03% over 3 months, +8.58% over 6 months and -0.49% over 1 year. Bank Nifty returns were +14.85%, +12.03% and +7.77%, respectively. These are closing-level price returns, exclude dividends and are not current-session returns. A sufficiently consistent Sensex 3M/6M/1Y series was not verified for this report.",
+      "sourceIds": [
+        "strota-nifty",
+        "banknifty-et",
+        "sensex-upstox"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE India — 2026 equity trading holidays",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "reuters-open",
+      "name": "Reuters — Indian shares slip at open as financials, IT drop",
+      "url": "https://www.reuters.com/world/india/indian-shares-likely-open-subdued-lower-crude-oil-prices-support-2026-12-16/",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "strota-nifty",
+      "name": "Strota — Nifty 50 close, constituent and historical return series",
+      "url": "https://strota.in/nifty-50",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "sensex-upstox",
+      "name": "Upstox — BSE Sensex historical close and index data",
+      "url": "https://upstox.com/indices/sensex-share-price/",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "banknifty-et",
+      "name": "Economic Times — Nifty Bank index and trailing returns",
+      "url": "https://economictimes.indiatimes.com/markets/indices/nifty-bank",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "alphave-movers",
+      "name": "Alphave — NSE top gainers and Nifty 50 breadth at 09:15",
+      "url": "https://www.alphave.in/markets/top-gainers",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "mecklai-fx",
+      "name": "Mecklai Financial — USD/INR spot market screen",
+      "url": "https://www.mecklai.com/Digital/%28X%281%29S%285usylbc0423334kwotvskrby%29%29/MarketData/Markets_LiveTab.aspx?AspxAutoDetectCookieSupport=1",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "rbi-fbil",
+      "name": "Reserve Bank of India — current rates and FBIL reference exchange rates",
+      "url": "https://rbi.org.in/home.aspx",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "commodities",
+      "name": "CompanyStockPrice — delayed front-month commodity futures snapshot",
+      "url": "https://www.companystockprice.com/commodities",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "worldgov-india10y",
+      "name": "WorldGovernmentBonds — India 10-year government bond yield",
+      "url": "https://www.worldgovernmentbonds.com/bond-historical-data/india/10-years/",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "india10y-investing",
+      "name": "Investing.com — India 10-year bond historical data",
+      "url": "https://in.investing.com/rates-bonds/india-10-year-bond-yield-historical-data",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "us10y-investing",
+      "name": "Investing.com — US 10-year Treasury yield historical data",
+      "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "financialexpress-preopen",
+      "name": "Financial Express — 16 December market pre-open coverage",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-nikkei-kospi-nasdaq-us-markets-asia-gold-silver-rate-crude-oil-dow-sp-stock-market-updates-4411226/",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    },
+    {
+      "id": "moneycontrol-setup",
+      "name": "Moneycontrol — Trade setup for 16 December 2026",
+      "url": "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-16-top-15-things-to-know-before-the-opening-bell-14104774.html",
+      "accessedAt": "2026-12-16T09:42:19+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50 and domestic risk appetite",
+      "status": "estimate",
+      "outlook": "Base case: volatile consolidation with a mild positive bias if earnings breadth holds, financials stabilise and Nifty reclaims 26,000. No point target is assigned because current live levels and a defensible valuation anchor were unavailable at cutoff.",
+      "confidence": "low",
+      "alternative": "A stronger USD, persistent global yield pressure or earnings downgrades could extend the correction through 25,800 toward the 25,500 reference zone.",
+      "confirmation": "Nifty sustains above 26,000 on improving Nifty 50 and Nifty 500 advance/decline breadth; financials and IT stop underperforming; USD/INR spot remains orderly.",
+      "invalidation": "Repeated rejection below 26,000 followed by a sustained break of 25,800, deteriorating earnings breadth or a disorderly currency move.",
+      "sourceIds": [
+        "reuters-open",
+        "moneycontrol-setup",
+        "strota-nifty"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Earnings, rates and sector leadership",
+      "status": "estimate",
+      "outlook": "Base case: returns remain earnings-led and uneven; banks and high-quality domestic cyclicals need to demonstrate sustainable profit growth while elevated global rates keep valuation expansion selective.",
+      "confidence": "low",
+      "alternative": "A broader earnings slowdown, tighter global financial conditions or renewed foreign outflows could turn consolidation into a deeper de-rating.",
+      "confirmation": "Quarterly results show stable margins and credit quality; market breadth broadens beyond a narrow set of heavyweights; domestic bond yields and currency remain orderly.",
+      "invalidation": "Repeated earnings downgrades, rising credit stress, persistent breadth deterioration or a sharp rise in domestic/global yields.",
+      "sourceIds": [
+        "reuters-open",
+        "india10y-investing",
+        "us10y-investing"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equity market cycle",
+      "status": "estimate",
+      "outlook": "Base case: a positive but more selective market outcome is possible if nominal growth, corporate earnings and domestic flows remain supportive; current valuation and global rate risks argue against assuming a smooth index uptrend.",
+      "confidence": "low",
+      "alternative": "A prolonged global inflation/rate shock or domestic earnings disappointment could produce flat-to-negative price returns despite structural long-term growth themes.",
+      "confirmation": "Sustained earnings delivery, healthy balance sheets, broad participation and stable inflation/rates over multiple quarters.",
+      "invalidation": "A material earnings-cycle downgrade, persistent capital outflows, worsening credit quality or a lasting break in market breadth.",
+      "sourceIds": [
+        "strota-nifty",
+        "banknifty-et",
+        "reuters-open"
+      ]
+    }
+  ]
+}
