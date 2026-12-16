@@ -40,7 +40,7 @@ export const products: readonly ProductDefinition[] = [
     world: "fno-lab",
     lifecycle: "active",
     shell: "site-chrome",
-    sourceRoot: "src/routes/fno-lab.tsx; F&O styles in src/styles.css; artwork in src/components/portfolio/WorldArtwork.tsx",
+    sourceRoot: "src/products/fno-lab/model.ts (scenario fixtures and display helpers); src/routes/fno-lab.tsx (screen composition and interaction pending further extraction); F&O styles in src/styles.css",
     extractionReady: false,
   },
   {
