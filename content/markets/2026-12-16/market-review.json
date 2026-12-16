@@ -3,13 +3,13 @@
   "date": "2026-12-16",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-16T17:00:00+05:30",
-  "generatedAt": "2026-12-16T18:02:47+05:30",
+  "generatedAt": "2026-12-16T18:04:11+05:30",
   "provisional": true,
   "session": {
     "status": "open",
     "note": "Wednesday 16 December 2026 was a normal Indian cash-equity trading session and is completed/closed for the day. Final index values are Reuters/secondary closes where exchange-native final files were not retrieved; all such limitations are explicitly marked.",
     "calendarSourceId": "cal",
-    "checkedAt": "2026-12-16T18:02:47+05:30"
+    "checkedAt": "2026-12-16T18:04:11+05:30"
   },
   "conclusion": "Indian equities ended sharply lower on 16 December: Nifty 50 -0.90%, Sensex -1.09%, Bank Nifty -1.30%. Fourteen of 16 major sectors declined; IT and PSU banks led losses, with mid/small caps also down. The session combined global rate-repricing anxiety with domestic rural-credit concerns. India VIX rose to about 14.58, a modest risk-premium increase rather than panic. Latest complete institutional cash flows are for 15 Dec and showed FPI buying offset by DII selling. Risk level: elevated near-term / moderate-to-high, with broad participation weak. The key change is the move from a selective consolidation to a wider one-day risk-off session; confirmation requires follow-through in breadth, earnings revisions, currency and credit data.",
   "metrics": [
@@ -50,7 +50,7 @@
       "status": "provisional",
       "sourceId": "indices",
       "capturedAt": "2026-12-16T15:40:00+05:30",
-      "note": "-830.80 points (-1.30%). Secondary close series; NSE-native final index file not retrieved."
+      "note": "-830.80 points (-1.30%). Secondary close series; NSE-native final index file not retrieved. Prior-session baseline cross-checked against the 15 Dec Markets Desk Market Review archive."
     },
     {
       "label": "Nifty Midcap 100 close",
@@ -281,7 +281,7 @@
       "status": "provisional",
       "asOf": "2026-12-16T17:00:00+05:30",
       "title": "Indian equity-market snapshot — cash session completed",
-      "body": "Wednesday 16 December 2026 was a normal NSE/BSE trading session; cash trading completed. Nifty 50 closed at 25,666.70 versus 25,900.60 on 15 Dec: -233.90 points (-0.90%). Reuters' final close is used because the NSE dashboard result retrieved in this run was a 14:40 IST intraday snapshot (25,684.20), not the official final close; Reuters is the fallback, not an NSE close-file confirmation. Sensex closed at 83,537.32 versus RBI's 15 Dec close reference of 84,459.91: -922.59 points (-1.09%); Reuters final close, RBI prior baseline. Bank Nifty closed at 63,250.95 versus 64,081.75 on 15 Dec: -830.80 points (-1.30%), secondary series and provisional. Nifty Midcap 100 61,866.15 (-0.78%) and Nifty Smallcap 100 19,659.15 (-0.84%); previous closes not independently matched in this run, so no point deltas are asserted. Nifty IT 32,949.80 (-2.71%).",
+      "body": "Wednesday 16 December 2026 was a normal NSE/BSE trading session; cash trading completed. Nifty 50 closed at 25,666.70 versus 25,900.60 on 15 Dec: -233.90 points (-0.90%). Reuters' final close is used because the NSE dashboard result retrieved in this run was a 14:40 IST intraday snapshot (25,684.20), not the official final close; Reuters is the fallback, not an NSE close-file confirmation. Sensex closed at 83,537.32 versus RBI's 15 Dec close reference of 84,459.91: -922.59 points (-1.09%); Reuters final close, RBI prior baseline. Bank Nifty closed at 63,250.95 versus 64,081.75 on 15 Dec: -830.80 points (-1.30%), secondary series and provisional. Nifty Midcap 100 61,866.15 (-0.78%) and Nifty Smallcap 100 19,659.15 (-0.84%); previous closes not independently matched in this run, so no point deltas are asserted. Nifty IT 32,949.80 (-2.71%). NSE's 14:40 IST dashboard snapshot showed Nifty open 25,791.15, high 25,880.40 and low 25,649.55 at that snapshot; the full-session range was not independently confirmed from the exchange close file.",
       "sourceIds": [
         "reuters",
         "nseidx",
@@ -557,6 +557,22 @@
         "rbi",
         "indices"
       ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-16T17:00:00+05:30",
+      "title": "Integrated cross-asset dashboard — latest defensible observations",
+      "body": "At this report cutoff, the latest defensible observations are asynchronous: FBIL USD/INR 91.9857 at 13:00 IST on 16 Dec (reference fixing, not spot); Brent $82.74/barrel, COMEX gold $3,669.30/troy oz, COMEX silver $42.04/troy oz and Henry Hub $3.92/MMBtu from a delayed 16:36 IST futures snapshot; RBI 6.94% GS 2036 yield 7.1882% as of 15 Dec; US Treasury 10Y 4.84% and 2Y 4.67% as of 15 Dec (latest official curve retrieved, stale at cutoff). RBI repo 6.00%. India VIX 14.58 at 16 Dec close. Matched daily baselines are unavailable for the commodities and Indian 10Y security, so no absolute deltas are asserted. Corporate credit spreads and banking-system liquidity are unavailable. USD conversion references use the same-day FBIL fixing 91.9857 only for explanatory INR equivalents; commodity unit conversions are mathematical, not local market prices.",
+      "sourceIds": [
+        "rbi",
+        "commod",
+        "ust",
+        "ustcheck",
+        "vix",
+        "fed"
+      ]
     }
   ],
   "sources": [
@@ -643,6 +659,12 @@
       "name": "Federal Reserve FOMC statement, 9 Dec 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "accessedAt": "2026-12-16T18:02:47+05:30"
+    },
+    {
+      "id": "prior",
+      "name": "Previous-session Market Review, 15 Dec 2026 — Bank Nifty baseline reference",
+      "url": "https://github.com/vivekvishal012345-design/vivek-vishal-digital-opus/blob/main/content/markets/2026-12-15/market-review.json",
+      "accessedAt": "2026-12-16T18:04:11+05:30"
     }
   ],
   "scenarios": [
@@ -696,5 +718,10 @@
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-16T18:04:11+05:30",
+      "note": "Post-publication QA correction: added the required integrated cross-assets coverage topic, made the prior-session Bank Nifty baseline provenance explicit, and clarified the timestamped intraday Nifty snapshot. Original data cutoff retained."
+    }
+  ]
 }
