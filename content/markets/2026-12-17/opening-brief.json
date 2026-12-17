@@ -1,0 +1,354 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-17",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-17T09:17:00+05:30",
+  "generatedAt": "2026-12-17T09:48:35+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Thursday, 17 December 2026 is a regular NSE/BSE cash-equity trading day; it is not listed as a 2026 NSE equity holiday. Cash session was in progress at the latest verified observation. Reuters' 09:17 IST figures are reported intraday observations, not independently verified official opening prints. Latest accessible index observations in this run are timestamped 09:17 IST; later synchronized quotes and official open prints could not be verified.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-17T09:48:35+05:30"
+  },
+  "conclusion": "Indian equities began under pressure: Reuters reported the Nifty 50 at 25,550.15 (-0.45%) and Sensex at 83,190.29 (-0.42%) at 09:17 IST. Rising Brent crude after tanker attacks was the clearest immediate risk signal, while the newly signed India–EU trade agreement offered a potential medium-term positive but did not offset near-term oil and risk concerns. These are early, asynchronous observations; official open prints, Bank Nifty and later live quotes were not verified by the 09:48 IST report-generation time.",
+  "metrics": [
+    {
+      "label": "Nifty 50 — 09:17 reported observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25666.7,
+      "baselineLabel": "16 Dec 2026 close",
+      "baselineAt": "2026-12-16T15:30:00+05:30",
+      "latest": 25550.15,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-17T09:17:00+05:30",
+      "note": "Reuters-reported 09:17 IST observation, not the official exchange open. Change versus independently reported 16 Dec close: -116.55 points (-0.45%). Official NSE open print and a later quote were not independently verified."
+    },
+    {
+      "label": "Sensex — 09:17 reported observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 83537.32,
+      "baselineLabel": "16 Dec 2026 close",
+      "baselineAt": "2026-12-16T15:30:00+05:30",
+      "latest": 83190.29,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-17T09:17:00+05:30",
+      "note": "Reuters-reported 09:17 IST observation, not the official BSE open. Change versus 16 Dec close: -347.03 points (-0.42%). Official open print and a later quote were not verified."
+    },
+    {
+      "label": "Bank Nifty — latest",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 63250.95,
+      "baselineLabel": "16 Dec 2026 close",
+      "baselineAt": "2026-12-16T15:30:00+05:30",
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "indmoney-indices",
+      "capturedAt": "2026-12-17T07:22:00+05:30",
+      "note": "16 Dec close was 63,250.95; no defensible 17 Dec official open or timestamped intraday observation was located by the 09:48 IST report generation."
+    },
+    {
+      "label": "Major-sector breadth",
+      "scope": "india-session",
+      "unit": "sectors lower / total",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 13,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-17T09:17:00+05:30",
+      "note": "Reuters reported 13 of 16 major sectors trading lower at 09:17 IST. This is a sector count, not index-point contribution. Individual sector percentage moves were not provided in the verified source."
+    },
+    {
+      "label": "USD/INR spot indication",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 92.08,
+      "status": "provisional",
+      "sourceId": "quantsapp-global",
+      "capturedAt": "2026-12-17T07:12:00+05:30",
+      "note": "Quantsapp screen showed USD/INR 92.08 at 07:12 IST; market status was closed before the Indian spot session. Not an RBI/FBIL reference fixing. Used only as an indicative conversion basis for the 09:17 Brent and 07:12 gold references; timestamps are asynchronous."
+    },
+    {
+      "label": "ICE Brent front-month indication",
+      "scope": "global",
+      "unit": "USD per barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 88,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-17T09:17:00+05:30",
+      "note": "Reuters reported Brent up about 2% at $88/barrel after tanker attacks; no independently observed comparable prior settlement was available, so no absolute or percentage delta is calculated here. Mathematical Indian reference ≈₹50.97/litre using USD/INR 92.08 at 07:12 IST (Quantsapp) and 158.987 litres/barrel; not an Indian tradable benchmark, landed cost or retail price."
+    },
+    {
+      "label": "COMEX gold indication",
+      "scope": "global",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 3684,
+      "status": "provisional",
+      "sourceId": "quantsapp-global",
+      "capturedAt": "2026-12-17T07:12:00+05:30",
+      "note": "Quantsapp global screen showed $3,684/troy oz at 07:12 IST (≈₹3.39 lakh/troy oz using USD/INR 92.08 from the same screen). Indicative global quote, not MCX gold; no matched prior baseline verified."
+    },
+    {
+      "label": "Natural gas",
+      "scope": "global",
+      "unit": "USD per MMBtu",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "quantsapp-global",
+      "capturedAt": "2026-12-17T07:12:00+05:30",
+      "note": "No sufficiently verified contract-specific natural-gas observation located in this run."
+    },
+    {
+      "label": "Silver",
+      "scope": "global",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "quantsapp-global",
+      "capturedAt": "2026-12-17T07:12:00+05:30",
+      "note": "No sufficiently verified silver benchmark quote located in this run."
+    },
+    {
+      "label": "India 10-year government bond yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "quantsapp-global",
+      "capturedAt": "2026-12-17T07:12:00+05:30",
+      "note": "No matched authoritative or independently corroborated 17 Dec 10-year benchmark observation verified."
+    },
+    {
+      "label": "US 10-year Treasury yield indication",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 4.89,
+      "status": "provisional",
+      "sourceId": "quantsapp-global",
+      "capturedAt": "2026-12-17T07:12:00+05:30",
+      "note": "Quantsapp global screen showed 4.89% at 07:12 IST, with the US cash market closed. Indicative/last available screen value, not a verified live Treasury trade or official daily close."
+    },
+    {
+      "label": "India VIX",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "quantsapp-global",
+      "capturedAt": "2026-12-17T07:12:00+05:30",
+      "note": "A pre-open global-market screen showed 14.58, but this run could not verify a timestamped current-session NSE India VIX print or a matched prior close. Omitted rather than treating the pre-open display as current."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-17T09:17:00+05:30",
+      "title": "1. Opening snapshot — reported 09:17 observations",
+      "body": "Previous closes on 16 December: Nifty 50 25,666.70 and Sensex 83,537.32. Reuters reported Nifty 25,550.15 at 09:17 IST, down 116.55 points (-0.45%), and Sensex 83,190.29, down 347.03 points (-0.42%). The reported values are not official exchange opening prints. A separate pre-open GIFT Nifty indication around 25,686.50 at 06:57 IST was a futures signal, not the cash open. Bank Nifty's 16 December close was 63,250.95; today's open/latest value was not verified. Official open prints and later synchronized quotes remain unavailable.",
+      "sourceIds": [
+        "reuters-open",
+        "etnow-preopen",
+        "indmoney-indices",
+        "nse-calendar"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "provisional",
+      "asOf": "2026-12-17T09:17:00+05:30",
+      "title": "2. Sector tone",
+      "body": "Reuters reported 13 of 16 major sectors lower at 09:17 IST. Small-cap and mid-cap indices were down 0.2% and 0.3%, respectively. These are sector/index percentage moves, not Nifty constituent point contributions. A verified matching-time sector return table was unavailable.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-17T09:17:00+05:30",
+      "title": "3. Nifty constituent contributors and detractors",
+      "body": "A verified constituent-level point-contribution table for the 17 December opening was not available. Do not infer index-point contribution from individual stock percentage moves. The direction of broad sector weakness is known, but specific stock pullers/draggers are omitted pending a source with matching timestamps and point attribution.",
+      "sourceIds": [
+        "reuters-open",
+        "moneycontrol-cues"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-17T09:17:00+05:30",
+      "title": "4. Breadth and banking",
+      "body": "Broad sector participation was weak: 13 of 16 major sectors were lower; mid-caps slipped 0.2% and small-caps 0.3%. Bank Nifty's latest verified value for this morning and constituent breadth were unavailable, so banking-specific confirmation cannot yet be assessed.",
+      "sourceIds": [
+        "reuters-open",
+        "indmoney-indices"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-17T09:17:00+05:30",
+      "title": "5. Cross-asset pulse",
+      "body": "Brent was reported by Reuters around $88/barrel at 09:17 IST after rising about 2% amid tanker-attack supply concerns (mathematical reference ≈₹50.97/litre using USD/INR 92.08 at 07:12 IST and 158.987 litres/barrel; not an Indian tradable or retail price). Quantsapp's 07:12 IST screen showed USD/INR 92.08, gold $3,684/troy oz (≈₹3.39 lakh/oz), and US 10-year yield 4.89%. These observations are asynchronous and indicative. Natural gas, silver and India 10-year yield were not verified. USD conversions use the displayed 92.08 spot indication, not an RBI/FBIL fixing.",
+      "sourceIds": [
+        "reuters-open",
+        "quantsapp-global"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2026-12-17T09:17:00+05:30",
+      "title": "6. Probable news and market drivers",
+      "body": "(1) Reuters reported fresh attacks on Middle Eastern tankers and Brent around $88/barrel, up about 2%. FACT: supply-disruption concerns and the oil-price move were reported. INTERPRETATION: a sustained oil shock can worsen India's import bill, inflation expectations and corporate input costs, pressuring oil-sensitive sectors and the rupee; this is the strongest plausible near-term negative channel, not proven single-cause attribution. (2) India and the EU signed a free-trade agreement on 16 December aimed at liberalising a market of nearly two billion people. FACT: the agreement was signed. INTERPRETATION: it may improve longer-term export access and investment sentiment, but implementation details and sector-specific benefits matter; it did not prevent the weak opening. (3) Indian benchmarks had fallen sharply on 16 December and were reported about 1.5% lower for the week by Reuters. FACT: recent weakness and broad sector declines. INTERPRETATION: positioning/risk reduction may amplify the reaction, but flows and intraday attribution were not verified.",
+      "sourceIds": [
+        "reuters-open",
+        "etnow-preopen",
+        "moneycontrol-cues"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2026-12-17T09:17:00+05:30",
+      "title": "7. What to watch during the session",
+      "body": "Watch whether Brent remains elevated or retraces after the tanker-risk headline; whether Nifty can stabilise around the 25,500 area after the weak 09:17 observation; whether Bank Nifty and heavyweight financials confirm or diverge from the headline index; and whether sector breadth improves from 13 of 16 sectors lower. Track the official exchange open and subsequent timestamped cash quotes before treating the early move as a trend. The India–EU FTA's sector-level details and any formal implementation timetable also merit attention. These are monitoring priorities, not guaranteed support/resistance levels.",
+      "sourceIds": [
+        "reuters-open",
+        "moneycontrol-cues",
+        "etnow-preopen"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "unavailable",
+      "asOf": "2026-12-17T09:17:00+05:30",
+      "title": "8. Trailing performance",
+      "body": "A reliable, consistently measured 3-month, 6-month and 1-year total/price-return series for Nifty 50, Sensex and Bank Nifty was not verified in this run. Nifty's 16 December close series is available, but the exact matched historical endpoints for all three horizons and all three indices were not. Returns are therefore omitted rather than estimated or mixed across methodologies.",
+      "sourceIds": [
+        "nifty-history",
+        "indmoney-indices"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE India — Market Timings & Holidays, 2026 equities calendar",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-17T09:48:35+05:30"
+    },
+    {
+      "id": "reuters-open",
+      "name": "Reuters — Indian shares open lower as rising crude prices weigh, 17 December 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-poised-quiet-start-rising-oil-overshadows-eu-trade-pact-2026-12-17/",
+      "accessedAt": "2026-12-17T09:48:35+05:30"
+    },
+    {
+      "id": "etnow-preopen",
+      "name": "ET Now — Stock Market Today, 17 December 2026",
+      "url": "https://www.etnownews.com/markets/stock-market-today-december-17-sensex-nifty-gift-nifty-global-market-cues-india-eu-fta-article-156685831",
+      "accessedAt": "2026-12-17T09:48:35+05:30"
+    },
+    {
+      "id": "moneycontrol-cues",
+      "name": "Moneycontrol — First Tick: Top global cues to watch, 17 December 2026",
+      "url": "https://www.moneycontrol.com/news/business/stocks/first-tick-top-global-cues-to-watch-in-todays-trade-58-14105260.html",
+      "accessedAt": "2026-12-17T09:48:35+05:30"
+    },
+    {
+      "id": "indmoney-indices",
+      "name": "INDmoney — Share Market Today, 17 December 2026",
+      "url": "https://www.indmoney.com/share-market-today",
+      "accessedAt": "2026-12-17T09:48:35+05:30"
+    },
+    {
+      "id": "quantsapp-global",
+      "name": "Quantsapp — Global Markets snapshot, 17 December 2026",
+      "url": "https://www.quantsapp.com/global-markets",
+      "accessedAt": "2026-12-17T09:48:35+05:30"
+    },
+    {
+      "id": "nifty-history",
+      "name": "5paisa — Nifty historical data, 16 December 2026 close",
+      "url": "https://www.5paisa.com/nifty-historical-data",
+      "accessedAt": "2026-12-17T09:48:35+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50 and Indian equities",
+      "status": "estimate",
+      "outlook": "Base case: volatile consolidation with a cautious-to-neutral bias while oil risk, currency stability and earnings breadth are tested. Confidence: low; no precise target is asserted.",
+      "confidence": "low",
+      "alternative": "A sustained fall in crude and clearer FTA implementation detail could support a recovery; persistent energy-supply disruption, rupee weakness or further earnings downgrades could extend the correction.",
+      "confirmation": "Brent retraces and stabilises; market breadth improves; Nifty reclaims and holds the prior breakdown area; earnings revisions stop deteriorating.",
+      "invalidation": "Brent remains elevated, rupee depreciation accelerates, breadth stays persistently negative or Nifty breaks successive swing lows on expanding participation.",
+      "sourceIds": [
+        "reuters-open",
+        "moneycontrol-cues"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian earnings, trade and domestic demand",
+      "status": "estimate",
+      "outlook": "Base case: selective, earnings-led returns rather than a broad multiple expansion. Benefits from the India–EU agreement are likely to be gradual and dependent on implementation.",
+      "confidence": "low",
+      "alternative": "Stronger export orders and capex could broaden participation; an extended oil shock, weaker global demand or margin compression could undermine earnings.",
+      "confirmation": "Company commentary and order books show export traction; margins absorb input costs; bank credit quality and domestic demand remain resilient.",
+      "invalidation": "Implementation delays, weaker export volumes, margin downgrades or deteriorating asset quality.",
+      "sourceIds": [
+        "reuters-open",
+        "etnow-preopen"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equities and cross-asset risk",
+      "status": "estimate",
+      "outlook": "Base case: constructive but selective if nominal growth, earnings delivery and domestic investment remain intact; valuation returns may be uneven.",
+      "confidence": "low",
+      "alternative": "A benign energy and trade environment could improve risk appetite; prolonged geopolitical disruption and global rate repricing could drive a deeper valuation reset.",
+      "confirmation": "Earnings growth broadens beyond a narrow group, inflation remains contained, the rupee stabilises and capital expenditure converts into cash flows.",
+      "invalidation": "Sustained energy-supply shock, rising inflation expectations, material earnings downgrades or a persistent deterioration in financial conditions.",
+      "sourceIds": [
+        "reuters-open",
+        "moneycontrol-cues"
+      ]
+    }
+  ],
+  "revisions": []
+}
