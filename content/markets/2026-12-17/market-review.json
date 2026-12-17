@@ -1,0 +1,439 @@
+{
+  "type": "market-review",
+  "date": "2026-12-17",
+  "title": "The Market Review",
+  "asOf": "2026-12-17T17:58:57+05:30",
+  "generatedAt": "2026-12-17T17:59:07+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Thursday, 17 December 2026 was a scheduled NSE equity trading day. Cash trading completed at 15:30 IST. NSE's 2026 holiday calendar does not list 17 December as a holiday. This report uses verified closing observations where available and explicitly leaves conflicting or unavailable data unfilled.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-17T17:58:57+05:30"
+  },
+  "conclusion": "Vivek Vishal | Markets Desk — The Market Review. The 17 December session was a consolidation day after a volatile week: Reuters reported the Nifty 50 almost flat at 25,660.25 (-0.03%) and the Sensex at 83,586.55 (+0.06%). The important change was not the headline index move but the split beneath it: 11 of 16 major sectors advanced, small- and mid-cap indices gained 0.9% and 0.4%, while IT fell 2.1%. Risk is MODERATE-HIGH because a renewed crude shock and hawkish US rate expectations coexist with a constructive trade-policy catalyst from the India–EU agreement. The oil move is the key macro vulnerability for an import-dependent economy; do not interpret a flat index as an absence of risk. Closing values are selected from Reuters' closing report; other providers showed conflicting end-of-day numbers, so unsupported breadth, attribution and derivative fields are not filled.",
+  "metrics": [
+    {
+      "label": "Nifty 50 close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25666.7,
+      "baselineLabel": "16 Dec 2026 previous close",
+      "baselineAt": "2026-12-16T15:30:00+05:30",
+      "latest": 25660.25,
+      "status": "provisional",
+      "sourceId": "reuters-india-close",
+      "capturedAt": "2026-12-17T15:30:00+05:30",
+      "note": "Reuters' 17 Dec closing report gives 25,660.25 and -0.03%. Prior close 25,666.70 is independently shown on RBI's market-trends page for 16 Dec. Calculated point delta is -6.45 (-0.0251%, rounds to -0.03%). Independent delayed feeds displayed slightly different closes; exchange EOD file not retrievable in this run, so retained as provisional rather than exchange-verified."
+    },
+    {
+      "label": "BSE Sensex close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 83537.32,
+      "baselineLabel": "16 Dec 2026 previous close",
+      "baselineAt": "2026-12-16T15:30:00+05:30",
+      "latest": 83586.55,
+      "status": "provisional",
+      "sourceId": "reuters-india-close",
+      "capturedAt": "2026-12-17T15:30:00+05:30",
+      "note": "Reuters reported 83,586.55 and +0.06%. Prior close 83,537.32 is independently shown on RBI's market-trends page for 16 Dec. Calculated point delta +49.23 (+0.0589%, rounds to +0.06%). Some delayed data vendors showed a different closing print; use provisional status pending direct BSE EOD confirmation."
+    },
+    {
+      "label": "USD/INR FBIL reference",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": 91.9857,
+      "baselineLabel": "16 Dec 2026 FBIL 13:00 IST reference",
+      "baselineAt": "2026-12-16T13:00:00+05:30",
+      "latest": 92.1442,
+      "status": "confirmed",
+      "sourceId": "rbi-fbil",
+      "capturedAt": "2026-12-17T13:00:00+05:30",
+      "note": "RBI site identifies FBIL reference at 13:00 IST on 17 Dec. Prior-day 13:00 reference 91.9857. Change +0.1585 INR/USD (+0.1723%). This is an official reference rate, not a live spot close."
+    },
+    {
+      "label": "RBI policy repo rate",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineLabel": "",
+      "baselineAt": null,
+      "latest": 6,
+      "status": "confirmed",
+      "sourceId": "rbi-policy",
+      "capturedAt": "2026-12-04T00:00:00+05:30",
+      "note": "MPC resolution dated 4 Dec 2026 raised the repo rate by 50 bps to 6.00% and retained calibrated tightening. No same-day prior baseline is asserted here."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-closes",
+      "status": "provisional",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Indian equity-market snapshot",
+      "body": "Market session/data date: 2026-12-17 (Thursday, IST). Reuters closing report: Nifty 50 25,660.25, down 0.03%; Sensex 83,586.55, up 0.06%. Against the independently published 16 Dec closes (Nifty 25,666.70; Sensex 83,537.32), the calculated moves are -6.45 points (-0.0251%) and +49.23 points (+0.0589%), respectively. Reuters' rounded percentage changes agree. Bank Nifty, official opens and exact intraday high/low are unavailable from a sufficiently consistent source in this run. Delayed vendors diverged from Reuters' close; the two headline closes are therefore marked provisional pending direct NSE/BSE end-of-day files.",
+      "sourceIds": [
+        "reuters-india-close",
+        "rbi-fbil",
+        "yahoo-nifty",
+        "nse-calendar"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "provisional",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Breadth and participation",
+      "body": "Reuters reported 11 of 16 major sectors advanced; small-cap and mid-cap indices rose 0.9% and 0.4%. These are broad participation clues, not a complete NSE advance/decline count. Exchange-wide advances/declines, 52-week highs/lows, cash turnover, F&O participant positioning and options PCR were not independently verified and are left unavailable rather than inferred from third-party dashboards.",
+      "sourceIds": [
+        "reuters-india-close"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "provisional",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Sector rotation",
+      "body": "Reuters reported pharma +1.4%, IT -2.1%, with 11 of 16 major sectors higher. This indicates rotation away from rate-sensitive global technology exposure toward defensive/pharma leadership on the day, while the broader small/mid-cap advance suggests the flat headline index concealed selective risk appetite. Exact NSE sector-index closes and sector-by-sector point contributions were not supplied in the accessible closing report.",
+      "sourceIds": [
+        "reuters-india-close"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Stock and index-point attribution",
+      "body": "Verified constituent-level index-point contributors and detractors were unavailable. Reuters named Zydus Lifesciences and Glenmark among pharma leaders but did not provide their verified stock percentage returns or index-point contributions in the accessible report. Do not substitute stock returns for index-point impact.",
+      "sourceIds": [
+        "reuters-india-close"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "unavailable",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "FPI/FII and DII flows",
+      "body": "Official NSE/BSE provisional cash-flow values for 17 Dec and final NSDL/CDSL depository values were not obtained. A third-party dashboard gave a materially inconsistent set of institutional flows and futures open-interest changes; it is excluded. No net FPI/DII conclusion is drawn.",
+      "sourceIds": [
+        "nse-calendar"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "confirmed",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Company and earnings context: Infosys",
+      "body": "Rotating study candidate: Infosys, an IT services and consulting company whose demand is exposed to global enterprise technology budgets, discretionary transformation spending and currency translation. Its official Q2 FY27 snapshot (quarter ended 30 Sep 2026) reports revenue of ₹49,244 crore, up 10.7% year on year and 2.1% quarter on quarter; operating profit ₹10,330 crore, up 10.4% YoY; operating margin 21.0%; net profit ₹7,823 crore, up 6.2% YoY. The company notes a ₹1,289 crore labour-code-related provision affecting operating profit, with a corresponding tax effect. These are reported figures, not a forecast. Current valuation multiples, cash conversion, net cash/debt, order-book conversion, peer multiples and management capital-allocation detail were not independently collected; fair value is therefore not estimated. The session's IT-sector weakness (-2.1% per Reuters) is relevant demand/valuation context, not proof of company-specific deterioration.",
+      "sourceIds": [
+        "infosys-q2",
+        "reuters-india-close"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "philosophy-fit",
+      "status": "provisional",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Investment-philosophy fit",
+      "body": "Infosys merits ongoing quality-and-growth monitoring because it has a scalable services model and published operating profitability. A disciplined investment case still requires evidence that growth converts into free cash flow, margins remain resilient after wage/AI investment, and valuation leaves a margin of safety. With current P/E, EV/EBITDA, free-cash-flow yield and peer-relative valuation not verified here, this is a watchlist research candidate—not a buy/avoid call or a fair-value conclusion.",
+      "sourceIds": [
+        "infosys-q2"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Cross-asset dashboard",
+      "body": "Brent rose 1.4% to $87.40/bbl in Reuters' 17 Dec report, extending its two-day rise to 5% amid Middle East tanker attacks. At USD/INR 92.1442 (FBIL reference, 17 Dec 13:00 IST), the mechanical conversion is approximately ₹5,065 per barrel or ₹31.86/litre (1 barrel = 158.987 litres); this is a mathematical benchmark conversion, not an Indian landed cost, MCX quote or retail fuel price. Reuters reported spot gold $3,679.65/oz and silver $43.27/oz at 10:43 GMT; using the same 17 Dec 13:00 IST FBIL USD/INR reference as an approximate FX input, the mathematical equivalents are about ₹1.09 lakh per 10g gold and ₹12,815 per 10g silver, before duties, taxes, premiums and grade differences. These global metal prices were observed after the FX reference and conversions are indicative only. Henry Hub gas and other cross-asset observations are not promoted to the dashboard without an aligned comparable settlement baseline. Exact current India VIX, India 10Y benchmark, corporate credit spreads, bank liquidity, US Treasury curve and global credit spreads are not fully populated; see transmission notes and source limitations.",
+      "sourceIds": [
+        "reuters-india-close",
+        "reuters-gold",
+        "rbi-fbil",
+        "rbi-policy",
+        "reuters-liquidity"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "unavailable",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "India volatility",
+      "body": "India VIX official close and matched previous close were not verified from NSE in this run. Third-party snapshots conflicted; no numerical VIX level or change is published.",
+      "sourceIds": [
+        "nse-calendar"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "confirmed",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Currency and external-flow signal",
+      "body": "FBIL USD/INR reference moved from 91.9857 on 16 Dec at 13:00 IST to 92.1442 on 17 Dec at 13:00 IST, a rupee depreciation of 0.1585 per dollar (0.1723%). This is a reference-rate comparison, not a full-day spot close. A weaker rupee raises the INR cost of imported crude and other dollar-priced inputs, while potentially lifting reported INR revenue for exporters; the net effect depends on hedges, imported inputs and demand elasticity.",
+      "sourceIds": [
+        "rbi-fbil",
+        "reuters-india-close"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "provisional",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Energy and precious metals",
+      "body": "Brent at $87.40/bbl (+1.4% on the Reuters-reported comparison) is the most material commodity shock in the day's India narrative. The article attributes the two-day 5% rise to tanker attacks and supply-disruption concerns. Spot gold $3,679.65/oz and silver $43.27/oz were reported at 10:43 GMT; Reuters linked bullion's recovery to a softer dollar while rising Treasury yields and expected Fed tightening limited gains. No prior comparable settlement was retrieved for these same spot instruments, so no absolute or percentage daily delta is manufactured for metals.",
+      "sourceIds": [
+        "reuters-india-close",
+        "reuters-gold",
+        "rbi-fbil"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "india-rates-liquidity",
+      "status": "provisional",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Indian rates, bonds and banking liquidity",
+      "body": "RBI's 4 Dec MPC resolution raised the repo rate by 50 bps to 6.00% and retained calibrated tightening. The RBI site shows FBIL USD/INR 92.1442 at 13:00 IST on 17 Dec and selected government-security yields as last published on 16 Dec; these are not interchangeable with a generic 10-year benchmark yield. Reuters reported the banking-system liquidity deficit widened to ₹2.85 trillion on 16 Dec (about 1% of deposits) as advance-tax payments drained cash; the RBI increased longer-tenor liquidity infusions. Exact 10-year benchmark yield change, CP/CD corporate spread series and same-day call-money/banking-liquidity comparison are not verified here.",
+      "sourceIds": [
+        "rbi-policy",
+        "rbi-fbil",
+        "reuters-liquidity"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "provisional",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "US rates, dollar and central-bank expectations",
+      "body": "Reuters reported the US 10-year Treasury yield rose 4 bps on 17 Dec; the exact yield level and matched prior close were not present in the accessible report. Reuters also reported the dollar index at 106.24 after a 106.65 high on 16 Dec, while futures implied an 82.7% chance of a 25-bp Fed hike in January. These are market-implied probabilities, not Fed guidance. Exact US curve tenors, credit spreads and matched close-to-close changes are unavailable.",
+      "sourceIds": [
+        "reuters-gold",
+        "reuters-dollar",
+        "fed-watch"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Credit spreads and funding stress",
+      "body": "Matched Indian corporate-bond spread curves and US investment-grade/high-yield spread series were not retrieved. Reuters' report of a large Indian banking-system liquidity deficit is a funding-liquidity signal, not a credit-spread observation. No spread values or basis-point changes are asserted.",
+      "sourceIds": [
+        "reuters-liquidity",
+        "rbi-fbil"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "confirmed",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Transmission: oil, currency, liquidity and equities",
+      "body": "Oil shock → higher import bill and input costs → pressure on current account, inflation expectations and fiscal subsidy/price choices → tighter policy or higher market yields → lower valuation multiples and weaker margins for airlines, paints, chemicals and fuel retailers. A weaker rupee amplifies the INR cost of dollar imports but can support exporters' translated revenue; hedges and imported inputs create lags. Tight bank liquidity can raise marginal funding costs and constrain incremental credit even when the policy repo rate is unchanged. Higher bond yields mean bond prices generally fall; lower yields generally mean prices rise, all else equal. Banks may benefit from some loan repricing but face deposit-cost and bond-portfolio effects. These channels are conditional, not one-for-one: inventory cycles, regulated fuel pricing, hedging, RBI operations and demand pass-through create delays.",
+      "sourceIds": [
+        "reuters-india-close",
+        "reuters-liquidity",
+        "rbi-policy",
+        "rbi-fbil"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "yield-vs-price",
+      "status": "confirmed",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Bond price versus yield",
+      "body": "Bond yields and prices move inversely for a fixed cash-flow instrument: when market yields rise, existing fixed coupons become less attractive and their prices fall; when yields fall, prices rise. Duration determines approximate sensitivity, while credit spreads can move independently of the government curve. The reported 4-bp rise in the US 10-year yield therefore implies price pressure on that benchmark, not a 4-bp price decline. A yield observation is not itself a total-return measure.",
+      "sourceIds": [
+        "reuters-gold",
+        "rbi-policy"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "unavailable",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Trailing 3-month, 6-month and 1-year performance",
+      "body": "Comparable adjusted close series for Nifty, Sensex, sector indices, VIX, bond yields and matched commodity contracts were not collected consistently for all requested horizons. Reuters notes both headline Indian indices were down more than 1% for the week despite gains in six of the previous seven weeks. This is the only historical performance statement retained here; full 3M/6M/1Y returns and yield/spread changes are marked unavailable rather than approximated from incomplete snapshots.",
+      "sourceIds": [
+        "reuters-india-close"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "macro-policy-calendar",
+      "status": "confirmed",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Macro, policy and event calendar",
+      "body": "RBI MPC minutes from the 2–4 Dec meeting are scheduled for publication on 18 Dec; the next MPC meeting is scheduled for 3–5 Feb 2027. Reuters reports markets are watching the 19 Dec Bank of Japan decision, while ECB and Bank of England policy decisions are also in focus. The January Fed meeting is priced by futures with an 82.7% implied probability of a 25-bp hike, which can change rapidly with data. India–EU FTA signing is a medium-term trade catalyst; implementation detail and sector-specific utilisation matter more than the headline market size.",
+      "sourceIds": [
+        "rbi-policy",
+        "reuters-dollar",
+        "reuters-india-close"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "valuation-regime",
+      "status": "unavailable",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Valuation and market regime",
+      "body": "No verified current Nifty trailing/forward P/E, price-to-book, earnings-yield spread or constituent-level valuation breadth was available in the retrieved sources. Avoid a market-wide fair-value claim. A flat index with 11/16 sector indices up and mid/small caps positive suggests cross-sectional rotation, but does not establish that the broader market is cheap or that risk has fallen.",
+      "sourceIds": [
+        "reuters-india-close"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "scenarios-risk-map",
+      "status": "estimate",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "3-, 6- and 12-month scenarios — conditional judgement",
+      "body": "These are conditional regimes, not price targets. 3M base: choppy consolidation if Brent stabilises and US rate expectations stop repricing; bull: oil risk premium fades and trade optimism broadens earnings; bear: tanker/supply disruption persists, inflation expectations rise and global yields reset higher. 6M base: earnings breadth and domestic liquidity determine direction more than one-day index action; bull: capex/export order conversion offsets cost pressure; bear: persistent high crude plus restrictive rates compress margins and multiples. 12M base: nominal growth remains supportive but return dispersion stays high; bull: disinflation, rupee stability and stronger private capex support broad earnings; bear: energy shock, currency weakness and sustained global tightening produce valuation de-rating. Confidence is low-to-medium because current valuation, flows and full historical data are incomplete. Confirmation triggers: Brent trend, RBI liquidity operations, US 10Y direction, rupee reference/spot, earnings revisions and breadth. Invalidation: a sustained break beyond the observed consolidation range of 25,500–26,150 in the Nifty would require reassessment; this range is Reuters' cited analyst range, not a guaranteed support/resistance level.",
+      "sourceIds": [
+        "reuters-india-close",
+        "reuters-dollar",
+        "reuters-liquidity",
+        "rbi-policy"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "next-session-watchlist",
+      "status": "confirmed",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Next-session watchlist and learning notes",
+      "body": "For Friday 18 Dec: track the RBI MPC minutes, the Bank of Japan decision and any follow-through in Brent after the reported tanker attacks; monitor USD/INR reference versus spot, bank liquidity operations, IT versus pharma leadership, and whether breadth remains positive. Key terms: breadth measures how many securities participate; index-point contribution weights a stock's return by its index weight; provisional FPI data can later be revised; basis points are 0.01 percentage point each; duration estimates a bond's price sensitivity to yield changes. The Nifty 25,500–26,150 range is an analyst consolidation frame cited by Reuters, not a mechanically validated trading signal.",
+      "sourceIds": [
+        "rbi-policy",
+        "reuters-dollar",
+        "reuters-india-close",
+        "nse-calendar"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reuters-india-close",
+      "name": "Reuters — Indian shares end flat as higher crude, Fed rate hike worries weigh (17 Dec 2026)",
+      "url": "https://www.reuters.com/world/india/indian-shares-poised-quiet-start-rising-oil-overshadows-eu-trade-pact-2026-12-17/",
+      "accessedAt": "2026-12-17T17:58:57+05:30"
+    },
+    {
+      "id": "rbi-fbil",
+      "name": "Reserve Bank of India — current rates and FBIL reference exchange rates (17 Dec 2026)",
+      "url": "https://www.rbi.org.in/",
+      "accessedAt": "2026-12-17T17:58:57+05:30"
+    },
+    {
+      "id": "rbi-policy",
+      "name": "Reserve Bank of India — Monetary Policy Statement, 4 Dec 2026",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+      "accessedAt": "2026-12-17T17:58:57+05:30"
+    },
+    {
+      "id": "nse-calendar",
+      "name": "NSE India — Market Timings & Holidays, 2026 equity calendar",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-17T17:58:57+05:30"
+    },
+    {
+      "id": "yahoo-nifty",
+      "name": "Yahoo Finance — NIFTY 50 historical prices, delayed vendor cross-check",
+      "url": "https://finance.yahoo.com/quote/%5ENSEI/history/",
+      "accessedAt": "2026-12-17T17:58:57+05:30"
+    },
+    {
+      "id": "reuters-gold",
+      "name": "Reuters — Gold rebounds as markets assess Fed rate outlook (17 Dec 2026)",
+      "url": "https://www.reuters.com/world/india/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook-2026-12-17/",
+      "accessedAt": "2026-12-17T17:58:57+05:30"
+    },
+    {
+      "id": "reuters-dollar",
+      "name": "Reuters — Dollar retreats from 21-month peak ahead of central bank decisions (17 Dec 2026)",
+      "url": "https://www.reuters.com/world/africa/dollar-holds-near-21-month-high-focus-turns-ecb-boe-meetings-2026-12-17/",
+      "accessedAt": "2026-12-17T17:58:57+05:30"
+    },
+    {
+      "id": "reuters-liquidity",
+      "name": "Reuters — India's bank cash deficit hits near 2-year high on advance tax outflows (17 Dec 2026)",
+      "url": "https://www.reuters.com/world/india/indias-bank-cash-deficit-hits-near-2-year-high-advance-tax-outflows-2026-12-17/",
+      "accessedAt": "2026-12-17T17:58:57+05:30"
+    },
+    {
+      "id": "infosys-q2",
+      "name": "Infosys — Q2 FY2026-27 financial snapshot (quarter ended 30 Sep 2026)",
+      "url": "https://www.infosys.com/about/last-quarter.html",
+      "accessedAt": "2026-12-17T17:58:57+05:30"
+    },
+    {
+      "id": "fed-watch",
+      "name": "CME FedWatch — futures-implied policy expectations",
+      "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+      "accessedAt": "2026-12-17T17:58:57+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Indian equities and cross-assets",
+      "status": "estimate",
+      "outlook": "Base: range-bound/consolidative with high dispersion if Brent stabilises and US rate expectations stop repricing. Bull: oil risk premium unwinds and earnings breadth improves. Bear: energy supply shock persists and global yields rise.",
+      "confidence": "low",
+      "alternative": "A sharp fall in crude or a renewed escalation could move the market outside the consolidation regime.",
+      "confirmation": "Brent stabilisation, stable USD/INR, easing US 10Y pressure, positive earnings revisions and sustained broad-market breadth.",
+      "invalidation": "Sustained Nifty break outside the 25,500–26,150 analyst range, or a renewed material oil shock; the range is a cited view, not a forecast boundary.",
+      "sourceIds": [
+        "reuters-india-close",
+        "reuters-dollar"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian equities, rates and INR",
+      "status": "estimate",
+      "outlook": "Base: domestic earnings and liquidity determine direction while elevated energy costs cap valuation expansion. Bull: trade agreement implementation and capex orders broaden earnings. Bear: high crude and restrictive global rates compress margins and multiples.",
+      "confidence": "low",
+      "alternative": "Policy easing or supply normalisation could improve the risk-reward faster than the base case.",
+      "confirmation": "RBI liquidity conditions, inflation prints, rupee stability, earnings upgrades and sector breadth.",
+      "invalidation": "Persistent deterioration in liquidity and earnings revisions alongside rising oil and global yields.",
+      "sourceIds": [
+        "rbi-policy",
+        "reuters-liquidity",
+        "reuters-india-close"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equities and global cross-assets",
+      "status": "estimate",
+      "outlook": "Base: nominal growth supports earnings but returns remain selective. Bull: disinflation, rupee stability and private capex expansion support a broader rally. Bear: repeated energy shocks and prolonged global tightening drive a valuation de-rating.",
+      "confidence": "low",
+      "alternative": "A productivity/AI-led investment cycle or a rapid geopolitical de-escalation could alter sector leadership materially.",
+      "confirmation": "Inflation trend, corporate cash conversion, credit growth, oil supply normalisation and central-bank policy path.",
+      "invalidation": "A sustained break in the earnings/cash-flow thesis or a prolonged inflation-driven tightening cycle.",
+      "sourceIds": [
+        "rbi-policy",
+        "reuters-gold",
+        "reuters-dollar"
+      ]
+    }
+  ],
+  "revisions": []
+}
