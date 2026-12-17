@@ -3,7 +3,7 @@
   "date": "2026-12-17",
   "title": "The Market Review",
   "asOf": "2026-12-17T17:58:57+05:30",
-  "generatedAt": "2026-12-17T18:00:36+05:30",
+  "generatedAt": "2026-12-17T18:02:20+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -154,7 +154,7 @@
       "status": "provisional",
       "asOf": "2026-12-17T17:58:57+05:30",
       "title": "Cross-asset dashboard",
-      "body": "Brent rose 1.4% to $87.40/bbl in Reuters' 17 Dec report, extending its two-day rise to 5% amid Middle East tanker attacks. At USD/INR 92.1442 (FBIL reference, 17 Dec 13:00 IST), the mechanical conversion is approximately ₹5,065 per barrel or ₹31.86/litre (1 barrel = 158.987 litres); this is a mathematical benchmark conversion, not an Indian landed cost, MCX quote or retail fuel price. Reuters reported spot gold $3,679.65/oz and silver $43.27/oz at 10:43 GMT; using the same 17 Dec 13:00 IST FBIL USD/INR reference as an approximate FX input, the mathematical equivalents are about ₹1.09 lakh per 10g gold and ₹12,815 per 10g silver, before duties, taxes, premiums and grade differences. These global metal prices were observed after the FX reference and conversions are indicative only. Henry Hub gas and other cross-asset observations are not promoted to the dashboard without an aligned comparable settlement baseline. Exact current India VIX, India 10Y benchmark, corporate credit spreads, bank liquidity, US Treasury curve and global credit spreads are not fully populated; see transmission notes and source limitations.",
+      "body": "Brent rose 1.4% to $87.40/bbl in Reuters' 17 Dec report, extending its two-day rise to 5% amid Middle East tanker attacks. At USD/INR 92.1442 (FBIL reference, 17 Dec 13:00 IST), the mechanical conversion is approximately ₹8,053 per barrel or ₹50.65/litre (1 barrel = 158.987 litres); this is a mathematical benchmark conversion, not an Indian landed cost, MCX quote or retail fuel price. Reuters reported spot gold $3,679.65/oz and silver $43.27/oz at 10:43 GMT; using the same 17 Dec 13:00 IST FBIL USD/INR reference as an approximate FX input, the mathematical equivalents are about ₹1.09 lakh per 10g gold and ₹1,282 per 10g silver, before duties, taxes, premiums and grade differences. These global metal prices were observed after the FX reference and conversions are indicative only. Henry Hub gas and other cross-asset observations are not promoted to the dashboard without an aligned comparable settlement baseline. Exact current India VIX, India 10Y benchmark, corporate credit spreads, bank liquidity, US Treasury curve and global credit spreads are not fully populated; see transmission notes and source limitations.",
       "sourceIds": [
         "reuters-india-close",
         "reuters-gold",
@@ -451,6 +451,10 @@
     {
       "at": "2026-12-17T18:00:36+05:30",
       "note": "Schema correction: added the required company-deep-dive coverage topic with the available official Infosys Q2 FY27 financial snapshot and explicitly marked unavailable valuation, cash-flow and balance-sheet analysis. Original data cutoff and market-session date retained."
+    },
+    {
+      "at": "2026-12-17T18:02:20+05:30",
+      "note": "Arithmetic correction: corrected the indicative USD-to-INR physical-unit conversions for Brent and silver using the stated USD/INR 92.1442 rate and 1 barrel = 158.987 litres / 1 troy ounce = 31.1034768 grams. No source observation or original asOf cutoff changed."
     }
   ]
 }
