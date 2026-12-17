@@ -3,7 +3,7 @@
   "date": "2026-12-17",
   "title": "The Market Review",
   "asOf": "2026-12-17T17:58:57+05:30",
-  "generatedAt": "2026-12-17T17:59:07+05:30",
+  "generatedAt": "2026-12-17T18:00:36+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -325,6 +325,18 @@
         "reuters-india-close",
         "nse-calendar"
       ]
+    },
+    {
+      "kind": "fact",
+      "topic": "company-deep-dive",
+      "status": "provisional",
+      "asOf": "2026-12-17T17:58:57+05:30",
+      "title": "Company deep dive — Infosys: operating performance and research gaps",
+      "body": "Infosys is a global IT services and consulting business; revenue is driven by enterprise technology, application, cloud and transformation spending, with client budgets, utilisation, wage costs, currency and pricing shaping margins. Official Q2 FY27 data for the quarter ended 30 Sep 2026: revenue ₹49,244 crore (+10.7% YoY; +2.1% QoQ), operating profit ₹10,330 crore (+10.4% YoY), operating margin 21.0%, and net profit ₹7,823 crore (+6.2% YoY). The company disclosed a ₹1,289 crore labour-code-related provision in operating profit. Competitive assessment, management capital allocation, cash conversion, net cash/debt, valuation multiples and peer comparison are not fully verified in this run; no fair-value range is published. The data support a starting point for diligence, not an investment recommendation.",
+      "sourceIds": [
+        "infosys-q2",
+        "reuters-india-close"
+      ]
     }
   ],
   "sources": [
@@ -435,5 +447,10 @@
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-17T18:00:36+05:30",
+      "note": "Schema correction: added the required company-deep-dive coverage topic with the available official Infosys Q2 FY27 financial snapshot and explicitly marked unavailable valuation, cash-flow and balance-sheet analysis. Original data cutoff and market-session date retained."
+    }
+  ]
 }
