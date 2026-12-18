@@ -1,0 +1,353 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-18",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-18T09:15:00+05:30",
+  "generatedAt": "2026-12-18T09:49:18+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Friday, 18 December 2026 is a regular NSE cash-equity trading day; it is not listed as a 2026 equity holiday. The cash session was in progress at the report data cut-off. Reuters' 09:15 reported index observations are not treated as official exchange opening prints. The exact official opens and later synchronized live quotes were not independently verified by the 09:49:18 IST generation time.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-18T09:47:00+05:30"
+  },
+  "conclusion": "Indian benchmarks were modestly positive in Reuters' 09:15 IST snapshot, despite broad sector weakness and a sharp weekly rise in crude. The snapshot is provisional, not an official-open confirmation or a synchronized 09:49 quote. Oil-supply risk remains the clearest macro headwind; the positive global technology backdrop offers a partial offset. Bank Nifty, official opens, constituent point attribution, full cross-asset comparisons and matched historical returns remain unverified.",
+  "metrics": [
+    {
+      "label": "Nifty 50 — 09:15 reported observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25660.25,
+      "baselineLabel": "17 Dec previous close",
+      "baselineAt": "2026-12-17T15:40:00+05:30",
+      "latest": 25709.6,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-18T09:15:00+05:30",
+      "note": "Reuters reported 25,709.6 at 09:15 IST, approximately +0.19% versus the independently available 17 Dec close of 25,660.25 (+49.35 points; +0.19%). This is a media-reported 09:15 observation, not the NSE official open. NSE homepage and Upstox delayed page still exposed the 17 Dec close during this check; later 18 Dec quote and official open were not independently retrieved."
+    },
+    {
+      "label": "Sensex — 09:15 reported observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 83586.55,
+      "baselineLabel": "17 Dec previous close",
+      "baselineAt": "2026-12-17T15:40:00+05:30",
+      "latest": 83694.27,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-18T09:15:00+05:30",
+      "note": "Reuters reported 83,694.27 at 09:15 IST, +0.13%. The 17 Dec previous close of 83,586.55 is shown by YES SECURITIES; calculated comparison is +107.72 points (+0.13%). RBI's cached capital-market tile displayed a conflicting 83,537.32, so that source was not used as the Sensex baseline. This is not a verified BSE official open."
+    },
+    {
+      "label": "Bank Nifty — current session",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 63579.75,
+      "baselineLabel": "17 Dec previous close",
+      "baselineAt": "2026-12-17T15:40:00+05:30",
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse-indices",
+      "capturedAt": "2026-12-18T09:15:00+05:30",
+      "note": "17 Dec last-available close is 63,579.75. A defensible 18 Dec official open and timestamped current observation were not located; no change is calculated."
+    },
+    {
+      "label": "USD/INR spot cash indication",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineLabel": "No matched prior-session baseline selected",
+      "baselineAt": null,
+      "latest": 92.3,
+      "status": "provisional",
+      "sourceId": "mecklai-fx",
+      "capturedAt": "2026-12-18T05:53:53+05:30",
+      "note": "Mecklai displayed spot cash bid/ask 92.2900/92.3000, updated 05:53:53 IST. Latest ask shown as indicative; not an RBI/FBIL reference fixing. FBIL's 17 Dec reference was INR 92.1442 per USD at 13:00 IST, but it is a different publication/time basis and is not used as a directly comparable intraday baseline. No change calculated."
+    },
+    {
+      "label": "ICE Brent front-month futures",
+      "scope": "global",
+      "unit": "USD per barrel",
+      "baseline": null,
+      "baselineLabel": "No independently observed matched settlement in this snapshot",
+      "baselineAt": null,
+      "latest": 87.43,
+      "status": "provisional",
+      "sourceId": "commodity-snapshot",
+      "capturedAt": "2026-12-18T03:18:00+05:30",
+      "note": "Yahoo Finance-delayed front-month snapshot via CompanyStockPrice, updated 03:18 IST; reported +3.35%, but prior settlement was not independently established, so no point/percentage delta is calculated. INR reference: ≈₹50.65/litre using USD/INR 92.1442 (FBIL 17 Dec 13:00 IST) and 158.987 litres/barrel. Mathematical benchmark conversion only, not Indian retail/landed fuel price."
+    },
+    {
+      "label": "NYMEX natural gas front-month",
+      "scope": "global",
+      "unit": "USD per MMBtu",
+      "baseline": null,
+      "baselineLabel": "No matched prior settlement selected",
+      "baselineAt": null,
+      "latest": 3.63,
+      "status": "provisional",
+      "sourceId": "commodity-snapshot",
+      "capturedAt": "2026-12-18T03:18:00+05:30",
+      "note": "Yahoo Finance-delayed front-month snapshot via CompanyStockPrice, updated 03:18 IST; source reports -6.90%, but no independent matched prior settlement was selected. INR equivalent unavailable as a comparable Indian tradable benchmark conversion."
+    },
+    {
+      "label": "COMEX gold front-month",
+      "scope": "global",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineLabel": "No matched prior settlement selected",
+      "baselineAt": null,
+      "latest": 3713.9,
+      "status": "provisional",
+      "sourceId": "commodity-snapshot",
+      "capturedAt": "2026-12-18T03:18:00+05:30",
+      "note": "Yahoo Finance-delayed COMEX front-month snapshot, updated 03:18 IST; source reports +2.06%, but prior settlement not independently established. Approximate INR reference ≈₹3.42 lakh/troy oz at FBIL USD/INR 92.1442 (17 Dec 13:00 IST); not an MCX quote."
+    },
+    {
+      "label": "COMEX silver front-month",
+      "scope": "global",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineLabel": "No matched prior settlement selected",
+      "baselineAt": null,
+      "latest": 43.6,
+      "status": "provisional",
+      "sourceId": "commodity-snapshot",
+      "capturedAt": "2026-12-18T03:18:00+05:30",
+      "note": "Yahoo Finance-delayed COMEX front-month snapshot, updated 03:18 IST; source reports +4.37%, but prior settlement not independently established. Approximate INR reference ≈₹4,016/troy oz at FBIL USD/INR 92.1442 (17 Dec 13:00 IST); not an MCX quote."
+    },
+    {
+      "label": "India 10-year government benchmark — 6.94% GS 2036",
+      "scope": "global",
+      "unit": "yield %",
+      "baseline": null,
+      "baselineLabel": "No matched prior-day yield baseline selected",
+      "baselineAt": null,
+      "latest": 7.2115,
+      "status": "stale",
+      "sourceId": "hsbc-rates",
+      "capturedAt": "2026-12-17T15:30:00+05:30",
+      "note": "Last located observation: 7.2115% on 17 Dec, as reported by HSBC Daily Market Update; not a 18 Dec live quote. FBIL/RBI exact current-day benchmark update was not independently located. Yield is a rate, not currency-converted."
+    },
+    {
+      "label": "US 10-year Treasury yield",
+      "scope": "global",
+      "unit": "yield %",
+      "baseline": null,
+      "baselineLabel": "No matched prior-day official close selected",
+      "baselineAt": null,
+      "latest": 4.845,
+      "status": "stale",
+      "sourceId": "hsbc-rates",
+      "capturedAt": "2026-12-17T15:30:00+05:30",
+      "note": "Last located indication was 4.845% in HSBC's 17 Dec Daily Market Update; exact observation time and official Treasury close were not supplied. Treat as prior-day context, not a current 18 Dec quote. US Treasury/FRED fallback not retrieved in this run."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-18T09:15:00+05:30",
+      "title": "Index opening reaction — reported 09:15 snapshot",
+      "body": "Reuters reported Nifty 50 at 25,709.6 (+0.19%) and Sensex at 83,694.27 (+0.13%) at 09:15 IST. Against 17 Dec closes of 25,660.25 and 83,586.55 respectively, the indicative differences are +49.35 points (+0.19%) and +107.72 points (+0.13%). These are Reuters-reported observations, not verified official exchange opens. Exact NSE/BSE official opens and subsequent synchronized quotes were unavailable at the 09:49 report generation time. Bank Nifty's 18 Dec open and latest value are unavailable.",
+      "sourceIds": [
+        "reuters-open",
+        "nse-indices",
+        "yes-sec"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "provisional",
+      "asOf": "2026-12-18T09:15:00+05:30",
+      "title": "Sector tone and breadth",
+      "body": "Reuters reported 12 of 16 major sectors lower in the early session. Mid-cap and small-cap indices were little changed. Individual sector percentage moves were not independently verified in a timestamp-matched table; no sector ranking is asserted.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-18T09:15:00+05:30",
+      "title": "Nifty constituent point contributors and detractors",
+      "body": "Current-session constituent index-point attribution was not verified. Stock percentage moves are not substituted for index-point contribution. The attribution table is therefore unavailable for this report.",
+      "sourceIds": [
+        "reuters-open",
+        "nse-indices"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-18T09:15:00+05:30",
+      "title": "Breadth and Bank Nifty",
+      "body": "Twelve of sixteen major sectors were lower, while mid- and small-cap indices were little changed in Reuters' early snapshot. Bank Nifty's official open, current quote and constituent advance/decline split were not verified; banking confirmation remains an open question.",
+      "sourceIds": [
+        "reuters-open",
+        "nse-indices"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-18T09:15:00+05:30",
+      "title": "Cross-asset pulse — asynchronous observations",
+      "body": "The latest located commodity screen at 03:18 IST showed ICE Brent $87.43/barrel (≈₹50.65/litre mathematical reference), NYMEX natural gas $3.63/MMBtu, COMEX gold $3,713.90/troy oz (≈₹3.42 lakh) and silver $43.60/troy oz (≈₹4,016). Conversion basis for the bracketed values: FBIL USD/INR 92.1442 at 13:00 IST on 17 Dec; commodity values are delayed front-month futures, not Indian exchange quotes. Mecklai spot cash USD/INR was 92.2900/92.3000 at 05:53:53 IST on 18 Dec; this is indicative spot, not RBI fixing. India 10Y 7.2115% and US 10Y 4.845% are stale 17 Dec observations. No matched baselines are asserted for the cross-asset prices.",
+      "sourceIds": [
+        "commodity-snapshot",
+        "mecklai-fx",
+        "rbi-fbil",
+        "hsbc-rates"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2026-12-18T09:15:00+05:30",
+      "title": "Probable news and market drivers",
+      "body": "1) Reuters reported Brent near $89.50/barrel after a roughly 5.6% weekly rise amid attacks on Middle East tankers. Confirmed event: tanker attacks and elevated oil. Probable Indian channel: imported inflation, current-account/fiscal pressure and higher input costs. 2) Asian shares rose around 1% and US technology shares had rallied strongly, while weak Micron revenue guidance tempered the AI optimism. Probable channel: support for IT/technology sentiment but caution around semiconductor-linked expectations. These are plausible transmission channels, not proof of direct causation for the Indian index move.",
+      "sourceIds": [
+        "reuters-open",
+        "financial-express-global"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2026-12-18T09:15:00+05:30",
+      "title": "What to watch during the session",
+      "body": "Watch whether the early Nifty/Sensex gains hold once official exchange opens and later quotes are available; whether Bank Nifty confirms or diverges; whether the 12-of-16 sector weakness broadens; whether Brent holds its weekly risk premium; and whether USD/INR spot and bond yields show further stress. Company-specific names in the pre-market news flow include Jio Financial Services, Paytm, KEC International, Vedanta Aluminium and Piramal Finance, but their price reactions and index contributions are not verified here.",
+      "sourceIds": [
+        "reuters-open",
+        "financial-express-global",
+        "mecklai-fx",
+        "hsbc-rates"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "unavailable",
+      "asOf": "2026-12-18T09:15:00+05:30",
+      "title": "Trailing 3-month, 6-month and 1-year performance",
+      "body": "Matched 3M, 6M and 1Y price-return endpoints for Nifty 50, Sensex and Bank Nifty were not verified from a consistent historical series in this run. Values are omitted rather than estimated or mixed across providers. Dividends would be excluded from price returns if later calculated.",
+      "sourceIds": [
+        "nse-indices",
+        "yes-sec"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE — Market Timings & Holidays, 2026 Equity Holiday Calendar",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-18T09:47:00+05:30"
+    },
+    {
+      "id": "reuters-open",
+      "name": "Reuters — Indian shares open muted as elevated crude prices weigh",
+      "url": "https://www.reuters.com/world/india/indian-shares-likely-open-higher-elevated-crude-prices-weigh-2026-12-18/",
+      "accessedAt": "2026-12-18T09:48:00+05:30"
+    },
+    {
+      "id": "nse-indices",
+      "name": "NSE India — index dashboard (last displayed update 17 Dec 2026)",
+      "url": "https://www.nse.in/",
+      "accessedAt": "2026-12-18T09:48:00+05:30"
+    },
+    {
+      "id": "yes-sec",
+      "name": "YES SECURITIES — Share Market Today",
+      "url": "https://yesinvest.in/share-market-today",
+      "accessedAt": "2026-12-18T09:48:00+05:30"
+    },
+    {
+      "id": "commodity-snapshot",
+      "name": "CompanyStockPrice — Commodity Prices Today (Yahoo Finance delayed futures)",
+      "url": "https://www.companystockprice.com/commodities",
+      "accessedAt": "2026-12-18T09:48:00+05:30"
+    },
+    {
+      "id": "mecklai-fx",
+      "name": "Mecklai Financial — Markets Live, USD/INR spot cash",
+      "url": "https://www.mecklai.com/Digital/%28X%281%29S%285usylbc0423334kwotvskrby%29%29/MarketData/Markets_LiveTab.aspx?AspxAutoDetectCookieSupport=1",
+      "accessedAt": "2026-12-18T09:48:00+05:30"
+    },
+    {
+      "id": "rbi-fbil",
+      "name": "Reserve Bank of India — Current Rates / FBIL reference rates",
+      "url": "https://rbi.org.in/home.aspx/financialeducation/financialeducation/commonman/Home.aspx/Scripts/scripts/scripts/Scripts/scripts/scripts/Scripts/scripts/scripts/Scripts/Scripts/Scripts/scripts/scripts/Scripts/Scripts/Scripts/scripts/Scripts/BS_ViewPodcast.aspx",
+      "accessedAt": "2026-12-18T09:48:00+05:30"
+    },
+    {
+      "id": "hsbc-rates",
+      "name": "HSBC India — Daily Market Update, 17 December 2026",
+      "url": "https://www.business.hsbc.bank.in/en-gb/regulations/daily-market-update",
+      "accessedAt": "2026-12-18T09:48:00+05:30"
+    },
+    {
+      "id": "financial-express-global",
+      "name": "Financial Express — Global market and Indian pre-open cues, 18 December 2026",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-markets-nikkei-kospi-nasdaq-dow-us-markets-crude-oil-rupee-stock-market-updates-4413588/",
+      "accessedAt": "2026-12-18T09:48:00+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50 / Indian equities",
+      "status": "estimate",
+      "outlook": "Base case: volatile consolidation with a neutral-to-cautious bias while oil prices, currency stability and earnings breadth are tested. No numerical target is assigned because a verified current technical/valuation baseline was not assembled.",
+      "confidence": "low",
+      "alternative": "A sustained fall in crude and broader sector participation could support a recovery; a prolonged Middle East supply shock or further currency pressure could deepen the correction.",
+      "confirmation": "Confirm with improving advance-decline breadth, stable USD/INR, easing Brent risk premium and resilient earnings guidance.",
+      "invalidation": "Invalidate if energy disruption persists, the rupee weakens materially, or earnings downgrades broaden.",
+      "sourceIds": [
+        "reuters-open",
+        "commodity-snapshot",
+        "mecklai-fx"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian equities and sector leadership",
+      "status": "estimate",
+      "outlook": "Base case: selective, earnings-led performance rather than a uniform index rally. Capital allocation should depend on realised earnings, input costs and domestic demand rather than headline optimism.",
+      "confidence": "low",
+      "alternative": "Lower energy costs and stronger export demand could broaden participation; global slowdown or persistently expensive energy could compress margins.",
+      "confirmation": "Confirm through quarterly earnings breadth, stable credit conditions, capex execution and easing energy costs.",
+      "invalidation": "Invalidate if earnings revisions turn broadly negative or funding/credit conditions tighten sharply.",
+      "sourceIds": [
+        "reuters-open",
+        "financial-express-global",
+        "hsbc-rates"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equities and macro resilience",
+      "status": "estimate",
+      "outlook": "Base case: constructive but selective if domestic earnings, investment and currency stability remain intact. The scenario is conditional and deliberately has no invented index target.",
+      "confidence": "low",
+      "alternative": "A sustained oil shock, global rate repricing or weaker external demand could cause a valuation reset and delay earnings growth.",
+      "confirmation": "Confirm through sustained earnings delivery, stable inflation expectations, durable investment and manageable external balances.",
+      "invalidation": "Invalidate if energy-led inflation persists, the currency comes under sustained pressure or earnings fail to meet expectations.",
+      "sourceIds": [
+        "reuters-open",
+        "rbi-fbil",
+        "hsbc-rates"
+      ]
+    }
+  ],
+  "revisions": []
+}
