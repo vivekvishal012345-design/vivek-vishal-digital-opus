@@ -3,7 +3,7 @@
   "date": "2026-12-18",
   "title": "The Market Review",
   "asOf": "2026-12-18T18:00:00+05:30",
-  "generatedAt": "2026-12-18T18:02:15+05:30",
+  "generatedAt": "2026-12-18T18:03:45+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -223,240 +223,260 @@
     }
   ],
   "sections": [
-    [
-      "fact",
-      "index-closes",
-      "confirmed",
-      "Indian equity-market snapshot",
-      "NSE trading was open on Friday 18 December and closed by 15:30 IST. Nifty 50 closed at 25,728.55, +68.30 points (+0.27%) versus 25,660.25 on 17 December; DD India and Reuters report the same close. Sensex closed at 83,654.40, +67.85 (+0.08%) versus 83,586.55. Nifty intraday range was 25,543.30–25,819.60; open 25,709.60. Sensex intraday range 83,170.22–83,987.30; open 83,694.27. Bank Nifty is provisional at 63,909.60 (+329.85, +0.52%) against 63,579.75; this is a secondary-data observation and not independently exchange-confirmed. A conflicting feed displayed a materially higher alternate Nifty/Sensex level; it is excluded because Reuters, DD India and Moneycontrol close coverage agree on 25,728.55 / 83,654.40.",
-      [
+    {
+      "kind": "fact",
+      "topic": "index-closes",
+      "status": "confirmed",
+      "title": "Indian equity-market snapshot",
+      "body": "NSE trading was open on Friday 18 December and closed by 15:30 IST. Nifty 50 closed at 25,728.55, +68.30 points (+0.27%) versus 25,660.25 on 17 December; DD India and Reuters report the same close. Sensex closed at 83,654.40, +67.85 (+0.08%) versus 83,586.55. Nifty intraday range was 25,543.30–25,819.60; open 25,709.60. Sensex intraday range 83,170.22–83,987.30; open 83,694.27. Bank Nifty is provisional at 63,909.60 (+329.85, +0.52%) against 63,579.75; this is a secondary-data observation and not independently exchange-confirmed. A conflicting feed displayed a materially higher alternate Nifty/Sensex level; it is excluded because Reuters, DD India and Moneycontrol close coverage agree on 25,728.55 / 83,654.40.",
+      "sourceIds": [
         "nse-calendar",
         "reuters-close",
         "ddindia-close",
         "marketclose-data",
         "sofhour-wrap"
-      ]
-    ],
-    [
-      "fact",
-      "breadth",
-      "provisional",
-      "Market breadth and participation",
-      "NSE's live market page, marked normal market closed at 16:00 IST, showed Nifty Total Market advances 417, declines 333 and unchanged 1; this is a defined index universe, not all listed shares. ResearchAndInvest reports Nifty 500 advances 287, declines 209, unchanged 4, with 26 highs and 16 lows. A separate archived dataset reports 455 advances / 397 declines across 866 tracked stocks and 37 highs / 37 lows in its own universe. These universes differ; do not combine them. Turnover on NSE's Nifty Total Market page was ₹1,26,673.15 crore. Derivatives positioning and participant-wise OI were not verified.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "provisional",
+      "title": "Market breadth and participation",
+      "body": "NSE's live market page, marked normal market closed at 16:00 IST, showed Nifty Total Market advances 417, declines 333 and unchanged 1; this is a defined index universe, not all listed shares. ResearchAndInvest reports Nifty 500 advances 287, declines 209, unchanged 4, with 26 highs and 16 lows. A separate archived dataset reports 455 advances / 397 declines across 866 tracked stocks and 37 highs / 37 lows in its own universe. These universes differ; do not combine them. Turnover on NSE's Nifty Total Market page was ₹1,26,673.15 crore. Derivatives positioning and participant-wise OI were not verified.",
+      "sourceIds": [
         "nse-market",
         "marketclose-data",
         "sofhour-wrap"
-      ]
-    ],
-    [
-      "fact",
-      "sector-rotation",
-      "provisional",
-      "Sector rotation",
-      "PSU Bank led, +3.13%; Pharma +1.48%; Healthcare +1.43%; Realty lagged, -1.83%; Private Bank -0.46%. IT was +1.35% in one end-of-day dataset, although Reuters' weekly review says IT fell 4.4% over the week. These are different horizons, not contradictory daily readings. The session recovery was selective: public banks and pharma led while realty and some private lenders lagged.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "provisional",
+      "title": "Sector rotation",
+      "body": "PSU Bank led, +3.13%; Pharma +1.48%; Healthcare +1.43%; Realty lagged, -1.83%; Private Bank -0.46%. IT was +1.35% in one end-of-day dataset, although Reuters' weekly review says IT fell 4.4% over the week. These are different horizons, not contradictory daily readings. The session recovery was selective: public banks and pharma led while realty and some private lenders lagged.",
+      "sourceIds": [
         "sofhour-wrap",
         "angel-sector",
         "reuters-close"
-      ]
-    ],
-    [
-      "fact",
-      "attribution",
-      "provisional",
-      "Stock moves versus index-point attribution",
-      "Individual stock percentage moves: BSE +9.21%, Sun Pharma +4.62%, Cipla +4.54%, Tech Mahindra +3.15%, SBI +2.70%; InterGlobe Aviation -2.24%, Bharti Airtel -1.75%, Axis Bank -1.70%, ICICI Bank -1.40%, HDFC Life -1.21%. These are stock returns, not Nifty point contributions. No verified constituent-weighted index-point contribution table was retrieved; exact index-point contributors/detractors remain unavailable.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "provisional",
+      "title": "Stock moves versus index-point attribution",
+      "body": "Individual stock percentage moves: BSE +9.21%, Sun Pharma +4.62%, Cipla +4.54%, Tech Mahindra +3.15%, SBI +2.70%; InterGlobe Aviation -2.24%, Bharti Airtel -1.75%, Axis Bank -1.70%, ICICI Bank -1.40%, HDFC Life -1.21%. These are stock returns, not Nifty point contributions. No verified constituent-weighted index-point contribution table was retrieved; exact index-point contributors/detractors remain unavailable.",
+      "sourceIds": [
         "angel-sector"
-      ]
-    ],
-    [
-      "fact",
-      "institutional-flows",
-      "stale",
-      "Institutional flows and positioning",
-      "Latest accessible cash-market FII/DII table is dated 17 December, not 18 December: FII net +₹1,472.66 crore and DII net +₹1,350.49 crore. These are prior-session published figures; current-session 18 Dec flows were not available at the report cut-off. The 5-session flow interpretation should not be inferred from this one observation. Futures/options positioning was not verified.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "stale",
+      "title": "Institutional flows and positioning",
+      "body": "Latest accessible cash-market FII/DII table is dated 17 December, not 18 December: FII net +₹1,472.66 crore and DII net +₹1,350.49 crore. These are prior-session published figures; current-session 18 Dec flows were not available at the report cut-off. The 5-session flow interpretation should not be inferred from this one observation. Futures/options positioning was not verified.",
+      "sourceIds": [
         "moneycontrol-flows"
-      ]
-    ],
-    [
-      "fact",
-      "company-deep-dive",
-      "provisional",
-      "Company study — Sun Pharmaceutical Industries",
-      "Sun Pharma was selected as the rotating study because it led pharma participation and Reuters reports its 12.7% weekly rise following completion of the Organon acquisition. Its business spans innovative medicines, generics and specialty pharma; the acquisition expands scale and portfolio breadth, but integration, debt/capital allocation, acquired-product execution and regulatory/commercial synergies must be tested over multiple quarters. Session stock return was +4.62% (Angel One); that is not a valuation signal. Current comparable P/E, EV/EBITDA, net debt, cash conversion, segment margins, acquisition purchase accounting and peer multiples were not verified in this run, so no numerical fair value is asserted. Philosophy fit: strategically interesting, but not a confirmed value opportunity until acquisition returns, incremental cash flows, balance-sheet impact and valuation are independently modelled. Bull case requires durable specialty growth and synergy capture; bear case includes integration drag, pricing pressure and expensive capital allocation.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "company-deep-dive",
+      "status": "provisional",
+      "title": "Company study — Sun Pharmaceutical Industries",
+      "body": "Sun Pharma was selected as the rotating study because it led pharma participation and Reuters reports its 12.7% weekly rise following completion of the Organon acquisition. Its business spans innovative medicines, generics and specialty pharma; the acquisition expands scale and portfolio breadth, but integration, debt/capital allocation, acquired-product execution and regulatory/commercial synergies must be tested over multiple quarters. Session stock return was +4.62% (Angel One); that is not a valuation signal. Current comparable P/E, EV/EBITDA, net debt, cash conversion, segment margins, acquisition purchase accounting and peer multiples were not verified in this run, so no numerical fair value is asserted. Philosophy fit: strategically interesting, but not a confirmed value opportunity until acquisition returns, incremental cash flows, balance-sheet impact and valuation are independently modelled. Bull case requires durable specialty growth and synergy capture; bear case includes integration drag, pricing pressure and expensive capital allocation.",
+      "sourceIds": [
         "angel-sector",
         "reuters-close"
-      ]
-    ],
-    [
-      "fact",
-      "corporate-developments",
-      "provisional",
-      "Corporate and earnings developments",
-      "Reuters reports Sun Pharma completed the Organon acquisition and gained 12.7% over the week. The market's attention also remains on the next earnings season in early January 2027 and the Union Budget expected in February 2027. No new audited company filing was independently reviewed for this report; acquisition rationale and investment implications are analytical, not management guidance.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "provisional",
+      "title": "Corporate and earnings developments",
+      "body": "Reuters reports Sun Pharma completed the Organon acquisition and gained 12.7% over the week. The market's attention also remains on the next earnings season in early January 2027 and the Union Budget expected in February 2027. No new audited company filing was independently reviewed for this report; acquisition rationale and investment implications are analytical, not management guidance.",
+      "sourceIds": [
         "reuters-close"
-      ]
-    ],
-    [
-      "fact",
-      "indices-volatility",
-      "provisional",
-      "India VIX and volatility",
-      "India VIX historical page reports 13.5325 at 15:29:59 IST on 18 Dec, versus 14.1600 on 17 Dec: -0.6275 points (-4.43%). A second intraday source showed 13.39 at 14:00–14:30 IST, illustrating that observation time matters. Use the closing historical observation as the selected figure; no NSE end-of-day file was retrieved for direct cross-check.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "provisional",
+      "title": "India VIX and volatility",
+      "body": "India VIX historical page reports 13.5325 at 15:29:59 IST on 18 Dec, versus 14.1600 on 17 Dec: -0.6275 points (-4.43%). A second intraday source showed 13.39 at 14:00–14:30 IST, illustrating that observation time matters. Use the closing historical observation as the selected figure; no NSE end-of-day file was retrieved for direct cross-check.",
+      "sourceIds": [
         "vix-history",
         "marketclose-data"
-      ]
-    ],
-    [
-      "fact",
-      "currency-flows",
-      "confirmed",
-      "Currency and external flows",
-      "RBI's page reports FBIL USD/INR reference at ₹92.3659 per USD at 13:00 IST on 18 Dec, versus ₹92.1442 at 13:00 IST on 17 Dec: rupee weakened ₹0.2217 per USD (+0.2405% in the INR-per-USD quote). This is a reference rate, not the 15:30 spot close. Reuters separately reports the rupee touched 92.4875 and closed near 92.3050; that live-market observation is a distinct series. USD 1 converts to ₹92.3659 using the 18 Dec FBIL 13:00 reference.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "confirmed",
+      "title": "Currency and external flows",
+      "body": "RBI's page reports FBIL USD/INR reference at ₹92.3659 per USD at 13:00 IST on 18 Dec, versus ₹92.1442 at 13:00 IST on 17 Dec: rupee weakened ₹0.2217 per USD (+0.2405% in the INR-per-USD quote). This is a reference rate, not the 15:30 spot close. Reuters separately reports the rupee touched 92.4875 and closed near 92.3050; that live-market observation is a distinct series. USD 1 converts to ₹92.3659 using the 18 Dec FBIL 13:00 reference.",
+      "sourceIds": [
         "rbi-current",
         "reuters-rupee"
-      ]
-    ],
-    [
-      "fact",
-      "commodities",
-      "provisional",
-      "Commodities",
-      "Morgan Downey's 05:34 ET tape: Brent $89.09/bbl (-$0.57, -0.6%); WTI $80.86/bbl (-$0.65, -0.8%); Henry Hub natural gas $3.579/MMBtu (-$0.028, -0.8%); gold $3,664/oz (-$71, -1.9%); silver $42.70/oz (-$1.02, -2.3%); copper $12,002/tonne (-$82, -0.7%). These are provider-reported futures/market tape values, not official settlement confirmation. INR conversion basis for USD amounts: FBIL ₹92.3659/USD at 13:00 IST; approximate equivalents: Brent ≈₹51,750/bbl (≈₹325.5/litre mathematical crude-only reference using 158.987 L/bbl), WTI ≈₹49,450/bbl, gold ≈₹10.86 lakh/oz, silver ≈₹3,945/oz, copper ≈₹11.09 lakh/tonne. Not Indian landed or tradable prices. Natural gas ₹/MMBtu reference is ≈₹331; it is not an Indian gas tariff.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "provisional",
+      "title": "Commodities",
+      "body": "Morgan Downey's 05:34 ET tape: Brent $89.09/bbl (-$0.57, -0.6%); WTI $80.86/bbl (-$0.65, -0.8%); Henry Hub natural gas $3.579/MMBtu (-$0.028, -0.8%); gold $3,664/oz (-$71, -1.9%); silver $42.70/oz (-$1.02, -2.3%); copper $12,002/tonne (-$82, -0.7%). These are provider-reported futures/market tape values, not official settlement confirmation. INR conversion basis for USD amounts: FBIL ₹92.3659/USD at 13:00 IST; approximate equivalents: Brent ≈₹51,750/bbl (≈₹325.5/litre mathematical crude-only reference using 158.987 L/bbl), WTI ≈₹49,450/bbl, gold ≈₹3.385 lakh/oz, silver ≈₹3,945/oz, copper ≈₹11.09 lakh/tonne. Not Indian landed or tradable prices. Natural gas ₹/MMBtu reference is ≈₹331; it is not an Indian gas tariff.",
+      "sourceIds": [
         "commodity-tape",
         "rbi-current"
-      ]
-    ],
-    [
-      "fact",
-      "india-rates-liquidity",
-      "stale",
-      "Indian rates and liquidity",
-      "RBI dashboard lists 6.94% GS 2036 at 7.2358% on 17 Dec, versus 7.2049% on 16 Dec: +3.09 bps. This is the named 6.94% GS 2036 security, not a generic on-the-run 10-year yield. Latest RBI call-rate range was 4.80%–6.30% for 17 Dec. Reuters/Times of India report a banking liquidity deficit of about ₹2.5–2.85 trillion on 16 Dec; the measures differ (Bloomberg Economics index versus reported banking-system estimate) and are not treated as identical. RBI repo rate is 6.00% after the 50-bp hike on 4 Dec.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "india-rates-liquidity",
+      "status": "stale",
+      "title": "Indian rates and liquidity",
+      "body": "RBI dashboard lists 6.94% GS 2036 at 7.2358% on 17 Dec, versus 7.2049% on 16 Dec: +3.09 bps. This is the named 6.94% GS 2036 security, not a generic on-the-run 10-year yield. Latest RBI call-rate range was 4.80%–6.30% for 17 Dec. Reuters/Times of India report a banking liquidity deficit of about ₹2.5–2.85 trillion on 16 Dec; the measures differ (Bloomberg Economics index versus reported banking-system estimate) and are not treated as identical. RBI repo rate is 6.00% after the 50-bp hike on 4 Dec.",
+      "sourceIds": [
         "rbi-current",
         "rbi-mpc",
         "toi-liquidity"
-      ]
-    ],
-    [
-      "fact",
-      "us-rates-policy",
-      "provisional",
-      "US rates and policy",
-      "A commodity-market tape at 05:34 ET showed the US 10-year Treasury yield at 4.971%, +7.6 bps. This is a time-stamped secondary indication, not the official US Treasury end-of-day par curve. No matched official prior-day close was retrieved, so no percentage change or baseline is asserted. RBI raised repo by 50 bps to 6.00% on 4 Dec and retained calibrated tightening; the next MPC meeting is 3–5 February 2027. Current Fed target range / latest FOMC decision was not independently verified in this run.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "provisional",
+      "title": "US rates and policy",
+      "body": "A commodity-market tape at 05:34 ET showed the US 10-year Treasury yield at 4.971%, +7.6 bps. This is a time-stamped secondary indication, not the official US Treasury end-of-day par curve. No matched official prior-day close was retrieved, so no percentage change or baseline is asserted. RBI raised repo by 50 bps to 6.00% on 4 Dec and retained calibrated tightening; the next MPC meeting is 3–5 February 2027. Current Fed target range / latest FOMC decision was not independently verified in this run.",
+      "sourceIds": [
         "commodity-tape",
         "rbi-mpc"
-      ]
-    ],
-    [
-      "fact",
-      "credit-spreads",
-      "unavailable",
-      "Corporate and global credit spreads",
-      "No matched, timestamped Indian AAA/AA corporate spread series or US investment-grade/high-yield OAS series was retrieved for 18 Dec. Mark unavailable rather than substituting bond yields or different rating/tenor spreads. Credit-spread widening would imply a higher marginal risk premium; this channel is not quantitatively measured today.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "title": "Corporate and global credit spreads",
+      "body": "No matched, timestamped Indian AAA/AA corporate spread series or US investment-grade/high-yield OAS series was retrieved for 18 Dec. Mark unavailable rather than substituting bond yields or different rating/tenor spreads. Credit-spread widening would imply a higher marginal risk premium; this channel is not quantitatively measured today.",
+      "sourceIds": [
         "rbi-current",
         "commodity-tape"
-      ]
-    ],
-    [
-      "interpretation",
-      "causal-channels",
-      "estimate",
-      "Transmission analysis",
-      "A higher Brent price raises India's import bill and can worsen the current account, inflation expectations and fiscal subsidy pressure; the rupee may weaken, raising imported input costs. That compresses margins for airlines, paints, chemicals and other energy users, while upstream producers may benefit. Higher global yields can pull capital toward dollar assets, pressure INR and raise the discount rate applied to long-duration equities. Tight domestic liquidity raises marginal bank funding costs and can tighten credit availability. These effects are lagged and nonlinear: hedges, taxes, inventory cycles, pricing power, policy intervention and demand elasticity alter the pass-through. Bond prices and yields move inversely: when yields rise, existing fixed-coupon bond prices generally fall; a yield rise is not a bond-price gain.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "estimate",
+      "title": "Transmission analysis",
+      "body": "A higher Brent price raises India's import bill and can worsen the current account, inflation expectations and fiscal subsidy pressure; the rupee may weaken, raising imported input costs. That compresses margins for airlines, paints, chemicals and other energy users, while upstream producers may benefit. Higher global yields can pull capital toward dollar assets, pressure INR and raise the discount rate applied to long-duration equities. Tight domestic liquidity raises marginal bank funding costs and can tighten credit availability. These effects are lagged and nonlinear: hedges, taxes, inventory cycles, pricing power, policy intervention and demand elasticity alter the pass-through. Bond prices and yields move inversely: when yields rise, existing fixed-coupon bond prices generally fall; a yield rise is not a bond-price gain.",
+      "sourceIds": [
         "reuters-close",
         "reuters-rupee",
         "toi-liquidity",
         "rbi-mpc",
         "commodity-tape"
-      ]
-    ],
-    [
-      "fact",
-      "yield-vs-price",
-      "confirmed",
-      "Bond-price versus yield mechanics",
-      "A bond's yield is the discount rate that equates its future cash flows to its market price. If market yields rise, the price of an existing fixed-coupon bond normally falls; if yields fall, price normally rises. Duration estimates sensitivity, not certainty. RBI's named 6.94% GS 2036 yield rose from 7.2049% on 16 Dec to 7.2358% on 17 Dec (+3.09 bps); this is a yield move, not a price return.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "yield-vs-price",
+      "status": "confirmed",
+      "title": "Bond-price versus yield mechanics",
+      "body": "A bond's yield is the discount rate that equates its future cash flows to its market price. If market yields rise, the price of an existing fixed-coupon bond normally falls; if yields fall, price normally rises. Duration estimates sensitivity, not certainty. RBI's named 6.94% GS 2036 yield rose from 7.2049% on 16 Dec to 7.2358% on 17 Dec (+3.09 bps); this is a yield move, not a price return.",
+      "sourceIds": [
         "rbi-current"
-      ]
-    ],
-    [
-      "fact",
-      "historical-returns",
-      "provisional",
-      "Historical performance",
-      "Reuters reports the Nifty lost 0.8% for the week to 18 Dec and the Sensex fell 1.1%; both had gained about 15% over the prior seven weeks. This weekly drawdown is not a 3M/6M/1Y total return. Comparable point-in-time adjusted index and sector histories for exact 3-month, 6-month and 1-year endpoints were not retrieved. India VIX is a volatility index, yields/spreads are rate changes, not investment returns. These longer-horizon values are unavailable rather than estimated.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "provisional",
+      "title": "Historical performance",
+      "body": "Reuters reports the Nifty lost 0.8% for the week to 18 Dec and the Sensex fell 1.1%; both had gained about 15% over the prior seven weeks. This weekly drawdown is not a 3M/6M/1Y total return. Comparable point-in-time adjusted index and sector histories for exact 3-month, 6-month and 1-year endpoints were not retrieved. India VIX is a volatility index, yields/spreads are rate changes, not investment returns. These longer-horizon values are unavailable rather than estimated.",
+      "sourceIds": [
         "reuters-close",
         "vix-history"
-      ]
-    ],
-    [
-      "fact",
-      "macro-policy-calendar",
-      "confirmed",
-      "Macro, policy and event calendar",
-      "RBI's 4 Dec MPC resolution raised repo by 50 bps to 6.00%, retained calibrated tightening, and scheduled minutes for 18 Dec; the next MPC meeting is 3–5 Feb 2027. NSE lists 25 Dec 2026 as Christmas holiday. Reuters reports November retail inflation at 6.17%, above the RBI 4% target for a sixth consecutive month. January earnings season and the February Union Budget are upcoming catalysts. Fed policy and event calendar require fresh official FOMC confirmation.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "macro-policy-calendar",
+      "status": "confirmed",
+      "title": "Macro, policy and event calendar",
+      "body": "RBI's 4 Dec MPC resolution raised repo by 50 bps to 6.00%, retained calibrated tightening, and scheduled minutes for 18 Dec; the next MPC meeting is 3–5 Feb 2027. NSE lists 25 Dec 2026 as Christmas holiday. Reuters reports November retail inflation at 6.17%, above the RBI 4% target for a sixth consecutive month. January earnings season and the February Union Budget are upcoming catalysts. Fed policy and event calendar require fresh official FOMC confirmation.",
+      "sourceIds": [
         "rbi-mpc",
         "rbi-current",
         "nse-calendar",
         "reuters-rupee",
         "reuters-close"
-      ]
-    ],
-    [
-      "interpretation",
-      "valuation-regime",
-      "estimate",
-      "Valuation and market regime",
-      "The day's bounce and lower India VIX indicate near-term risk appetite improved, but weekly index losses and elevated oil / rate uncertainty keep the regime fragile rather than decisively bullish. Broad-market forward P/E, earnings revisions, market-cap-weighted valuation dispersion and sector valuation percentiles were not retrieved from a consistent source. Do not infer fair value from index levels alone: index valuation can conceal expensive constituents and under-owned but improving businesses.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "interpretation",
+      "topic": "valuation-regime",
+      "status": "estimate",
+      "title": "Valuation and market regime",
+      "body": "The day's bounce and lower India VIX indicate near-term risk appetite improved, but weekly index losses and elevated oil / rate uncertainty keep the regime fragile rather than decisively bullish. Broad-market forward P/E, earnings revisions, market-cap-weighted valuation dispersion and sector valuation percentiles were not retrieved from a consistent source. Do not infer fair value from index levels alone: index valuation can conceal expensive constituents and under-owned but improving businesses.",
+      "sourceIds": [
         "reuters-close",
         "vix-history",
         "rbi-mpc"
-      ]
-    ],
-    [
-      "estimate",
-      "scenarios-risk-map",
-      "estimate",
-      "3-, 6- and 12-month scenarios",
-      "Conditional judgment, not a price forecast. Base: earnings grow but valuation expansion is capped by high rates and imported inflation; equities trade unevenly with stock/sector dispersion. Bull: crude retreats, INR stabilises, liquidity improves and earnings breadth broadens; risk premium compresses. Bear: crude/geopolitical shock persists, inflation forces further RBI tightening, dollar strengthens and FPI outflows accelerate; multiples de-rate. Triggers: Brent trend, USD/INR, inflation prints, RBI liquidity operations, earnings revisions and global yields. Invalidation: sustained breakout above recent range with broad participation invalidates the near-term bearish case; sustained breach below 25,450–25,500 on Nifty with worsening breadth invalidates the recovery case. No numeric 3M/6M/12M target is assigned without a defensible valuation and earnings model.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "estimate",
+      "topic": "scenarios-risk-map",
+      "status": "estimate",
+      "title": "3-, 6- and 12-month scenarios",
+      "body": "Conditional judgment, not a price forecast. Base: earnings grow but valuation expansion is capped by high rates and imported inflation; equities trade unevenly with stock/sector dispersion. Bull: crude retreats, INR stabilises, liquidity improves and earnings breadth broadens; risk premium compresses. Bear: crude/geopolitical shock persists, inflation forces further RBI tightening, dollar strengthens and FPI outflows accelerate; multiples de-rate. Triggers: Brent trend, USD/INR, inflation prints, RBI liquidity operations, earnings revisions and global yields. Invalidation: sustained breakout above recent range with broad participation invalidates the near-term bearish case; sustained breach below 25,450–25,500 on Nifty with worsening breadth invalidates the recovery case. No numeric 3M/6M/12M target is assigned without a defensible valuation and earnings model.",
+      "sourceIds": [
         "reuters-close",
         "reuters-rupee",
         "rbi-mpc",
         "commodity-tape",
         "toi-liquidity"
-      ]
-    ],
-    [
-      "interpretation",
-      "next-session-watchlist",
-      "estimate",
-      "Next-session watchlist and learning notes",
-      "Next Indian cash session is Monday 21 Dec 2026; NSE's calendar shows no holiday on 21 Dec and lists Christmas on 25 Dec. Watch Nifty 25,800 as near-term resistance and 25,600 then 25,500–25,450 as support zones cited by market commentary; these are technical reference zones, not guaranteed turning points. Track PSU Bank and Pharma leadership, Realty weakness, crude, INR, RBI liquidity and global yields. Breadth means the share of constituents advancing; index-point attribution weights each constituent's return by its index weight; duration measures a bond's price sensitivity to yield changes.",
-      [
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "interpretation",
+      "topic": "next-session-watchlist",
+      "status": "estimate",
+      "title": "Next-session watchlist and learning notes",
+      "body": "Next Indian cash session is Monday 21 Dec 2026; NSE's calendar shows no holiday on 21 Dec and lists Christmas on 25 Dec. Watch Nifty 25,800 as near-term resistance and 25,600 then 25,500–25,450 as support zones cited by market commentary; these are technical reference zones, not guaranteed turning points. Track PSU Bank and Pharma leadership, Realty weakness, crude, INR, RBI liquidity and global yields. Breadth means the share of constituents advancing; index-point attribution weights each constituent's return by its index weight; duration measures a bond's price sensitivity to yield changes.",
+      "sourceIds": [
         "nse-calendar",
         "ddindia-close",
         "reuters-close",
         "rbi-current"
-      ]
-    ]
+      ],
+      "asOf": "2026-12-18T18:00:00+05:30"
+    }
   ],
   "sources": [
     {
@@ -600,5 +620,10 @@
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-18T18:03:45+05:30",
+      "note": "Schema-shape correction: converted section tuples into the required strict section objects and corrected the gold INR equivalent. Original market date and asOf cutoff retained."
+    }
+  ]
 }
