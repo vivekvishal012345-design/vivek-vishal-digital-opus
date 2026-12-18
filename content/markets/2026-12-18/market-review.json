@@ -3,7 +3,7 @@
   "date": "2026-12-18",
   "title": "The Market Review",
   "asOf": "2026-12-18T18:00:00+05:30",
-  "generatedAt": "2026-12-18T18:03:45+05:30",
+  "generatedAt": "2026-12-18T18:03:54+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -476,6 +476,32 @@
         "rbi-current"
       ],
       "asOf": "2026-12-18T18:00:00+05:30"
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-18T18:00:00+05:30",
+      "title": "Cross-asset dashboard",
+      "body": "USD/INR FBIL reference: ₹92.3659/USD at 13:00 IST, up ₹0.2217 (+0.2405%) from 17 Dec's same-time reference. Brent tape: $89.09/bbl, Henry Hub $3.579/MMBtu, gold $3,664/oz, silver $42.70/oz, copper $12,002/tonne, all secondary observations at 05:34 ET; matched baselines unavailable except provider-reported daily changes, so no baseline-derived changes are stored. India VIX 13.5325 at 15:29:59 IST, down 0.6275 (-4.43%). 6.94% GS 2036 yield last available 7.2358% on 17 Dec (+3.09 bps versus 16 Dec). US 10Y indication 4.971% at 05:34 ET (+7.6 bps reported, no matched baseline). Indian banking liquidity deficit last reported about ₹2.5–2.85 lakh crore on 16 Dec; corporate and global credit spreads unavailable. Commodity USD values have mathematical INR references in the Commodities section using FBIL ₹92.3659/USD; no FX conversion is applied to yields, spreads, index points or volatility.",
+      "sourceIds": [
+        "rbi-current",
+        "commodity-tape",
+        "vix-history",
+        "toi-liquidity"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "philosophy-fit",
+      "status": "estimate",
+      "asOf": "2026-12-18T18:00:00+05:30",
+      "title": "Investment-philosophy fit — Sun Pharma",
+      "body": "The business has potential quality characteristics from scale, diversified therapies and specialty-pharma exposure, while the Organon acquisition could improve portfolio breadth. However, a quality label is not a valuation conclusion. Without verified acquisition-adjusted leverage, cash conversion, return on invested capital, pipeline economics and peer valuation, the investment case remains watchlist-only. It fits a quality-growth research process conditionally, but cannot yet be classified as an attractive value purchase or assigned a fair-value range.",
+      "sourceIds": [
+        "reuters-close",
+        "angel-sector"
+      ]
     }
   ],
   "sources": [
@@ -624,6 +650,10 @@
     {
       "at": "2026-12-18T18:03:45+05:30",
       "note": "Schema-shape correction: converted section tuples into the required strict section objects and corrected the gold INR equivalent. Original market date and asOf cutoff retained."
+    },
+    {
+      "at": "2026-12-18T18:03:54+05:30",
+      "note": "Completed required topic coverage by adding a consolidated cross-asset dashboard section and an explicit investment-philosophy fit assessment for the Sun Pharma study."
     }
   ]
 }
