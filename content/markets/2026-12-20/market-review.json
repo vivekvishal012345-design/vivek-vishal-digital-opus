@@ -1,0 +1,578 @@
+{
+  "type": "market-review",
+  "date": "2026-12-20",
+  "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
+  "asOf": "2026-12-20T18:03:44+05:30",
+  "generatedAt": "2026-12-20T18:04:09+05:30",
+  "provisional": true,
+  "session": {
+    "status": "closed",
+    "note": "Sunday, 20 December 2026: no NSE/BSE cash trading session. Indian equity prices below are explicitly last-session observations from Friday, 18 December 2026, not Sunday prices. This is a weekend macro and cross-asset update.",
+    "calendarSourceId": "nse",
+    "checkedAt": "2026-12-20T18:03:44+05:30"
+  },
+  "conclusion": "Weekend edition; latest Indian cash-market observations are from Friday 18 December 2026. The Nifty 50 rose 0.27% and the Sensex 0.08% that session, but the weekly picture remained weak: Reuters reported weekly declines of 0.8% and 1.1%, respectively, after a seven-week rally. The session's positive headline masked uneven participation: NSE's Nifty 50 tracker showed 32 advances and 18 declines, while a broader NSE market tally reported 1,813 advances, 1,832 declines and 104 unchanged. The most important macro risk remains the sharp crude rebound amid West Asia tanker-security concerns; Reuters put Brent near $89/bbl and reported a 5.1% weekly rise. This is a cautious, dispersion-heavy regime rather than a clean broad-market risk-on signal. Risk level: elevated but not panic; next-session direction will depend on whether the oil move persists and whether global rates/dollar pressure eases. No Indian session occurred on 20 December; Friday data are not represented as current Sunday prices.",
+  "metrics": [
+    {
+      "label": "NIFTY 50 close — 18 Dec 2026",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 25660.25,
+      "baselineLabel": "NSE previous close, 17 Dec 2026",
+      "baselineAt": "2026-12-17T15:40:00+05:30",
+      "latest": 25728.55,
+      "status": "confirmed",
+      "sourceId": "nse-index",
+      "capturedAt": "2026-12-18T15:40:00+05:30",
+      "note": "Last Indian trading session, not a 20 Dec quote. NSE official tracker: +68.30 points (+0.27%); open 25,709.60, high 25,819.60, low 25,543.30. Fallback: Yahoo historical table matches close and OHLC."
+    },
+    {
+      "label": "BSE SENSEX close — 18 Dec 2026",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 83586.55,
+      "baselineLabel": "17 Dec 2026 close",
+      "baselineAt": "2026-12-17T15:40:00+05:30",
+      "latest": 83654.4,
+      "status": "provisional",
+      "sourceId": "sensex-data",
+      "capturedAt": "2026-12-18T15:40:00+05:30",
+      "note": "Last session. Secondary market-data providers agree on +67.85 points (+0.08%); official BSE primary snapshot not retrieved in this run, so retained as provisional."
+    },
+    {
+      "label": "NIFTY BANK close — 18 Dec 2026",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 63579.75,
+      "baselineLabel": "17 Dec 2026 close",
+      "baselineAt": "2026-12-17T16:00:00+05:30",
+      "latest": 63909.6,
+      "status": "provisional",
+      "sourceId": "banknifty-data",
+      "capturedAt": "2026-12-18T16:00:00+05:30",
+      "note": "Last session; secondary provider reports +329.85 points (+0.52%). NSE official index snapshot found the same latest level and change, but its indexed result did not expose the previous-close field."
+    },
+    {
+      "label": "India VIX close — 18 Dec 2026",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 14.1625,
+      "baselineLabel": "17 Dec 2026 close",
+      "baselineAt": "2026-12-17T15:30:00+05:30",
+      "latest": 13.3925,
+      "status": "provisional",
+      "sourceId": "vix-data",
+      "capturedAt": "2026-12-18T15:30:00+05:30",
+      "note": "Secondary historical series: −0.7700 points (−5.44%). NSE primary VIX time series was not independently retrieved; use as provisional, not exchange-confirmed."
+    },
+    {
+      "label": "USD/INR RBI reference rate — 18 Dec 2026",
+      "scope": "historical",
+      "unit": "INR per USD",
+      "baseline": 92.1442,
+      "baselineLabel": "17 Dec 2026 RBI reference rate",
+      "baselineAt": "2026-12-17T12:00:00+05:30",
+      "latest": 92.3659,
+      "status": "provisional",
+      "sourceId": "fx-reference",
+      "capturedAt": "2026-12-18T12:00:00+05:30",
+      "note": "RBI reference-rate archive mirrored by MSEI: +0.2217 INR/USD (+0.24%). This is a reference rate, not an intraday spot quote; primary RBI page was not independently retrieved."
+    },
+    {
+      "label": "US Treasury 10-year par yield — 18 Dec 2026",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineLabel": "Comparable prior-day observation not independently confirmed in retrieved source",
+      "baselineAt": null,
+      "latest": 4.98,
+      "status": "confirmed",
+      "sourceId": "us-treasury",
+      "capturedAt": "2026-12-18T00:00:00Z",
+      "note": "US Treasury official daily par curve for 18 Dec 2026. Absolute/percentage change omitted because the comparable 17 Dec 10-year observation was not captured in this run. Source publication timestamp shown in source page as 18 Dec 2026; exact publication time unavailable."
+    },
+    {
+      "label": "Sun Pharmaceutical Industries NSE close — 18 Dec 2026",
+      "scope": "historical",
+      "unit": "INR/share",
+      "baseline": 2075,
+      "baselineLabel": "17 Dec 2026 close",
+      "baselineAt": "2026-12-17T15:30:00+05:30",
+      "latest": 2170.8,
+      "status": "confirmed",
+      "sourceId": "sun-nse",
+      "capturedAt": "2026-12-18T16:00:00+05:30",
+      "note": "NSE quote page: +₹95.80 (+4.62%); open ₹2,085.40; intraday ₹2,069–₹2,176. Market-cap and valuation estimates vary across providers; use the ranges and caveats in the company study."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-closes",
+      "status": "confirmed",
+      "asOf": "2026-12-18T16:00:00+05:30",
+      "title": "1. Executive conclusion and Indian index snapshot",
+      "body": "Sunday no-session report. Friday 18 Dec: Nifty 50 25,728.55 versus 25,660.25 (+68.30; +0.27%); open 25,709.60, high 25,819.60, low 25,543.30. Sensex 83,654.40 versus 83,586.55 (+67.85; +0.08%); day range 83,170.22–83,987.30. Nifty Bank 63,909.60 versus 63,579.75 (+329.85; +0.52%). All are last-session figures, not Sunday observations. Reuters says the week was negative despite Friday's small gains: Nifty −0.8%, Sensex −1.1%.",
+      "sourceIds": [
+        "nse-index",
+        "sensex-data",
+        "banknifty-data",
+        "reuters-india"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "provisional",
+      "asOf": "2026-12-18T16:00:00+05:30",
+      "title": "2. Breadth and participation",
+      "body": "NSE's Nifty 50 tracker showed 32 advances and 18 declines. A separate broad NSE market tally reported 1,813 advances, 1,832 declines and 104 unchanged across 3,749 stocks, indicating that the benchmark's modest gain did not reflect uniformly positive participation. Another market-wide dataset reports 2,102 advances and 2,657 declines across 4,956 traded stocks; the universe and coverage differ, so these totals must not be combined. The two broader tallies conflict materially; use the 3,749-stock NSE tally as provisional and flag the discrepancy. New highs/lows and reliable derivatives positioning were not independently verified.",
+      "sourceIds": [
+        "nse-index",
+        "breadth-data",
+        "arthneeti"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "provisional",
+      "asOf": "2026-12-18T16:00:00+05:30",
+      "title": "3. Sector rotation",
+      "body": "Friday's strongest sector indices included PSU Bank +3.13%, Capital Markets +2.98%, Pharma +1.48%, Healthcare +1.43% and IT +1.35%; Realty lagged −1.83%, Telecom −1.14% and Private Bank −0.46%. Sector-index returns are not individual-stock returns. Broader weekly context was less positive: PSU Bank −2.78% for the week and IT −4.38%, while Pharma gained 4.86%. This is selective rebound/rotation, not evidence of a broad trend reversal.",
+      "sourceIds": [
+        "sector-data",
+        "weekly-sector",
+        "hdfc-sector"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "provisional",
+      "asOf": "2026-12-18T16:00:00+05:30",
+      "title": "4. Stock attribution — separate stock returns from index points",
+      "body": "NSE's Sun Pharma quote shows a +4.62% stock move to ₹2,170.80. This is a stock percentage return, not an index-point contribution. BSE and Sun Pharma were reported among Nifty 50 gainers, while InterGlobe Aviation, Bharti Airtel and Axis Bank were cited among laggards. Exact verified Nifty 50 point contributions by constituent were not available in the retrieved sources and are therefore not estimated.",
+      "sourceIds": [
+        "sun-nse",
+        "stock-attribution"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "provisional",
+      "asOf": "2026-12-18T18:00:00+05:30",
+      "title": "5. Institutional flows and positioning",
+      "body": "Provisional cash-market data for 18 Dec: FII/FPI net buying ₹4,126.17 crore; DII net selling ₹150.79 crore; combined net +₹3,975.38 crore. These are exchange-style provisional cash figures, not final depository-settled flows and not derivatives positioning. The positive foreign flow is a one-session observation and does not negate the reported weekly index losses. MTD figures from the same secondary source: FII +₹9,140.09 crore and DII +₹24,805.88 crore; treat as provisional pending final disclosures.",
+      "sourceIds": [
+        "flows-indmoney",
+        "flows-upstox",
+        "flows-nse-provisional"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "company-deep-dive",
+      "status": "provisional",
+      "asOf": "2026-12-18T16:00:00+05:30",
+      "title": "6. Company study — Sun Pharmaceutical Industries",
+      "body": "Business model: diversified branded and generic formulations, APIs and specialty medicines across India, the US and international markets. Industry economics depend on product/IP lifecycle, regulatory quality, manufacturing reliability, physician/channel reach, pricing and R&D execution. Competitive position: a large global Indian pharma platform with established branded-generics and specialty exposure. A major strategic change is the completed Organon acquisition announced 11 Dec 2026; Organon is now a wholly owned subsidiary, expanding women's-health, established-brand and biosimilar exposure across a combined footprint serving 150 countries. Integration, leverage, portfolio rationalisation and cash conversion are key execution tests. Friday close ₹2,170.80 (+4.62%); provider-reported TTM P/E ranges roughly 45–47.5x, P/B around 5.6–5.8x and EV/EBITDA around 25x; the spread reflects vendor definitions and should not be treated as a single audited figure. One data provider reports TTM revenue ₹61,631 crore, EBITDA ₹17,105 crore, operating cash flow ₹10,779 crore, cash ₹33,570 crore and debt ₹3,241 crore; these are vendor aggregates, not audited standalone financials. At the quoted valuation the market is already pricing quality and integration success. Philosophy fit: business quality/scale and durable demand are positives; valuation premium and acquisition execution reduce margin of safety. Fair-value scenarios are deliberately qualitative until a reconciled post-acquisition pro-forma model, segment cash flows, purchase accounting and net-debt bridge are verified. Bull: successful integration and specialty growth support premium multiples; base: integration is steady but valuation normalises; bear: regulatory/pricing pressure or slower synergy/cash conversion compresses the multiple. No numerical target is supplied because a defensible pro-forma earnings and net-debt bridge was unavailable.",
+      "sourceIds": [
+        "sun-nse",
+        "sun-financials",
+        "organon-release",
+        "sun-valuation"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "confirmed",
+      "asOf": "2026-12-11T00:00:00Z",
+      "title": "Corporate development to track",
+      "body": "Sun Pharma completed its acquisition of Organon on 11 Dec 2026; Organon became a wholly owned subsidiary. The strategic thesis includes broader women's-health, established-brands and biosimilar capabilities. The key follow-up is integration quality and financing/cash-flow outcomes, not merely the announcement headline.",
+      "sourceIds": [
+        "organon-release"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-19T00:00:00Z",
+      "title": "7. Cross-asset dashboard — last defensible observations",
+      "body": "Brent: Reuters reported about $89/bbl and +5.1% over the week to 18 Dec amid West Asia tanker attacks; no same-contract prior settlement was captured, so no baseline or absolute delta is calculated. USD/INR: 18 Dec RBI reference rate 92.3659 versus 92.1442 on 17 Dec (+0.2217; +0.24%); not a live spot quote. Gold: Reuters reported spot gold $3,657.16/oz at 19:03 GMT on 18 Dec, down 1% at that observation; this is spot, not a futures settlement. US Treasury 10-year par yield was 4.98% on 18 Dec. India 10-year G-sec yield, natural gas, silver, industrial metals, Indian corporate credit spreads, banking-system liquidity and global credit spreads: no defensible matched series retrieved for this cut-off; unavailable rather than guessed. FX conversion for USD amounts: no contemporaneous verified USD/INR rate at the exact global observation time is asserted here; INR equivalents unavailable.",
+      "sourceIds": [
+        "reuters-india",
+        "fx-reference",
+        "gold-reuters",
+        "us-treasury",
+        "us-treasury-series"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "provisional",
+      "asOf": "2026-12-18T16:00:00+05:30",
+      "title": "Volatility and risk pricing",
+      "body": "India VIX was reported at 13.3925 on 18 Dec, down 0.7700 points (−5.44%) from 14.1625 on 17 Dec in a secondary historical series. This suggests lower near-term implied volatility at Friday's close, but does not negate crude/geopolitical tail risk. Exchange-primary VIX verification was not completed.",
+      "sourceIds": [
+        "vix-data"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "provisional",
+      "asOf": "2026-12-18T12:00:00+05:30",
+      "title": "Currency and foreign-flow channel",
+      "body": "The RBI reference USD/INR rate moved from 92.1442 to 92.3659 between 17 and 18 Dec. A higher USD/INR means a weaker rupee per dollar, which can raise imported energy and input costs while improving rupee translation for some exporters. Foreign cash buying on 18 Dec was positive, but one session is not a durable flow trend.",
+      "sourceIds": [
+        "fx-reference",
+        "flows-nse-provisional"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "provisional",
+      "asOf": "2026-12-19T00:00:00Z",
+      "title": "Oil and commodity exposure",
+      "body": "Reuters reported Brent near $89/bbl and a 5.1% weekly gain as tanker-security concerns in West Asia increased supply-risk premium. At $89/bbl, INR/litre mathematical conversion is not supplied because a contemporaneous USD/INR quote at the exact commodity observation time was not verified. It would in any case be a benchmark arithmetic conversion, not Indian landed crude or retail fuel pricing. Gold spot was $3,657.16/oz at 19:03 GMT on 18 Dec; no INR conversion is asserted without matched FX.",
+      "sourceIds": [
+        "reuters-india",
+        "gold-reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "india-rates-liquidity",
+      "status": "unavailable",
+      "asOf": "2026-12-20T18:03:44+05:30",
+      "title": "Indian rates, credit and liquidity",
+      "body": "India 10-year benchmark G-sec yield, corporate credit spreads and RBI banking-system liquidity balances were not independently verified for this cut-off. No current number or direction is published. Obtain matched FBIL/RBI/CCIL series and a consistent credit-spread benchmark in the next trading-day update.",
+      "sourceIds": [
+        "rbi-home",
+        "fbil"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "confirmed",
+      "asOf": "2026-12-18T00:00:00Z",
+      "title": "US rates and policy",
+      "body": "US Treasury's official daily par curve shows the 10-year at 4.98% on 18 Dec 2026; 2-year 4.81%, 5-year 4.82%, 30-year 5.37%. The curve was mildly upward sloping from 2-year to 10-year. Federal Reserve H.15 lists the effective federal funds rate at 4.14% through 17 Dec. These are separate series: Treasury par yields are not the policy rate. A matched prior-day curve and global credit spread series were not captured, so changes/spreads are omitted.",
+      "sourceIds": [
+        "us-treasury",
+        "fed-h15"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "asOf": "2026-12-20T18:03:44+05:30",
+      "title": "Credit spreads",
+      "body": "Indian corporate OAS and global investment-grade/high-yield spread observations were not retrieved from a consistent provider/benchmark. No spread estimate is made. Watch for spread widening alongside rising yields: that combination generally tightens funding conditions more than a risk-free yield move alone.",
+      "sourceIds": [
+        "us-treasury",
+        "fed-h15"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "estimate",
+      "asOf": "2026-12-20T18:03:44+05:30",
+      "title": "8. Transmission analysis",
+      "body": "Oil → India: higher crude raises the import bill and can pressure the current account, rupee, fuel subsidies/under-recoveries and inflation expectations. If pass-through is absorbed by firms or government, margins/fiscal room take the hit; if passed through, household purchasing power and demand can weaken. Currency: rupee depreciation amplifies dollar-priced imports but can aid exporters with net foreign-currency revenue; hedges and imported inputs change the net effect. Rates and bonds: bond prices and yields move inversely. When yields rise, existing fixed-coupon bond prices fall; government borrowing costs and corporate discount rates can rise, weighing on long-duration equities and rate-sensitive borrowers. When yields fall, bond prices generally rise, all else equal. Banks are not mechanically helped by every yield move: deposit repricing, asset-liability duration, credit demand and NIM timing matter. Credit-spread widening raises corporate borrowing costs over and above the sovereign curve. Foreign outflows can pressure equities and currency simultaneously, but domestic liquidity and earnings can offset them. These channels work with lags; inventory, taxes, hedging, regulated prices, RBI operations and global risk appetite can interrupt the chain.",
+      "sourceIds": [
+        "reuters-india",
+        "fx-reference",
+        "us-treasury",
+        "fed-h15"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "provisional",
+      "asOf": "2026-12-18T16:00:00+05:30",
+      "title": "9. Historical performance",
+      "body": "NSE's Nifty 50 tracker reports trailing 3-month +10.20%, 6-month +6.46% and 1-year −0.34% as of 18 Dec 2026. These are index price-return observations from the tracker, not total returns. Sensex and sector matched 3M/6M/1Y returns were not consistently retrieved in this run. Reuters reports weekly Nifty −0.8% and Sensex −1.1%; this is a separate weekly period. For yields, volatility and spreads, changes should be expressed in percentage points/basis points or index points, not investment returns; a consistent 3M/6M/1Y series was unavailable.",
+      "sourceIds": [
+        "nse-index",
+        "reuters-india"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "philosophy-fit",
+      "status": "estimate",
+      "asOf": "2026-12-18T16:00:00+05:30",
+      "title": "10. Valuation and market regime",
+      "body": "NSE's Nifty 50 tracker showed P/E 20.96 and P/B 3.16 on 18 Dec 2026. These index aggregates do not mean every constituent is expensive or cheap; sector mix, earnings cyclicality and balance-sheet quality matter. Sun Pharma's provider-reported P/E near 45–47.5x is materially above the reported sector P/E near 33x, with provider differences in TTM definitions. The broad-market regime is mixed: benchmark valuations are not extreme by this single snapshot, but oil/geopolitical risk, a weak weekly tape and uneven breadth argue against treating one positive close as confirmation of a fresh broad advance.",
+      "sourceIds": [
+        "nse-index",
+        "sun-financials",
+        "sun-valuation",
+        "reuters-india"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "conditional-scenarios",
+      "status": "estimate",
+      "asOf": "2026-12-20T18:03:44+05:30",
+      "title": "11. Scenarios and risk map — conditional judgments, not forecasts",
+      "body": "3 months: Base — range-bound to modestly positive equities if crude risk premium fades and earnings expectations hold; confidence low-to-medium. Bull — sustained disinflation, stable rupee and improving breadth; invalidated by renewed oil shock or persistent index breadth deterioration. Bear — oil remains elevated, dollar/rates firm and earnings downgrades spread; invalidated by falling crude and improving breadth/flows. 6 months: Base — earnings and domestic liquidity compete with external energy/rate headwinds; confidence low. Bull — earnings breadth broadens beyond a few sectors and foreign flows stabilise; invalidated by margin downgrades and currency stress. Bear — imported inflation and tighter financial conditions compress multiples; invalidated by easing energy and credit conditions. 12 months: Base — nominal growth and corporate earnings remain the anchor, but return dispersion stays high; confidence low. Bull — productivity/capex and profit growth broaden with benign rates; invalidated by weaker earnings conversion or a sustained funding shock. Bear — geopolitical supply disruption, persistent inflation and credit stress trigger valuation compression; invalidated by a durable easing in oil, yields and spreads. No numeric index targets are offered because scenario valuation inputs and fair-value bands were not independently established. Cross-asset signposts: Brent supply premium, USD/INR, US 10-year yield and credit spreads; all thresholds should be set from verified historical levels rather than invented here.",
+      "sourceIds": [
+        "reuters-india",
+        "us-treasury",
+        "fx-reference",
+        "fed-h15"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "next-session-watchlist",
+      "status": "estimate",
+      "asOf": "2026-12-20T18:03:44+05:30",
+      "title": "12. Next-session watchlist and learning notes",
+      "body": "For the next Indian session, monitor: (1) Brent and verified tanker/export developments; (2) USD/INR versus the 18 Dec RBI reference of 92.3659 (reference, not spot); (3) Nifty 50 Friday range 25,543.30–25,819.60 and prior close 25,660.25; (4) breadth beyond the top 50; (5) India VIX and domestic G-sec yield once official data are available; (6) provisional-to-final FPI/DII flow revisions. Learning notes: index-point contribution weights a stock's move by its index weight; a stock's percentage return is not its point contribution. A yield is the return demanded on a bond; price and yield generally move inversely. A credit spread is the extra yield over a comparable risk-free benchmark and can signal borrower-specific stress.",
+      "sourceIds": [
+        "nse-index",
+        "fx-reference",
+        "reuters-india",
+        "flows-nse-provisional"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "macro-calendar",
+      "status": "provisional",
+      "asOf": "2026-12-20T18:03:44+05:30",
+      "title": "13. Macro, policy and event calendar",
+      "body": "The coming Christmas-shortened week is focused on US November core PCE inflation, Q3 GDP, durable-goods orders and related labour/consumer releases; exact release times were not verified here. West Asia tanker security and Gulf export continuity remain the immediate commodity catalyst. India earnings season is expected to begin in early January 2027, with the Union Budget in February 2027, per Reuters. Confirm the official RBI, MoSPI and US statistical release calendars before trading around individual data prints. The Federal Reserve effective funds rate was 4.14% through 17 Dec; the next policy meeting date is not asserted without checking the official calendar.",
+      "sourceIds": [
+        "moneycontrol-calendar",
+        "reuters-india",
+        "fed-h15"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Indian equities and cross-assets",
+      "status": "estimate",
+      "outlook": "Base: choppy consolidation to modest gains if oil risk premium moderates and earnings estimates remain stable; bull: easing oil, stable INR and broader breadth; bear: persistent energy shock, firmer US yields and earnings downgrades.",
+      "confidence": "low",
+      "alternative": "A fast de-escalation in West Asia could trigger a relief rally; renewed maritime disruption could create a sharper downside than the base case.",
+      "confirmation": "Brent retreats from the late-week spike, INR stabilises, breadth improves and earnings revisions stop deteriorating.",
+      "invalidation": "Sustained oil escalation, materially weaker rupee, widening credit spreads or repeated broad-market negative breadth.",
+      "sourceIds": [
+        "reuters-india",
+        "fx-reference",
+        "us-treasury"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian equities, rates and currency",
+      "status": "estimate",
+      "outlook": "Base: earnings and domestic liquidity offset external rate/energy pressure with high sector dispersion; bull: stronger earnings breadth and easier global financial conditions; bear: imported inflation and tighter credit conditions compress valuations.",
+      "confidence": "low",
+      "alternative": "Domestic policy/liquidity support could cushion external shocks, while an earnings disappointment could overwhelm supportive flows.",
+      "confirmation": "Broadening earnings delivery, stable funding spreads, improved market breadth and lower commodity volatility.",
+      "invalidation": "Persistent margin compression, currency stress and credit-spread widening.",
+      "sourceIds": [
+        "reuters-india",
+        "us-treasury",
+        "fed-h15"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equities and macro regime",
+      "status": "estimate",
+      "outlook": "Base: nominal growth supports earnings but valuation and sector dispersion remain important; bull: investment/productivity gains broaden profit growth; bear: geopolitical inflation and sustained global tightening cause multiple compression.",
+      "confidence": "low",
+      "alternative": "A benign supply-side resolution and lower global yields could lift risk assets; a prolonged energy disruption could produce a stagflationary outcome.",
+      "confirmation": "Earnings breadth, cash-flow conversion, stable INR and easing risk-free/credit yields.",
+      "invalidation": "Broad earnings downgrades, persistent energy shock or a funding/liquidity squeeze.",
+      "sourceIds": [
+        "reuters-india",
+        "us-treasury",
+        "fx-reference"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse",
+      "name": "NSE India — market status and index market data",
+      "url": "https://www.nseindia.com/market-data/live-equity-market",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "nse-index",
+      "name": "NSE India — NIFTY 50 index tracker and index performance",
+      "url": "https://nseindia.in/index-tracker/NIFTY%2050",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "sensex-data",
+      "name": "Investing.com — BSE Sensex historical data",
+      "url": "https://in.investing.com/indices/sensex-historical-data",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "banknifty-data",
+      "name": "Upstox — Nifty Bank historical snapshot",
+      "url": "https://upstox.com/indices/nifty-bank-share-price/",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "vix-data",
+      "name": "Investing.com — India VIX historical data",
+      "url": "https://in.investing.com/indices/india-vix-historical-data",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "reuters-india",
+      "name": "Reuters — Indian shares weekly performance and crude risk",
+      "url": "https://www.reuters.com/world/india/indian-shares-likely-open-higher-elevated-crude-prices-weigh-2026-12-18/",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "breadth-data",
+      "name": "Angel One — NSE market breadth, 18 Dec 2026",
+      "url": "https://oga-prod.angelone.in/news/market-updates/top-gainers-and-losers-on-december-18-2026-bse-and-sun-pharma-gain-while-interglobe-aviation-drops-over-2",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "arthneeti",
+      "name": "Arthneeti — breadth and sectoral indices, 18 Dec 2026",
+      "url": "https://www.arthneeti.com/sectoral-indices",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "sector-data",
+      "name": "Schema — NSE sector performance, 18 Dec 2026",
+      "url": "https://schema.aurevian.group/markets/sector-performance",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "weekly-sector",
+      "name": "Nifty Millionaire — weekly sector rotation",
+      "url": "https://www.niftymillionaire.com/market-intelligence/weekly/2026-12-18",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "hdfc-sector",
+      "name": "HDFC SKY — sectoral snapshot, 18 Dec 2026",
+      "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-18-2026-pharma-psu-banks-it-rise",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "stock-attribution",
+      "name": "Angel One — stock gainers and losers, 18 Dec 2026",
+      "url": "https://oga-prod.angelone.in/news/market-updates/top-gainers-and-losers-on-december-18-2026-bse-and-sun-pharma-gain-while-interglobe-aviation-drops-over-2",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "sun-nse",
+      "name": "NSE India — Sun Pharmaceutical quote",
+      "url": "https://www.nse.in/get-quote/equity/SUNPHARMA/Sun-Pharmaceutical-Industries-Limited",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "sun-financials",
+      "name": "StockAnalysis — Sun Pharma financials and cash-flow snapshot",
+      "url": "https://stockanalysis.com/quote/nse/SUNPHARMA/",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "organon-release",
+      "name": "Organon — completion of Sun Pharma acquisition, 11 Dec 2026",
+      "url": "https://www.organon.com/news/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company/",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "sun-valuation",
+      "name": "Value Research — Sun Pharma valuation and quality snapshot",
+      "url": "https://www.valueresearchonline.com/stocks/44659/sun-pharmaceutical-industries-ltd/",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "flows-indmoney",
+      "name": "INDmoney — provisional FII/DII cash flows, 18 Dec 2026",
+      "url": "https://www.indmoney.com/share-market-today/fii-dii-data",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "flows-upstox",
+      "name": "Upstox — FII/DII cash-market activity",
+      "url": "https://upstox.com/fii-dii-data/",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "flows-nse-provisional",
+      "name": "Terminal365 — NSE provisional cash flow figures",
+      "url": "https://www.terminal365.in/fii-dii-data",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "fx-reference",
+      "name": "MSEI — RBI reference rate archive",
+      "url": "https://www.msei.in/markets/Currency/Historical-Data/RBIReferenceRateArchives",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "gold-reuters",
+      "name": "Reuters via Mint — spot gold, 18 Dec 2026",
+      "url": "https://www.livemint.com/market/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary-11797621747403.html",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "us-treasury",
+      "name": "US Department of the Treasury — daily par yield curve rates",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=1",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "us-treasury-series",
+      "name": "US Treasury — Treasury interest rate statistics",
+      "url": "https://www.treas.gov/",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "fed-h15",
+      "name": "Federal Reserve — H.15 selected interest rates",
+      "url": "https://www.federalreserve.gov/releases/h15/",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "rbi-home",
+      "name": "Reserve Bank of India — official website",
+      "url": "https://www.rbi.org.in/",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "fbil",
+      "name": "Financial Benchmarks India — official benchmark administrator",
+      "url": "https://www.fbil.org.in/",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    },
+    {
+      "id": "moneycontrol-calendar",
+      "name": "Moneycontrol — US inflation and macro calendar preview",
+      "url": "https://www.moneycontrol.com/news/business/commodities/us-inflation-test-and-west-asia-tensions-to-drive-commodities-in-christmas-shortened-week-14107698.html",
+      "accessedAt": "2026-12-20T18:04:09+05:30"
+    }
+  ]
+}
