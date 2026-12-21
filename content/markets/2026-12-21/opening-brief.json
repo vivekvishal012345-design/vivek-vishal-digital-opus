@@ -1,0 +1,301 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-21",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-21T09:17:00+05:30",
+  "generatedAt": "2026-12-21T09:47:23+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Regular NSE cash-equity session for Monday 21 December 2026. Trading began at 09:15 IST. This report uses the latest timestamped broad-market snapshot located at 09:17 IST; exact official opening prints and later synchronized quotes were not independently verified by the 09:47 IST publication cut-off.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-21T09:46:00+05:30"
+  },
+  "conclusion": "Indian equities opened weaker despite positive overnight global cues. Reuters' 09:17 IST snapshot showed Nifty 50 down 0.38% and Sensex down 0.36%, with 14 of 16 major sectors negative. Rising crude and weakness in PSU banks and metals appear to have outweighed the positive Wall Street/Asia backdrop. This is a cautious opening read, not a confirmed full-session trend; exact official open prints, Bank Nifty live value and constituent point attribution remain unavailable.",
+  "metrics": [
+    {
+      "label": "Nifty 50 — previous close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25728.55,
+      "baselineLabel": "18 Dec 2026 close",
+      "baselineAt": "2026-12-18T15:30:00+05:30",
+      "latest": 25630.7,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-21T09:17:00+05:30",
+      "note": "Reuters reported 25,630.7 at 09:17 IST, down 97.85 points (-0.38%) from the independently observed 18 Dec close. This is a timestamped 09:17 observation, not the official NSE opening print. Official open value not independently located; no claim of an exact open-to-close delta."
+    },
+    {
+      "label": "Sensex — previous close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 83654.4,
+      "baselineLabel": "18 Dec 2026 close",
+      "baselineAt": "2026-12-18T15:30:00+05:30",
+      "latest": 83354.44,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-21T09:17:00+05:30",
+      "note": "Reuters reported 83,354.44 at 09:17 IST, down 299.96 points (-0.36%) from the independently observed 18 Dec close. This is not an independently verified official BSE opening print."
+    },
+    {
+      "label": "Bank Nifty",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 63909.6,
+      "baselineLabel": "18 Dec 2026 close",
+      "baselineAt": "2026-12-18T15:40:00+05:30",
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse-index",
+      "capturedAt": "2026-12-21T09:17:00+05:30",
+      "note": "Current-session official open and timestamped latest value not verified by the 09:47 IST cut-off. Prior close is shown only as baseline; no change is calculated."
+    },
+    {
+      "label": "Major sector breadth",
+      "scope": "india-session",
+      "unit": "sectors negative / total",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 14,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-21T09:17:00+05:30",
+      "note": "Reuters reported 14 of 16 major sectors in negative territory at 09:17 IST. The metric stores the count of declining sectors; total is stated in the label/note."
+    },
+    {
+      "label": "Brent crude — indicative",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 90.4,
+      "status": "provisional",
+      "sourceId": "reuters-oil",
+      "capturedAt": "2026-12-21T09:17:00+05:30",
+      "note": "Reuters' 21 Dec currency/oil preview cited Brent at $90.40/barrel and a 6% weekly rise, but did not provide a matched prior settlement in the accessible report. No absolute or percentage daily delta is calculated. INR equivalent unavailable: no verified contemporaneous USD/INR conversion rate was established for this observation."
+    },
+    {
+      "label": "USD/INR — Friday close / Monday expected open",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": 92.305,
+      "baselineLabel": "18 Dec 2026 close",
+      "baselineAt": "2026-12-18T15:30:00+05:30",
+      "latest": 92.375,
+      "status": "provisional",
+      "sourceId": "reuters-oil",
+      "capturedAt": "2026-12-21T09:17:00+05:30",
+      "note": "92.375 is the midpoint of Reuters' expected opening range 92.35–92.40, not an observed live trade. It is shown as an indicative estimate only; actual opening/spot print unavailable, so no change calculation is asserted."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-21T09:17:00+05:30",
+      "title": "Benchmarks opened lower; official prints not independently captured",
+      "body": "Reuters reported Nifty 50 at 25,630.7 (-97.85 points, -0.38%) and Sensex at 83,354.44 (-299.96 points, -0.36%) by 09:17 IST. Reference closes were 25,728.55 and 83,654.40 on 18 December. These are 09:17 reported observations, not verified official opening prices. Bank Nifty's current open and latest quote are unavailable in this run.",
+      "sourceIds": [
+        "reuters-open",
+        "yahoo-nifty",
+        "nse-index"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "provisional",
+      "asOf": "2026-12-21T09:17:00+05:30",
+      "title": "Selling broad-based; PSU banks and metals weak",
+      "body": "Fourteen of 16 major sectors were in negative territory at 09:17 IST. Reuters identified state-owned banks and metal stocks as notable sources of weakness; the PSU bank sector was down about 2.3%. Small caps were down 0.5% and mid-caps 0.7%. Exact sector-index closes/open levels were not verified, so these are reported percentage moves, not index-point contributions.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-21T09:17:00+05:30",
+      "title": "Nifty constituent point attribution unavailable",
+      "body": "A reliable current-session Nifty constituent contribution table was not located. Do not infer index-point pull or drag from individual share-price moves. Bank of Maharashtra was reported down 4.5% after a cybersecurity incident; that is a stock percentage move, not a verified Nifty point contribution. Its Nifty membership/contribution was not established here.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-21T09:17:00+05:30",
+      "title": "Weak breadth; Bank Nifty quote missing",
+      "body": "Reuters reported 14/16 major sectors negative, with mid-caps -0.7% and small-caps -0.5%. This is sector/broader-market breadth, not an exact Nifty 50 advances-versus-declines count. Bank Nifty's opening level and latest timestamped observation remain unavailable.",
+      "sourceIds": [
+        "reuters-open",
+        "nse-index"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-21T09:17:00+05:30",
+      "title": "Oil is the key domestic macro transmission channel",
+      "body": "Reuters cited Brent at $90.40/barrel, up 6% over the week, amid renewed energy-infrastructure and shipping risk. INR was expected to open around 92.35–92.40 per USD versus Friday's 92.3050 close; this is a forecast range, not a live spot print. INR equivalent for Brent is unavailable because a contemporaneous verified FX conversion was not obtained. Natural gas, gold, silver, India 10-year G-sec and US Treasury yields: unavailable in this report rather than carried forward as current.",
+      "sourceIds": [
+        "reuters-oil"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2026-12-21T09:17:00+05:30",
+      "title": "Probable News / Market Drivers",
+      "body": "1) Renewed energy and shipping-security risks lifted Brent to $90.40/barrel and a reported 6% weekly gain. Probable India channel: higher imported energy costs can worsen the trade/current-account and inflation outlook, pressure the rupee and weigh on oil-sensitive sectors. 2) PSU bank weakness was linked by Reuters to a cybersecurity incident at Bank of Maharashtra; this is a company-specific risk signal and not proof of sector-wide credit stress. 3) Metals and broader cyclicals were weak despite strong prior-session Wall Street and positive Asian indices, suggesting local oil/currency concerns and positioning may have dominated at the open. Confirmed facts are the reported prices/moves and news; causal ranking is analyst interpretation, not proven attribution.",
+      "sourceIds": [
+        "reuters-oil",
+        "reuters-open",
+        "global-cues"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2026-12-21T09:17:00+05:30",
+      "title": "What to watch through the session",
+      "body": "Watch whether Nifty can reclaim the 25,800–26,000 supply zone or instead tests the 25,600/25,450 support area cited in pre-session technical commentary. For Bank Nifty, the 63,400–63,500 support zone and 64,500–64,600 resistance zone are reference levels, not guaranteed turning points. Track crude, USD/INR, PSU-bank and metal breadth, and whether weakness spreads from large caps into mid/small caps. Thin Christmas-week participation may amplify moves.",
+      "sourceIds": [
+        "moneycontrol-setup",
+        "ndtv-setup",
+        "reuters-oil"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "provisional",
+      "asOf": "2026-12-18T15:41:20+05:30",
+      "title": "Trailing Nifty returns to 18 December close",
+      "body": "One retrieved historical series reports Nifty 50 price returns of +10.81% over 3 months, +6.82% over 6 months and -0.43% over 1 year, calculated from actual daily closes to 18 December 2026. Another provider's 1-year figure differs slightly (-0.35%), so these figures are indicative pending a single exchange-derived close series. Sensex and Bank Nifty 3M/6M/1Y returns were not verified in this run. Returns exclude dividends unless the source series states otherwise.",
+      "sourceIds": [
+        "goodmorning-returns",
+        "phoenix-returns"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE India — Market Timings & Holidays, 2026 equities calendar",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-21T09:46:00+05:30"
+    },
+    {
+      "id": "reuters-open",
+      "name": "Reuters — Indian shares open on subdued note, 21 Dec 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-may-rise-early-analysts-expect-further-consolidation-2026-12-21/",
+      "accessedAt": "2026-12-21T09:47:00+05:30"
+    },
+    {
+      "id": "reuters-oil",
+      "name": "Reuters — Rupee likely to weaken on return of oil risks, 21 Dec 2026",
+      "url": "https://www.reuters.com/world/india/rupee-likely-weaken-return-oil-risks-trading-activity-thin-2026-12-21/",
+      "accessedAt": "2026-12-21T09:47:00+05:30"
+    },
+    {
+      "id": "yahoo-nifty",
+      "name": "Yahoo Finance — Nifty 50 historical prices, 18 Dec 2026 close",
+      "url": "https://finance.yahoo.com/quote/%5ENSEI/history/",
+      "accessedAt": "2026-12-21T09:46:00+05:30"
+    },
+    {
+      "id": "nse-index",
+      "name": "NSE India — Index Performances, 18 Dec 2026",
+      "url": "https://www.nse.in/market-data/index-performances",
+      "accessedAt": "2026-12-21T09:46:00+05:30"
+    },
+    {
+      "id": "global-cues",
+      "name": "Financial Express — Global market cues for 21 Dec 2026",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-markets-nikkei-kospi-dow-jones-nasdaq-us-markets-crude-oil-rupee-stocks-in-focus-4415548/",
+      "accessedAt": "2026-12-21T09:46:00+05:30"
+    },
+    {
+      "id": "moneycontrol-setup",
+      "name": "Moneycontrol — Trade setup for 21 Dec 2026",
+      "url": "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-21-top-15-things-to-know-before-the-opening-bell-14107904.html",
+      "accessedAt": "2026-12-21T09:46:00+05:30"
+    },
+    {
+      "id": "ndtv-setup",
+      "name": "NDTV Profit — Trade setup for 21 Dec 2026",
+      "url": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-21-nifty-stuck-in-tight-tug-of-war-range-can-bulls-hit-26-100-12491168/amp/1",
+      "accessedAt": "2026-12-21T09:46:00+05:30"
+    },
+    {
+      "id": "goodmorning-returns",
+      "name": "Good Morning Indian — Nifty 50 performance series",
+      "url": "https://goodmorningindian.com/markets/nifty-50?range=6M",
+      "accessedAt": "2026-12-21T09:46:00+05:30"
+    },
+    {
+      "id": "phoenix-returns",
+      "name": "Phoenix Screener — Nifty 50 historical returns",
+      "url": "https://phoenixscreener.com/nifty-50",
+      "accessedAt": "2026-12-21T09:46:00+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Base case: range-bound to mildly positive if Nifty holds 25,450–25,600, crude stabilises and domestic earnings breadth improves; first upside test 25,950–26,000.",
+      "confidence": "low",
+      "alternative": "Bear case: a sustained break below 25,400 alongside higher crude and renewed rupee weakness opens a deeper de-rating/consolidation phase; bull case requires broad participation and a sustained move above 26,000.",
+      "confirmation": "Daily closes back above 25,950–26,000, improving advances/declines, stable USD/INR and easing Brent.",
+      "invalidation": "Decisive daily close below 25,400 with expanding sector weakness and persistent oil-led currency pressure.",
+      "sourceIds": [
+        "moneycontrol-setup",
+        "ndtv-setup",
+        "reuters-oil"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Conditional constructive case if domestic growth and earnings estimates remain resilient, inflation stays contained and foreign flows remain supportive; upside requires a durable break above the recent 26,000 supply area.",
+      "confidence": "low",
+      "alternative": "Sticky global rates, higher energy import costs or earnings downgrades could keep valuations range-bound or drive a deeper correction.",
+      "confirmation": "Two consecutive months of improving earnings revisions, sustained breadth, stable currency and falling crude risk premium.",
+      "invalidation": "Broad earnings cuts, sustained INR depreciation with oil shock, or a persistent break below medium-term support.",
+      "sourceIds": [
+        "livemint-week",
+        "reuters-oil",
+        "global-cues"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Longer-horizon positive outcome depends on nominal GDP translating into earnings growth and domestic savings offsetting volatile foreign flows; no point target is asserted.",
+      "confidence": "low",
+      "alternative": "Global risk repricing, geopolitical energy disruption or weaker domestic earnings could produce a flat-to-negative 12-month index return.",
+      "confirmation": "Earnings growth broadens beyond a few large caps, credit quality remains stable and inflation/rates do not tighten financial conditions materially.",
+      "invalidation": "Two or more quarters of broad earnings downgrades, persistent external-balance stress or a sustained deterioration in market breadth.",
+      "sourceIds": [
+        "livemint-week",
+        "reuters-oil",
+        "global-cues"
+      ]
+    }
+  ],
+  "revisions": []
+}
