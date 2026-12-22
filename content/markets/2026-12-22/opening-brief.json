@@ -3,7 +3,7 @@
   "date": "2026-12-22",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-22T09:21:00+05:30",
-  "generatedAt": "2026-12-22T09:48:14+05:30",
+  "generatedAt": "2026-12-22T19:19:55.861+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -176,14 +176,13 @@
       "label": "India 10-year G-Sec — benchmark 6.94% 2036",
       "scope": "global",
       "unit": "%",
-      "baseline": 7.2222,
-      "baselineLabel": "prior session reference",
-      "baselineAt": "2026-12-21T15:30:00+05:30",
+      "baseline": null,
+      "baselineAt": null,
       "latest": 7.2722,
       "status": "provisional",
       "sourceId": "reuters-bonds",
       "capturedAt": "2026-12-21T15:30:00+05:30",
-      "note": "Reuters reported the 6.94% 2036 benchmark yield rose 5 bps to 7.2722% on 21 Dec. Baseline 7.2222% is arithmetic from the stated 5 bp move and is not independently observed; therefore do not treat the baseline or derived change as independently verified. Last available prior-session reading, not current intraday."
+      "note": "Reuters reported the 6.94% 2036 benchmark yield at 7.2722% on 21 Dec and described a 5 bp rise. The implied 7.2222% prior baseline is not independently observed and has been removed; no absolute or basis-point delta is calculated. FBIL/CCIL same-security close fallback was not retrieved. This is a last-available prior-session observation, not current intraday data."
     },
     {
       "label": "US 10-year Treasury yield",
@@ -460,6 +459,12 @@
         "et-us-yields",
         "fe-fii-dii"
       ]
+    }
+  ],
+  "revisions": [
+    {
+      "at": "2026-12-22T19:19:55.861+05:30",
+      "note": "Removed the India 10-year G-Sec baseline that had been reverse-calculated from Reuters' reported 5 bp move. The 7.2722% last-available observation and original data cutoff are retained; no delta is asserted."
     }
   ]
 }
