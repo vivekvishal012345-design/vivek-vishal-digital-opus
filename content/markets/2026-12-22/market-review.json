@@ -3,7 +3,7 @@
   "date": "2026-12-22",
   "title": "The Market Review",
   "asOf": "2026-12-22T18:02:42+05:30",
-  "generatedAt": "2026-12-22T18:03:15+05:30",
+  "generatedAt": "2026-12-22T19:20:22.387+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -11,7 +11,7 @@
     "calendarSourceId": "nse-calendar",
     "checkedAt": "2026-12-22T18:02:42+05:30"
   },
-  "conclusion": "Risk regime: cautious / risk-off, with elevated cross-asset pressure but not a volatility panic. Observed: Nifty 50 fell 0.38% to 25,465.20 and Sensex fell 0.54% to 82,831.56, both at one-month lows; ten of sixteen major sectors declined and mid-/small-caps were weaker. Financials and banks led the decline. Brent rose to $91.70/bbl (+1.2% reported), while the rupee weakened sharply to ₹92.79 per US dollar (Reuters). Interpretation: the combination of higher imported-energy costs, currency weakness, elevated US yields and persistent foreign selling risk is unfavourable for rate-sensitive and import-intensive earnings. India VIX readings available from third-party pages conflicted, so the closing volatility level is not asserted. The main change today was the rupee's 0.4% fall and renewed oil pressure alongside a second consecutive equity decline. Near-term priority: watch whether the Nifty holds the 25,450–25,500 support area; a break would worsen price structure, while a recovery in the rupee/oil complex and breadth would be needed to improve the regime. Risk level: high-moderate; confidence medium-low because some closing cross-asset and breadth fields were not independently reconciled.",
+  "conclusion": "Risk regime: cautious / risk-off, with elevated cross-asset pressure but not a volatility panic. Observed: Nifty 50 fell 0.38% to 25,465.20 and Sensex fell 0.54% to 82,831.56, both at one-month lows; ten of sixteen major sectors declined and mid-/small-caps were weaker. Financials and banks led the decline. Brent rose to $91.70/bbl (+1.2% reported), while the rupee weakened sharply to ₹92.79 per US dollar (Reuters). Interpretation: the combination of higher imported-energy costs, currency weakness, elevated US yields and persistent foreign selling risk is unfavourable for rate-sensitive and import-intensive earnings. India VIX readings available from third-party pages conflicted, so the closing volatility level is not asserted. The rupee's weakening level and renewed oil pressure added to the second consecutive equity decline; no comparable prior fixing is asserted for USD/INR. Near-term priority: watch whether the Nifty holds the 25,450–25,500 support area; a break would worsen price structure, while a recovery in the rupee/oil complex and breadth would be needed to improve the regime. Risk level: high-moderate; confidence medium-low because some closing cross-asset and breadth fields were not independently reconciled.",
   "metrics": [
     {
       "label": "Nifty 50 close",
@@ -68,14 +68,13 @@
       "label": "USD/INR spot",
       "scope": "global",
       "unit": "INR per USD",
-      "baseline": 92.37,
-      "baselineLabel": "21-Dec reported close",
-      "baselineAt": "2026-12-21T17:00:00+05:30",
+      "baseline": null,
+      "baselineAt": null,
       "latest": 92.79,
       "status": "provisional",
       "sourceId": "reuters-rupee",
       "capturedAt": "2026-12-22T17:00:00+05:30",
-      "note": "Reuters reports a 0.4% Tuesday decline to 92.79; baseline is the 21-Dec 92.37 close reported by HSBC. This is a market spot/close observation, not the RBI/FBIL reference rate. Provider fixing conventions may differ."
+      "note": "Reuters reports the 22-Dec spot/close observation at ₹92.79 per USD. The 21-Dec ₹92.37 comparison came from HSBC and may use a different fixing convention; it is not a comparable independently observed baseline for this Reuters series. No absolute or percentage delta is calculated. This is market spot/close, not the RBI/FBIL reference rate; same-time independent FX fallback was not retrieved."
     },
     {
       "label": "ICE Brent front-month",
@@ -605,6 +604,12 @@
         "us-treasury",
         "laurus-annual"
       ]
+    }
+  ],
+  "revisions": [
+    {
+      "at": "2026-12-22T19:20:22.387+05:30",
+      "note": "Removed the non-comparable USD/INR baseline sourced from a different provider/fixing convention and omitted the derived daily delta. Retained the Reuters-reported 22-Dec spot observation and original data cutoff."
     }
   ]
 }
