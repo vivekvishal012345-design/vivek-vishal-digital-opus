@@ -3,7 +3,7 @@
   "date": "2026-12-22",
   "title": "The Market Review",
   "asOf": "2026-12-22T18:02:42+05:30",
-  "generatedAt": "2026-12-22T19:20:22.387+05:30",
+  "generatedAt": "2026-12-22T19:21:20.425+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -608,7 +608,7 @@
   ],
   "revisions": [
     {
-      "at": "2026-12-22T19:20:22.387+05:30",
+      "at": "2026-12-22T19:21:20.425+05:30",
       "note": "Removed the non-comparable USD/INR baseline sourced from a different provider/fixing convention and omitted the derived daily delta. Retained the Reuters-reported 22-Dec spot observation and original data cutoff."
     }
   ]
