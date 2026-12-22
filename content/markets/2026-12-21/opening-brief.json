@@ -3,7 +3,7 @@
   "date": "2026-12-21",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-21T09:17:00+05:30",
-  "generatedAt": "2026-12-21T09:47:23+05:30",
+  "generatedAt": "2026-12-21T19:16:30+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -276,7 +276,6 @@
       "confirmation": "Two consecutive months of improving earnings revisions, sustained breadth, stable currency and falling crude risk premium.",
       "invalidation": "Broad earnings cuts, sustained INR depreciation with oil shock, or a persistent break below medium-term support.",
       "sourceIds": [
-        "livemint-week",
         "reuters-oil",
         "global-cues"
       ]
@@ -291,11 +290,15 @@
       "confirmation": "Earnings growth broadens beyond a few large caps, credit quality remains stable and inflation/rates do not tighten financial conditions materially.",
       "invalidation": "Two or more quarters of broad earnings downgrades, persistent external-balance stress or a sustained deterioration in market breadth.",
       "sourceIds": [
-        "livemint-week",
         "reuters-oil",
         "global-cues"
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-21T19:16:30+05:30",
+      "note": "Corrected unresolved scenario source references: removed the absent livemint-week ID from the 6M and 12M scenarios; retained the existing registered sources. Original data cutoff and market observations are unchanged."
+    }
+  ]
 }
