@@ -3,7 +3,7 @@
   "date": "2026-12-22",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-22T09:21:00+05:30",
-  "generatedAt": "2026-12-22T19:19:55.861+05:30",
+  "generatedAt": "2026-12-22T19:21:20.425+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -11,7 +11,7 @@
     "calendarSourceId": "nse-calendar",
     "checkedAt": "2026-12-22T09:47:00+05:30"
   },
-  "conclusion": "Indian equities opened lower and remained weak in the latest timestamped snapshot located. Reuters reported Nifty 50 at 25,497.10 (-0.26%) and Sensex at 83,009.97 (-0.34%) at 09:21 IST. Fourteen of 16 major sectors were lower; mid-caps fell 0.4% and small-caps 0.6%. Elevated crude, profit-taking after November's strong rally and renewed global rates pressure are the leading probable drivers. Exact official opening prints, Bank Nifty's current quote and verified constituent point attribution were unavailable at the cut-off; do not infer them from stock moves.",
+  "conclusion": "At 09:21 IST, Reuters-reported observations showed Nifty 50 at 25,497.10 and Sensex at 83,009.97, both below their independently reported 21 Dec closes. These are not official exchange opening prints; official opens were not verified by the report cut-off. Fourteen of 16 major sectors were lower, while elevated crude, profit-taking after November's strong rally and renewed global rates pressure were probable drivers.",
   "metrics": [
     {
       "label": "Nifty 50 — previous close to 09:21 reported observation",
@@ -463,8 +463,8 @@
   ],
   "revisions": [
     {
-      "at": "2026-12-22T19:19:55.861+05:30",
-      "note": "Removed the India 10-year G-Sec baseline that had been reverse-calculated from Reuters' reported 5 bp move. The 7.2722% last-available observation and original data cutoff are retained; no delta is asserted."
+      "at": "2026-12-22T19:21:20.425+05:30",
+      "note": "Corrected the India 10-year G-Sec baseline that had been reverse-calculated from a reported 5 bp move, removing the baseline and derived delta. Also clarified that 09:21 Reuters observations were below prior closes but were not official exchange opening prints; official opens remained unavailable. Original data cutoff and observations are preserved."
     }
   ]
 }
