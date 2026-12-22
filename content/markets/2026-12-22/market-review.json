@@ -1,0 +1,610 @@
+{
+  "type": "market-review",
+  "date": "2026-12-22",
+  "title": "The Market Review",
+  "asOf": "2026-12-22T18:02:42+05:30",
+  "generatedAt": "2026-12-22T18:03:15+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Tuesday, 22 December 2026 was a normal NSE/BSE trading day. The cash session is completed/closed for the day. Indian index closing observations are sourced from Reuters; some exchange-hosted pages had not refreshed beyond 21 December at retrieval, so the official exchange close dataset could not be independently reconciled in this run.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-22T18:02:42+05:30"
+  },
+  "conclusion": "Risk regime: cautious / risk-off, with elevated cross-asset pressure but not a volatility panic. Observed: Nifty 50 fell 0.38% to 25,465.20 and Sensex fell 0.54% to 82,831.56, both at one-month lows; ten of sixteen major sectors declined and mid-/small-caps were weaker. Financials and banks led the decline. Brent rose to $91.70/bbl (+1.2% reported), while the rupee weakened sharply to ₹92.79 per US dollar (Reuters). Interpretation: the combination of higher imported-energy costs, currency weakness, elevated US yields and persistent foreign selling risk is unfavourable for rate-sensitive and import-intensive earnings. India VIX readings available from third-party pages conflicted, so the closing volatility level is not asserted. The main change today was the rupee's 0.4% fall and renewed oil pressure alongside a second consecutive equity decline. Near-term priority: watch whether the Nifty holds the 25,450–25,500 support area; a break would worsen price structure, while a recovery in the rupee/oil complex and breadth would be needed to improve the regime. Risk level: high-moderate; confidence medium-low because some closing cross-asset and breadth fields were not independently reconciled.",
+  "metrics": [
+    {
+      "label": "Nifty 50 close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25562.55,
+      "baselineLabel": "21-Dec-2026 official close",
+      "baselineAt": "2026-12-21T15:30:00+05:30",
+      "latest": 25465.2,
+      "status": "provisional",
+      "sourceId": "reuters-india-close",
+      "capturedAt": "2026-12-22T15:30:00+05:30",
+      "note": "Reuters reports the 22-Dec close and daily percentage change. Change versus independently reported 21-Dec NSE close: -97.35 points (-0.38%). NSE page retrieved today still displayed 21-Dec data, so exchange-hosted close was not independently refreshed in this retrieval."
+    },
+    {
+      "label": "BSE Sensex close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 83277.82,
+      "baselineLabel": "21-Dec-2026 close",
+      "baselineAt": "2026-12-21T15:30:00+05:30",
+      "latest": 82831.56,
+      "status": "provisional",
+      "sourceId": "reuters-india-close",
+      "capturedAt": "2026-12-22T15:30:00+05:30",
+      "note": "Reuters reports the 22-Dec close. Change versus 21-Dec close: -446.26 points (-0.54%). BSE official close page was not available in the retrieved results for independent confirmation."
+    },
+    {
+      "label": "Nifty Bank close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 62906.95,
+      "baselineLabel": "21-Dec-2026 close",
+      "baselineAt": "2026-12-21T15:30:00+05:30",
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "market-data-secondary",
+      "capturedAt": "2026-12-22T18:02:42+05:30",
+      "note": "A reliable 22-Dec closing value was not located. The 21-Dec baseline is retained only as context; no change is calculated."
+    },
+    {
+      "label": "India VIX close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "india-vix-secondary",
+      "capturedAt": "2026-12-22T18:02:42+05:30",
+      "note": "Third-party historical pages returned conflicting 22-Dec values and no sufficiently clear common closing timestamp. No closing figure or delta is asserted."
+    },
+    {
+      "label": "USD/INR spot",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": 92.37,
+      "baselineLabel": "21-Dec reported close",
+      "baselineAt": "2026-12-21T17:00:00+05:30",
+      "latest": 92.79,
+      "status": "provisional",
+      "sourceId": "reuters-rupee",
+      "capturedAt": "2026-12-22T17:00:00+05:30",
+      "note": "Reuters reports a 0.4% Tuesday decline to 92.79; baseline is the 21-Dec 92.37 close reported by HSBC. This is a market spot/close observation, not the RBI/FBIL reference rate. Provider fixing conventions may differ."
+    },
+    {
+      "label": "ICE Brent front-month",
+      "scope": "global",
+      "unit": "USD per barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 91.7,
+      "status": "provisional",
+      "sourceId": "reuters-oil",
+      "capturedAt": "2026-12-22T15:16:00+00:00",
+      "note": "Reuters reports Brent +1.2% at $91.70/bbl at the article's reported observation; no independently verified prior settlement for the same contract was retrieved, so no baseline or delta is calculated. INR equivalent unavailable without a matched contemporaneous FX fixing and contract settlement."
+    },
+    {
+      "label": "India 10-year government bond yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": 7.268,
+      "baselineLabel": "21-Dec provider close",
+      "baselineAt": "2026-12-21T17:00:00+05:30",
+      "latest": 7.262,
+      "status": "provisional",
+      "sourceId": "india-10y-provider",
+      "capturedAt": "2026-12-22T17:00:00+05:30",
+      "note": "Same-provider historical series indicates -0.006 percentage point (-0.6 bp) on 22-Dec. HSBC separately reported the 6.94% GS 2036 at 7.2722% on 21-Dec, a different quote/benchmark observation; not blended. FBIL/CCIL same-security close not retrieved."
+    },
+    {
+      "label": "US Treasury 10-year par yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 5.02,
+      "status": "confirmed",
+      "sourceId": "us-treasury",
+      "capturedAt": "2026-12-21T16:00:00-05:00",
+      "note": "US Treasury official daily par curve for 21-Dec-2026. No matched 22-Dec official daily curve was available at this report cut-off; this is last available, not a live 22-Dec close. No day-over-day delta calculated."
+    },
+    {
+      "label": "FPI/FII net cash flow",
+      "scope": "historical",
+      "unit": "₹ crore",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -9429.67,
+      "status": "provisional",
+      "sourceId": "nse-flows",
+      "capturedAt": "2026-12-21T18:00:00+05:30",
+      "note": "NSE combined FII/FPI provisional cash-market net selling for 21-Dec-2026. Not 22-Dec flow; subject to custodial confirmation and revisions."
+    },
+    {
+      "label": "DII net cash flow",
+      "scope": "historical",
+      "unit": "₹ crore",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7654.64,
+      "status": "provisional",
+      "sourceId": "nse-flows",
+      "capturedAt": "2026-12-21T18:00:00+05:30",
+      "note": "NSE combined DII provisional cash-market net buying for 21-Dec-2026. Not 22-Dec flow; subject to classification and revisions."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-closes",
+      "status": "provisional",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Indian equity-market snapshot",
+      "body": "Market session/data date: 2026-12-22 (Tuesday, 22 December 2026). Nifty 50 closed at 25,465.20, down 97.35 points (-0.38%) from 25,562.55 on 21-Dec. Sensex closed at 82,831.56, down 446.26 points (-0.54%) from 83,277.82. Reuters described both as one-month lows. Nifty Bank 22-Dec close, intraday open/high/low, and other index closes are unavailable in the retrieved validated source set; do not substitute the prior session. The 21-Dec Bank Nifty close of 62,906.95 is context only. Official exchange-page retrieval was stale at 21-Dec, hence Reuters is the selected close source and values remain provisional pending direct NSE/BSE close reconciliation.",
+      "sourceIds": [
+        "reuters-india-close",
+        "market-data-secondary",
+        "nse-calendar"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "provisional",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Breadth and participation",
+      "body": "Economic Times reported 2,279 declines, 723 advances and 108 unchanged NSE shares during the 22-Dec session (published 11:33 IST); this is an intraday snapshot, not an end-of-day breadth count. Reuters separately reported weakness in mid- and small-cap stocks and ten of sixteen major sectors declining. End-of-day advances/declines, 52-week highs/lows, turnover and derivatives positioning are unavailable in the retrieved source set. The available evidence points to broad participation in selling rather than a narrow index-only decline, but the intraday breadth count must not be represented as the close.",
+      "sourceIds": [
+        "et-breadth",
+        "reuters-india-close"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "provisional",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Sector rotation",
+      "body": "Reuters reports ten of sixteen major sectors declined and banks/financials led losses. Pharma was a relative pocket of strength: Laurus Labs rose 6.3% according to Reuters, while a brokerage upgrade was cited as a catalyst. A secondary market snapshot lists Nifty IT +0.15% and Nifty PSU Bank -4.30%, but its full close timestamp/benchmark matching is not sufficiently clear to elevate these to verified index-close figures. End-of-day sector-index return table and index-point contribution attribution are unavailable. Individual stock percentage moves must not be interpreted as Nifty point contributions.",
+      "sourceIds": [
+        "reuters-india-close",
+        "market-data-secondary",
+        "laurus-upgrade"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "provisional",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Stock movers and index attribution",
+      "body": "Reuters-reported individual stock moves: Laurus Labs +6.3%; IIFL Finance -3.1% after confirming a tax-department show-cause notice; Welspun Living fell after reporting a cybersecurity incident (exact closing percentage not stated in the Reuters summary). These are stock percentage returns, not index-point contributions. A secondary snapshot showed Adani Enterprises -5.03%, but no reliable official constituent-weighted point attribution was retrieved. Verified Nifty/Sensex point contributors and detractors are unavailable.",
+      "sourceIds": [
+        "reuters-india-close",
+        "laurus-upgrade",
+        "market-data-secondary"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "provisional",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Institutional flows and positioning",
+      "body": "Latest complete exchange cash-flow observation retrieved is 21-Dec-2026: combined NSE FII/FPI net sell ₹9,429.67 crore and DII net buy ₹7,654.64 crore. NSE explicitly labels these provisional and subject to custodial confirmation. A separate NSE-exclusive series differs (FPI -₹9,274.33 crore; DII +₹7,794.25 crore), so the combined-market series is selected and the distinction is disclosed. No 22-Dec confirmed cash flow or reliable F&O participant-wise positioning was retrieved. Domestic buying partially absorbed foreign supply but did not prevent the next session's benchmark decline.",
+      "sourceIds": [
+        "nse-flows",
+        "reuters-rupee"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "confirmed",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Company and earnings context",
+      "body": "IIFL Finance disclosed a tax-department show-cause notice involving a proposed ₹9,292 crore penalty; a show-cause notice is an allegation/proceeding, not a final adjudication. Welspun Living reported a cybersecurity incident. Laurus Labs received a Jefferies upgrade, with the brokerage highlighting CDMO, peptide and capacity expansion optionality; the brokerage forecasts are estimates, not company guidance. These events explain selected stock-specific moves but do not establish broad earnings revisions.",
+      "sourceIds": [
+        "reuters-india-close",
+        "laurus-upgrade"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "company-deep-dive",
+      "status": "estimate",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Rotating company study: Laurus Labs",
+      "body": "Business model: integrated pharmaceutical and biotech manufacturer spanning APIs, finished dosage forms, small-molecule CDMO and a smaller biologics platform. FY26 annual-report mix: API 40%, FDF 29%, small-molecule CDMO 28%, Bio 3%. FY26 reported revenue ₹6,813 crore, EBITDA ₹1,826 crore, EBITDA margin 26.8%, PAT ₹889 crore and ROCE 17.7%. H1 FY27 company release: revenue ₹4,233 crore (+31% YoY), EBITDA ₹1,406 crore (+72%), EBITDA margin 33.2%, PAT ₹809 crore (+126%). Strengths: integrated chemistry/manufacturing, global customer relationships, regulated-market capabilities and improving CDMO mix. Risks: high customer/program concentration, execution and qualification timelines, capex intensity, biologics ramp uncertainty, regulatory/quality risk, currency exposure and working-capital absorption. Capital allocation: FY26 report highlights capacity creation and new platforms; the key test is whether new assets convert into sustained utilisation and free cash flow. Valuation: third-party snapshots on 22-Dec vary materially (TTM P/E roughly 80–113x; EV/EBITDA about 62x; P/B about 24x). These are not reconciled to one common earnings denominator and should be treated as indicative, not a single definitive valuation. Yahoo/StockAnalysis report trailing operating cash flow about ₹1,335 crore and levered free cash flow negative about ₹431 crore; vendor methodology and period should be checked against audited filings. Peer context from DSIJ shows Laurus at a premium to Neuland and Aurobindo on P/E/PB, while Divi's commands a high EV/EBITDA too; peer snapshots are not perfectly comparable. Fair-value framework (judgment, not target): bull case requires sustained high-20s/30s revenue growth, margins above FY26 and successful CDMO/peptide monetisation, supporting a premium multiple; base case assumes growth normalises after the current rebound and capex converts gradually, requiring a lower multiple than today's premium; bear case assumes delayed projects, weaker utilisation or margin normalisation, making the current high multiple vulnerable to substantial de-rating. Sensitivity is dominated by terminal growth, sustainable EBITDA margin, capex-to-sales and discount rate. No numerical fair value is published because a verified current share count/fully diluted earnings bridge and defensible forward cash-flow model were not completed. Philosophy fit: strong franchise/capability story, but fails a strict margin-of-safety screen at the reported premium valuation until cash conversion and capacity returns are demonstrated.",
+      "sourceIds": [
+        "laurus-annual",
+        "laurus-h1",
+        "laurus-valuation",
+        "laurus-peer-context",
+        "laurus-upgrade"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "philosophy-fit",
+      "status": "estimate",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Quality versus price: Laurus Labs",
+      "body": "The business quality trajectory is improving, but price already discounts substantial growth. A high ROCE and stronger H1 margins do not by themselves neutralise capex, working-capital and execution risk. For a disciplined long-term framework, require evidence of repeat CDMO wins, utilisation, operating-cash-flow conversion and returns on incremental capital before treating the premium as justified.",
+      "sourceIds": [
+        "laurus-annual",
+        "laurus-h1",
+        "laurus-valuation"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Cross-asset dashboard",
+      "body": "USD/INR: Reuters reports ₹92.79 per USD on 22-Dec, down 0.4%; prior close reference ₹92.37 on 21-Dec from HSBC, implying approximately ₹0.42 weaker per dollar (about 0.45%). This is spot/market close, not RBI reference. Brent: $91.70/bbl, +1.2% as reported by Reuters; no same-contract prior settlement retrieved, so no baseline/delta is calculated. India 10Y: third-party matched daily series 7.262% versus 7.268% prior (-0.6 bp); provider data, not FBIL official benchmark. US Treasury 10Y: last official US Treasury daily par curve 5.02% for 21-Dec (stale at report cut-off). India VIX, natural gas, gold, silver, industrial metals, corporate spreads and banking-system liquidity are not asserted as current close metrics because matched, timestamped observations were not verified. USD foreign-currency conversion basis: USD/INR 92.79 from Reuters 22-Dec market close; this is a spot reference, not an RBI fixing.",
+      "sourceIds": [
+        "reuters-rupee",
+        "hsbc-daily",
+        "reuters-oil",
+        "india-10y-provider",
+        "us-treasury",
+        "india-vix-secondary"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "unavailable",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Volatility indicators",
+      "body": "India VIX closing value is unavailable: third-party 22-Dec historical pages show inconsistent values (including 13.5525 and 13.2775) and no common confirmed closing timestamp. No number is selected. The equity drawdown and weak breadth indicate downside risk even though a reliable closing implied-volatility reading is missing.",
+      "sourceIds": [
+        "india-vix-secondary",
+        "india-vix-fallback"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "provisional",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Currency and capital-flow linkage",
+      "body": "Reuters attributes the rupee's 0.4% fall to corporate dollar demand, possible royalty/dividend remittances, equity block-deal outflows, weak local equities and a firmer dollar. The previous complete NSE flow set (21-Dec) showed FPI net selling alongside DII net buying. These are compatible risk channels, but daily co-movement does not prove that portfolio flows alone caused the currency move.",
+      "sourceIds": [
+        "reuters-rupee",
+        "nse-flows",
+        "fx-global"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "provisional",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Energy and metals",
+      "body": "Brent was reported at $91.70/bbl, up 1.2%, with shipping-security concerns in the Strait of Hormuz offsetting higher Saudi exports. This is a global benchmark quote; INR/litre equivalence is not supplied because a matched contemporaneous FX fixing and contract settlement were not established. Gold, silver, Henry Hub natural gas and industrial-metal matched benchmarks are unavailable for this cut-off. Indian MCX contracts must not be substituted for LBMA/ICE/Henry Hub series without explicit contract mapping.",
+      "sourceIds": [
+        "reuters-oil",
+        "commodity-snapshot"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "india-rates-liquidity",
+      "status": "provisional",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Indian rates, credit and liquidity",
+      "body": "A matched third-party India 10Y yield series showed 7.262% on 22-Dec versus 7.268% on 21-Dec (-0.6 bp); the exact security and fixing methodology require official FBIL/CCIL confirmation. HSBC's 22-Dec daily note cites the 6.94% GS 2036 at 7.2722% on 21-Dec, a distinct observation that is not spliced into the provider series. CRISIL's 15-Dec assessment placed the 10Y G-sec at 7.19% and 10Y corporate bond at 8.05%; these are dated observations, not 22-Dec spreads. Current corporate credit spreads and RBI banking-system liquidity are unavailable.",
+      "sourceIds": [
+        "india-10y-provider",
+        "hsbc-daily",
+        "crisil-rateview"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "provisional",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "US rates, dollar and policy expectations",
+      "body": "US Treasury's official 21-Dec par curve showed the 10Y at 5.02%, 2Y at 4.86% and 30Y at 5.41%; these are the latest official daily curve values retrieved, not 22-Dec intraday marks. FXStreet reported the dollar index above 106 and market pricing for a 25 bp January Fed hike at 82.7%, with 69.3% odds of another 25 bp in March; these are market-implied probabilities, not Fed commitments. A 22-Dec official US Treasury close was not available at this cut-off.",
+      "sourceIds": [
+        "us-treasury",
+        "fx-global",
+        "fxstreet-policy"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Credit spreads",
+      "body": "No matched, timestamped 22-Dec India corporate-credit spread or global investment-grade/high-yield spread series was retrieved. CRISIL's 15-Dec 10Y corporate yield of 8.05% and 10Y G-sec yield of 7.19% imply a 86 bp dated yield differential, but this is not a same-day executable spread and is not promoted as a current market spread.",
+      "sourceIds": [
+        "crisil-rateview"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "estimate",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Transmission: oil, currency, rates and equities",
+      "body": "Higher crude raises the import bill and, with a lag, transport/fuel/input costs; this can widen the current-account deficit, pressure the rupee and lift inflation expectations. A weaker rupee increases the INR cost of crude, fertiliser, chemicals and imported capital goods, while exporters may gain translation benefits if hedging and input costs do not offset them. Higher global yields and a stronger dollar can reduce the relative appeal of emerging-market assets, increase the discount rate applied to long-duration equities and intensify FPI outflows. In India, higher G-sec yields can raise government borrowing costs and corporate benchmark rates; banks' mark-to-market bond portfolios may lose value when yields rise, while loan/deposit repricing affects net interest margins with a lag. Bond-price/yield direction is inverse: when market yields rise, existing fixed-coupon bond prices generally fall; when yields fall, prices generally rise. Credit spreads widen when lenders demand more compensation for default/liquidity risk, increasing borrowing costs beyond the risk-free curve. These channels are not instantaneous: hedges, inventory, regulated pricing, taxes, pass-through contracts, RBI intervention and domestic demand can delay or weaken the effect. Daily correlation is not proof of causation.",
+      "sourceIds": [
+        "reuters-oil",
+        "reuters-rupee",
+        "us-treasury",
+        "india-10y-provider",
+        "nse-flows"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "yield-vs-price",
+      "status": "confirmed",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Bond prices versus yields",
+      "body": "Bond yield and price move inversely for a fixed cash-flow instrument: a repricing to higher yields lowers the present value of existing coupons/principal and therefore lowers the bond's market price. A falling yield generally means price appreciation. Yield changes are not themselves bond total returns; duration, coupon carry, roll-down, convexity and credit spread movements also matter. Do not infer a bond-price return from a yield change alone.",
+      "sourceIds": [
+        "us-treasury",
+        "india-10y-provider",
+        "crisil-rateview"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "unavailable",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Trailing performance",
+      "body": "Comparable, independently timestamped 3-month, 6-month and 1-year total-return/price-return series for the same Nifty/Sensex/Bank Nifty and sector benchmarks were not available in the retrieved source set. Reuters reports both Nifty and Sensex are down about 2.6% in December, but that is month-to-date, not a trailing 3M/6M/1Y return. India VIX and yield changes are state-variable changes, not investment returns. These trailing windows are marked unavailable rather than estimated.",
+      "sourceIds": [
+        "reuters-india-close",
+        "india-vix-secondary"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "macro-calendar",
+      "status": "provisional",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Macro, policy and event calendar",
+      "body": "Near-term global focus: US November PCE inflation due Wednesday, 23-Dec, alongside US ADP employment data cited as a near-term market watch; these may alter the market-implied Fed path. Christmas holiday on 25-Dec is an NSE equity holiday. Domestic watchpoints: RBI liquidity operations, government borrowing/supply, rupee and crude developments, and company-specific disclosures. Exact next domestic CPI/WPI/GDP release dates were not verified in this run and are not invented.",
+      "sourceIds": [
+        "fxstreet-policy",
+        "nse-calendar",
+        "hsbc-daily"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "valuation-regime",
+      "status": "estimate",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Valuation and market regime",
+      "body": "The broad index correction is occurring after November's strongest monthly gains in over six years, according to Reuters. The market is therefore digesting prior gains while macro inputs have become less supportive. No verified current Nifty forward P/E, earnings yield, market-cap-to-GDP or breadth-adjusted valuation dataset was retrieved; avoid declaring the market cheap or expensive from an unsupported headline multiple. Index valuation is not a substitute for constituent-level analysis: high-quality businesses can still be overpriced, while selective companies may offer value despite a weak index.",
+      "sourceIds": [
+        "reuters-india-close",
+        "laurus-valuation"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "scenarios",
+      "status": "estimate",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Conditional scenarios and risk map",
+      "body": "These are judgmental paths, not forecasts or price targets. 3M base: range-to-lower bias while Nifty trades around the 25,450–26,000 zone; requires oil stabilisation, less rupee pressure and no further acceleration in global yields. Bull: reclaim and hold above 26,000 with improving advances/declines and FPI stabilisation. Bear: sustained break below 25,450 and worsening currency/oil/yield combination, exposing 25,300 then 25,100 as technical reference levels quoted by HDFC Securities. 6M base: earnings delivery and domestic flows offset a still-tight global discount-rate backdrop; bull requires broad earnings upgrades and easing US yields; bear requires persistent imported inflation, sustained FPI selling and margin compression. 12M base: moderate earnings-led returns with valuation dispersion; bull requires durable disinflation and capex/productivity gains; bear requires prolonged high rates, oil shock or credit stress. Cross-assets: base assumes Brent stabilises below further shock levels and USD/INR volatility moderates; bull for risk assets requires lower global yields and a firmer rupee; bear entails higher oil, stronger dollar and higher domestic term premia. Confidence low-to-medium; invalidation is based on sustained closes and breadth confirmation, not a single intraday print.",
+      "sourceIds": [
+        "reuters-india-close",
+        "reuters-oil",
+        "reuters-rupee",
+        "fxstreet-policy",
+        "market-data-secondary"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "estimate",
+      "asOf": "2026-12-22T18:02:42+05:30",
+      "title": "Next-session watchlist and learning notes",
+      "body": "Watch: Nifty 25,450–25,500 support and 26,000 resistance; breadth at the close; bank/financial relative strength; USD/INR around the reported 92.79 close; Brent around $91.70/bbl; US PCE release on 23-Dec; and updated FPI/DII cash disclosures. A support break is more credible when accompanied by expanding declines and higher turnover. India VIX is an options-implied estimate of expected 30-day volatility, not a forecast of direction. A basis point is 0.01 percentage point. Bond yields and prices move inversely. Index-point contribution depends on constituent weight and price move; a stock's percentage return alone cannot establish its index contribution.",
+      "sourceIds": [
+        "reuters-india-close",
+        "reuters-rupee",
+        "reuters-oil",
+        "fxstreet-policy",
+        "market-data-secondary"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reuters-india-close",
+      "name": "Reuters — Indian shares close at one-month lows, 22-Dec-2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-eye-positive-start-caution-persists-with-crude-90-2026-12-22/",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "reuters-rupee",
+      "name": "Reuters — Rupee falls to 92.79 per dollar, 22-Dec-2026",
+      "url": "https://www.reuters.com/world/india/rupee-weighed-down-by-fading-inflows-oil-pressures-waning-momentum-2026-12-22/",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "reuters-oil",
+      "name": "Reuters — Oil rises on shipping risks, 22-Dec-2026",
+      "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "nse-calendar",
+      "name": "NSE — Equity trading holidays 2026",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "nse-flows",
+      "name": "NSE — FII/FPI and DII provisional cash-market activity",
+      "url": "https://www.nseindia.in/reports/fii-dii?os=a",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "et-breadth",
+      "name": "Economic Times — Breadth snapshot, 22-Dec-2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sensex-drops-600-points-nifty-below-25450-amid-rising-bond-yields-no-secret-santa-gift-this-time/articleshow/136939113.cms",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "market-data-secondary",
+      "name": "ResearchAndInvest — Indian market snapshot 22-Dec-2026",
+      "url": "https://researchandinvest.com/share-market-today",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "india-vix-secondary",
+      "name": "Investing.com India — India VIX historical series",
+      "url": "https://in.investing.com/indices/india-vix-historical-data",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "india-vix-fallback",
+      "name": "Investing.com — India VIX alternative historical series",
+      "url": "https://www.investing.com/indices/india-vix-historical-data",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "hsbc-daily",
+      "name": "HSBC India — Daily market update, 22-Dec-2026",
+      "url": "https://www.business.hsbc.bank.in/en-gb/regulations/daily-market-update",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "india-10y-provider",
+      "name": "Investing.com India — India 10-year bond yield historical data",
+      "url": "https://in.investing.com/rates-bonds/india-10-year-bond-yield-historical-data",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "us-treasury",
+      "name": "US Treasury — Daily Treasury par yield curve rates",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "fx-global",
+      "name": "FXStreet — US dollar and rate expectations, 22-Dec-2026",
+      "url": "https://www.fxstreet.com/news//forex-today-us-dollar-holds-firm-on-fed-rate-hike-bets-markets-await-us-adp-employment-data-202612220654",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "fxstreet-policy",
+      "name": "FXStreet — FedWatch probabilities and PCE watch, 22-Dec-2026",
+      "url": "https://www.fxstreet.com/news//forex-today-us-dollar-holds-firm-on-fed-rate-hike-bets-markets-await-us-adp-employment-data-202612220654",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "laurus-annual",
+      "name": "Laurus Labs — Integrated Annual Report FY2025-26",
+      "url": "https://www.lauruslabs.com/AR_FY25-26/",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "laurus-h1",
+      "name": "Laurus Labs — H1 FY2027 results release, 29-Oct-2026",
+      "url": "https://financialfilings.com/filings/laurus-labs-limited/earnings-release/2026/74908448/",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "laurus-valuation",
+      "name": "StockAnalysis — Laurus Labs valuation statistics, 22-Dec-2026",
+      "url": "https://stockanalysis.com/quote/nse/LAURUSLABS/statistics/",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "laurus-peer-context",
+      "name": "DSIJ — Laurus Labs peer valuation comparison, 21-Dec-2026",
+      "url": "https://insights.dsij.in/dsijarticledetail/laurus-labs-at-108-times-earnings-is-its-high-valuation-justifiable-61112",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "laurus-upgrade",
+      "name": "Financial Express — Laurus Labs Jefferies upgrade, 22-Dec-2026",
+      "url": "https://www.financialexpress.com/market/3-reasons-why-laurus-labs-is-surging-today-stock-rallies-5-on-jefferies-upgrade-4416730/",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "crisil-rateview",
+      "name": "CRISIL Intelligence — RateView December 2026",
+      "url": "https://intelligence.crisil.com/content/dam/crisil-intelligence/what-we-think/reports/2026/12/rateview/rateview-december-2026.pdf",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    },
+    {
+      "id": "commodity-snapshot",
+      "name": "PL Capital — Commodity snapshot, 22-Dec-2026",
+      "url": "https://www.plindia.com/news/gold-falls-0-23-silver-0-75-after-us-10-year-bond-yield-tops-5/",
+      "accessedAt": "2026-12-22T18:02:42+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Indian equities and cross-assets",
+      "status": "estimate",
+      "outlook": "Range-to-lower bias until oil, rupee, yields and market breadth stabilise. Nifty technical reference zone 25,450–26,000; a sustained break below 25,450 weakens the near-term structure.",
+      "confidence": "medium",
+      "alternative": "A rapid risk-on reversal if US inflation cools, oil retreats and domestic breadth improves.",
+      "confirmation": "Nifty holds/reclaims 26,000 with improving advances/declines, financial leadership and reduced FPI selling.",
+      "invalidation": "Repeated closes below 25,450 accompanied by expanding declines, further rupee weakness and higher crude.",
+      "sourceIds": [
+        "reuters-india-close",
+        "reuters-oil",
+        "reuters-rupee",
+        "market-data-secondary"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian equities, domestic rates and currency",
+      "status": "estimate",
+      "outlook": "Base case is earnings-led but selective returns as domestic flows cushion global rate and currency pressure. Cross-asset relief depends on moderation in oil and US yields.",
+      "confidence": "low",
+      "alternative": "A stronger bull phase if earnings upgrades broaden and global discount rates ease; a bear phase if imported inflation and foreign selling persist.",
+      "confirmation": "Broad-based earnings upgrades, stable rupee, easing term yields and improving corporate credit conditions.",
+      "invalidation": "Sustained earnings downgrades, worsening current-account/inflation pressure, persistent FPI outflows and widening credit spreads.",
+      "sourceIds": [
+        "reuters-rupee",
+        "reuters-oil",
+        "us-treasury",
+        "nse-flows"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equities and global risk assets",
+      "status": "estimate",
+      "outlook": "Base case assumes moderate earnings compounding with valuation dispersion; long-run returns depend more on earnings delivery and capital efficiency than index multiple expansion.",
+      "confidence": "low",
+      "alternative": "Bull case: disinflation, lower global yields and successful domestic capex cycle. Bear case: prolonged oil shock, restrictive rates or credit deterioration.",
+      "confirmation": "Sustained cash-flow conversion, stable leverage, broad earnings growth and contained inflation expectations.",
+      "invalidation": "Persistent high real yields, material margin compression, rising defaults or a structural currency/energy shock.",
+      "sourceIds": [
+        "reuters-oil",
+        "reuters-rupee",
+        "us-treasury",
+        "laurus-annual"
+      ]
+    }
+  ]
+}
