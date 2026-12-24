@@ -1,0 +1,467 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-24",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-24T09:17:00+05:30",
+  "generatedAt": "2026-12-24T09:49:40+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Regular NSE/BSE cash-equity session on Thursday, 24 December 2026. The report uses the latest timestamped opening-period observations located at 09:17 IST; later synchronized quotes were not verified by the 09:49 IST publication cut-off. Christmas holiday is Friday, 25 December; regular trading is expected to resume Monday, 28 December.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-24T09:49:40+05:30"
+  },
+  "conclusion": "Indian equities were reported lower shortly after the open despite positive Asian markets and a firmer Wall Street close. The 09:17 IST Reuters snapshot showed Nifty 50 at 25,446.90 and Sensex at 82,860.04; exact official opens and a synchronized later quote were not verified. Elevated oil and US rate expectations were the principal risk channels, while the prior session's domestic institutional buying and a fall in crude offered partial offsets. Christmas Eve liquidity may be thinner than usual.",
+  "metrics": [
+    {
+      "label": "Nifty 50 — 09:17 reported observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 25446.9,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-24T09:17:00+05:30",
+      "note": "Reuters reported 25,446.90 and -0.25% at 09:17 IST. The independently located 23 Dec close series differs from the implied baseline; no point/percentage delta is calculated. This is not the official NSE opening print. NSE official open unavailable."
+    },
+    {
+      "label": "Nifty 50 — official open",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse-live",
+      "capturedAt": "2026-12-24T09:49:40+05:30",
+      "note": "Official opening print could not be retrieved in a timestamped source."
+    },
+    {
+      "label": "Sensex — 09:17 reported observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 82860.04,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-24T09:17:00+05:30",
+      "note": "Reuters reported 82,860.04 and -0.11% at 09:17 IST. The independently located 23 Dec close series does not reconcile cleanly with the reported percentage; no point/percentage delta is calculated. Not an official BSE opening print."
+    },
+    {
+      "label": "Sensex — official open",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "bse-live",
+      "capturedAt": "2026-12-24T09:49:40+05:30",
+      "note": "Official BSE opening print unavailable in a timestamped source."
+    },
+    {
+      "label": "Bank Nifty — latest",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse-live",
+      "capturedAt": "2026-12-24T09:49:40+05:30",
+      "note": "No defensible current-session Bank Nifty quote or official open was located. Prior close 62,990.50 on 23 Dec is historical context only and is not carried forward as current."
+    },
+    {
+      "label": "Major sector breadth",
+      "scope": "india-session",
+      "unit": "sectors declining / total",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 15,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-24T09:17:00+05:30",
+      "note": "Reuters reported 15 of 16 major sectors declining at 09:17 IST. The figure is a sector count, not index-point attribution."
+    },
+    {
+      "label": "USD/INR indicative spot",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": 92.79,
+      "baselineAt": "2026-12-23T00:00:00+05:30",
+      "latest": 92.765,
+      "status": "provisional",
+      "sourceId": "et-fx",
+      "capturedAt": "2026-12-24T09:09:00+05:30",
+      "note": "Economic Times quote as of 09:09 IST: open 92.8100, latest 92.7650, previous close 92.7900; change -0.0250 (-0.0269%). Indicative market quote, not RBI/FBIL reference rate."
+    },
+    {
+      "label": "Brent crude",
+      "scope": "global",
+      "unit": "USD per barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 90.3,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-24T09:17:00+05:30",
+      "note": "Reuters described Brent near $90.30/barrel at 09:17 IST. No matched comparable settlement baseline used, so no delta is calculated. At USD/INR 92.7650, mathematical reference is about ₹8,375/barrel or ₹52.68/litre (1 barrel = 158.987 litres); not an Indian tradable or landed price."
+    },
+    {
+      "label": "Henry Hub natural gas",
+      "scope": "global",
+      "unit": "USD per MMBtu",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 3.18,
+      "status": "stale",
+      "sourceId": "global-futures",
+      "capturedAt": "2026-12-24T03:29:00+05:30",
+      "note": "Last located delayed futures snapshot at 03:29 IST; no matched current quote or comparable settlement baseline verified. Indicative INR reference at USD/INR 92.7650: about ₹295/MMBtu."
+    },
+    {
+      "label": "COMEX gold futures",
+      "scope": "global",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 3631.6,
+      "status": "stale",
+      "sourceId": "global-futures",
+      "capturedAt": "2026-12-24T06:14:00+05:30",
+      "note": "Delayed COMEX futures observation, Feb 2027 contract, located at 06:14 IST. No matched baseline. INR mathematical reference at USD/INR 92.7650: about ₹3,36,800/troy oz; not an MCX quote."
+    },
+    {
+      "label": "COMEX silver futures",
+      "scope": "global",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 42.13,
+      "status": "stale",
+      "sourceId": "global-futures",
+      "capturedAt": "2026-12-24T06:14:00+05:30",
+      "note": "Delayed COMEX futures observation, Mar 2027 contract, located at 06:14 IST. No matched baseline. INR mathematical reference at USD/INR 92.7650: about ₹3,907/troy oz; not an MCX quote."
+    },
+    {
+      "label": "India 10-year G-Sec yield",
+      "scope": "historical",
+      "unit": "percent",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7.28,
+      "status": "stale",
+      "sourceId": "india-rates",
+      "capturedAt": "2026-12-22T15:30:00+05:30",
+      "note": "Last located 10-year benchmark indication dated 22 Dec; exact FBIL/CCIL timestamped observation not verified. Not an intraday 24 Dec quote."
+    },
+    {
+      "label": "US 10-year Treasury yield",
+      "scope": "global",
+      "unit": "percent",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 5.03,
+      "status": "stale",
+      "sourceId": "us-rates",
+      "capturedAt": "2026-12-24T01:24:00+05:30",
+      "note": "Delayed provider snapshot at 01:24 IST; official US Treasury curve cross-check and matched prior close unavailable in this run."
+    },
+    {
+      "label": "FII provisional cash-market net flow — 23 Dec",
+      "scope": "historical",
+      "unit": "INR crore",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 14.33,
+      "status": "provisional",
+      "sourceId": "flows",
+      "capturedAt": "2026-12-23T18:00:00+05:30",
+      "note": "NSE provisional cash-market data: net buyer ₹14.33 crore on 23 Dec. Prior-session flow, not current intraday activity."
+    },
+    {
+      "label": "DII provisional cash-market net flow — 23 Dec",
+      "scope": "historical",
+      "unit": "INR crore",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 160.5,
+      "status": "provisional",
+      "sourceId": "flows",
+      "capturedAt": "2026-12-23T18:00:00+05:30",
+      "note": "NSE provisional cash-market data: net buyer ₹160.50 crore on 23 Dec. Prior-session flow, not current intraday activity."
+    },
+    {
+      "label": "Nifty 50 trailing 3-month return",
+      "scope": "historical",
+      "unit": "percent",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "historical-returns",
+      "capturedAt": "2026-12-24T09:49:40+05:30",
+      "note": "Comparable adjusted/price series for the exact 3-month endpoint not independently verified."
+    },
+    {
+      "label": "Nifty 50 trailing 6-month return",
+      "scope": "historical",
+      "unit": "percent",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "historical-returns",
+      "capturedAt": "2026-12-24T09:49:40+05:30",
+      "note": "Comparable adjusted/price series for the exact 6-month endpoint not independently verified."
+    },
+    {
+      "label": "Nifty 50 trailing 1-year return",
+      "scope": "historical",
+      "unit": "percent",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "historical-returns",
+      "capturedAt": "2026-12-24T09:49:40+05:30",
+      "note": "Comparable adjusted/price series for the exact 1-year endpoint not independently verified."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-24T09:17:00+05:30",
+      "title": "Reported opening-period benchmark snapshot",
+      "body": "Reuters reported at 09:17 IST that Nifty 50 stood at 25,446.90 (-0.25%) and Sensex at 82,860.04 (-0.11%). These are media-reported observations, not official opening prints. Official open values and a later synchronized quote were unavailable at the 09:49 IST cut-off. Bank Nifty current-session data were unavailable.",
+      "sourceIds": [
+        "reuters-open",
+        "nse-live",
+        "bse-live"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "provisional",
+      "asOf": "2026-12-24T09:17:00+05:30",
+      "title": "Broad sector weakness",
+      "body": "Fifteen of sixteen major sectors were lower at 09:17 IST according to Reuters. Mid-cap and small-cap indices were reported down 0.2% and 0.1%, respectively. No verified sector index-point contribution series was available.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-24T09:49:40+05:30",
+      "title": "Nifty constituent attribution unavailable",
+      "body": "Verified constituent percentage moves and index-point contributors/detractors were not available at the cut-off. Stock percentage moves must not be mistaken for weighted index-point contribution.",
+      "sourceIds": [
+        "nse-live"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-24T09:17:00+05:30",
+      "title": "Breadth and banking index",
+      "body": "Reuters reported 15 of 16 major sectors declining. A timestamped current Bank Nifty quote and official opening value could not be verified. The 23 Dec Bank Nifty close of 62,990.50 is historical context only.",
+      "sourceIds": [
+        "reuters-open",
+        "prior-close"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-24T09:17:00+05:30",
+      "title": "Currency, commodities and yields",
+      "body": "USD/INR was quoted at 92.7650 at 09:09 IST, an indicative spot observation, not an RBI reference rate. Reuters placed Brent near $90.30/barrel at 09:17 IST after a reported 3.5% fall in the previous session; no comparable settlement baseline is used. Natural gas, gold, silver and US 10-year yield readings are delayed snapshots. India 10-year G-Sec is last available for 22 Dec.",
+      "sourceIds": [
+        "et-fx",
+        "reuters-open",
+        "global-futures",
+        "india-rates",
+        "us-rates"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2026-12-24T09:17:00+05:30",
+      "title": "Probable news and market drivers",
+      "body": "(1) Reuters reported that November US inflation data reinforced expectations of Federal Reserve rate hikes next year; higher US yields can draw capital toward dollar assets and pressure emerging-market valuations. (2) Elevated crude remained a risk after geopolitical supply concerns, although oil had retreated following President Trump's statement that no immediate action on Iran was planned. (3) Positive Asian equity cues and the prior US equity advance were offsets, while Christmas Eve thin liquidity may amplify moves. These are plausible transmission channels, not proof of sole causation.",
+      "sourceIds": [
+        "reuters-open",
+        "global-cues",
+        "oil-news"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2026-12-24T09:49:40+05:30",
+      "title": "What to watch during the session",
+      "body": "Track whether the Nifty stabilises around the 25,400–25,500 area, whether breadth improves from the reported 15-of-16 sector decline, and whether crude holds below the prior session's elevated levels. Watch USD/INR, banking participation, IT sensitivity to US technology/rates, and stock-specific announcements including BEL, TCS, Eicher Motors and Canara Bank. These are monitoring references, not guaranteed support/resistance levels.",
+      "sourceIds": [
+        "reuters-open",
+        "market-news",
+        "et-fx"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "unavailable",
+      "asOf": "2026-12-24T09:49:40+05:30",
+      "title": "Trailing index performance",
+      "body": "Reliable matching 3-month, 6-month and 1-year price-return observations for Nifty 50, Sensex and Bank Nifty were not verified. No returns are estimated or reverse-calculated in this report.",
+      "sourceIds": [
+        "historical-returns"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE India — 2026 trading holidays and market timings",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "reuters-open",
+      "name": "Reuters — Indian shares subdued at the open as US inflation data reinforces rate hike bets, 24 Dec 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-may-open-lower-us-inflation-data-reinforces-fed-rate-hike-bets-2026-12-24/",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "nse-live",
+      "name": "NSE India — live index dashboard",
+      "url": "https://www.nseindia.com/",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "bse-live",
+      "name": "BSE India — market dashboard",
+      "url": "https://www.bseindia.com/",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "prior-close",
+      "name": "Strota — 23 Dec 2026 exchange-data market wrap",
+      "url": "https://strota.in/stock-market-today/2026-12-23",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "et-fx",
+      "name": "Economic Times — USD/INR quote, 24 Dec 2026 09:09 IST",
+      "url": "https://economictimes.indiatimes.com/forexquote.cms?currency=USD-INR",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "global-futures",
+      "name": "The Indus Pulse — delayed international futures snapshot, 24 Dec 2026",
+      "url": "https://www.theinduspulse.com/finance/futures-market",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "india-rates",
+      "name": "Plenitude Connect — RBI/MOSPI macro and India 10-year yield snapshot",
+      "url": "https://www.plenitude.co.in/pages/stock-market-today",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "us-rates",
+      "name": "Finduniya — delayed US Treasury yield indications, 24 Dec 2026",
+      "url": "https://www.finduniya.com/",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "flows",
+      "name": "Plenitude Connect — NSE provisional FII/DII cash-market flows, 23 Dec 2026",
+      "url": "https://www.plenitude.co.in/pages/stock-market-today",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "historical-returns",
+      "name": "NSE India — historical index data",
+      "url": "https://www.nseindia.com/reports-indices-historical-index-data",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "global-cues",
+      "name": "Financial Express — global market cues, 24 Dec 2026",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-us-markets-nikkei-kospi-nasdaq-dow-jones-wall-street-crude-oil-rupee-stocks-in-focus-4418233/",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "oil-news",
+      "name": "Economic Times — oil prices and Middle East supply risk, 24 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/topic/crude-oil-price-surge-india",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    },
+    {
+      "id": "market-news",
+      "name": "Livemint — stocks to watch, 24 Dec 2026",
+      "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tcs-bel-eicher-motors-shares-in-focus-on-thursday-dec-24-full-list-here-11798075097014.html",
+      "accessedAt": "2026-12-24T09:49:40+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Range-bound to mildly positive if crude volatility eases, domestic earnings remain resilient and the index holds its broad 25,200–25,600 near-term range.",
+      "confidence": "low",
+      "alternative": "A renewed oil shock or a sustained US-yield repricing could drive a deeper correction and foreign outflows.",
+      "confirmation": "Improving market breadth, stable USD/INR, easing crude and a sustained move above the recent 25,600 area.",
+      "invalidation": "A decisive breakdown below 25,200 accompanied by deteriorating breadth and persistent currency pressure.",
+      "sourceIds": [
+        "reuters-open",
+        "market-news",
+        "et-fx"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Constructive but selective if corporate earnings broaden and domestic institutional flows continue to cushion external volatility.",
+      "confidence": "low",
+      "alternative": "Sticky inflation, higher global rates or weak earnings breadth could keep valuations under pressure.",
+      "confirmation": "Broad-based earnings upgrades, positive breadth and sustained domestic flows.",
+      "invalidation": "Multiple quarters of earnings downgrades, rising imported inflation or persistent foreign selling.",
+      "sourceIds": [
+        "reuters-open",
+        "flows",
+        "india-rates"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Longer-term direction depends on earnings growth, inflation stability and the ability of domestic demand to offset external shocks.",
+      "confidence": "low",
+      "alternative": "A prolonged energy/geopolitical shock, currency stress or global recession could overwhelm domestic support.",
+      "confirmation": "Durable earnings growth, stable inflation and manageable external balances.",
+      "invalidation": "Persistent oil-price stress, deteriorating earnings and sustained capital outflows.",
+      "sourceIds": [
+        "reuters-open",
+        "oil-news",
+        "global-cues"
+      ]
+    }
+  ]
+}
