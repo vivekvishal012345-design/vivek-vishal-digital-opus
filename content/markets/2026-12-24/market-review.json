@@ -3,7 +3,7 @@
   "date": "2026-12-24",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-24T17:45:00+05:30",
-  "generatedAt": "2026-12-24T18:05:00+05:30",
+  "generatedAt": "2026-12-24T19:17:20+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -320,10 +320,10 @@
     {
       "kind": "fact",
       "topic": "indices-volatility",
-      "status": "confirmed",
+      "status": "provisional",
       "asOf": "2026-12-24T17:45:00+05:30",
       "title": "India volatility",
-      "body": "India VIX 12.66 vs 13.07, down 0.41 points (-3.14%), secondary index snapshot; NSE EOD file not independently retrieved.",
+      "body": "India VIX 12.66 vs 13.07, down 0.41 points (-3.14%), based on a secondary index snapshot. The metric itself is provisional; the NSE EOD file was not independently retrieved.",
       "sourceIds": [
         "indices"
       ]
@@ -559,5 +559,10 @@
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-24T19:17:20+05:30",
+      "note": "Corrected the India volatility FACT section status from confirmed to provisional to match the secondary-provider observation and the metric status; no market value, source, or original data cutoff changed."
+    }
+  ]
 }
