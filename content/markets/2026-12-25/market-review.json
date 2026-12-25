@@ -3,7 +3,7 @@
   "date": "2026-12-25",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-25T17:58:42+05:30",
-  "generatedAt": "2026-12-25T19:20:51.553+05:30",
+  "generatedAt": "2026-12-25T19:22:50.437+05:30",
   "provisional": true,
   "session": {
     "status": "closed",
@@ -11,7 +11,7 @@
     "calendarSourceId": "nse",
     "checkedAt": "2026-12-25T17:58:42+05:30"
   },
-  "conclusion": "No Indian cash or commodity session took place on Friday 25 December 2026. This holiday edition is anchored to the 24 December Indian close and the latest dated global benchmarks available before the Christmas market closures. The prior Indian session ended with Nifty 50 at 25,280.40 (-245.60 points, -0.96%), Sensex at 82,179.20 (-786.13 points, -0.95%) and provisional Bank Nifty at 62,977.10 (-13.40 points, -0.02%). India VIX is provisionally 12.66, with conflicting provider values and no direct NSE EOD file retrieval. Reuters reports Brent settled at USD 90.80/barrel on 24 December (mathematical reference ≈₹53.02/litre at FBIL USD/INR 92.8311, not an Indian benchmark); the US Treasury's official 24 December 10-year par curve was 5.04%. AP's USD 88.22 Brent figure could not be matched to the same front-month contract/settlement, and its 5.03% Treasury figure referred to late 23 December; neither is used as the latest metric. A USD/JPY early-Friday snapshot lacks an exact timestamp and is omitted from numeric metrics. Risk remains elevated because energy volatility, global yields and rupee weakness can pressure Indian multiples and imported inflation. Next Indian session: 28 December 2026.",
+  "conclusion": "No Indian cash or commodity session took place on Friday 25 December 2026. This holiday edition is anchored to the 24 December Indian close and the latest dated global benchmarks available before the Christmas market closures. The prior Indian session ended with Nifty 50 at 25,280.40 (-245.60 points, -0.96%), Sensex at 82,179.20 (-786.13 points, -0.95%) and provisional Bank Nifty at 62,977.10 (-13.40 points, -0.02%). India VIX is provisionally 12.66, with conflicting provider values and no direct NSE EOD file retrieval. Reuters reports Brent settled at USD 90.80/barrel on 24 December (mathematical reference ≈₹53.02/litre at FBIL USD/INR 92.8311, not an Indian benchmark); the US Treasury's official 24 December 10-year par curve was 5.04%. AP's USD 88.22/barrel Brent figure (≈₹51.51/litre on the same mathematical FBIL basis) could not be matched to the same front-month contract/settlement, and its 5.03% Treasury figure referred to late 23 December; neither is used as the latest metric. A USD/JPY early-Friday snapshot lacks an exact timestamp and is omitted from numeric metrics. Risk remains elevated because energy volatility, global yields and rupee weakness can pressure Indian multiples and imported inflation. Next Indian session: 28 December 2026.",
   "metrics": [
     {
       "label": "Nifty 50 last Indian-session close",
@@ -61,8 +61,8 @@
       "latest": 92.93,
       "status": "stale",
       "sourceId": "reuters",
-      "capturedAt": "2026-12-24T15:30:00+05:30",
-      "note": "Reuters reported the USD/INR spot market near 92.93 on 24 Dec; this is a market spot observation, not the RBI/FBIL reference rate. FBIL's separately published 24 Dec reference was INR 92.8311 per USD; it is a different publication measure and is not substituted for spot. No independently matched prior spot baseline was verified, so no daily delta is shown. Use the FBIL rate only as the clearly labelled 24 Dec reference conversion basis for foreign-currency equivalents."
+      "capturedAt": "2026-12-24T17:00:00+05:30",
+      "note": "Reuters reported the USD/INR onshore close near 92.93 on 24 Dec; exact Reuters quote time is not stated, so capturedAt is the Indian currency-market close convention (17:00 IST). FBIL's official 24 Dec reference was INR 92.8311 per USD; it is a distinct published reference measure, not spot. Independent spot fallbacks checked: Investing.com 24 Dec daily close 92.894 and Yahoo Finance 92.849, which differ by provider methodology/time; Mecklai's later 19:33 IST spot-cash screen showed 92.9300 bid / 92.9400 ask with a 29 Dec spot date, so it is not the same 24 Dec close. Reuters remains the selected reported close; no matched same-time independent spot quote was available. No independently observed prior spot baseline is used and no daily delta is shown."
     },
     {
       "label": "India 10-year government bond yield",
@@ -315,12 +315,15 @@
       "kind": "fact",
       "topic": "currency-flows",
       "status": "stale",
-      "asOf": "2026-12-24T15:30:00+05:30",
+      "asOf": "2026-12-24T17:00:00+05:30",
       "title": "Currency and foreign flows",
-      "body": "Reuters reported USD/INR spot near 92.93 on 24 December. FBIL's official 24 December reference rate was 92.8311 per USD; this is a separate reference benchmark, not the same as the reported spot. No matched prior spot baseline is supplied, so no daily spot change is asserted. FPI flow detail remains dated to the 23 December provisional print cited above; 25 December Indian FX markets were closed.",
+      "body": "Reuters reported USD/INR spot near 92.93 at the 24 December Indian currency-market close. FBIL's official 24 December reference rate was 92.8311 per USD; this is a separate reference benchmark, not the same as the reported spot. Investing.com and Yahoo Finance daily series returned 92.894 and 92.849 respectively; Mecklai's later 19:33 IST spot-cash screen was 92.9300 bid / 92.9400 ask for a 29 December spot date, so those fallbacks are not exact same-time close matches. Reuters remains the selected reported close; no matched prior spot baseline is supplied, so no daily spot change is asserted. FPI flow detail remains dated to the 23 December provisional print; 25 December Indian FX markets were closed.",
       "sourceIds": [
         "reuters",
         "fbil",
+        "investing-usdinr",
+        "yahoo-usdinr",
+        "mecklai-usdinr",
         "moneycontrol"
       ]
     },
@@ -630,6 +633,24 @@
       "name": "CCIL — Tenor-wise Indicative G-Sec Yields, 24 Dec 2026",
       "url": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields",
       "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "investing-usdinr",
+      "name": "Investing.com — USD/INR daily historical series, 24 Dec 2026",
+      "url": "https://in.in.investing.com/currencies/usd-inr-historical-data",
+      "accessedAt": "2026-12-25T19:22:50.437+05:30"
+    },
+    {
+      "id": "yahoo-usdinr",
+      "name": "Yahoo Finance — USD/INR historical series, 24 Dec 2026",
+      "url": "https://finance.yahoo.com/quote/INR%3DX/history/",
+      "accessedAt": "2026-12-25T19:22:50.437+05:30"
+    },
+    {
+      "id": "mecklai-usdinr",
+      "name": "Mecklai Financial — USD/INR spot-cash screen, 24 Dec 2026 19:33 IST",
+      "url": "https://www.mecklai.com/Digital/%28X%281%29S%28ucuealgfyfg03yakekbxuqk1%29%29/MarketData/Markets_LiveTab.aspx?AspxAutoDetectCookieSupport=1",
+      "accessedAt": "2026-12-25T19:22:50.437+05:30"
     }
   ],
   "scenarios": [
@@ -728,6 +749,10 @@
     {
       "at": "2026-12-25T19:20:50.053+05:30",
       "note": "Corrected 25 Dec holiday-edition indicator provenance and comparability: added NSE's official Nifty close; reconciled Bank Nifty, Sensex and India VIX fallbacks with conflicts disclosed; distinguished Reuters USD/INR spot from FBIL reference; removed unsupported yield/FX deltas; corrected Brent and US 10Y dates/values. Original asOf and report date preserved."
+    },
+    {
+      "at": "2026-12-25T19:22:48.937+05:30",
+      "note": "Added independent USD/INR spot-provider fallback outcomes and converted the explicitly rejected AP Brent comparison into its Indian mathematical unit equivalent; retained the selected Reuters/ICE and Treasury observations and original data cutoff."
     }
   ]
 }
