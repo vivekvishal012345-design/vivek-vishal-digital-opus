@@ -3,7 +3,7 @@
   "date": "2026-12-25",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-25T17:58:42+05:30",
-  "generatedAt": "2026-12-25T19:25:55.535+05:30",
+  "generatedAt": "2026-12-25T19:26:20.358+05:30",
   "provisional": true,
   "session": {
     "status": "closed",
@@ -85,8 +85,8 @@
       "latest": 90.8,
       "status": "stale",
       "sourceId": "reuters",
-      "capturedAt": "2026-12-25T00:58:00+05:30",
-      "note": "Last available Brent settlement for Thu 24 Dec: Reuters reports USD 90.80/barrel. ICE contract specification sets the daily settlement window at 19:28 London time (19:28 GMT = 00:58 IST on 25 Dec). ICE's page showed the Feb27 contract at USD 90.590/barrel (≈₹52.89/litre on the same FBIL mathematical basis) at 18:58 GMT, an earlier pre-settlement indication, not the settlement; this is the fallback timing check, not a conflicting close. AP's USD 88.22/barrel (≈₹51.51/litre on the same purely mathematical FBIL conversion basis) is consistent with the March 2027 contract in the 24 Dec delivery-month table; Reuters' USD 90.80 is the February 2027 front-month settlement. These are different delivery months, not conflicting same-contract prices; February remains the selected front-month benchmark. No matched prior settlement independently retrieved; baseline remains null and no delta is asserted. Mathematical Indian unit reference: approximately ₹53.02/litre using FBIL's 24 Dec reference USD/INR 92.8311 and 1 barrel = 158.987 litres; this is not an Indian tradable benchmark, landed cost or retail price."
+      "capturedAt": "2026-12-25T01:00:00+05:30",
+      "note": "Last available Brent settlement for Thu 24 Dec: Reuters reports USD 90.80/barrel. ICE contract specification sets the daily settlement as a weighted average during 19:28–19:30 London time; the window ends at 19:30 GMT (01:00 IST on 25 Dec), which is the capturedAt used here. ICE's page showed the Feb27 contract at USD 90.590/barrel (≈₹52.89/litre on the same FBIL mathematical basis) at 18:58 GMT, an earlier pre-settlement indication, not the settlement; this is the fallback timing check, not a conflicting close. AP's USD 88.22/barrel (≈₹51.51/litre on the same purely mathematical FBIL conversion basis) is consistent with the March 2027 contract in the 24 Dec delivery-month table; Reuters' USD 90.80 is the February 2027 front-month settlement. These are different delivery months, not conflicting same-contract prices; February remains the selected front-month benchmark. No matched prior settlement independently retrieved; baseline remains null and no delta is asserted. Mathematical Indian unit reference: approximately ₹53.02/litre using FBIL's 24 Dec reference USD/INR 92.8311 and 1 barrel = 158.987 litres; this is not an Indian tradable benchmark, landed cost or retail price."
     },
     {
       "label": "US Treasury 10-year yield",
@@ -285,7 +285,7 @@
       "status": "provisional",
       "asOf": "2026-12-25T17:58:42+05:30",
       "title": "Latest dated global observations — 24 December; limited FX on 25 December",
-      "body": "The latest defensible dated global benchmarks available for this holiday edition are the 24 Dec Brent settlement and the 24 Dec US Treasury daily par curve; US and European cash markets were closed on 25 Dec. Reuters reports Brent settled at USD 90.80/barrel on 24 Dec; this is approximately ₹53.02/litre as a mathematical reference using FBIL's 24 Dec USD/INR reference of 92.8311 and 158.987 litres per barrel, not an Indian tradable benchmark or landed price. ICE's Feb27 contract indication was USD 90.590/barrel (≈₹52.89/litre on the same FBIL mathematical basis) at 18:58 GMT, before the 19:28 GMT settlement window. The US Treasury official 24 Dec 10-year par yield was 5.04%; AP's 5.03% refers to late Wednesday (23 Dec), while FRED's latest returned DGS10 observation was 5.02% on 22 Dec. AP's early-Friday USD/JPY snapshot has no exact timestamp and is omitted from numeric metrics. Gold, silver, natural gas, industrial metals, India G-sec curve, banking-system liquidity and credit spreads remain unavailable on a matched basis.",
+      "body": "The latest defensible dated global benchmarks available for this holiday edition are the 24 Dec Brent settlement and the 24 Dec US Treasury daily par curve; US and European cash markets were closed on 25 Dec. Reuters reports Brent settled at USD 90.80/barrel on 24 Dec; this is approximately ₹53.02/litre as a mathematical reference using FBIL's 24 Dec USD/INR reference of 92.8311 and 158.987 litres per barrel, not an Indian tradable benchmark or landed price. ICE's Feb27 contract indication was USD 90.590/barrel (≈₹52.89/litre on the same FBIL mathematical basis) at 18:58 GMT, before the 19:28–19:30 GMT settlement window. The US Treasury official 24 Dec 10-year par yield was 5.04%; AP's 5.03% refers to late Wednesday (23 Dec), while FRED's latest returned DGS10 observation was 5.02% on 22 Dec. AP's early-Friday USD/JPY snapshot has no exact timestamp and is omitted from numeric metrics. Gold, silver, natural gas, industrial metals, India G-sec curve, banking-system liquidity and credit spreads remain unavailable on a matched basis.",
       "sourceIds": [
         "reuters",
         "ice",
@@ -294,7 +294,8 @@
         "fred",
         "ap",
         "fbil",
-        "investing-brent-contracts"
+        "investing-brent-contracts",
+        "ice-settlement-period"
       ]
     },
     {
@@ -334,14 +335,15 @@
       "status": "provisional",
       "asOf": "2026-12-25T17:58:42+05:30",
       "title": "Energy and commodity transmission",
-      "body": "Reuters reports Brent futures settled at USD 90.80/barrel on Thursday 24 December. Using FBIL's 24 December USD/INR reference rate of 92.8311 and 1 barrel = 158.987 litres gives an indicative mathematical equivalent of about ₹53.02/litre; this is not an Indian tradable benchmark, landed cost or retail price. ICE's Feb27 contract indication at 18:58 GMT was USD 90.590/barrel (≈₹52.89/litre on the same FBIL mathematical basis) before the 19:28 GMT daily settlement window; it is a timestamped fallback check, not the settlement itself. AP's USD 88.22/barrel (≈₹51.51/litre on the same purely mathematical FBIL conversion basis) corresponds to the March 2027 contract in the 24 Dec delivery-month table; Reuters' USD 90.80 is February 2027 front-month. These are different delivery months, not conflicting same-contract quotes. This is the last available 24 Dec observation, not a 25 Dec trade. No comparable prior settlement is asserted. No reliable matched observation was retrieved for Henry Hub natural gas, LBMA/MCX gold or silver, or industrial metals. Commodity exchange trading in India was closed for Christmas.",
+      "body": "Reuters reports Brent futures settled at USD 90.80/barrel on Thursday 24 December. Using FBIL's 24 December USD/INR reference rate of 92.8311 and 1 barrel = 158.987 litres gives an indicative mathematical equivalent of about ₹53.02/litre; this is not an Indian tradable benchmark, landed cost or retail price. ICE's Feb27 contract indication at 18:58 GMT was USD 90.590/barrel (≈₹52.89/litre on the same FBIL mathematical basis) before the 19:28–19:30 GMT daily settlement window; it is a timestamped fallback check, not the settlement itself. AP's USD 88.22/barrel (≈₹51.51/litre on the same purely mathematical FBIL conversion basis) corresponds to the March 2027 contract in the 24 Dec delivery-month table; Reuters' USD 90.80 is February 2027 front-month. These are different delivery months, not conflicting same-contract quotes. This is the last available 24 Dec observation, not a 25 Dec trade. No comparable prior settlement is asserted. No reliable matched observation was retrieved for Henry Hub natural gas, LBMA/MCX gold or silver, or industrial metals. Commodity exchange trading in India was closed for Christmas.",
       "sourceIds": [
         "reuters",
         "ice",
         "ice-spec",
         "fbil",
         "nse",
-        "investing-brent-contracts"
+        "investing-brent-contracts",
+        "ice-settlement-period"
       ]
     },
     {
@@ -659,6 +661,12 @@
       "name": "Investing.com — ICE Brent delivery-month contract table, 24 Dec 2026",
       "url": "https://www.investing.com/commodities/brent-oil-contracts",
       "accessedAt": "2026-12-25T19:25:55.535+05:30"
+    },
+    {
+      "id": "ice-settlement-period",
+      "name": "ICE — Designated Settlement Periods, Brent 19:28–19:30 London time",
+      "url": "https://www.ice.com/publicdocs/futures/Designated_Settlement_Periods_Volume_Thresholds.pdf",
+      "accessedAt": "2026-12-25T19:26:20.358+05:30"
     }
   ],
   "scenarios": [
@@ -767,8 +775,8 @@
       "note": "Completed the Indian-unit display audit for every Brent USD/barrel quote retained as context, including the pre-settlement ICE indication and the explicitly rejected AP figure. Original data cutoff and prior revisions preserved."
     },
     {
-      "at": "2026-12-25T19:25:54.035+05:30",
-      "note": "Clarified the Brent delivery-month distinction: the AP USD 88.22 quote is consistent with the March 2027 contract, while the selected Reuters USD 90.80 settlement is February 2027 front-month. Added the dated contract-table source; prior observations, conversions, asOf and revisions preserved."
+      "at": "2026-12-25T19:26:18.858+05:30",
+      "note": "Clarified Brent delivery months and exact ICE settlement timing: AP's USD 88.22 aligns with March 2027, while Reuters' USD 90.80 is February 2027 front-month; ICE's weighted-average settlement window is 19:28–19:30 GMT, with the observation captured at 19:30 GMT. Added dated contract-table and official settlement-period sources; prior observations, conversions, asOf and revisions preserved."
     }
   ]
 }
