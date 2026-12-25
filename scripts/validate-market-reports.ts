@@ -11,23 +11,12 @@ function walk(dir: string): string[] {
 
 const files = walk("content/markets").sort();
 if (!files.length) throw new Error("No market report JSON files found.");
-const todayIst = new Intl.DateTimeFormat("en-CA", {
-  timeZone: "Asia/Kolkata",
-  year: "numeric",
-  month: "2-digit",
-  day: "2-digit",
-}).format(new Date());
-const todayStart = new Date(`${todayIst}T00:00:00+05:30`).getTime();
-const strictCutoff = todayStart - 24 * 60 * 60 * 1000;
-
 let validated = 0;
-let historicalWarnings = 0;
 for (const file of files) {
   const raw = JSON.parse(readFileSync(file, "utf8"));
   const report = reportSchema.parse(raw);
   const generatedAt = Date.parse(report.generatedAt);
   const asOf = Date.parse(report.asOf);
-  const recent = Date.parse(`${report.date}T00:00:00+05:30`) >= strictCutoff;
   const issues: string[] = [];
   if (asOf > generatedAt) issues.push("asOf is later than generatedAt");
   if (generatedAt < Date.parse(report.session.checkedAt)) issues.push("generatedAt precedes session check");
@@ -46,14 +35,8 @@ for (const file of files) {
   if (revisions.length && generatedAt < revisions[revisions.length - 1]) {
     issues.push("generatedAt precedes the latest revision");
   }
-  if (issues.length && recent) {
-    throw new Error(`${file}: ${issues.join("; ")}`);
-  }
-  if (issues.length) {
-    historicalWarnings += 1;
-    console.warn(`Historical timestamp QA warning — ${file}: ${issues.join("; ")}`);
-  }
+  if (issues.length) throw new Error(`${file}: ${issues.join("; ")}`);
   validated += 1;
   console.log(`Validated ${report.type} ${report.date}: ${file}`);
 }
-console.log(`Market report Zod schema passed for ${validated} JSON files; ${historicalWarnings} older report(s) have timestamp QA warnings.`);
+console.log(`Market report Zod schema and timestamp validation passed for all ${validated} JSON files.`);
