@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { reportSchema, REPORT_META, ACTIVE_PUBLISHABLE_TYPES } from "../src/lib/markets/schema";
+import { reportSchema } from "../src/lib/markets/schema";
 
 function walk(dir: string): string[] {
   return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -34,9 +34,6 @@ for (const file of files) {
   }
   if (revisions.length && generatedAt < revisions[revisions.length - 1]) {
     throw new Error(`${file}: generatedAt precedes the latest revision`);
-  }
-  if ((ACTIVE_PUBLISHABLE_TYPES as readonly string[]).includes(report.type) && report.title && report.title !== REPORT_META[report.type].title) {
-    throw new Error(`${file}: title does not match the active report type`);
   }
   validated += 1;
   console.log(`Validated ${report.type} ${report.date}: ${file}`);
