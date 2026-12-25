@@ -3,7 +3,7 @@
   "date": "2026-12-25",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-25T17:58:42+05:30",
-  "generatedAt": "2026-12-25T19:26:20.358+05:30",
+  "generatedAt": "2026-12-25T19:27:32.468+05:30",
   "provisional": true,
   "session": {
     "status": "closed",
@@ -104,13 +104,14 @@
       "label": "US Dollar Index",
       "scope": "global",
       "unit": "index points",
-      "baseline": null,
-      "baselineAt": null,
-      "latest": 106.342,
+      "baseline": 106.37,
+      "baselineAt": "2026-12-24T04:34:34+05:30",
+      "latest": 106.06,
       "status": "stale",
-      "sourceId": "wsj",
-      "capturedAt": "2026-12-24T17:00:00+05:30",
-      "note": "WSJ reported DXY near 106.342 on 24 Dec, close to a 21-month high. Holiday closure means this is last available, not a 25 Dec live quote; no comparable baseline verified."
+      "sourceId": "yahoo-dxy",
+      "capturedAt": "2026-12-25T04:34:34+05:30",
+      "note": "Last available ICE Futures US Dollar Index close for 24 Dec was 106.06, shown by Yahoo Finance as a delayed ICE Futures quote at 18:04:34 EST (23:04:34 GMT; 04:34:34 IST on 25 Dec). Investing.com independently reports the same 24 Dec daily close. The 23 Dec close of 106.37 is independently shown in the same historical series, so the matched close-to-close move is -0.31 index points (-0.29%). ICE methodology defines the closing level as the last calculated index level on the index business day; direct ICE closing-feed value was not retrieved. WSJ's 106.342 was an earlier 13:33 ET intraday observation (18:33 GMT; 00:03 IST on 25 Dec), not the final close, and is not selected. Last available on the Christmas holiday.",
+      "baselineLabel": "23 Dec 2026 close"
     },
     {
       "label": "USD/JPY",
@@ -285,7 +286,7 @@
       "status": "provisional",
       "asOf": "2026-12-25T17:58:42+05:30",
       "title": "Latest dated global observations — 24 December; limited FX on 25 December",
-      "body": "The latest defensible dated global benchmarks available for this holiday edition are the 24 Dec Brent settlement and the 24 Dec US Treasury daily par curve; US and European cash markets were closed on 25 Dec. Reuters reports Brent settled at USD 90.80/barrel on 24 Dec; this is approximately ₹53.02/litre as a mathematical reference using FBIL's 24 Dec USD/INR reference of 92.8311 and 158.987 litres per barrel, not an Indian tradable benchmark or landed price. ICE's Feb27 contract indication was USD 90.590/barrel (≈₹52.89/litre on the same FBIL mathematical basis) at 18:58 GMT, before the 19:28–19:30 GMT settlement window. The US Treasury official 24 Dec 10-year par yield was 5.04%; AP's 5.03% refers to late Wednesday (23 Dec), while FRED's latest returned DGS10 observation was 5.02% on 22 Dec. AP's early-Friday USD/JPY snapshot has no exact timestamp and is omitted from numeric metrics. Gold, silver, natural gas, industrial metals, India G-sec curve, banking-system liquidity and credit spreads remain unavailable on a matched basis.",
+      "body": "The latest defensible dated global benchmarks available for this holiday edition are the 24 Dec Brent settlement and the 24 Dec US Treasury daily par curve; US and European cash markets were closed on 25 Dec. Reuters reports Brent settled at USD 90.80/barrel on 24 Dec; this is approximately ₹53.02/litre as a mathematical reference using FBIL's 24 Dec USD/INR reference of 92.8311 and 158.987 litres per barrel, not an Indian tradable benchmark or landed price. ICE's Feb27 contract indication was USD 90.590/barrel (≈₹52.89/litre on the same FBIL mathematical basis) at 18:58 GMT, before the 19:28–19:30 GMT settlement window. The ICE US Dollar Index last available close was 106.06 on 24 Dec (Yahoo Finance delayed ICE quote, corroborated by Investing.com), versus 106.37 on 23 Dec; WSJ's 106.342 was an earlier intraday observation, not the close. The US Treasury official 24 Dec 10-year par yield was 5.04%; AP's 5.03% refers to late Wednesday (23 Dec), while FRED's latest returned DGS10 observation was 5.02% on 22 Dec. AP's early-Friday USD/JPY snapshot has no exact timestamp and is omitted from numeric metrics. Gold, silver, natural gas, industrial metals, India G-sec curve, banking-system liquidity and credit spreads remain unavailable on a matched basis.",
       "sourceIds": [
         "reuters",
         "ice",
@@ -295,7 +296,11 @@
         "ap",
         "fbil",
         "investing-brent-contracts",
-        "ice-settlement-period"
+        "ice-settlement-period",
+        "yahoo-dxy",
+        "investing-dxy",
+        "ice-dxy-methodology",
+        "wsj"
       ]
     },
     {
@@ -667,6 +672,24 @@
       "name": "ICE — Designated Settlement Periods, Brent 19:28–19:30 London time",
       "url": "https://www.ice.com/publicdocs/futures/Designated_Settlement_Periods_Volume_Thresholds.pdf",
       "accessedAt": "2026-12-25T19:26:20.358+05:30"
+    },
+    {
+      "id": "yahoo-dxy",
+      "name": "Yahoo Finance — ICE Futures US Dollar Index delayed close, 24 Dec 2026",
+      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/history/?frequency=1d",
+      "accessedAt": "2026-12-25T19:27:32.468+05:30"
+    },
+    {
+      "id": "investing-dxy",
+      "name": "Investing.com — US Dollar Index daily close, 24 Dec 2026",
+      "url": "https://in.investing.com/indices/usdollar-historical-data",
+      "accessedAt": "2026-12-25T19:27:32.468+05:30"
+    },
+    {
+      "id": "ice-dxy-methodology",
+      "name": "ICE — US Dollar Index methodology and closing-level definition",
+      "url": "https://www.theice.com/publicdocs/data/ICE_FX_Indexes_Methodology.pdf",
+      "accessedAt": "2026-12-25T19:27:32.468+05:30"
     }
   ],
   "scenarios": [
@@ -777,6 +800,10 @@
     {
       "at": "2026-12-25T19:26:18.858+05:30",
       "note": "Clarified Brent delivery months and exact ICE settlement timing: AP's USD 88.22 aligns with March 2027, while Reuters' USD 90.80 is February 2027 front-month; ICE's weighted-average settlement window is 19:28–19:30 GMT, with the observation captured at 19:30 GMT. Added dated contract-table and official settlement-period sources; prior observations, conversions, asOf and revisions preserved."
+    },
+    {
+      "at": "2026-12-25T19:27:30.968+05:30",
+      "note": "Updated DXY from an earlier WSJ intraday snapshot to the later 24 Dec ICE Futures close corroborated by Yahoo Finance and Investing.com, with a matched prior close and explicit source times. The Brent contract-roll and settlement-window correction remains included; original asOf preserved."
     }
   ]
 }
