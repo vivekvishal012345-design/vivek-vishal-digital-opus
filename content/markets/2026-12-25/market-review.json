@@ -3,7 +3,7 @@
   "date": "2026-12-25",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-25T17:58:42+05:30",
-  "generatedAt": "2026-12-25T19:27:32.468+05:30",
+  "generatedAt": "2026-12-25T19:29:55.004+05:30",
   "provisional": true,
   "session": {
     "status": "closed",
@@ -123,7 +123,7 @@
       "status": "unavailable",
       "sourceId": "ap",
       "capturedAt": "2026-12-25T17:58:42+05:30",
-      "note": "AP described the dollar as near JPY 161.82 early Friday, but did not provide an exact observation timestamp. Because a defensible metric capturedAt cannot be assigned, the numerical value is withheld from the indicator table; the source remains documented."
+      "note": "AP described an early-Friday USD/JPY level near JPY 161.82 per USD, but did not provide an exact observation timestamp. INR cross-equivalent unavailable because no same-time verified USD/INR reference can be matched to that observation. The numeric value is therefore withheld from the indicator table; the source remains documented."
     },
     {
       "label": "India VIX",
@@ -804,6 +804,10 @@
     {
       "at": "2026-12-25T19:27:30.968+05:30",
       "note": "Updated DXY from an earlier WSJ intraday snapshot to the later 24 Dec ICE Futures close corroborated by Yahoo Finance and Investing.com, with a matched prior close and explicit source times. The Brent contract-roll and settlement-window correction remains included; original asOf preserved."
+    },
+    {
+      "at": "2026-12-25T19:29:53.504+05:30",
+      "note": "Added an explicit INR cross-equivalent-unavailable caveat to the untimestamped AP USD/JPY reference retained in the unavailable-metric note; no numeric value was promoted into the report. Original data cutoff and prior revision history preserved."
     }
   ]
 }
