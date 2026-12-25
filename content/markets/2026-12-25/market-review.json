@@ -1,0 +1,604 @@
+{
+  "type": "market-review",
+  "date": "2026-12-25",
+  "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
+  "asOf": "2026-12-25T17:58:42+05:30",
+  "generatedAt": "2026-12-25T17:58:42+05:30",
+  "provisional": true,
+  "session": {
+    "status": "closed",
+    "note": "25 December 2026 was a genuine no-session day for NSE/BSE equity, derivatives, currency and interest-rate segments and MCX commodity trading on account of Christmas. The latest Indian equity session is Thursday 24 December 2026. 26–27 December are weekend days; regular trading is scheduled to resume Monday 28 December 2026. No 25 December Indian-session prices are presented.",
+    "calendarSourceId": "nse",
+    "checkedAt": "2026-12-25T17:58:42+05:30"
+  },
+  "conclusion": "No Indian cash or commodity session took place on Friday 25 December 2026. This is therefore a holiday edition anchored to the 24 December Indian close and separately timestamped global observations available on 25 December. The prior Indian session ended with Nifty 50 at 25,280.40 (-245.60 points, -0.96%) and Sensex at 82,179.20 (-786.13 points, -0.95%); these are last-session values, not today's prices. Holiday-thinned Asian trading was mixed/weak, while AP reported Brent at USD 88.22/barrel and the US 10-year Treasury yield near 5.03%; both are provisional global observations, not synchronized closes. Risk remains elevated because sticky US inflation, higher expected Fed rates, energy volatility and rupee weakness can pressure Indian multiples and imported inflation. Next Indian session: 28 December 2026.",
+  "metrics": [
+    {
+      "label": "Nifty 50 last Indian-session close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 25526,
+      "baselineLabel": "23 Dec 2026 close",
+      "baselineAt": "2026-12-23T15:30:00+05:30",
+      "latest": 25280.4,
+      "status": "stale",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "Last available Indian cash close, 24 Dec 2026; -245.60 points (-0.96%) versus 23 Dec. Not a 25 Dec observation. Exchange-primary EOD file not retrieved in this run; Reuters independently reports the same close."
+    },
+    {
+      "label": "Sensex last Indian-session close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 82965.33,
+      "baselineLabel": "23 Dec 2026 close",
+      "baselineAt": "2026-12-23T15:30:00+05:30",
+      "latest": 82179.2,
+      "status": "stale",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "Last available Indian cash close, 24 Dec 2026; -786.13 points (-0.95%) versus 23 Dec. Not a 25 Dec observation."
+    },
+    {
+      "label": "Bank Nifty last Indian-session close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-25T17:58:42+05:30",
+      "note": "No reliable matched official 24 Dec close and previous close were independently verified for this holiday edition."
+    },
+    {
+      "label": "USD/INR last reported spot",
+      "scope": "historical",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 92.93,
+      "status": "stale",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "Reuters reported the rupee at 92.93 per USD on 24 Dec, down 0.09% on the day. No independently matched prior baseline is supplied here; this is not the RBI/FBIL reference rate and is not current on 25 Dec."
+    },
+    {
+      "label": "India 10-year government bond yield",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7.2706,
+      "changeBps": 3,
+      "status": "stale",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-24T17:00:00+05:30",
+      "note": "Reuters reported the benchmark yield up 3 bps to 7.2706% on 24 Dec. Exact matched previous yield level not independently retrieved; no baseline is inferred. Last available, not a 25 Dec observation."
+    },
+    {
+      "label": "Brent crude",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 88.22,
+      "status": "provisional",
+      "sourceId": "ap",
+      "capturedAt": "2026-12-25T17:58:42+05:30",
+      "note": "AP reported Brent at USD 88.22/barrel in its 25 Dec holiday-market dispatch; precise exchange settlement and observation timestamp are not stated. No comparable prior settlement verified. INR equivalent unavailable because no contemporaneous matched FX reference was verified; do not treat as Indian crude benchmark."
+    },
+    {
+      "label": "US Treasury 10-year yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 5.03,
+      "status": "provisional",
+      "sourceId": "ap",
+      "capturedAt": "2026-12-25T17:58:42+05:30",
+      "note": "AP described the 10-year yield as steady at 5.03% in its 25 Dec report; exact source observation time and matched prior close unavailable. No delta asserted."
+    },
+    {
+      "label": "US Dollar Index",
+      "scope": "global",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 106.342,
+      "status": "stale",
+      "sourceId": "wsj",
+      "capturedAt": "2026-12-24T17:00:00+05:30",
+      "note": "WSJ reported DXY near 106.342 on 24 Dec, close to a 21-month high. Holiday closure means this is last available, not a 25 Dec live quote; no comparable baseline verified."
+    },
+    {
+      "label": "USD/JPY",
+      "scope": "global",
+      "unit": "JPY per USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 161.82,
+      "status": "provisional",
+      "sourceId": "ap",
+      "capturedAt": "2026-12-25T17:58:42+05:30",
+      "note": "AP reported the dollar near JPY 161.82 in thin 25 Dec trading. Exact quote time and prior matched baseline not supplied; no delta asserted."
+    },
+    {
+      "label": "India VIX",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse",
+      "capturedAt": "2026-12-25T17:58:42+05:30",
+      "note": "No 25 Dec Indian session; last-session VIX value not independently revalidated against the NSE EOD file in this run."
+    },
+    {
+      "label": "Indian corporate credit spreads",
+      "scope": "historical",
+      "unit": "basis points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse",
+      "capturedAt": "2026-12-25T17:58:42+05:30",
+      "note": "No matched current domestic spread series with named rating bucket, tenor and government benchmark was verified."
+    },
+    {
+      "label": "US global investment-grade credit spread",
+      "scope": "global",
+      "unit": "basis points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "ap",
+      "capturedAt": "2026-12-25T17:58:42+05:30",
+      "note": "No matched current spread benchmark and tenor verified; omitted rather than substituting a broad risk narrative."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-closes",
+      "status": "stale",
+      "asOf": "2026-12-24T15:30:00+05:30",
+      "title": "Last Indian equity session — 24 December 2026",
+      "body": "Nifty 50 closed at 25,280.40, down 245.60 points (-0.96%) from 25,526.00. Sensex closed at 82,179.20, down 786.13 points (-0.95%) from 82,965.33. These are the last available Thursday closes; Friday 25 December was a no-session Christmas holiday. A reliable matched Bank Nifty close is not asserted in this edition.",
+      "sourceIds": [
+        "reuters",
+        "moneycontrol",
+        "nse"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "provisional",
+      "asOf": "2026-12-24T16:17:00+05:30",
+      "title": "Stock moves versus index-point attribution",
+      "body": "Reuters reported all 16 major sectors lower over the week and IT weakness on 24 December. Moneycontrol reported the Nifty IT index down about 2.4%; Coforge fell 4.7%, Tech Mahindra 3.6%, Oracle Financial Services Software 3.7% and Persistent Systems 3.0%. These are stock/sector percentage moves, not verified Nifty index-point contributions. Exact constituent point attribution is unavailable.",
+      "sourceIds": [
+        "reuters",
+        "moneycontrol"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "stale",
+      "asOf": "2026-12-24T16:17:00+05:30",
+      "title": "Breadth and participation — last session",
+      "body": "The 24 December close was broadly weak. Reuters reported all 16 major sectors declined over the week; mid-cap and small-cap indices fell 2.6% and 1.3% respectively for that week. A complete exchange-verified 24 December advance/decline count, new highs/lows and turnover series was not revalidated in this run. No 25 December breadth exists because exchanges were closed.",
+      "sourceIds": [
+        "reuters",
+        "moneycontrol"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "stale",
+      "asOf": "2026-12-24T16:17:00+05:30",
+      "title": "Sector leadership — last session",
+      "body": "IT, FMCG and realty were reported among the leading decliners on 24 December; Nifty IT was down about 2.4%. Reuters described a weekly decline across all 16 major sectors. This points to broad risk reduction rather than a narrow single-sector event, but the exact sector index closing table was not independently obtained.",
+      "sourceIds": [
+        "reuters",
+        "moneycontrol"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "confirmed",
+      "asOf": "2026-10-17T14:38:00+05:30",
+      "title": "Rotating company study: HDFC Bank",
+      "body": "HDFC Bank's Q2 FY27 results for the quarter ended 30 September 2026 were approved on 17 October 2026. Standalone net interest income was ₹34,619 crore, up 9.7% year on year; net interest margin was 3.16% on total assets; standalone net profit was ₹19,510 crore, up 4.7%; gross NPA ratio improved to 1.11% from 1.24% a year earlier. Deposits grew 18.8% and loans 16.3% year on year. The results were subject to limited review. These are historical Q2 figures, not current-quarter estimates.",
+      "sourceIds": [
+        "hdfc-nse",
+        "hdfc-ir",
+        "moneycontrol-hdfc"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "company-deep-dive",
+      "status": "provisional",
+      "asOf": "2026-10-17T14:38:00+05:30",
+      "title": "HDFC Bank — business quality, risks and valuation discipline",
+      "body": "Business model: deposit-funded banking, retail and corporate lending, payments, fees and treasury. Industry economics depend on deposit franchise, loan pricing, credit costs, capital and liquidity. Q2 FY27 NII growth and improved gross NPA indicate operating momentum and asset quality progress, while NIM of 3.16% and higher provisions remain key watchpoints. Capital allocation must balance growth, dividends and regulatory capital. A bank should be assessed using P/B relative to sustainable ROE, asset quality, deposit mix, credit costs and capital adequacy; EV/EBITDA is not an appropriate primary bank valuation metric. Current market price, P/E/PB peer set and forward ROE were not verified in this run, so no fair value or target is supplied. Key sensitivities: deposit repricing, unsecured/SME stress, loan mix, NIM recovery, merger integration and management transition. The business may fit a quality-financials screen if sustainable ROE and asset quality remain sound, but valuation discipline and deposit-cost trends are essential.",
+      "sourceIds": [
+        "hdfc-nse",
+        "hdfc-ir",
+        "reuters-hdfc"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "philosophy-fit",
+      "status": "estimate",
+      "asOf": "2026-12-25T17:58:42+05:30",
+      "title": "Investment philosophy assessment",
+      "body": "The explicit analytical philosophy used here is quality at a sensible price: durable deposit franchise, prudent underwriting, resilient capital, repeatable earnings and cash/earnings quality, purchased only when valuation compensates for risk. HDFC Bank has evidence of scale and improving reported asset quality, but margin pressure, funding competition and unavailable current valuation inputs prevent a buy/avoid conclusion. This is a research framework, not a claim about the user's personal philosophy.",
+      "sourceIds": [
+        "hdfc-nse",
+        "hdfc-ir",
+        "reuters-hdfc"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "stale",
+      "asOf": "2026-12-24T18:00:00+05:30",
+      "title": "FPI/DII flows — dated data only",
+      "body": "The previous report recorded 23 December provisional cash-market net flows of FPI +₹14.33 crore and DII +₹160.50 crore. Those figures are not 24 or 25 December flows and are not re-certified here against the exchange/depository release. 24 December flows and current derivatives positioning are unavailable. Treat one-day provisional flows as noisy rather than proof of a durable trend.",
+      "sourceIds": [
+        "moneycontrol",
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "unavailable",
+      "asOf": "2026-12-25T17:58:42+05:30",
+      "title": "Trailing 3M / 6M / 1Y series",
+      "body": "Comparable dated 3-month, 6-month and 1-year closing levels for the Nifty, sector indices, VIX, USD/INR, Brent, gold, silver and yields were not retrieved in this run. Reuters reports the Nifty and Sensex fell about 1.7% over the week and were down about 3.3% month to date as of 24 December; neither statistic is a trailing 3-month return. Yield and spread changes, where later obtained, must be reported in basis points rather than as investment returns.",
+      "sourceIds": [
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-25T17:58:42+05:30",
+      "title": "Global cross-asset observations on Christmas Day",
+      "body": "AP reported Brent crude at USD 88.22/barrel and the US 10-year Treasury yield steady around 5.03% in its 25 December dispatch; it also reported USD/JPY near 161.82. These are provisional holiday-market observations with no exact synchronized quote timestamps or matched prior baselines in the article. INR equivalent for Brent is unavailable without a verified contemporaneous USD/INR rate; no ₹/litre approximation is presented. Gold, silver, natural gas, industrial metals, India G-sec curve, banking-system liquidity and credit spreads are unavailable on a matched basis.",
+      "sourceIds": [
+        "ap"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "stale",
+      "asOf": "2026-12-24T16:17:00+05:30",
+      "title": "Indices and volatility",
+      "body": "Nifty 50 and Sensex last closed lower on 24 December. No Indian equity/VIX observation was produced on 25 December because the exchanges were closed. A fresh NSE EOD file and a matched VIX close were not independently retrieved; avoid treating prior snapshots as current.",
+      "sourceIds": [
+        "nse",
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "stale",
+      "asOf": "2026-12-24T15:30:00+05:30",
+      "title": "Currency and foreign flows",
+      "body": "Reuters reported USD/INR at 92.93 on 24 December, down 0.09% on the day, amid oil volatility, dollar strength and corporate dollar demand. This is a reported spot-market observation, not the RBI/FBIL reference rate. FPI flow detail remains dated to the 23 December provisional print cited above; 25 December Indian FX markets were closed.",
+      "sourceIds": [
+        "reuters",
+        "moneycontrol"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "provisional",
+      "asOf": "2026-12-25T17:58:42+05:30",
+      "title": "Energy and commodity transmission",
+      "body": "AP reported Brent at USD 88.22/barrel on 25 December; no precise settlement time or prior matched settlement was provided. INR equivalent unavailable because no contemporaneous verified FX reference was captured. No reliable matched observation was retrieved for Henry Hub natural gas, LBMA/MCX gold or silver, or industrial metals. Commodity exchange trading in India was closed for Christmas.",
+      "sourceIds": [
+        "ap",
+        "nse"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "india-rates-liquidity",
+      "status": "stale",
+      "asOf": "2026-12-24T17:00:00+05:30",
+      "title": "Indian sovereign yields and liquidity",
+      "body": "Reuters reported the Indian 10-year benchmark yield at 7.2706%, up 3 bps on 24 December. The precise matched prior yield level was not retrieved, so no baseline or derived delta is displayed in metrics. RBI/FBIL/CCIL curve details, banking-system liquidity and corporate credit spreads were not verified for this holiday edition.",
+      "sourceIds": [
+        "reuters",
+        "nse"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "provisional",
+      "asOf": "2026-12-25T17:58:42+05:30",
+      "title": "US rates and policy expectations",
+      "body": "AP described the US 10-year Treasury yield as steady around 5.03% on 25 December; the US market was closed for Christmas. A 24 December report described the 10-year yield near 5.04% intraday and market pricing of an 85% probability of a 25-bp January Fed hike. Those are different time-stamped observations and should not be blended into a synthetic daily change. Market-implied probabilities are not Fed commitments.",
+      "sourceIds": [
+        "ap",
+        "marketwatch",
+        "fed"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "asOf": "2026-12-25T17:58:42+05:30",
+      "title": "Domestic and global credit spreads",
+      "body": "No defensible matched spread observation was found with issuer/rating bucket, tenor, benchmark government curve and timestamp. Credit spreads are therefore unavailable; Treasury yields or broad equity volatility are not substitutes.",
+      "sourceIds": [
+        "ap",
+        "nse"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "estimate",
+      "asOf": "2026-12-25T17:58:42+05:30",
+      "title": "How the macro shock can reach Indian earnings and valuations",
+      "body": "Higher crude can raise India's import bill, widen the current-account burden, increase demand for dollars and feed transport/input inflation; the rupee pass-through depends on hedging, taxes, administered prices and demand. A stronger dollar and higher US yields can reduce the relative appeal of emerging-market assets and increase the discount rate applied to long-duration equities. Higher domestic G-sec yields can raise corporate borrowing costs and the opportunity cost of equities; banks may face mark-to-market losses on fixed-rate bond holdings even as reinvestment yields improve over time. Wider credit spreads raise marginal funding costs and can signal deteriorating risk appetite. These effects operate with lags and can be offset by fiscal measures, RBI liquidity, hedges, domestic savings and company pricing power; correlation alone does not prove causation.",
+      "sourceIds": [
+        "reuters",
+        "ap",
+        "marketwatch"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "yield-vs-price",
+      "status": "confirmed",
+      "asOf": "2026-12-25T17:58:42+05:30",
+      "title": "Bond price and yield move inversely",
+      "body": "For an existing fixed-coupon bond, a rise in market yield generally means its price falls; a fall in yield generally means its price rises. Duration determines sensitivity, and credit-spread changes can move corporate bond yields independently of the government curve. Do not describe a yield rise as a bond-price rise. The reported US 10-year yield around 5.03% is a yield, not a price return.",
+      "sourceIds": [
+        "marketwatch",
+        "ap"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "macro-calendar",
+      "status": "provisional",
+      "asOf": "2026-12-25T17:58:42+05:30",
+      "title": "Macro, policy and event calendar",
+      "body": "25 December: Indian and major US/European markets closed for Christmas. 26–27 December: weekend. 28 December: Indian trading scheduled to resume; MoSPI's advance release calendar lists November IIP for 28 December. January: US markets are focused on the late-January Fed decision and whether persistent inflation sustains rate-hike pricing. The next domestic session should reassess crude, USD/INR, global yields and fresh institutional-flow disclosures; calendar times for future releases should be reconfirmed against official notices.",
+      "sourceIds": [
+        "nse",
+        "mospi",
+        "fed",
+        "ap"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "valuation-regime",
+      "status": "estimate",
+      "asOf": "2026-12-25T17:58:42+05:30",
+      "title": "Valuation and market regime",
+      "body": "The last Indian session showed broad selling, with benchmarks near one-month lows and IT/FMCG/realty weak. A valuation reset is plausible when the global discount rate rises, but no current Nifty forward P/E, earnings yield, market-cap-weighted valuation or breadth-adjusted valuation dataset was verified. Index valuation can conceal wide constituent dispersion; avoid inferring that every constituent is cheap because the index has corrected.",
+      "sourceIds": [
+        "reuters",
+        "moneycontrol"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "next-session-watchlist",
+      "status": "estimate",
+      "asOf": "2026-12-25T17:58:42+05:30",
+      "title": "Next Indian session — Monday 28 December",
+      "body": "Monitor Nifty's prior-session low zone near 25,253 and close at 25,280.40, and Sensex's prior-session low zone near 82,103 and close at 82,179.20; these are reference levels from 24 December, not guaranteed support. Watch Bank Nifty only after obtaining a fresh exchange close, plus IT breadth, USD/INR spot versus RBI reference, Brent settlement, India 10-year benchmark, FPI/DII releases and US Treasury yields. Thin holiday liquidity can make overseas moves less representative.",
+      "sourceIds": [
+        "moneycontrol",
+        "reuters",
+        "nse"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "learning-notes",
+      "status": "confirmed",
+      "asOf": "2026-12-25T17:58:42+05:30",
+      "title": "Learning notes",
+      "body": "A basis point is 0.01 percentage point; a 25-bp rate move equals 0.25 percentage point. NIM is a bank's net interest income divided by its interest-earning assets (definitions can differ by denominator). GNPA is gross non-performing assets as a share of gross advances. A market-implied probability is derived from traded prices and can change quickly; it is not a central-bank promise.",
+      "sourceIds": [
+        "hdfc-ir",
+        "marketwatch"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse",
+      "name": "NSE — 2026 trading holiday circular",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+      "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "moneycontrol",
+      "name": "Moneycontrol — 24 Dec Indian market close and sector performance",
+      "url": "https://www.moneycontrol.com/news/business/stocks/taking-stock-no-santa-rally-on-d-st-sensex-plunges-786-pts-nifty-below-25-300-14110859.html",
+      "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters — Indian shares post worst week in two months, 24 Dec",
+      "url": "https://www.reuters.com/world/india/indian-shares-may-open-lower-us-inflation-data-reinforces-fed-rate-hike-bets-2026-12-24/",
+      "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "ap",
+      "name": "Associated Press — Asian shares, oil and Treasury yields on 25 Dec",
+      "url": "https://apnews.com/article/479c58d8cc02b7e8fdba1d3caa8e09d1",
+      "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "wsj",
+      "name": "Wall Street Journal — dollar and currency markets, 24 Dec",
+      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2",
+      "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "marketwatch",
+      "name": "MarketWatch — US Treasury yield and January Fed pricing, 24 Dec",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-extend-rally-china-trade-truce-santa-rally/card/benchmark-treasury-yields-rise-to-2-week-high-pDqtSutDWSzsIATp37yJ",
+      "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "fed",
+      "name": "Federal Reserve — December 2026 calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "mospi",
+      "name": "MoSPI — Advance Release Calendar 2026–27",
+      "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1770293210621-ADVANCE%20RELEASE%20CALENDAR%202026-27%20FINAL%2005.02.2026.pdf",
+      "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "hdfc-nse",
+      "name": "HDFC Bank — Q2 FY27 results filed with NSE, 17 Oct 2026",
+      "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_17102026135520_OutcomeofBMResults_17oct2026.pdf",
+      "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "hdfc-ir",
+      "name": "HDFC Bank — investor relations financial results",
+      "url": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+      "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "moneycontrol-hdfc",
+      "name": "Moneycontrol — HDFC Bank Q2 FY27 results, 17 Oct",
+      "url": "https://www.moneycontrol.com/news/business/earnings/hdfc-bank-q2-results-net-profit-rises-4-7-to-rs-19-510-crore-meets-estimates-nii-up-9-7-14054372.html",
+      "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "reuters-hdfc",
+      "name": "Reuters — HDFC Bank Q2 FY27 results and management transition",
+      "url": "https://www.reuters.com/world/india/indias-hdfc-bank-quarterly-profit-rises-47-narrowly-misses-estimates-treasury-2026-10-17/",
+      "accessedAt": "2026-12-25T17:58:42+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Indian equities and external macro",
+      "status": "estimate",
+      "outlook": "Base: choppy consolidation with elevated volatility while investors test whether oil and global yields stabilize. Bull: crude moderates, US rate pricing eases and breadth improves. Bear: renewed energy shock, currency weakness and earnings downgrades extend multiple compression.",
+      "confidence": "low",
+      "alternative": "Domestic flows, policy liquidity and resilient earnings could offset external pressure; holiday moves may exaggerate risk.",
+      "confirmation": "Improving advances/declines, stable USD/INR, softer Brent and US yields, and positive earnings revisions.",
+      "invalidation": "Fresh sustained index lows, another crude spike, widening credit spreads or broad earnings downgrades.",
+      "sourceIds": [
+        "reuters",
+        "ap",
+        "marketwatch"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian equities and external macro",
+      "status": "estimate",
+      "outlook": "Base: selective earnings growth offsets a higher cost of capital; bull: domestic capex and consumption broaden; bear: imported inflation and funding costs compress margins and valuation multiples.",
+      "confidence": "low",
+      "alternative": "Fiscal support, RBI liquidity and lower energy intensity may soften the transmission.",
+      "confirmation": "Broadening earnings upgrades, stable deposit/credit conditions and sustained improvement in market breadth.",
+      "invalidation": "Persistent currency stress, rising corporate spreads and deterioration in bank asset quality.",
+      "sourceIds": [
+        "reuters",
+        "ap",
+        "mospi"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equities and external macro",
+      "status": "estimate",
+      "outlook": "Base: returns become more earnings-led and stock-selective; bull: productivity/AI adoption and capex support stronger profits; bear: prolonged high global rates and geopolitical energy disruption create a deeper valuation reset.",
+      "confidence": "low",
+      "alternative": "A weaker dollar or faster global disinflation could restore emerging-market flows sooner than expected.",
+      "confirmation": "Earnings delivery, improving return on capital and sustained domestic investment.",
+      "invalidation": "Broad earnings contraction, persistent inflation and renewed external financing pressure.",
+      "sourceIds": [
+        "reuters",
+        "ap",
+        "marketwatch"
+      ]
+    },
+    {
+      "horizon": "3M",
+      "subject": "HDFC Bank operating and valuation outlook",
+      "status": "estimate",
+      "outlook": "Base: monitor deposit costs, NIM and credit costs; bull: funding mix improves and loan yields stabilize; bear: deposit competition and provisions absorb operating growth. No price target is supplied because current valuation inputs are unavailable.",
+      "confidence": "low",
+      "alternative": "A stronger fee-income mix or lower funding pressure could support profitability.",
+      "confirmation": "Quarterly NIM stabilization, healthy deposit growth and stable GNPA/credit costs.",
+      "invalidation": "Material asset-quality deterioration, sustained NIM compression or capital pressure.",
+      "sourceIds": [
+        "hdfc-nse",
+        "hdfc-ir",
+        "reuters-hdfc"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "HDFC Bank operating and valuation outlook",
+      "status": "estimate",
+      "outlook": "Base: gradual normalization depends on deposit repricing and loan mix; bull: improved low-cost deposits lift sustainable ROE; bear: credit costs and deposit pricing constrain earnings. Valuation sensitivity should be framed through P/B versus sustainable ROE, not EV/EBITDA.",
+      "confidence": "low",
+      "alternative": "Management execution and integration benefits may offset industry funding competition.",
+      "confirmation": "Improving CASA/deposit mix, stable credit costs and ROE recovery.",
+      "invalidation": "Persistent deposit outflows, worsening NPAs or weak capital generation.",
+      "sourceIds": [
+        "hdfc-nse",
+        "hdfc-ir",
+        "reuters-hdfc"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "HDFC Bank operating and valuation outlook",
+      "status": "estimate",
+      "outlook": "Base: franchise strength supports measured compounding if profitability normalizes; bull: durable deposit growth and operating leverage improve ROE; bear: prolonged margin pressure and credit-cycle deterioration lower justified P/B. No fair-value multiple is asserted.",
+      "confidence": "low",
+      "alternative": "A benign credit cycle and improved liability franchise could produce better-than-base earnings.",
+      "confirmation": "Sustained NIM, RoA/ROE and asset-quality improvement across multiple quarters.",
+      "invalidation": "Two or more quarters of deteriorating asset quality, weak deposit franchise or falling capital adequacy.",
+      "sourceIds": [
+        "hdfc-nse",
+        "hdfc-ir",
+        "reuters-hdfc"
+      ]
+    }
+  ],
+  "revisions": []
+}
