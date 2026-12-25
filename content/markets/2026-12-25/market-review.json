@@ -86,7 +86,7 @@
       "status": "stale",
       "sourceId": "reuters",
       "capturedAt": "2026-12-25T00:58:00+05:30",
-      "note": "Last available Brent settlement for Thu 24 Dec: Reuters reports USD 90.80/barrel. ICE contract specification sets the daily settlement window at 19:28 London time (19:28 GMT = 00:58 IST on 25 Dec). ICE's page showed the Feb27 contract at USD 90.590 at 18:58 GMT, an earlier pre-settlement indication, not the settlement; this is the fallback timing check, not a conflicting close. AP's USD 88.22 cannot be matched to the same front-month contract/settlement and is not used. No matched prior settlement independently retrieved; baseline remains null and no delta is asserted. Mathematical Indian unit reference: approximately ₹53.02/litre using FBIL's 24 Dec reference USD/INR 92.8311 and 1 barrel = 158.987 litres; this is not an Indian tradable benchmark, landed cost or retail price."
+      "note": "Last available Brent settlement for Thu 24 Dec: Reuters reports USD 90.80/barrel. ICE contract specification sets the daily settlement window at 19:28 London time (19:28 GMT = 00:58 IST on 25 Dec). ICE's page showed the Feb27 contract at USD 90.590 at 18:58 GMT, an earlier pre-settlement indication, not the settlement; this is the fallback timing check, not a conflicting close. AP's USD 88.22/barrel (≈₹51.51/litre on the same purely mathematical FBIL conversion basis) cannot be matched to the same front-month contract/settlement and is not used. No matched prior settlement independently retrieved; baseline remains null and no delta is asserted. Mathematical Indian unit reference: approximately ₹53.02/litre using FBIL's 24 Dec reference USD/INR 92.8311 and 1 barrel = 158.987 litres; this is not an Indian tradable benchmark, landed cost or retail price."
     },
     {
       "label": "US Treasury 10-year yield",
@@ -637,7 +637,7 @@
     {
       "id": "investing-usdinr",
       "name": "Investing.com — USD/INR daily historical series, 24 Dec 2026",
-      "url": "https://in.in.investing.com/currencies/usd-inr-historical-data",
+      "url": "https://in.investing.com/currencies/usd-inr-historical-data",
       "accessedAt": "2026-12-25T19:22:50.437+05:30"
     },
     {
