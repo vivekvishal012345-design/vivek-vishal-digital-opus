@@ -3,7 +3,7 @@
   "date": "2026-12-25",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-25T17:58:42+05:30",
-  "generatedAt": "2026-12-25T17:58:42+05:30",
+  "generatedAt": "2026-12-25T19:20:51.553+05:30",
   "provisional": true,
   "session": {
     "status": "closed",
@@ -11,7 +11,7 @@
     "calendarSourceId": "nse",
     "checkedAt": "2026-12-25T17:58:42+05:30"
   },
-  "conclusion": "No Indian cash or commodity session took place on Friday 25 December 2026. This is therefore a holiday edition anchored to the 24 December Indian close and separately timestamped global observations available on 25 December. The prior Indian session ended with Nifty 50 at 25,280.40 (-245.60 points, -0.96%) and Sensex at 82,179.20 (-786.13 points, -0.95%); these are last-session values, not today's prices. Holiday-thinned Asian trading was mixed/weak, while AP reported Brent at USD 88.22/barrel and the US 10-year Treasury yield near 5.03%; both are provisional global observations, not synchronized closes. Risk remains elevated because sticky US inflation, higher expected Fed rates, energy volatility and rupee weakness can pressure Indian multiples and imported inflation. Next Indian session: 28 December 2026.",
+  "conclusion": "No Indian cash or commodity session took place on Friday 25 December 2026. This holiday edition is anchored to the 24 December Indian close and the latest dated global benchmarks available before the Christmas market closures. The prior Indian session ended with Nifty 50 at 25,280.40 (-245.60 points, -0.96%), Sensex at 82,179.20 (-786.13 points, -0.95%) and provisional Bank Nifty at 62,977.10 (-13.40 points, -0.02%). India VIX is provisionally 12.66, with conflicting provider values and no direct NSE EOD file retrieval. Reuters reports Brent settled at USD 90.80/barrel on 24 December (mathematical reference ≈₹53.02/litre at FBIL USD/INR 92.8311, not an Indian benchmark); the US Treasury's official 24 December 10-year par curve was 5.04%. AP's USD 88.22 Brent figure could not be matched to the same front-month contract/settlement, and its 5.03% Treasury figure referred to late 23 December; neither is used as the latest metric. A USD/JPY early-Friday snapshot lacks an exact timestamp and is omitted from numeric metrics. Risk remains elevated because energy volatility, global yields and rupee weakness can pressure Indian multiples and imported inflation. Next Indian session: 28 December 2026.",
   "metrics": [
     {
       "label": "Nifty 50 last Indian-session close",
@@ -22,9 +22,9 @@
       "baselineAt": "2026-12-23T15:30:00+05:30",
       "latest": 25280.4,
       "status": "stale",
-      "sourceId": "reuters",
-      "capturedAt": "2026-12-24T15:30:00+05:30",
-      "note": "Last available Indian cash close, 24 Dec 2026; -245.60 points (-0.96%) versus 23 Dec. Not a 25 Dec observation. Exchange-primary EOD file not retrieved in this run; Reuters independently reports the same close."
+      "sourceId": "nse-eod",
+      "capturedAt": "2026-12-24T15:40:00+05:30",
+      "note": "NSE's official Capital Market Snapshot records the 24 Dec close at 25,280.40, down 245.60 points (-0.96%) from its displayed 23 Dec previous close of 25,526.00. Reuters independently reported the same close. Official NSE primary used; Reuters fallback corroborates. Last available on the 25 Dec holiday."
     },
     {
       "label": "Sensex last Indian-session close",
@@ -35,21 +35,22 @@
       "baselineAt": "2026-12-23T15:30:00+05:30",
       "latest": 82179.2,
       "status": "stale",
-      "sourceId": "reuters",
+      "sourceId": "moneycontrol-sensex",
       "capturedAt": "2026-12-24T15:30:00+05:30",
-      "note": "Last available Indian cash close, 24 Dec 2026; -786.13 points (-0.95%) versus 23 Dec. Not a 25 Dec observation."
+      "note": "Last available BSE Sensex close, 24 Dec: 82,179.20 versus the independently displayed 23 Dec close of 82,965.33. BSE official historical endpoint was not retrieved; Moneycontrol, Yahoo Finance's BSE-delayed history and Economic Times independently agree on the 24 Dec close. This is last-session data, not a 25 Dec observation."
     },
     {
       "label": "Bank Nifty last Indian-session close",
       "scope": "historical",
       "unit": "index points",
-      "baseline": null,
-      "baselineAt": null,
-      "latest": null,
-      "status": "unavailable",
-      "sourceId": "reuters",
-      "capturedAt": "2026-12-25T17:58:42+05:30",
-      "note": "No reliable matched official 24 Dec close and previous close were independently verified for this holiday edition."
+      "baseline": 62990.5,
+      "baselineAt": "2026-12-23T15:30:00+05:30",
+      "latest": 62977.1,
+      "status": "provisional",
+      "sourceId": "moneycontrol-banknifty",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "Best-supported last-session Nifty Bank close is 62,977.10 versus the independently observed 23 Dec close of 62,990.50. NSE official EOD endpoint was not retrieved. Moneycontrol and Economic Times agree; Yahoo Finance, Dhan and Upstox also show 62,977.10. Investing.com returned 62,907.65, conflicting with those sources, so it was not selected. Provisional pending direct NSE EOD confirmation; not a 25 Dec observation.",
+      "baselineLabel": "23 Dec 2026 close"
     },
     {
       "label": "USD/INR last reported spot",
@@ -61,7 +62,7 @@
       "status": "stale",
       "sourceId": "reuters",
       "capturedAt": "2026-12-24T15:30:00+05:30",
-      "note": "Reuters reported the rupee at 92.93 per USD on 24 Dec, down 0.09% on the day. No independently matched prior baseline is supplied here; this is not the RBI/FBIL reference rate and is not current on 25 Dec."
+      "note": "Reuters reported the USD/INR spot market near 92.93 on 24 Dec; this is a market spot observation, not the RBI/FBIL reference rate. FBIL's separately published 24 Dec reference was INR 92.8311 per USD; it is a different publication measure and is not substituted for spot. No independently matched prior spot baseline was verified, so no daily delta is shown. Use the FBIL rate only as the clearly labelled 24 Dec reference conversion basis for foreign-currency equivalents."
     },
     {
       "label": "India 10-year government bond yield",
@@ -70,11 +71,10 @@
       "baseline": null,
       "baselineAt": null,
       "latest": 7.2706,
-      "changeBps": 3,
       "status": "stale",
       "sourceId": "reuters",
       "capturedAt": "2026-12-24T17:00:00+05:30",
-      "note": "Reuters reported the benchmark yield up 3 bps to 7.2706% on 24 Dec. Exact matched previous yield level not independently retrieved; no baseline is inferred. Last available, not a 25 Dec observation."
+      "note": "Reuters reported the 10-year benchmark yield at 7.2706% on 24 Dec. No independently matched prior yield level was retrieved, so baseline remains null and no basis-point delta is displayed. FBIL/CCIL fallback was checked: CCIL's 24 Dec 9Y–10Y tenor-bucket indicative yield was 7.2517%, but that is not the exact same benchmark security/tenor observation and is not substituted. Exact benchmark confirmation remains unavailable; Reuters is the selected reported observation."
     },
     {
       "label": "Brent crude",
@@ -82,11 +82,11 @@
       "unit": "USD/barrel",
       "baseline": null,
       "baselineAt": null,
-      "latest": 88.22,
-      "status": "provisional",
-      "sourceId": "ap",
-      "capturedAt": "2026-12-25T17:58:42+05:30",
-      "note": "AP reported Brent at USD 88.22/barrel in its 25 Dec holiday-market dispatch; precise exchange settlement and observation timestamp are not stated. No comparable prior settlement verified. INR equivalent unavailable because no contemporaneous matched FX reference was verified; do not treat as Indian crude benchmark."
+      "latest": 90.8,
+      "status": "stale",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-25T00:58:00+05:30",
+      "note": "Last available Brent settlement for Thu 24 Dec: Reuters reports USD 90.80/barrel. ICE contract specification sets the daily settlement window at 19:28 London time (19:28 GMT = 00:58 IST on 25 Dec). ICE's page showed the Feb27 contract at USD 90.590 at 18:58 GMT, an earlier pre-settlement indication, not the settlement; this is the fallback timing check, not a conflicting close. AP's USD 88.22 cannot be matched to the same front-month contract/settlement and is not used. No matched prior settlement independently retrieved; baseline remains null and no delta is asserted. Mathematical Indian unit reference: approximately ₹53.02/litre using FBIL's 24 Dec reference USD/INR 92.8311 and 1 barrel = 158.987 litres; this is not an Indian tradable benchmark, landed cost or retail price."
     },
     {
       "label": "US Treasury 10-year yield",
@@ -94,11 +94,11 @@
       "unit": "%",
       "baseline": null,
       "baselineAt": null,
-      "latest": 5.03,
-      "status": "provisional",
-      "sourceId": "ap",
-      "capturedAt": "2026-12-25T17:58:42+05:30",
-      "note": "AP described the 10-year yield as steady at 5.03% in its 25 Dec report; exact source observation time and matched prior close unavailable. No delta asserted."
+      "latest": 5.04,
+      "status": "stale",
+      "sourceId": "treasury",
+      "capturedAt": "2026-12-25T02:00:00+05:30",
+      "note": "Last available official US Treasury daily par yield curve for 24 Dec: 5.04%. Treasury methodology says curve inputs are indicative bid-side quotations obtained at or near 15:30 ET (20:30 GMT; 02:00 IST on 25 Dec). FRED DGS10 fallback was checked but its latest returned observation was 22 Dec at 5.02%, so it was stale for the 24 Dec observation and not used to override Treasury. AP's 5.03% explicitly refers to late Wednesday (23 Dec), not the 24 Dec curve. No comparable baseline/delta is asserted."
     },
     {
       "label": "US Dollar Index",
@@ -118,23 +118,24 @@
       "unit": "JPY per USD",
       "baseline": null,
       "baselineAt": null,
-      "latest": 161.82,
-      "status": "provisional",
+      "latest": null,
+      "status": "unavailable",
       "sourceId": "ap",
       "capturedAt": "2026-12-25T17:58:42+05:30",
-      "note": "AP reported the dollar near JPY 161.82 in thin 25 Dec trading. Exact quote time and prior matched baseline not supplied; no delta asserted."
+      "note": "AP described the dollar as near JPY 161.82 early Friday, but did not provide an exact observation timestamp. Because a defensible metric capturedAt cannot be assigned, the numerical value is withheld from the indicator table; the source remains documented."
     },
     {
       "label": "India VIX",
       "scope": "historical",
       "unit": "index points",
-      "baseline": null,
-      "baselineAt": null,
-      "latest": null,
-      "status": "unavailable",
-      "sourceId": "nse",
-      "capturedAt": "2026-12-25T17:58:42+05:30",
-      "note": "No 25 Dec Indian session; last-session VIX value not independently revalidated against the NSE EOD file in this run."
+      "baseline": 13.07,
+      "baselineAt": "2026-12-23T15:30:00+05:30",
+      "latest": 12.66,
+      "status": "provisional",
+      "sourceId": "silentcredit-vix",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "Best-supported last-session close is 12.66 versus independently observed 23 Dec close 13.07. Direct NSE EOD file retrieval was attempted but not obtained. SilentCredit says its feed ingests NSE's daily index-close file and reports 12.66; INDmoney independently agrees. HDFC SKY reports 12.57 and Investing.com 12.5825, so provider values conflict; 12.66 is retained provisionally based on the NSE-file attribution plus INDmoney corroboration, pending direct NSE confirmation. Not a 25 Dec observation.",
+      "baselineLabel": "23 Dec 2026 close"
     },
     {
       "label": "Indian corporate credit spreads",
@@ -168,11 +169,16 @@
       "status": "stale",
       "asOf": "2026-12-24T15:30:00+05:30",
       "title": "Last Indian equity session — 24 December 2026",
-      "body": "Nifty 50 closed at 25,280.40, down 245.60 points (-0.96%) from 25,526.00. Sensex closed at 82,179.20, down 786.13 points (-0.95%) from 82,965.33. These are the last available Thursday closes; Friday 25 December was a no-session Christmas holiday. A reliable matched Bank Nifty close is not asserted in this edition.",
+      "body": "The last Indian cash session was 24 December. NSE's official snapshot records Nifty 50 at 25,280.40, down 245.60 points (-0.96%) from 25,526.00. Sensex closed at 82,179.20, down 786.13 points (-0.95%) from 82,965.33; Moneycontrol, Yahoo Finance and Economic Times agree, while a direct BSE historical endpoint was not retrieved. Nifty Bank's best-supported close was 62,977.10 versus 62,990.50 on 23 December; Moneycontrol, Economic Times and Yahoo Finance agree, but direct NSE EOD confirmation was not retrieved and one provider returned a conflicting value, so Bank Nifty remains provisional. These are last-session closes, not 25 December prices.",
       "sourceIds": [
+        "nse-eod",
         "reuters",
-        "moneycontrol",
-        "nse"
+        "moneycontrol-sensex",
+        "yahoo-sensex",
+        "moneycontrol-banknifty",
+        "et-banknifty",
+        "yahoo-banknifty",
+        "investing-banknifty"
       ]
     },
     {
@@ -278,22 +284,31 @@
       "topic": "cross-assets",
       "status": "provisional",
       "asOf": "2026-12-25T17:58:42+05:30",
-      "title": "Global cross-asset observations on Christmas Day",
-      "body": "AP reported Brent crude at USD 88.22/barrel and the US 10-year Treasury yield steady around 5.03% in its 25 December dispatch; it also reported USD/JPY near 161.82. These are provisional holiday-market observations with no exact synchronized quote timestamps or matched prior baselines in the article. INR equivalent for Brent is unavailable without a verified contemporaneous USD/INR rate; no ₹/litre approximation is presented. Gold, silver, natural gas, industrial metals, India G-sec curve, banking-system liquidity and credit spreads are unavailable on a matched basis.",
+      "title": "Latest dated global observations — 24 December; limited FX on 25 December",
+      "body": "The latest defensible dated global benchmarks available for this holiday edition are the 24 Dec Brent settlement and the 24 Dec US Treasury daily par curve; US and European cash markets were closed on 25 Dec. Reuters reports Brent settled at USD 90.80/barrel on 24 Dec; this is approximately ₹53.02/litre as a mathematical reference using FBIL's 24 Dec USD/INR reference of 92.8311 and 158.987 litres per barrel, not an Indian tradable benchmark or landed price. ICE's Feb27 contract indication was USD 90.590 at 18:58 GMT, before the 19:28 GMT settlement window. The US Treasury official 24 Dec 10-year par yield was 5.04%; AP's 5.03% refers to late Wednesday (23 Dec), while FRED's latest returned DGS10 observation was 5.02% on 22 Dec. AP's early-Friday USD/JPY snapshot has no exact timestamp and is omitted from numeric metrics. Gold, silver, natural gas, industrial metals, India G-sec curve, banking-system liquidity and credit spreads remain unavailable on a matched basis.",
       "sourceIds": [
-        "ap"
+        "reuters",
+        "ice",
+        "ice-spec",
+        "treasury",
+        "fred",
+        "ap",
+        "fbil"
       ]
     },
     {
       "kind": "fact",
       "topic": "indices-volatility",
-      "status": "stale",
-      "asOf": "2026-12-24T16:17:00+05:30",
+      "status": "provisional",
+      "asOf": "2026-12-24T15:30:00+05:30",
       "title": "Indices and volatility",
-      "body": "Nifty 50 and Sensex last closed lower on 24 December. No Indian equity/VIX observation was produced on 25 December because the exchanges were closed. A fresh NSE EOD file and a matched VIX close were not independently retrieved; avoid treating prior snapshots as current.",
+      "body": "Nifty 50 and Sensex last closed lower on 24 December. India VIX's best-supported last-session close is 12.66 versus 13.07 on 23 December, but provider values conflict: the NSE-file-attributed SilentCredit feed and INDmoney report 12.66, HDFC SKY reports 12.57 and Investing.com 12.5825. Without a direct NSE EOD file retrieval, 12.66 is provisional rather than verified. No 25 December Indian equity/VIX observation exists because exchanges were closed.",
       "sourceIds": [
-        "nse",
-        "reuters"
+        "nse-eod",
+        "silentcredit-vix",
+        "indmoney-vix",
+        "hdfcsky-vix",
+        "investing-vix"
       ]
     },
     {
@@ -302,9 +317,10 @@
       "status": "stale",
       "asOf": "2026-12-24T15:30:00+05:30",
       "title": "Currency and foreign flows",
-      "body": "Reuters reported USD/INR at 92.93 on 24 December, down 0.09% on the day, amid oil volatility, dollar strength and corporate dollar demand. This is a reported spot-market observation, not the RBI/FBIL reference rate. FPI flow detail remains dated to the 23 December provisional print cited above; 25 December Indian FX markets were closed.",
+      "body": "Reuters reported USD/INR spot near 92.93 on 24 December. FBIL's official 24 December reference rate was 92.8311 per USD; this is a separate reference benchmark, not the same as the reported spot. No matched prior spot baseline is supplied, so no daily spot change is asserted. FPI flow detail remains dated to the 23 December provisional print cited above; 25 December Indian FX markets were closed.",
       "sourceIds": [
         "reuters",
+        "fbil",
         "moneycontrol"
       ]
     },
@@ -314,9 +330,12 @@
       "status": "provisional",
       "asOf": "2026-12-25T17:58:42+05:30",
       "title": "Energy and commodity transmission",
-      "body": "AP reported Brent at USD 88.22/barrel on 25 December; no precise settlement time or prior matched settlement was provided. INR equivalent unavailable because no contemporaneous verified FX reference was captured. No reliable matched observation was retrieved for Henry Hub natural gas, LBMA/MCX gold or silver, or industrial metals. Commodity exchange trading in India was closed for Christmas.",
+      "body": "Reuters reports Brent futures settled at USD 90.80/barrel on Thursday 24 December. Using FBIL's 24 December USD/INR reference rate of 92.8311 and 1 barrel = 158.987 litres gives an indicative mathematical equivalent of about ₹53.02/litre; this is not an Indian tradable benchmark, landed cost or retail price. ICE's Feb27 contract indication at 18:58 GMT was USD 90.590 before the 19:28 GMT daily settlement window; it is a timestamped fallback check, not the settlement itself. AP's USD 88.22 cannot be reconciled to the same front-month contract/settlement and is excluded. This is the last available 24 Dec observation, not a 25 Dec trade. No comparable prior settlement is asserted. No reliable matched observation was retrieved for Henry Hub natural gas, LBMA/MCX gold or silver, or industrial metals. Commodity exchange trading in India was closed for Christmas.",
       "sourceIds": [
-        "ap",
+        "reuters",
+        "ice",
+        "ice-spec",
+        "fbil",
         "nse"
       ]
     },
@@ -326,9 +345,10 @@
       "status": "stale",
       "asOf": "2026-12-24T17:00:00+05:30",
       "title": "Indian sovereign yields and liquidity",
-      "body": "Reuters reported the Indian 10-year benchmark yield at 7.2706%, up 3 bps on 24 December. The precise matched prior yield level was not retrieved, so no baseline or derived delta is displayed in metrics. RBI/FBIL/CCIL curve details, banking-system liquidity and corporate credit spreads were not verified for this holiday edition.",
+      "body": "Reuters reported the Indian 10-year benchmark yield at 7.2706% on 24 December. No matched prior yield level was retrieved, so no baseline or basis-point delta is displayed. CCIL's 24 December 9Y–10Y tenor-bucket indicative yield was 7.2517%, but it is not the exact same benchmark security and is not substituted. RBI/FBIL/CCIL exact benchmark curve details, banking-system liquidity and corporate credit spreads remain unverified for this holiday edition.",
       "sourceIds": [
         "reuters",
+        "ccil",
         "nse"
       ]
     },
@@ -338,8 +358,10 @@
       "status": "provisional",
       "asOf": "2026-12-25T17:58:42+05:30",
       "title": "US rates and policy expectations",
-      "body": "AP described the US 10-year Treasury yield as steady around 5.03% on 25 December; the US market was closed for Christmas. A 24 December report described the 10-year yield near 5.04% intraday and market pricing of an 85% probability of a 25-bp January Fed hike. Those are different time-stamped observations and should not be blended into a synthetic daily change. Market-implied probabilities are not Fed commitments.",
+      "body": "The US Treasury official daily par yield curve for 24 December records the 10-year par yield at 5.04%. Treasury methodology states the curve is derived from indicative bid-side quotations obtained at or near 15:30 ET (20:30 GMT; 02:00 IST on 25 Dec). FRED DGS10 was checked as the independent fallback, but its latest returned observation was 5.02% for 22 December; it was stale for 24 December and was not substituted. AP's 5.03% observation is explicitly described as the level late Wednesday (23 Dec), not 24 Dec. Friday 25 Dec was a US market holiday; 5.04% is therefore the last available official daily observation, not a live Christmas quote. No intraday delta is asserted. Market-implied probabilities are not Fed commitments.",
       "sourceIds": [
+        "treasury",
+        "fred",
         "ap",
         "marketwatch",
         "fed"
@@ -376,10 +398,10 @@
       "status": "confirmed",
       "asOf": "2026-12-25T17:58:42+05:30",
       "title": "Bond price and yield move inversely",
-      "body": "For an existing fixed-coupon bond, a rise in market yield generally means its price falls; a fall in yield generally means its price rises. Duration determines sensitivity, and credit-spread changes can move corporate bond yields independently of the government curve. Do not describe a yield rise as a bond-price rise. The reported US 10-year yield around 5.03% is a yield, not a price return.",
+      "body": "For an existing fixed-coupon bond, a rise in market yield generally means its price falls; a fall in yield generally means its price rises. Duration determines sensitivity, and credit-spread changes can move corporate bond yields independently of the government curve. The last available US Treasury 10-year daily par yield was 5.04% for 24 Dec; it is a yield, not a price return.",
       "sourceIds": [
-        "marketwatch",
-        "ap"
+        "treasury",
+        "marketwatch"
       ]
     },
     {
@@ -506,6 +528,108 @@
       "name": "Reuters — HDFC Bank Q2 FY27 results and management transition",
       "url": "https://www.reuters.com/world/india/indias-hdfc-bank-quarterly-profit-rises-47-narrowly-misses-estimates-treasury-2026-10-17/",
       "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "ice",
+      "name": "ICE Futures Europe — Brent contract observations, 24 Dec 2026",
+      "url": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=6018423",
+      "accessedAt": "2026-12-25T19:18:48.682+05:30"
+    },
+    {
+      "id": "ice-spec",
+      "name": "ICE Futures Europe — Brent daily settlement window and contract specification",
+      "url": "https://www.ice.com/products/219/Brent-Crude-FuturesProduct",
+      "accessedAt": "2026-12-25T19:18:48.682+05:30"
+    },
+    {
+      "id": "treasury",
+      "name": "US Department of the Treasury — Daily Treasury Par Yield Curve Rates, 24 Dec 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=28&type=daily_treasury_yield_curve",
+      "accessedAt": "2026-12-25T19:18:48.682+05:30"
+    },
+    {
+      "id": "fred",
+      "name": "Federal Reserve Bank of St. Louis FRED — DGS10 fallback series",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "accessedAt": "2026-12-25T19:18:48.682+05:30"
+    },
+    {
+      "id": "nse-eod",
+      "name": "NSE — Capital Market Snapshot, 24 Dec 2026",
+      "url": "https://www.nseindia.in/market-data/analysis-and-tools-capital-market-snapshot",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "moneycontrol-sensex",
+      "name": "Moneycontrol — BSE Sensex close, 24 Dec 2026",
+      "url": "https://www.moneycontrol.com/indian-indices/sensex-4.html?tab=B",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "yahoo-sensex",
+      "name": "Yahoo Finance — BSE Sensex historical close, 24 Dec 2026",
+      "url": "https://uk.finance.yahoo.com/quote/%5EBSESN/history/",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "moneycontrol-banknifty",
+      "name": "Moneycontrol — Nifty Bank close, 24 Dec 2026",
+      "url": "https://www.moneycontrol.com/indian-indices/NIFTY-BANK-23.html",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "et-banknifty",
+      "name": "Economic Times — Nifty Bank close, 24 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/indices/nifty-bank",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "yahoo-banknifty",
+      "name": "Yahoo Finance — Nifty Bank historical close, 24 Dec 2026",
+      "url": "https://sg.finance.yahoo.com/quote/%5ENSEBANK/history/",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "investing-banknifty",
+      "name": "Investing.com — Nifty Bank historical data, 24 Dec 2026",
+      "url": "https://in.investing.com/indices/bank-nifty-historical-data",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "indmoney-vix",
+      "name": "INDmoney — India VIX close, 24 Dec 2026",
+      "url": "https://www.indmoney.com/indices/india-vix",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "silentcredit-vix",
+      "name": "SilentCredit — NSE index-close feed, 24 Dec 2026",
+      "url": "https://silentcredit.net/market",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "hdfcsky-vix",
+      "name": "HDFC SKY — India VIX close, 24 Dec 2026",
+      "url": "https://hdfcsky.com/news/india-vix-falls-3-83percent-to-12-57-despite-domestic-equity-weakness-ahead-of-christmas-dec-24-2026",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "investing-vix",
+      "name": "Investing.com — India VIX historical data, 24 Dec 2026",
+      "url": "https://in.investing.com/indices/india-vix-historical-data",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "fbil",
+      "name": "NSE-hosted FBIL Reference Rate Statistics — 24 Dec 2026",
+      "url": "https://www.nseindia.in/report-detail/rbi-reference-rate-statistics",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
+    },
+    {
+      "id": "ccil",
+      "name": "CCIL — Tenor-wise Indicative G-Sec Yields, 24 Dec 2026",
+      "url": "https://www.ccilindia.com/web/ccil/tenorwise-indicative-yields",
+      "accessedAt": "2026-12-25T19:20:51.553+05:30"
     }
   ],
   "scenarios": [
@@ -600,5 +724,10 @@
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-25T19:20:50.053+05:30",
+      "note": "Corrected 25 Dec holiday-edition indicator provenance and comparability: added NSE's official Nifty close; reconciled Bank Nifty, Sensex and India VIX fallbacks with conflicts disclosed; distinguished Reuters USD/INR spot from FBIL reference; removed unsupported yield/FX deltas; corrected Brent and US 10Y dates/values. Original asOf and report date preserved."
+    }
+  ]
 }
