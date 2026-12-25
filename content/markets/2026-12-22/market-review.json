@@ -3,7 +3,7 @@
   "date": "2026-12-22",
   "title": "The Market Review",
   "asOf": "2026-12-22T18:02:42+05:30",
-  "generatedAt": "2026-12-22T19:21:20.425+05:30",
+  "generatedAt": "2026-12-25T19:36:29.371+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -11,7 +11,7 @@
     "calendarSourceId": "nse-calendar",
     "checkedAt": "2026-12-22T18:02:42+05:30"
   },
-  "conclusion": "Risk regime: cautious / risk-off, with elevated cross-asset pressure but not a volatility panic. Observed: Nifty 50 fell 0.38% to 25,465.20 and Sensex fell 0.54% to 82,831.56, both at one-month lows; ten of sixteen major sectors declined and mid-/small-caps were weaker. Financials and banks led the decline. Brent rose to $91.70/bbl (+1.2% reported), while the rupee weakened sharply to ₹92.79 per US dollar (Reuters). Interpretation: the combination of higher imported-energy costs, currency weakness, elevated US yields and persistent foreign selling risk is unfavourable for rate-sensitive and import-intensive earnings. India VIX readings available from third-party pages conflicted, so the closing volatility level is not asserted. The rupee's weakening level and renewed oil pressure added to the second consecutive equity decline; no comparable prior fixing is asserted for USD/INR. Near-term priority: watch whether the Nifty holds the 25,450–25,500 support area; a break would worsen price structure, while a recovery in the rupee/oil complex and breadth would be needed to improve the regime. Risk level: high-moderate; confidence medium-low because some closing cross-asset and breadth fields were not independently reconciled.",
+  "conclusion": "Risk regime: cautious / risk-off, with elevated cross-asset pressure but not a volatility panic. Observed: Nifty 50 fell 0.38% to 25,465.20 and Sensex fell 0.54% to 82,831.56, both at one-month lows; ten of sixteen major sectors declined and mid-/small-caps were weaker. Financials and banks led the decline. the only Reuters Brent observation surfaced after the 18:02 IST cutoff and is excluded, while the rupee weakened sharply to ₹92.79 per US dollar (Reuters). Interpretation: the combination of higher imported-energy costs, currency weakness, elevated US yields and persistent foreign selling risk is unfavourable for rate-sensitive and import-intensive earnings. India VIX readings available from third-party pages conflicted, so the closing volatility level is not asserted. The rupee's weakening level and renewed oil pressure added to the second consecutive equity decline; no comparable prior fixing is asserted for USD/INR. Near-term priority: watch whether the Nifty holds the 25,450–25,500 support area; a break would worsen price structure, while a recovery in the rupee/oil complex and breadth would be needed to improve the regime. Risk level: high-moderate; confidence medium-low because some closing cross-asset and breadth fields were not independently reconciled.",
   "metrics": [
     {
       "label": "Nifty 50 close",
@@ -82,11 +82,11 @@
       "unit": "USD per barrel",
       "baseline": null,
       "baselineAt": null,
-      "latest": 91.7,
-      "status": "provisional",
+      "latest": null,
+      "status": "unavailable",
       "sourceId": "reuters-oil",
-      "capturedAt": "2026-12-22T15:16:00+00:00",
-      "note": "Reuters reports Brent +1.2% at $91.70/bbl at the article's reported observation; no independently verified prior settlement for the same contract was retrieved, so no baseline or delta is calculated. INR equivalent unavailable without a matched contemporaneous FX fixing and contract settlement."
+      "capturedAt": "2026-12-22T19:21:20.425+05:30",
+      "note": "Reuters' only surfaced Brent observation is timestamped 15:16 UTC (20:46 IST), after this report's 18:02 IST data cutoff and after its original generation time. The source's stored access timestamp also precedes that publication time, so the quote cannot be reconciled to the original cutoff and is excluded. No earlier matched ICE Brent contract/settlement was verified as of 18:02 IST; no value or delta is asserted."
     },
     {
       "label": "India 10-year government bond yield",
@@ -248,7 +248,7 @@
       "status": "provisional",
       "asOf": "2026-12-22T18:02:42+05:30",
       "title": "Cross-asset dashboard",
-      "body": "USD/INR: Reuters reports ₹92.79 per USD on 22-Dec, down 0.4%; prior close reference ₹92.37 on 21-Dec from HSBC, implying approximately ₹0.42 weaker per dollar (about 0.45%). This is spot/market close, not RBI reference. Brent: $91.70/bbl, +1.2% as reported by Reuters; no same-contract prior settlement retrieved, so no baseline/delta is calculated. India 10Y: third-party matched daily series 7.262% versus 7.268% prior (-0.6 bp); provider data, not FBIL official benchmark. US Treasury 10Y: last official US Treasury daily par curve 5.02% for 21-Dec (stale at report cut-off). India VIX, natural gas, gold, silver, industrial metals, corporate spreads and banking-system liquidity are not asserted as current close metrics because matched, timestamped observations were not verified. USD foreign-currency conversion basis: USD/INR 92.79 from Reuters 22-Dec market close; this is a spot reference, not an RBI fixing.",
+      "body": "USD/INR: Reuters reports ₹92.79 per USD on 22-Dec, down 0.4%; prior close reference ₹92.37 on 21-Dec from HSBC, implying approximately ₹0.42 weaker per dollar (about 0.45%). This is spot/market close, not RBI reference. Brent: unavailable at the 18:02 IST cutoff. The only surfaced Reuters observation is timestamped after the cutoff and is excluded; no earlier matched settlement was verified. India 10Y: third-party matched daily series 7.262% versus 7.268% prior (-0.6 bp); provider data, not FBIL official benchmark. US Treasury 10Y: last official US Treasury daily par curve 5.02% for 21-Dec (stale at report cut-off). India VIX, natural gas, gold, silver, industrial metals, corporate spreads and banking-system liquidity are not asserted as current close metrics because matched, timestamped observations were not verified. USD foreign-currency conversion basis: USD/INR 92.79 from Reuters 22-Dec market close; this is a spot reference, not an RBI fixing.",
       "sourceIds": [
         "reuters-rupee",
         "hsbc-daily",
@@ -289,7 +289,7 @@
       "status": "provisional",
       "asOf": "2026-12-22T18:02:42+05:30",
       "title": "Energy and metals",
-      "body": "Brent was reported at $91.70/bbl, up 1.2%, with shipping-security concerns in the Strait of Hormuz offsetting higher Saudi exports. This is a global benchmark quote; INR/litre equivalence is not supplied because a matched contemporaneous FX fixing and contract settlement were not established. Gold, silver, Henry Hub natural gas and industrial-metal matched benchmarks are unavailable for this cut-off. Indian MCX contracts must not be substituted for LBMA/ICE/Henry Hub series without explicit contract mapping.",
+      "body": "No defensible Brent settlement was available by the 18:02 IST report cutoff. The only surfaced Reuters observation is timestamped 15:16 UTC (20:46 IST), after the cutoff and after original report generation, so it is excluded. No earlier same-contract ICE settlement was verified. Gold, silver, Henry Hub natural gas and industrial-metal matched benchmarks are unavailable for this cut-off. Indian MCX contracts must not be substituted for LBMA/ICE/Henry Hub series without explicit contract mapping.",
       "sourceIds": [
         "reuters-oil",
         "commodity-snapshot"
@@ -418,7 +418,7 @@
       "status": "estimate",
       "asOf": "2026-12-22T18:02:42+05:30",
       "title": "Next-session watchlist and learning notes",
-      "body": "Watch: Nifty 25,450–25,500 support and 26,000 resistance; breadth at the close; bank/financial relative strength; USD/INR around the reported 92.79 close; Brent around $91.70/bbl; US PCE release on 23-Dec; and updated FPI/DII cash disclosures. A support break is more credible when accompanied by expanding declines and higher turnover. India VIX is an options-implied estimate of expected 30-day volatility, not a forecast of direction. A basis point is 0.01 percentage point. Bond yields and prices move inversely. Index-point contribution depends on constituent weight and price move; a stock's percentage return alone cannot establish its index contribution.",
+      "body": "Watch: Nifty 25,450–25,500 support and 26,000 resistance; breadth at the close; bank/financial relative strength; USD/INR around the reported 92.79 close; Brent: await a matched, timestamped ICE settlement; no value is asserted within this report cutoff; US PCE release on 23-Dec; and updated FPI/DII cash disclosures. A support break is more credible when accompanied by expanding declines and higher turnover. India VIX is an options-implied estimate of expected 30-day volatility, not a forecast of direction. A basis point is 0.01 percentage point. Bond yields and prices move inversely. Index-point contribution depends on constituent weight and price move; a stock's percentage return alone cannot establish its index contribution.",
       "sourceIds": [
         "reuters-india-close",
         "reuters-rupee",
@@ -610,6 +610,10 @@
     {
       "at": "2026-12-22T19:21:20.425+05:30",
       "note": "Removed the non-comparable USD/INR baseline sourced from a different provider/fixing convention and omitted the derived daily delta. Retained the Reuters-reported 22-Dec spot observation and original data cutoff."
+    },
+    {
+      "at": "2026-12-25T19:36:27.871+05:30",
+      "note": "Removed the Brent value from the 22 Dec report because the Reuters article's observation timestamp (15:16 UTC / 20:46 IST) falls after the report's 18:02 IST data cutoff and after the original generation time; the stored access time could not reconcile that chronology. The post-cutoff quote is excluded, no earlier matched settlement is asserted, and the original asOf is preserved."
     }
   ]
 }
