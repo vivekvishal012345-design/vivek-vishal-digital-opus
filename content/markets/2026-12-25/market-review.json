@@ -3,7 +3,7 @@
   "date": "2026-12-25",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-25T17:58:42+05:30",
-  "generatedAt": "2026-12-25T17:58:42+05:30",
+  "generatedAt": "2026-12-25T19:18:48.682+05:30",
   "provisional": true,
   "session": {
     "status": "closed",
@@ -11,7 +11,7 @@
     "calendarSourceId": "nse",
     "checkedAt": "2026-12-25T17:58:42+05:30"
   },
-  "conclusion": "No Indian cash or commodity session took place on Friday 25 December 2026. This is therefore a holiday edition anchored to the 24 December Indian close and separately timestamped global observations available on 25 December. The prior Indian session ended with Nifty 50 at 25,280.40 (-245.60 points, -0.96%) and Sensex at 82,179.20 (-786.13 points, -0.95%); these are last-session values, not today's prices. Holiday-thinned Asian trading was mixed/weak, while AP reported Brent at USD 88.22/barrel and the US 10-year Treasury yield near 5.03%; both are provisional global observations, not synchronized closes. Risk remains elevated because sticky US inflation, higher expected Fed rates, energy volatility and rupee weakness can pressure Indian multiples and imported inflation. Next Indian session: 28 December 2026.",
+  "conclusion": "No Indian cash or commodity session took place on Friday 25 December 2026. This holiday edition is anchored to the 24 December Indian close and the latest dated global benchmarks available before the Christmas market closures. The prior Indian session ended with Nifty 50 at 25,280.40 (-245.60 points, -0.96%) and Sensex at 82,179.20 (-786.13 points, -0.95%); these are last-session values, not 25 December prices. Reuters reports Brent settled at USD 90.80/barrel on 24 December, while the US Treasury's official 24 December 10-year par curve was 5.04%; both are last-available dated observations, not live Christmas quotes. AP's USD 88.22 Brent figure could not be matched to the same front-month contract/settlement, and its 5.03% Treasury figure referred to late 23 December; neither is used as the latest metric. A USD/JPY early-Friday snapshot lacks an exact timestamp and is omitted from numeric metrics. Risk remains elevated because energy volatility, global yields and rupee weakness can pressure Indian multiples and imported inflation. Next Indian session: 28 December 2026.",
   "metrics": [
     {
       "label": "Nifty 50 last Indian-session close",
@@ -82,11 +82,11 @@
       "unit": "USD/barrel",
       "baseline": null,
       "baselineAt": null,
-      "latest": 88.22,
-      "status": "provisional",
-      "sourceId": "ap",
-      "capturedAt": "2026-12-25T17:58:42+05:30",
-      "note": "AP reported Brent at USD 88.22/barrel in its 25 Dec holiday-market dispatch; precise exchange settlement and observation timestamp are not stated. No comparable prior settlement verified. INR equivalent unavailable because no contemporaneous matched FX reference was verified; do not treat as Indian crude benchmark."
+      "latest": 90.8,
+      "status": "stale",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-25T00:58:00+05:30",
+      "note": "Last available Brent settlement for Thu 24 Dec: Reuters reports USD 90.80/barrel. ICE contract specification sets the daily settlement window at 19:28 London time (19:28 GMT = 00:58 IST on 25 Dec). ICE's page showed the Feb27 contract at USD 90.590 at 18:58 GMT, an earlier pre-settlement indication, not the settlement; this is the fallback timing check, not a conflicting close. AP's USD 88.22 cannot be matched to the same front-month contract/settlement and is not used. No matched prior settlement independently retrieved; baseline remains null and no delta is asserted. INR equivalent unavailable without a verified contemporaneous USD/INR reference; this is not an Indian tradable crude benchmark."
     },
     {
       "label": "US Treasury 10-year yield",
@@ -94,11 +94,11 @@
       "unit": "%",
       "baseline": null,
       "baselineAt": null,
-      "latest": 5.03,
-      "status": "provisional",
-      "sourceId": "ap",
-      "capturedAt": "2026-12-25T17:58:42+05:30",
-      "note": "AP described the 10-year yield as steady at 5.03% in its 25 Dec report; exact source observation time and matched prior close unavailable. No delta asserted."
+      "latest": 5.04,
+      "status": "stale",
+      "sourceId": "treasury",
+      "capturedAt": "2026-12-25T02:00:00+05:30",
+      "note": "Last available official US Treasury daily par yield curve for 24 Dec: 5.04%. Treasury methodology says curve inputs are indicative bid-side quotations obtained at or near 15:30 ET (20:30 GMT; 02:00 IST on 25 Dec). FRED DGS10 fallback was checked but its latest returned observation was 22 Dec at 5.02%, so it was stale for the 24 Dec observation and not used to override Treasury. AP's 5.03% explicitly refers to late Wednesday (23 Dec), not the 24 Dec curve. No comparable baseline/delta is asserted."
     },
     {
       "label": "US Dollar Index",
@@ -118,11 +118,11 @@
       "unit": "JPY per USD",
       "baseline": null,
       "baselineAt": null,
-      "latest": 161.82,
-      "status": "provisional",
+      "latest": null,
+      "status": "unavailable",
       "sourceId": "ap",
       "capturedAt": "2026-12-25T17:58:42+05:30",
-      "note": "AP reported the dollar near JPY 161.82 in thin 25 Dec trading. Exact quote time and prior matched baseline not supplied; no delta asserted."
+      "note": "AP described the dollar as near JPY 161.82 early Friday, but did not provide an exact observation timestamp. Because a defensible metric capturedAt cannot be assigned, the numerical value is withheld from the indicator table; the source remains documented."
     },
     {
       "label": "India VIX",
@@ -278,9 +278,14 @@
       "topic": "cross-assets",
       "status": "provisional",
       "asOf": "2026-12-25T17:58:42+05:30",
-      "title": "Global cross-asset observations on Christmas Day",
-      "body": "AP reported Brent crude at USD 88.22/barrel and the US 10-year Treasury yield steady around 5.03% in its 25 December dispatch; it also reported USD/JPY near 161.82. These are provisional holiday-market observations with no exact synchronized quote timestamps or matched prior baselines in the article. INR equivalent for Brent is unavailable without a verified contemporaneous USD/INR rate; no ₹/litre approximation is presented. Gold, silver, natural gas, industrial metals, India G-sec curve, banking-system liquidity and credit spreads are unavailable on a matched basis.",
+      "title": "Latest dated global observations — 24 December; limited FX on 25 December",
+      "body": "The latest defensible dated global benchmarks available for this holiday edition are the 24 Dec Brent settlement and the 24 Dec US Treasury daily par curve; US and European cash markets were closed on 25 Dec. Reuters reports Brent settled at USD 90.80/barrel on 24 Dec. ICE's Feb27 contract indication was USD 90.590 at 18:58 GMT, before the 19:28 GMT settlement window; this timing check is not a settlement substitute. AP's USD 88.22 cannot be matched to the same front-month contract/settlement and is not used. The US Treasury official 24 Dec 10-year par yield was 5.04%; AP's 5.03% refers to late Wednesday (23 Dec), while FRED's latest returned DGS10 observation was 5.02% on 22 Dec. AP also described USD/JPY near 161.82 early Friday but supplied no exact timestamp, so no numeric FX metric is retained. Brent INR equivalent is unavailable without a verified contemporaneous USD/INR reference. Gold, silver, natural gas, industrial metals, India G-sec curve, banking-system liquidity and credit spreads remain unavailable on a matched basis.",
       "sourceIds": [
+        "reuters",
+        "ice",
+        "ice-spec",
+        "treasury",
+        "fred",
         "ap"
       ]
     },
@@ -314,9 +319,11 @@
       "status": "provisional",
       "asOf": "2026-12-25T17:58:42+05:30",
       "title": "Energy and commodity transmission",
-      "body": "AP reported Brent at USD 88.22/barrel on 25 December; no precise settlement time or prior matched settlement was provided. INR equivalent unavailable because no contemporaneous verified FX reference was captured. No reliable matched observation was retrieved for Henry Hub natural gas, LBMA/MCX gold or silver, or industrial metals. Commodity exchange trading in India was closed for Christmas.",
+      "body": "Reuters reports Brent futures settled at USD 90.80/barrel on Thursday 24 December. ICE's Feb27 contract indication at 18:58 GMT was USD 90.590 before the 19:28 GMT daily settlement window; it is a timestamped fallback check, not the settlement itself. AP's USD 88.22 cannot be reconciled to the same front-month contract/settlement and is excluded. This is the last available 24 Dec observation, not a 25 Dec trade. No comparable prior settlement is asserted. INR equivalent unavailable because no contemporaneous verified USD/INR reference was captured. No reliable matched observation was retrieved for Henry Hub natural gas, LBMA/MCX gold or silver, or industrial metals. Commodity exchange trading in India was closed for Christmas.",
       "sourceIds": [
-        "ap",
+        "reuters",
+        "ice",
+        "ice-spec",
         "nse"
       ]
     },
@@ -338,8 +345,10 @@
       "status": "provisional",
       "asOf": "2026-12-25T17:58:42+05:30",
       "title": "US rates and policy expectations",
-      "body": "AP described the US 10-year Treasury yield as steady around 5.03% on 25 December; the US market was closed for Christmas. A 24 December report described the 10-year yield near 5.04% intraday and market pricing of an 85% probability of a 25-bp January Fed hike. Those are different time-stamped observations and should not be blended into a synthetic daily change. Market-implied probabilities are not Fed commitments.",
+      "body": "The US Treasury official daily par yield curve for 24 December records the 10-year par yield at 5.04%. Treasury methodology states the curve is derived from indicative bid-side quotations obtained at or near 15:30 ET (20:30 GMT; 02:00 IST on 25 Dec). FRED DGS10 was checked as the independent fallback, but its latest returned observation was 5.02% for 22 December; it was stale for 24 December and was not substituted. AP's 5.03% observation is explicitly described as the level late Wednesday (23 Dec), not 24 Dec. Friday 25 Dec was a US market holiday; 5.04% is therefore the last available official daily observation, not a live Christmas quote. No intraday delta is asserted. Market-implied probabilities are not Fed commitments.",
       "sourceIds": [
+        "treasury",
+        "fred",
         "ap",
         "marketwatch",
         "fed"
@@ -506,6 +515,30 @@
       "name": "Reuters — HDFC Bank Q2 FY27 results and management transition",
       "url": "https://www.reuters.com/world/india/indias-hdfc-bank-quarterly-profit-rises-47-narrowly-misses-estimates-treasury-2026-10-17/",
       "accessedAt": "2026-12-25T17:58:42+05:30"
+    },
+    {
+      "id": "ice",
+      "name": "ICE Futures Europe — Brent contract observations, 24 Dec 2026",
+      "url": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=6018423",
+      "accessedAt": "2026-12-25T19:18:48.682+05:30"
+    },
+    {
+      "id": "ice-spec",
+      "name": "ICE Futures Europe — Brent daily settlement window and contract specification",
+      "url": "https://www.ice.com/products/219/Brent-Crude-FuturesProduct",
+      "accessedAt": "2026-12-25T19:18:48.682+05:30"
+    },
+    {
+      "id": "treasury",
+      "name": "US Department of the Treasury — Daily Treasury Par Yield Curve Rates, 24 Dec 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=28&type=daily_treasury_yield_curve",
+      "accessedAt": "2026-12-25T19:18:48.682+05:30"
+    },
+    {
+      "id": "fred",
+      "name": "Federal Reserve Bank of St. Louis FRED — DGS10 fallback series",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "accessedAt": "2026-12-25T19:18:48.682+05:30"
     }
   ],
   "scenarios": [
@@ -600,5 +633,10 @@
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-25T19:18:47.182+05:30",
+      "note": "Corrected 25 Dec holiday-edition global indicator dating and comparability: Brent is now the 24 Dec Reuters settlement with ICE contract/time context; US 10Y uses the 24 Dec official Treasury par curve (5.04%), with FRED lag and AP's 23 Dec snapshot documented; the untimestamped AP USD/JPY number is withheld from the metric. Original data cutoff preserved."
+    }
+  ]
 }
