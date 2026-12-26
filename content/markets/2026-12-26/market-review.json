@@ -3,7 +3,7 @@
   "date": "2026-12-26",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-26T18:03:21+05:30",
-  "generatedAt": "2026-12-26T18:06:07+05:30",
+  "generatedAt": "2026-12-26T18:06:45+05:30",
   "provisional": true,
   "session": {
     "status": "closed",
@@ -302,7 +302,7 @@
       "status": "stale",
       "asOf": "2026-12-24T15:30:00+05:30",
       "title": "Equity volatility",
-      "body": "The prior-session India VIX observation was 12.66 versus 13.07 on 23 December, but remained provisional because direct NSE EOD confirmation was not retrieved and other providers reported lower values. Economic Times' 26 December commentary also reports India VIX at 12.66, down 5.45%; this corroborates the selected level but not a new 26 December trade. No weekend Indian VIX observation exists.",
+      "body": "The prior-session India VIX observation was 12.66 versus 13.07 on 23 December, a matched-close decline of 0.41 points (-3.14%). Direct NSE EOD confirmation was not retrieved and other providers reported lower values, so the selected level remains provisional. Economic Times' 26 December commentary also reported a level of 12.66 but quoted a different percentage comparison; that percentage is not used because its baseline/methodology was not matched. No Saturday Indian VIX observation exists.",
       "sourceIds": [
         "prior-review",
         "et-week"
@@ -554,6 +554,10 @@
     {
       "at": "2026-12-26T18:06:07+05:30",
       "note": "Post-publication correction: set generatedAt to the actual correction-generation time while preserving the original asOf and market date; disclosed a newly surfaced conflicting secondary Sensex dashboard value (82,141.19, -824.14) against the Reuters/India Today selected close (82,179.20, -786.13), added that source and retained the selected value pending direct BSE EOD confirmation. All prior market observations and source timestamps remain unchanged."
+    },
+    {
+      "at": "2026-12-26T18:06:45+05:30",
+      "note": "Clarified India VIX comparability: retained the independently observed 12.66 versus 13.07 matched close comparison (-0.41 points, -3.14%) from the prior report, but removed a separate 5.45% move reported by Economic Times because its comparison baseline/methodology was not matched. The 12.66 level remains provisional; original asOf and prior revision history are preserved."
     }
   ]
 }
