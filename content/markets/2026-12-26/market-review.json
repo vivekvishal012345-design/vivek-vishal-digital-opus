@@ -3,7 +3,7 @@
   "date": "2026-12-26",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-26T18:03:21+05:30",
-  "generatedAt": "2026-12-26T18:04:02+05:30",
+  "generatedAt": "2026-12-26T18:06:07+05:30",
   "provisional": true,
   "session": {
     "status": "closed",
@@ -34,10 +34,10 @@
       "baselineLabel": "23 Dec 2026 close",
       "baselineAt": "2026-12-23T15:30:00+05:30",
       "latest": 82179.2,
-      "status": "stale",
+      "status": "provisional",
       "sourceId": "prior-review",
       "capturedAt": "2026-12-24T15:30:00+05:30",
-      "note": "24 Dec last close; -786.13 points (-0.95%) versus 23 Dec. BSE direct historical endpoint was not retrieved in the previous audit; multiple secondary histories agreed. Not a 26 Dec observation."
+      "note": "Reuters and India Today report the 24 Dec Sensex close at 82,179.20 versus 82,965.33 on 23 Dec (-786.13 points, -0.95%). A newly checked DealPlexus secondary dashboard reports 82,141.19 (-824.14 points, -0.99%), conflicting with the selected value. BSE's direct official historical close was not retrieved in this run; retain 82,179.20 provisionally pending BSE confirmation. Last available, not a 26 Dec observation."
     },
     {
       "label": "Bank Nifty last Indian-session close",
@@ -186,7 +186,8 @@
       "sourceIds": [
         "prior-review",
         "reuters",
-        "india-today"
+        "india-today",
+        "dealplexus"
       ]
     },
     {
@@ -494,6 +495,12 @@
       "name": "US Department of the Treasury — Daily Treasury Par Yield Curve Rates",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_m=&page=28&type=daily_treasury_yield_curve",
       "accessedAt": "2026-12-26T18:04:02+05:30"
+    },
+    {
+      "id": "dealplexus",
+      "name": "DealPlexus — secondary global market dashboard, 26 December 2026 (conflicting Sensex observation)",
+      "url": "https://dealplexuscom-production-2727.up.railway.app/markets",
+      "accessedAt": "2026-12-26T18:06:07+05:30"
     }
   ],
   "scenarios": [
@@ -543,5 +550,10 @@
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-26T18:06:07+05:30",
+      "note": "Post-publication correction: set generatedAt to the actual correction-generation time while preserving the original asOf and market date; disclosed a newly surfaced conflicting secondary Sensex dashboard value (82,141.19, -824.14) against the Reuters/India Today selected close (82,179.20, -786.13), added that source and retained the selected value pending direct BSE EOD confirmation. All prior market observations and source timestamps remain unchanged."
+    }
+  ]
 }
