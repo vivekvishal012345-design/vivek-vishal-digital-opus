@@ -3,7 +3,7 @@
   "date": "2026-12-27",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-27T18:05:29+05:30",
-  "generatedAt": "2026-12-27T18:08:10+05:30",
+  "generatedAt": "2026-12-27T19:20:07+05:30",
   "provisional": true,
   "session": {
     "status": "closed",
@@ -351,7 +351,7 @@
       "status": "stale",
       "asOf": "2026-12-25T01:00:00+05:30",
       "title": "Energy, metals and commodity inputs",
-      "body": "Reuters reports Brent February 2027 settlement at USD 90.80/barrel on 24 Dec; no matched prior settlement baseline is used. At FBIL 92.8311 INR/USD, the mechanical ₹/litre conversion is about ₹53.02 using 158.987 litres per barrel, excluding refining, freight, taxes, quality differentials and timing basis. A Reuters-sourced weekend story notes geopolitical risk premium eased after comments on Iran; the report's March 2027 USD 88.22/barrel (mathematical reference ≈₹51.51/litre using FBIL USD/INR 92.8311 dated 24 Dec and 1 barrel=158.987 litres; not an Indian tradable benchmark or landed/retail price) (mathematical reference ≈₹51.51/litre using FBIL USD/INR 92.8311 dated 24 Dec and 1 barrel=158.987 litres; not an Indian tradable benchmark or landed/retail price) is a different contract and not a comparable February settlement. Gold, silver, Henry Hub gas and industrial metal benchmark changes are unavailable.",
+      "body": "Reuters reports Brent February 2027 settlement at USD 90.80/barrel on 24 Dec; no matched prior settlement baseline is used. At FBIL 92.8311 INR/USD, the mechanical ₹/litre conversion is about ₹53.02 using 158.987 litres per barrel, excluding refining, freight, taxes, quality differentials and timing basis. A Reuters-sourced weekend story notes geopolitical risk premium eased after comments on Iran; the report's March 2027 USD 88.22/barrel (mathematical reference ≈₹51.51/litre using FBIL USD/INR 92.8311 dated 24 Dec and 1 barrel=158.987 litres; not an Indian tradable benchmark or landed/retail price) is a different contract and not a comparable February settlement. Gold, silver, Henry Hub gas and industrial metal benchmark changes are unavailable.",
       "sourceIds": [
         "reuters",
         "business-recorder",
@@ -632,6 +632,10 @@
     {
       "at": "2026-12-27T18:08:10+05:30",
       "note": "Post-publication unit-display correction: added the explicitly labelled mathematical INR/litre reference for the separate March 2027 Brent quote wherever its USD price was mentioned, using the same 24 Dec FBIL USD/INR fixing and 158.987 litres/barrel. Contract distinction and original asOf are preserved."
+    },
+    {
+      "at": "2026-12-27T19:20:07+05:30",
+      "note": "Post-publication text correction: removed one duplicated copy of the March 2027 Brent mathematical INR/litre reference in the commodities FACT narrative. Original market data, source attribution, asOf cutoff and prior revision history are preserved."
     }
   ]
 }
