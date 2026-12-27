@@ -1,0 +1,628 @@
+{
+  "type": "market-review",
+  "date": "2026-12-27",
+  "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
+  "asOf": "2026-12-27T18:05:29+05:30",
+  "generatedAt": "2026-12-27T18:07:00+05:30",
+  "provisional": true,
+  "session": {
+    "status": "closed",
+    "note": "Sunday 27 December 2026 is a genuine weekend no-session day. Friday 25 December was the Christmas trading holiday. No Indian-session prices are presented as 27 December observations. The latest Indian cash session was Thursday 24 December 2026; the next scheduled session is Monday 28 December 2026. All domestic index/flow observations below retain their true 24 December or earlier dates.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-27T18:05:29+05:30"
+  },
+  "conclusion": "The Market Review — weekend edition, market data date 2026-12-27. There was no Indian cash or derivatives session on Sunday; the latest completed Indian session remains Thursday 24 December. That session ended with Nifty 50 at 25,280.40 (-245.60 points, -0.96%) and Sensex at 82,179.20 (-786.13 points, -0.95%), while 42 Nifty constituents declined and 8 advanced. The holiday-shortened week saw Nifty -1.74%, Sensex -1.76%, all 16 major sectors lower, and reported FPI net selling of ₹13,805 crore against DII net buying of ₹13,358 crore. Key external pressure points remain elevated Brent near USD 90.80/barrel, a 5.04% US Treasury 10-year par yield and a weak rupee narrative; however, the FBIL reference rate on 24 December eased slightly versus 23 December and is not the same as onshore spot. Risk is elevated but not a panic signal: India VIX's last available 12.66 reading was provisional and lower than its matched prior close. Monday 28 December brings the next Indian session and the scheduled November IIP release. The evidence supports selective, earnings-led positioning rather than treating the correction alone as proof of cheap valuations.",
+  "metrics": [
+    {
+      "label": "Nifty 50 last Indian-session close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 25526,
+      "baselineLabel": "23 Dec 2026 NSE close",
+      "baselineAt": "2026-12-23T15:30:00+05:30",
+      "latest": 25280.4,
+      "status": "stale",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "Latest completed session 24 Dec: -245.60 points (-0.96%) versus the independently reported 23 Dec close. Reuters reports the close; NSE direct EOD fallback was not retrieved in this run. Historical last-session value, not a 27 Dec quote."
+    },
+    {
+      "label": "BSE Sensex last Indian-session close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 82965.33,
+      "baselineLabel": "23 Dec 2026 BSE close",
+      "baselineAt": "2026-12-23T15:30:00+05:30",
+      "latest": 82179.2,
+      "status": "provisional",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "24 Dec close reported at 82,179.20: -786.13 points (-0.95%) versus 23 Dec. Reuters/TOI agree; the prior edition disclosed a conflicting secondary dashboard at 82,141.19 and direct BSE EOD confirmation remains outstanding. Not a 27 Dec observation."
+    },
+    {
+      "label": "Nifty Bank last Indian-session close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 62990.5,
+      "baselineLabel": "23 Dec 2026 close",
+      "baselineAt": "2026-12-23T15:30:00+05:30",
+      "latest": 62977.1,
+      "status": "provisional",
+      "sourceId": "prior-review",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "24 Dec last available close: -13.40 points (-0.02%) versus 23 Dec. Carried from the previous audited edition; direct NSE EOD confirmation and an independent fresh fallback were not retrieved in this run. Historical, not current."
+    },
+    {
+      "label": "India VIX last available close",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 13.07,
+      "baselineLabel": "23 Dec 2026 close",
+      "baselineAt": "2026-12-23T15:30:00+05:30",
+      "latest": 12.66,
+      "status": "provisional",
+      "sourceId": "prior-review",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "Matched prior-session comparison: -0.41 points (-3.14%). Direct NSE EOD value was not retrieved; provider observations conflicted in the previous audit. ET weekend commentary also mentioned 12.66 but used a different comparison. No Sunday VIX print."
+    },
+    {
+      "label": "USD/INR FBIL reference rate",
+      "scope": "historical",
+      "unit": "INR per USD",
+      "baseline": 92.9061,
+      "baselineLabel": "23 Dec 2026 FBIL reference",
+      "baselineAt": "2026-12-23T13:00:00+05:30",
+      "latest": 92.8311,
+      "status": "stale",
+      "sourceId": "rbi-fbil",
+      "capturedAt": "2026-12-24T13:00:00+05:30",
+      "note": "Official RBI rates page attributes this reference to FBIL and timestamps it 24 Dec at 1:00 PM IST. Change versus the separately recorded 23 Dec FBIL reference: -₹0.0750 per USD (-0.0807%). Quote is INR per one USD; it is not the onshore spot close."
+    },
+    {
+      "label": "USD/INR onshore spot last reported",
+      "scope": "historical",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 92.93,
+      "status": "stale",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-24T17:00:00+05:30",
+      "note": "Reuters-reported 24 Dec onshore spot close near 92.93. No matched prior spot baseline verified; no delta shown. This is distinct from the 92.8311 FBIL reference fixing. INR is already the domestic quote unit."
+    },
+    {
+      "label": "Brent February 2027 front-month settlement",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 90.8,
+      "status": "stale",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-25T01:00:00+05:30",
+      "note": "Reuters-reported 24 Dec ICE February 2027 front-month settlement. No independently observed matched prior settlement is available, so no delta is calculated. Indicative mathematical reference ≈₹53.02/litre using FBIL USD/INR 92.8311 dated 24 Dec and 1 barrel=158.987 litres; not an Indian tradable benchmark, landed cost or retail price. AP's USD 88.22 was a different March 2027 contract."
+    },
+    {
+      "label": "US Treasury 10-year par yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": 5.03,
+      "baselineLabel": "23 Dec 2026 daily par curve",
+      "baselineAt": "2026-12-24T02:00:00+05:30",
+      "latest": 5.04,
+      "status": "stale",
+      "sourceId": "us-treasury",
+      "capturedAt": "2026-12-25T01:18:00+05:30",
+      "changeBps": 1,
+      "note": "Official US Treasury daily par curve: 5.03% on 23 Dec to 5.04% on 24 Dec, +1 bp. The Treasury page states the 24 Dec table was published 24 Dec 7:48 PM UTC (25 Dec 1:18 AM IST); its daily par curve is not an intraday live quote."
+    },
+    {
+      "label": "US Dollar Index last close",
+      "scope": "global",
+      "unit": "index points",
+      "baseline": 106.37,
+      "baselineLabel": "23 Dec 2026 close",
+      "baselineAt": "2026-12-24T04:34:34+05:30",
+      "latest": 106.06,
+      "status": "stale",
+      "sourceId": "prior-review",
+      "capturedAt": "2026-12-25T04:34:34+05:30",
+      "note": "24 Dec close versus 23 Dec: -0.31 points (-0.29%), carried from the prior edition's matched secondary series. No fresh Sunday observation."
+    },
+    {
+      "label": "India 10-year government yield",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7.2706,
+      "status": "stale",
+      "sourceId": "prior-review",
+      "capturedAt": "2026-12-24T17:00:00+05:30",
+      "note": "Prior edition's Reuters-reported 24 Dec benchmark observation. The exact benchmark security and a matched previous observation were not independently revalidated in this run; no basis-point change is asserted. RBI's dated security-specific yields must not be substituted as a generic 10-year series."
+    },
+    {
+      "label": "Gold benchmark",
+      "scope": "global",
+      "unit": "USD/troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "prior-review",
+      "capturedAt": "2026-12-27T18:05:29+05:30",
+      "note": "No matched official LBMA or exchange benchmark, settlement date and prior baseline verified in this run; INR equivalent unavailable."
+    },
+    {
+      "label": "Silver benchmark",
+      "scope": "global",
+      "unit": "USD/troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "prior-review",
+      "capturedAt": "2026-12-27T18:05:29+05:30",
+      "note": "No matched official LBMA or exchange benchmark, settlement date and prior baseline verified in this run; INR equivalent unavailable."
+    },
+    {
+      "label": "Henry Hub natural gas benchmark",
+      "scope": "global",
+      "unit": "USD/MMBtu",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "prior-review",
+      "capturedAt": "2026-12-27T18:05:29+05:30",
+      "note": "No matched Henry Hub contract, settlement and comparable baseline verified; INR equivalent unavailable."
+    },
+    {
+      "label": "Corporate credit spreads",
+      "scope": "global",
+      "unit": "basis points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "prior-review",
+      "capturedAt": "2026-12-27T18:05:29+05:30",
+      "note": "No matched rating bucket, tenor, benchmark curve and observation timestamp verified for domestic or global credit spreads."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-closes",
+      "status": "stale",
+      "asOf": "2026-12-24T15:30:00+05:30",
+      "title": "Indian equity benchmarks — last completed session",
+      "body": "There was no Indian session on 27 Dec. On 24 Dec, Nifty 50 closed at 25,280.40 versus 25,526.00 on 23 Dec (-245.60 points, -0.96%). Sensex closed at 82,179.20 versus 82,965.33 (-786.13 points, -0.95%); Reuters and TOI agree, while the prior audit recorded a conflicting secondary dashboard and no direct BSE EOD retrieval. Bank Nifty's last reported 62,977.10 versus 62,990.50 (-13.40 points, -0.02%) remains provisional. Official intraday open/high/low data were not re-fetched and are not supplied.",
+      "sourceIds": [
+        "reuters",
+        "toi",
+        "prior-review",
+        "nse-calendar"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "stale",
+      "asOf": "2026-12-24T15:30:00+05:30",
+      "title": "Breadth and participation",
+      "body": "The 24 Dec recap reported 42 Nifty 50 constituents declining and 8 advancing. Reuters reported mid-cap and small-cap indices fell 2.6% and 1.3% over the holiday-shortened week respectively, while all 16 major sectors declined. Complete exchange-verified 52-week highs/lows, market-wide turnover, delivery participation and current derivatives positioning were not retrieved. Broad weakness is more informative than a single index print, but the figures remain dated 24 Dec.",
+      "sourceIds": [
+        "toi",
+        "reuters",
+        "financial-express"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "stale",
+      "asOf": "2026-12-24T15:30:00+05:30",
+      "title": "Sector rotation and participation",
+      "body": "The shortened-week sector ranking reported PSU Bank -3.63%, IT -3.40%, FMCG -3.11% and Pharma -0.69%, the relative outperformer despite a negative return. The final-session recap separately reported Nifty IT -2.38%, FMCG -2.09%, Realty -1.94% and Auto -1.63%. Weekly and daily windows are distinct and must not be conflated. Year-end thin liquidity may amplify sector moves.",
+      "sourceIds": [
+        "marketcalls",
+        "prior-review",
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "stale",
+      "asOf": "2026-12-24T15:30:00+05:30",
+      "title": "Stock returns versus index-point attribution",
+      "body": "Reuters/TOI identify broad selling in IT and consumer-linked shares; the weekly recap named Tech Mahindra, IndiGo, HCL Technologies, Tata Steel and Bharti Airtel among notable Sensex laggards. These are individual stock percentage-return descriptions; no verified constituent-weighted Nifty/Sensex point-contribution table was retrieved. Stock % returns must not be presented as index-point contributions.",
+      "sourceIds": [
+        "reuters",
+        "toi",
+        "financial-express"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "stale",
+      "asOf": "2026-12-24T18:00:00+05:30",
+      "title": "FPI/FII and DII cash flows",
+      "body": "Financial Express reports FII net selling of ₹1,855.15 crore on 24 Dec and DII net buying of ₹2,211.20 crore that day. For 21–24 Dec, reported FII net sales were ₹13,805 crore and DII net purchases ₹13,358 crore. These are exchange-derived provisional cash-market flow figures as reported by the publication, not final depository ownership data. The same report notes December net FII outflows of ₹4,665 crore and DII purchases of ₹38,164 crore. No fresh weekend flows or independently verified derivatives positioning are available.",
+      "sourceIds": [
+        "financial-express",
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "stale",
+      "asOf": "2026-12-27T18:05:29+05:30",
+      "title": "Company, earnings and corporate developments",
+      "body": "No Indian cash session occurred on 27 Dec. The weekly wrap reports six mainboard IPO debuts during the shortened week; Carlsberg India's listing performance was notably strong, but this does not substitute for a listed-company earnings review. The previous edition studied HDFC Bank. To avoid repetition and unsupported financial metrics, today's rotating deep dive is deferred until fresh filings/results and valuation inputs can be verified.",
+      "sourceIds": [
+        "financial-express",
+        "prior-review"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "company-deep-dive",
+      "status": "unavailable",
+      "asOf": "2026-12-27T18:05:29+05:30",
+      "title": "Rotating company study — deferred",
+      "body": "No new company is selected in this weekend edition. The available search did not establish a fresh primary filing, full financial statements, current market capitalisation, peer multiples and cash-flow/balance-sheet data for a defensible end-to-end study. No P/E, P/B, EV/EBITDA or fair-value scenario is fabricated. The next study should rotate away from HDFC Bank and use exchange filings, annual/quarterly reports and peer data.",
+      "sourceIds": [
+        "prior-review",
+        "financial-express"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "philosophy-fit",
+      "status": "confirmed",
+      "asOf": "2026-12-27T18:05:29+05:30",
+      "title": "Investment philosophy and decision discipline",
+      "body": "The desk's quality-at-a-sensible-price framework requires durable competitive position, competent capital allocation, resilient balance sheet, repeatable cash generation and valuation supported by normalized earnings or sustainable return on capital. A falling share price is not evidence of undervaluation. No security-level buy/sell conclusion is made from this no-session information set.",
+      "sourceIds": [
+        "prior-review"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "stale",
+      "asOf": "2026-12-24T15:30:00+05:30",
+      "title": "Historical performance — available windows and limitations",
+      "body": "Nifty 50 fell 1.74% over the four-session Christmas-shortened week, losing 448.15 points; Sensex fell 1.76%, losing 1,475.20 points. Economic Times reported Nifty approximately 3.3% lower month-to-date in its 26 Dec commentary. These are weekly and MTD figures, not trailing 3M/6M/1Y returns. The ET year-end retrospective says indices were 2.3% below end-2025 levels as of 23 Dec, not a final 2026 close. Matched 3M, 6M and 1Y closes for indices/sectors and comparable yield/spread histories were not retrieved; yield changes must be in bp, not investment-return percentages.",
+      "sourceIds": [
+        "marketcalls",
+        "financial-express",
+        "et-week",
+        "et-year"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "stale",
+      "asOf": "2026-12-25T01:18:00+05:30",
+      "title": "Cross-asset dashboard — dated observations",
+      "body": "The latest verified/usable observations are asynchronous and dated 24 Dec. Brent February 2027 front-month settled at USD 90.80/barrel (mathematical reference ≈₹53.02/litre using FBIL USD/INR 92.8311 and 158.987 litres/barrel; not Indian landed/retail price). US Treasury's official 10Y par yield was 5.04% on 24 Dec, +1 bp from 5.03% on 23 Dec. RBI's 24 Dec FBIL USD/INR reference was 92.8311 versus 92.9061 on 23 Dec; Reuters separately reported spot near 92.93, a different series. India 10Y benchmark yield 7.2706% remains carried from the prior audit without a matched baseline. Gold, silver, natural gas, credit spreads and banking-system liquidity remain unavailable on comparable verified series.",
+      "sourceIds": [
+        "reuters",
+        "us-treasury",
+        "rbi-fbil",
+        "prior-review",
+        "business-recorder"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "stale",
+      "asOf": "2026-12-24T15:30:00+05:30",
+      "title": "Equity volatility",
+      "body": "India VIX's last available close was 12.66 versus 13.07 on 23 Dec, -0.41 points (-3.14%), as carried from the prior audited edition. Direct NSE EOD verification was not retrieved and the value remains provisional. A falling implied-volatility index alongside falling equities can reflect reduced near-term option-implied uncertainty, but does not prove that downside risk has passed.",
+      "sourceIds": [
+        "prior-review",
+        "et-week"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "stale",
+      "asOf": "2026-12-24T17:00:00+05:30",
+      "title": "Currency and foreign-flow interaction",
+      "body": "Reuters-reported onshore USD/INR spot was near 92.93 at the 24 Dec close, while RBI's FBIL reference was 92.8311 at 1 PM IST. The FBIL reference fell 0.0750 rupee per dollar versus 23 Dec; that modest fixing move should not be used to contradict the separate spot-close narrative. FII cash selling over 21–24 Dec was reported at ₹13,805 crore, while DII buying partly offset it at ₹13,358 crore.",
+      "sourceIds": [
+        "reuters",
+        "rbi-fbil",
+        "financial-express"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "stale",
+      "asOf": "2026-12-25T01:00:00+05:30",
+      "title": "Energy, metals and commodity inputs",
+      "body": "Reuters reports Brent February 2027 settlement at USD 90.80/barrel on 24 Dec; no matched prior settlement baseline is used. At FBIL 92.8311 INR/USD, the mechanical ₹/litre conversion is about ₹53.02 using 158.987 litres per barrel, excluding refining, freight, taxes, quality differentials and timing basis. A Reuters-sourced weekend story notes geopolitical risk premium eased after comments on Iran; the report's March 2027 USD 88.22 quote is a different contract and not a comparable February settlement. Gold, silver, Henry Hub gas and industrial metal benchmark changes are unavailable.",
+      "sourceIds": [
+        "reuters",
+        "business-recorder",
+        "rbi-fbil"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "india-rates-liquidity",
+      "status": "stale",
+      "asOf": "2026-12-24T17:00:00+05:30",
+      "title": "Indian sovereign yields, credit and liquidity",
+      "body": "The last available India 10-year yield indication is 7.2706% from the previous audit; the exact security and a matched baseline were not revalidated, so no bp delta is stated. RBI's 24 Dec page shows selected security-specific G-sec yields, not a generic constant-maturity 10-year series. Call rates were last shown for 23 Dec in the RBI rates page. Banking-system liquidity and matched corporate credit spreads remain unavailable.",
+      "sourceIds": [
+        "prior-review",
+        "rbi-fbil"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "stale",
+      "asOf": "2026-12-25T01:18:00+05:30",
+      "title": "US Treasury curve and central-bank policy",
+      "body": "The official US Treasury 24 Dec daily par curve shows 10Y 5.04%, 2Y 4.85% and 3M 4.46%; 10Y rose 1 bp from 5.03% on 23 Dec. Treasury's publication timestamp was 24 Dec 7:48 PM UTC (25 Dec 1:18 AM IST). This is a daily par curve, not a live Sunday yield. RBI's listed policy repo rate remains 6.00% on its 24 Dec rates page. Market-implied Fed hike probabilities are not Fed guidance; the precise next policy path remains uncertain.",
+      "sourceIds": [
+        "us-treasury",
+        "rbi-fbil",
+        "us-treasury-secondary"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "asOf": "2026-12-27T18:05:29+05:30",
+      "title": "Credit spreads and bank-system liquidity",
+      "body": "No matched domestic AAA/AA corporate spread series or US investment-grade/high-yield option-adjusted spread observation with consistent tenor, benchmark and timestamp was retrieved. No current banking-system liquidity figure is asserted. A sovereign yield, policy rate or VIX reading is not a substitute for a corporate spread.",
+      "sourceIds": [
+        "prior-review",
+        "rbi-fbil"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "confirmed",
+      "asOf": "2026-12-27T18:05:29+05:30",
+      "title": "Transmission into Indian equities, sectors and banks",
+      "body": "Higher oil can raise India's import bill, dollar demand and imported inflation, pressuring the current account, rupee and margins of fuel-intensive businesses; upstream producers may benefit while downstream users may face input-cost pressure. Currency depreciation increases imported costs but can improve INR translation for exporters, depending on hedging and imported inputs. Higher US yields can lift global discount rates and reduce relative emerging-market appeal, potentially amplifying FPI outflows. Higher domestic G-sec yields can raise corporate borrowing costs and the opportunity cost of equities; bank NIM effects depend on deposit repricing, asset repricing and liquidity. These links are conditional and lagged, and can be offset by taxes, administered prices, hedges, fiscal measures, RBI liquidity and pricing power.",
+      "sourceIds": [
+        "reuters",
+        "financial-express",
+        "us-treasury",
+        "rbi-fbil"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "yield-vs-price",
+      "status": "confirmed",
+      "asOf": "2026-12-27T18:05:29+05:30",
+      "title": "Bond price versus yield — essential distinction",
+      "body": "For an existing fixed-coupon bond, a rise in market yield generally means its price falls; a fall in yield generally means its price rises. Duration measures approximate sensitivity. A corporate bond's yield can rise because the sovereign curve rises, because its credit spread widens, or both. A yield level is not a bond-price return, and changes in different maturities or securities cannot be combined into one series.",
+      "sourceIds": [
+        "us-treasury",
+        "rbi-fbil"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "macro-calendar",
+      "status": "confirmed",
+      "asOf": "2026-12-27T18:05:29+05:30",
+      "title": "Macro, policy and event calendar",
+      "body": "Monday 28 Dec: NSE/BSE trading is scheduled to resume; MoSPI's October IIP press release explicitly schedules November 2026 IIP for 28 Dec, but the exact release time was not established. Tuesday 29 Dec: monthly derivatives expiry is listed in weekend market coverage; verify the exchange contract calendar before relying on it. Monitor US Treasury yields, oil, Japan inflation, FPI/DII flows, domestic loan growth and auto sales. RBI/Fed policy dates should be rechecked against their official calendars before publication of a precise event time.",
+      "sourceIds": [
+        "nse-calendar",
+        "mospi",
+        "toi-outlook",
+        "financial-express"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "valuation-regime",
+      "status": "estimate",
+      "asOf": "2026-12-27T18:05:29+05:30",
+      "title": "Valuation and market regime",
+      "body": "The market correction and broad weekly selling do not establish that the index or all constituents are cheap. Verified current forward P/E, earnings yield, index-level valuation history and constituent dispersion were not retrieved. Use normalized earnings, return on capital, balance-sheet quality and sector-specific multiples; index multiples can conceal expensive pockets and genuine single-stock opportunities.",
+      "sourceIds": [
+        "reuters",
+        "et-year",
+        "prior-review"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "scenarios-risk-map",
+      "status": "estimate",
+      "asOf": "2026-12-27T18:05:29+05:30",
+      "title": "3-, 6- and 12-month conditional scenarios",
+      "body": "3M base: volatile consolidation as oil, US yields and earnings revisions are tested; bull: energy risk premium eases and breadth improves; bear: renewed oil shock, currency pressure and persistent Fed tightening deepen valuation compression. 6M base: selective earnings growth offsets funding costs; bull: domestic capex and consumption broaden profit growth; bear: imported inflation and credit costs compress margins. 12M base: returns become more earnings-led; bull: productivity and investment support upgrades; bear: geopolitical energy disruption and high global rates produce a deeper reset. Confidence is low; these are judgmental scenarios, not point forecasts.",
+      "sourceIds": [
+        "reuters",
+        "et-week",
+        "et-year",
+        "us-treasury"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "next-session-watchlist",
+      "status": "confirmed",
+      "asOf": "2026-12-27T18:05:29+05:30",
+      "title": "Next session watchlist — Monday 28 December",
+      "body": "Track the 24 Dec Nifty close 25,280.40 and the 25,200/24,950 support reference zones and 25,500/25,750 resistance zones cited in weekend technical commentary; these are analyst zones, not guaranteed levels. Verify the first exchange open and intraday range from NSE/BSE rather than using a media 09:15 snapshot. Watch advances/declines, Bank Nifty confirmation, IT/PSU-bank breadth, USD/INR spot versus FBIL fixing, Brent February contract, India 10Y matched-security yield, fresh FPI/DII provisional flows and the November IIP release.",
+      "sourceIds": [
+        "et-week",
+        "toi-outlook",
+        "nse-calendar",
+        "mospi"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "learning-notes",
+      "status": "confirmed",
+      "asOf": "2026-12-27T18:05:29+05:30",
+      "title": "Learning notes",
+      "body": "A basis point is 0.01 percentage point; 25 bp equals 0.25 percentage point. India VIX is option-implied volatility, not a directional forecast. Provisional exchange FII/DII cash-flow data can be revised and are not the same as final depository ownership flows. Always match commodity delivery month, benchmark, units and settlement time before calculating a change. For FX, FBIL reference fixing and onshore spot are different observations.",
+      "sourceIds": [
+        "rbi-fbil",
+        "us-treasury",
+        "financial-express",
+        "reuters"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE — Capital Market Trading Holiday Circular / 2026 calendar",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR71775.pdf",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters — Indian shares post worst week in two months, 24 December 2026; Brent and currency context",
+      "url": "https://www.reuters.com/world/india/indian-shares-may-open-lower-us-inflation-data-reinforces-fed-rate-hike-bets-2026-12-24/",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "toi",
+      "name": "Times of India — NSE/BSE Christmas closure and 24 December benchmark/breadth recap, 25 December 2026",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-today-check-if-nse-bse-are-open-or-shut-for-christmas-december-25/articleshow/137031123.cms",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "prior-review",
+      "name": "Vivek Vishal | Markets Desk — The Market Review, 26 December 2026 (prior audited observations)",
+      "url": "https://github.com/vivekvishal012345-design/vivek-vishal-digital-opus/blob/main/content/markets/2026-12-26/market-review.json",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "financial-express",
+      "name": "Financial Express — FII selling and DII buying before Christmas; weekly market review, 26 December 2026",
+      "url": "https://www.financialexpress.com/market/fiis-offload-rs-13805-crore-ahead-of-christmas-break-diis-step-up-buying-4418911/",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "marketcalls",
+      "name": "MarketCalls — Weekly Roundup 26 December 2026, sector performance and weekly index returns",
+      "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-26-december-2026.html",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "et-week",
+      "name": "Economic Times — Dalal Street week ahead, 26 December 2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "et-year",
+      "name": "Economic Times — Flat market, wild year: lessons from 2026, 27 December 2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "rbi-fbil",
+      "name": "Reserve Bank of India — Current Rates, FBIL USD/INR reference and dated G-sec rates (24 December 2026)",
+      "url": "https://rbi.org.in/home.aspx/scripts/Scripts/Scripts/Scripts/Includes1/Includes1/scripts/scripts/scripts/Scripts/Scripts/scripts/Scripts/scripts/scripts/Scripts/scripts/scripts/Scripts/Scripts/Scripts/scripts/OccasionalPublications.aspx?head=RBI%27s+Functions+and+Working",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "us-treasury",
+      "name": "US Department of the Treasury — Daily Treasury Par Yield Curve Rates, 24 December 2026",
+      "url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "us-treasury-secondary",
+      "name": "Independent Treasury curve cross-check — 24 December 2026 par yields",
+      "url": "https://fedratecalc.com/treasury-yields/",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "business-recorder",
+      "name": "Business Recorder / Reuters — Oil prices steady as Iran fears ease, 27 December 2026",
+      "url": "https://www.brecorder.com/news/amp/40455439",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "mospi",
+      "name": "MoSPI — October 2026 IIP press release; November 2026 IIP scheduled for 28 December",
+      "url": "https://mospi.gov.in/uploads/latestreleasesfiles/1796035229328-IIP%20Press%20Release%20October%202026.pdf",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    },
+    {
+      "id": "toi-outlook",
+      "name": "Times of India — Final trading week of 2026 market outlook, 27 December 2026",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-crude-oil-fii-flows-iip-data-among-key-cues-for-nse-bse-in-final-week-of-2026/articleshow/137077891.cms",
+      "accessedAt": "2026-12-27T18:05:29+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Indian equities, currency, oil and global rates",
+      "status": "estimate",
+      "outlook": "Base: volatile consolidation as oil, US yields and earnings revisions are tested. Bull: geopolitical premium in energy eases, dollar stabilizes and market breadth improves. Bear: renewed oil shock, rupee pressure and persistent Fed tightening extend valuation compression.",
+      "confidence": "low",
+      "alternative": "Domestic flows and resilient earnings could offset external pressure; holiday-thin observations may exaggerate short-term moves.",
+      "confirmation": "Several sessions of improving advances/declines, stable spot USD/INR, lower matched Brent settlements and easing US yields.",
+      "invalidation": "Fresh sustained index lows, another crude spike, worsening currency stress or broad earnings downgrades.",
+      "sourceIds": [
+        "reuters",
+        "et-week",
+        "us-treasury"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian earnings, domestic rates and institutional flows",
+      "status": "estimate",
+      "outlook": "Base: selective earnings growth offsets higher funding costs. Bull: capex and consumption broaden profit growth and DII support remains steady. Bear: imported inflation, tighter global financial conditions and credit costs compress margins and multiples.",
+      "confidence": "low",
+      "alternative": "RBI liquidity, fiscal measures, hedging and company pricing power could soften external shocks.",
+      "confirmation": "Broadening earnings upgrades, stable deposit/credit conditions, lower input-cost pressure and sustained breadth improvement.",
+      "invalidation": "Persistent currency stress, widening matched corporate spreads, deteriorating bank asset quality or falling earnings estimates.",
+      "sourceIds": [
+        "financial-express",
+        "reuters",
+        "mospi"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equities and global macro regime",
+      "status": "estimate",
+      "outlook": "Base: equity returns become more earnings-led and stock-selective. Bull: productivity, investment and domestic demand support profit upgrades. Bear: prolonged high global rates and geopolitical energy disruption trigger a deeper valuation reset.",
+      "confidence": "low",
+      "alternative": "A weaker dollar, faster global disinflation or lower oil could restore emerging-market flows earlier than expected.",
+      "confirmation": "Earnings delivery, improving return on capital, contained imported inflation and sustained domestic investment.",
+      "invalidation": "Broad earnings contraction, persistent inflation, worsening external financing pressure or a material credit-spread shock.",
+      "sourceIds": [
+        "et-year",
+        "reuters",
+        "us-treasury"
+      ]
+    }
+  ],
+  "revisions": []
+}
