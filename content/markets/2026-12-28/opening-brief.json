@@ -1,0 +1,364 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-28",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-28T09:49:00+05:30",
+  "generatedAt": "2026-12-28T09:49:00+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Regular NSE/BSE cash-equity session. Latest defensible index observations located by the report cutoff are timestamped 09:20 IST; exact official opening prints and several later quotes were unavailable. Trading occurred today; this is not a no-session date.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-28T09:44:00+05:30"
+  },
+  "conclusion": "Indian equities opened lower after the Christmas break. Reuters' 09:20 IST snapshot showed Nifty 50 down 0.34% and Sensex down 0.30%; lenders were a key drag after cybersecurity incidents at Bank of India and Axis Bank. Fifteen of sixteen major sectors were in the red. Official opening prints, a reliable Bank Nifty intraday quote and Nifty constituent point attribution were not verified. The 09:20 readings are provisional observations, not official opens.",
+  "metrics": [
+    {
+      "label": "Nifty 50 latest located observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25280.4,
+      "baselineLabel": "24 Dec 2026 previous close",
+      "baselineAt": "2026-12-24T15:30:00+05:30",
+      "latest": 25188.55,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-28T09:20:00+05:30",
+      "note": "Reuters reported 25,188.55 at 09:20 IST, down 0.34%. Versus the independently reported 24 Dec close, calculated change is -91.85 points (-0.36%); slight discrepancy reflects rounding/timing. Official open and a later 09:45 quote not verified."
+    },
+    {
+      "label": "Nifty 50 official open",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse-calendar",
+      "capturedAt": "2026-12-28T09:49:00+05:30",
+      "note": "Exact official opening print not verified; media snapshot not substituted."
+    },
+    {
+      "label": "Sensex latest located observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 82179.2,
+      "baselineLabel": "24 Dec 2026 previous close",
+      "baselineAt": "2026-12-24T15:30:00+05:30",
+      "latest": 81924.2,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-28T09:20:00+05:30",
+      "note": "Reuters reported 81,924.20 at 09:20 IST, down 0.30%. Versus 24 Dec close, calculated change is -255.00 points (-0.31%). Official open and later quote unavailable."
+    },
+    {
+      "label": "Sensex official open",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "bse-calendar",
+      "capturedAt": "2026-12-28T09:49:00+05:30",
+      "note": "Exact BSE opening print not verified."
+    },
+    {
+      "label": "Bank Nifty latest intraday observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "et-live",
+      "capturedAt": "2026-12-28T09:49:00+05:30",
+      "note": "No reliable post-open Bank Nifty level verified; pre-open snapshots are not substituted."
+    },
+    {
+      "label": "Major sectors declining",
+      "scope": "india-session",
+      "unit": "sectors out of 16",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 15,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-28T09:20:00+05:30",
+      "note": "Reuters reported 15 of 16 major sectors in the red; this is sector breadth, not constituent advance/decline breadth."
+    },
+    {
+      "label": "Nifty 50 trailing 3-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 9.61,
+      "status": "confirmed",
+      "sourceId": "strota-returns",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "Through 24 Dec close; dividends excluded."
+    },
+    {
+      "label": "Nifty 50 trailing 6-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 5.24,
+      "status": "confirmed",
+      "sourceId": "strota-returns",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "Through 24 Dec close; dividends excluded."
+    },
+    {
+      "label": "Nifty 50 trailing 1-year price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -3.3,
+      "status": "confirmed",
+      "sourceId": "strota-returns",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "Through 24 Dec close; dividends excluded."
+    },
+    {
+      "label": "USD/INR last reported close",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 92.93,
+      "status": "stale",
+      "sourceId": "reuters-fx-bonds",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "Last reported close on 24 Dec; no verified 28 Dec spot/reference rate by cutoff. Stale, not current."
+    },
+    {
+      "label": "India 10-year government bond yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7.2706,
+      "status": "stale",
+      "sourceId": "reuters-fx-bonds",
+      "capturedAt": "2026-12-24T15:30:00+05:30",
+      "note": "Reuters-reported 24 Dec close; no fresh benchmark observation verified."
+    },
+    {
+      "label": "Brent crude",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "financial-express",
+      "capturedAt": "2026-12-28T08:12:00+05:30",
+      "note": "Secondary report described Brent near $90/bbl; exact contract and comparable settlement not verified. INR/litre equivalent unavailable."
+    },
+    {
+      "label": "US 10-year Treasury yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "financial-express",
+      "capturedAt": "2026-12-28T08:12:00+05:30",
+      "note": "No official Treasury/FRED observation matched at cutoff; secondary indication not selected."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-28T09:49:00+05:30",
+      "title": "Benchmarks opened lower; exact official prints unavailable",
+      "body": "Reuters' 09:20 IST observation put Nifty 50 at 25,188.55 (-0.34%) and Sensex at 81,924.20 (-0.30%). Against 24 Dec closes of 25,280.40 and 82,179.20, these imply -91.85 points (-0.36%) and -255.00 points (-0.31%). These are reported 09:20 observations, not official opening prints. Bank Nifty's reliable post-open level was unavailable.",
+      "sourceIds": [
+        "reuters-open",
+        "strota-returns"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "provisional",
+      "asOf": "2026-12-28T09:49:00+05:30",
+      "title": "Broad sector weakness",
+      "body": "Reuters reported 15 of 16 major sectors lower at 09:20 IST. State-owned lenders fell 1.3%; financials, banks and private banks each declined about 0.7%. Small caps fell 0.8% and mid-caps 0.5%.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "provisional",
+      "asOf": "2026-12-28T09:49:00+05:30",
+      "title": "Lenders lead reported drag; point attribution unavailable",
+      "body": "Bank of India was reported down 3.3% and Axis Bank down 1.3% at 09:20 IST after cybersecurity incidents. These are individual stock percentage moves; verified Nifty index-point contributions were unavailable.",
+      "sourceIds": [
+        "reuters-open",
+        "et-live"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-28T09:49:00+05:30",
+      "title": "Sector breadth negative; Bank Nifty quote unavailable",
+      "body": "Fifteen of sixteen major sectors were reported lower. This is sector breadth, not constituent advance/decline breadth. A dependable Bank Nifty post-open level and constituent breadth snapshot were not verified.",
+      "sourceIds": [
+        "reuters-open",
+        "et-live"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-28T09:49:00+05:30",
+      "title": "Currency and rates: last available domestic observations",
+      "body": "The rupee last closed at 92.93 per USD and the Indian 10-year government bond yield at 7.2706% on 24 Dec, per Reuters. Both are stale last-available observations, not current quotes. Brent was described as near $90/bbl, but no matched contract baseline or contemporaneous FX rate was verified; INR/litre equivalent unavailable. Gold, silver, natural gas and US Treasury yield unavailable.",
+      "sourceIds": [
+        "reuters-fx-bonds",
+        "financial-express"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2026-12-28T09:49:00+05:30",
+      "title": "Bank cybersecurity incidents and mixed global cues",
+      "body": "Reuters linked lender weakness to cybersecurity incidents reported by Bank of India and Axis Bank. Asian equities were broadly softer amid inflation and renewed US-China trade concerns; easing Middle East tensions moderated oil-supply risk. These are plausible channels, not proof of sole causation.",
+      "sourceIds": [
+        "reuters-open",
+        "financial-express",
+        "et-live"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2026-12-28T09:49:00+05:30",
+      "title": "What to watch during the session",
+      "body": "Watch whether lenders stabilise, whether weakness broadens, and whether Nifty reclaims its 24 Dec close of 25,280.40. Track the rupee, contract-specific crude prices, year-end liquidity and fresh institutional-flow disclosures. Confirm official opens and synchronized quotes before stronger intraday claims.",
+      "sourceIds": [
+        "reuters-open",
+        "reuters-fx-bonds",
+        "financial-express"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "confirmed",
+      "asOf": "2026-12-28T09:49:00+05:30",
+      "title": "Nifty trailing returns",
+      "body": "To the 24 Dec 2026 close, Nifty 50 price returns were +9.61% over 3 months, +5.24% over 6 months and -3.30% over 1 year; dividends excluded. Comparable verified Sensex and Bank Nifty returns were unavailable.",
+      "sourceIds": [
+        "strota-returns"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE 2026 trading holiday circular",
+      "url": "https://archives.nseindia.com/content/circulars/CMTR71775.pdf",
+      "accessedAt": "2026-12-28T09:44:00+05:30"
+    },
+    {
+      "id": "bse-calendar",
+      "name": "BSE holiday schedule coverage",
+      "url": "https://www.moneycontrol.com/news/business/markets/stock-market-holiday-nse-bse-to-remain-closed-on-december-25-tomorrow-for-christmas-14110751.html",
+      "accessedAt": "2026-12-28T09:44:00+05:30"
+    },
+    {
+      "id": "reuters-open",
+      "name": "Reuters — Indian shares open lower dragged by lenders",
+      "url": "https://www.reuters.com/world/india/indian-shares-likely-open-higher-steady-oil-2026-12-28/",
+      "accessedAt": "2026-12-28T09:48:00+05:30"
+    },
+    {
+      "id": "et-live",
+      "name": "ET Now — 28 December market live updates",
+      "url": "https://www.etnownews.com/markets/sensex-nifty-50-live-today-stock-market-live-updates-gift-nifty-stocks-to-watch-28-december-2026-liveblog-156731692",
+      "accessedAt": "2026-12-28T09:48:00+05:30"
+    },
+    {
+      "id": "financial-express",
+      "name": "Financial Express — 28 December market live updates",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-us-markets-nikkei-kospi-nasdaq-dow-jones-wall-street-crude-oil-rupee-stocks-in-focus-2-4420523/lite/",
+      "accessedAt": "2026-12-28T09:48:00+05:30"
+    },
+    {
+      "id": "reuters-fx-bonds",
+      "name": "Reuters — Rupee and bonds outlook",
+      "url": "https://www.reuters.com/world/india/rupee-bonds-eye-quiet-end-tumultuous-year-oil-focus-2026-12-28/",
+      "accessedAt": "2026-12-28T09:48:00+05:30"
+    },
+    {
+      "id": "strota-returns",
+      "name": "Strota — Nifty 50 historical returns",
+      "url": "https://strota.in/nifty-50",
+      "accessedAt": "2026-12-28T09:48:00+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Base case: volatile consolidation with recovery attempts if earnings hold, breadth improves and crude/INR pressures remain contained. No precise target issued.",
+      "confidence": "low",
+      "alternative": "Persistent outflows, earnings downgrades or an oil/currency shock extend the correction.",
+      "confirmation": "Improving breadth for two weeks, stabilising bank leadership and sustained move above the 24 Dec close.",
+      "invalidation": "Repeated failed rebounds, worsening breadth and sustained INR weakness alongside higher crude.",
+      "sourceIds": [
+        "reuters-open",
+        "reuters-fx-bonds",
+        "strota-returns"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Base case: earnings and domestic liquidity drive a broadening recovery if inflation and rates remain manageable.",
+      "confidence": "low",
+      "alternative": "Prolonged valuation de-rating if global rates, oil or earnings disappoint.",
+      "confirmation": "Broader earnings upgrades, stable credit conditions and participation beyond a few heavyweights.",
+      "invalidation": "Multiple quarters of earnings cuts, deteriorating credit or persistent external-balance stress.",
+      "sourceIds": [
+        "reuters-fx-bonds",
+        "strota-returns"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Nifty 50",
+      "status": "estimate",
+      "outlook": "Base case: gradual earnings-led return potential, sensitive to global flows, currency and commodity costs.",
+      "confidence": "low",
+      "alternative": "Weaker outcome if trade tensions intensify, oil rises sharply or domestic earnings growth slows.",
+      "confirmation": "Broad earnings growth, stable inflation and improving breadth over several quarters.",
+      "invalidation": "Broad earnings downgrades, sustained rupee depreciation and persistent breadth deterioration.",
+      "sourceIds": [
+        "reuters-fx-bonds",
+        "financial-express",
+        "strota-returns"
+      ]
+    }
+  ],
+  "revisions": []
+}
