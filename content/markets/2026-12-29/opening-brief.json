@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-29T09:16:00+05:30",
-  "generatedAt": "2026-12-29T19:24:07.315+05:30",
+  "generatedAt": "2026-12-29T19:27:05.325+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -110,7 +110,7 @@
       "status": "stale",
       "sourceId": "reuters-fx-bonds",
       "capturedAt": "2026-12-29T09:45:23+05:30",
-      "note": "Last reported Indian spot close: 93.4950 per USD on Monday, 28 Dec; Reuters pre-open discussion indicated 93.45–93.55. Not a 29 Dec live quote and not the RBI/FBIL reference fixing. FX reference for the conversions below only: 93.4950, 28 Dec close."
+      "note": "Last reported Indian spot close: 93.4950 per USD on Monday, 28 Dec; Reuters pre-open discussion indicated 93.45–93.55. Not a 29 Dec live quote and not the RBI/FBIL reference fixing. FX reference for the conversions below only: 93.4950, 28 Dec close. Exact source observation clock time was not published; capturedAt 09:45:23 IST is the report's retrieval time, not the market observation time."
     },
     {
       "label": "Brent crude",
@@ -170,7 +170,7 @@
       "status": "stale",
       "sourceId": "reuters-fx-bonds",
       "capturedAt": "2026-12-29T09:45:23+05:30",
-      "note": "Last available quote for the 6.94% 2036 benchmark was 7.2736% on 28 Dec; no fresh 29 Dec observation was verified. Yield is not currency-converted."
+      "note": "Last available quote for the 6.94% 2036 benchmark was 7.2736% on 28 Dec; no fresh 29 Dec observation was verified. Yield is not currency-converted. Exact source observation clock time was not published; capturedAt 09:45:23 IST is the report's retrieval time, not the market observation time."
     },
     {
       "label": "US 10-year Treasury yield",
@@ -182,7 +182,7 @@
       "status": "stale",
       "sourceId": "reuters-fx-bonds",
       "capturedAt": "2026-12-29T09:45:23+05:30",
-      "note": "HSBC daily market update dated 29 Dec reports 5.04%; exact observation timestamp and official Treasury curve print were not independently confirmed. Treat as last available/indicative, not a synchronized live quote."
+      "note": "HSBC daily market update dated 29 Dec reports 5.04%; exact observation timestamp and official Treasury curve print were not independently confirmed. Treat as last available/indicative, not a synchronized live quote. Exact source observation clock time was not published; capturedAt 09:45:23 IST is the report's retrieval time, not the market observation time."
     },
     {
       "label": "Nifty 50 trailing 3-month price return",
@@ -440,6 +440,10 @@
     {
       "at": "2026-12-29T19:24:07.315+05:30",
       "note": "Aligned capturedAt for the three unavailable official opening-print metrics to the actual documented NSE/BSE source-attempt time (19:20:53 IST). No market observation was returned, so the metrics remain unavailable; report asOf and all selected market values are unchanged."
+    },
+    {
+      "at": "2026-12-29T19:27:05.325+05:30",
+      "note": "Clarified timestamp semantics for the three last-available FX/rate metrics: their source observation clock times were not published, so the required capturedAt values represent the 09:45:23 IST retrieval time only. Actual observation dates and stale status remain explicit; no market value or asOf cutoff changed."
     }
   ]
 }
