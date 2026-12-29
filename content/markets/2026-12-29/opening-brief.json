@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-29T09:16:00+05:30",
-  "generatedAt": "2026-12-29T19:18:53.457+05:30",
+  "generatedAt": "2026-12-29T19:20:53.490+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -60,9 +60,9 @@
       "baselineAt": null,
       "latest": null,
       "status": "unavailable",
-      "sourceId": "nse-calendar",
+      "sourceId": "nse-official-marketdata",
       "capturedAt": "2026-12-29T09:45:23+05:30",
-      "note": "Not independently retrieved from the official NSE opening record; do not substitute a 09:16 media snapshot."
+      "note": "Post-publication source check at 2026-12-29T19:20:53.490+05:30: NSE official Live Equity Market / Indices Watch was opened, but a retrievable historical 29 Dec opening print was not obtained. Value remains unavailable; the Reuters 09:16 observation is not substituted."
     },
     {
       "label": "Sensex official opening print",
@@ -72,9 +72,9 @@
       "baselineAt": null,
       "latest": null,
       "status": "unavailable",
-      "sourceId": "reuters-index",
+      "sourceId": "bse-index-archive",
       "capturedAt": "2026-12-29T09:45:23+05:30",
-      "note": "Exact official BSE opening print not independently retrieved."
+      "note": "Post-publication source check at 2026-12-29T19:20:53.490+05:30: BSE official Index Archive page was attempted but was inaccessible in this run; no historical 29 Dec opening print was retrieved. Value remains unavailable."
     },
     {
       "label": "Bank Nifty official opening print",
@@ -84,9 +84,9 @@
       "baselineAt": null,
       "latest": null,
       "status": "unavailable",
-      "sourceId": "banknifty-feed",
+      "sourceId": "nse-official-marketdata",
       "capturedAt": "2026-12-29T09:45:23+05:30",
-      "note": "Exact official NSE opening print not independently retrieved."
+      "note": "Post-publication source check at 2026-12-29T19:20:53.490+05:30: NSE official Live Equity Market / Indices Watch was opened, but a retrievable historical 29 Dec Bank Nifty opening print was not obtained. Value remains unavailable; the 09:03 third-party observation is not substituted."
     },
     {
       "label": "Major-sector breadth",
@@ -238,23 +238,22 @@
       "kind": "fact",
       "topic": "sectors",
       "status": "provisional",
-      "asOf": "2026-12-29T09:17:00+05:30",
+      "asOf": "2026-12-29T09:16:00+05:30",
       "title": "Sector pulse",
-      "body": "Reuters reported 11 of 16 major sectors declining at 09:16 IST. Business Standard's 09:17 live update identified PSU Bank, Realty and IT as the weakest sector groups and Auto as the strongest. Exact sector index percentages were not independently verified.",
+      "body": "Reuters reported 11 of 16 major sectors declining at 09:16 IST. Exact sector-by-sector rankings and index percentage changes were not independently verified by the 09:16 report cutoff; no sector ranking is assigned.",
       "sourceIds": [
-        "reuters-index",
-        "business-standard"
+        "reuters-index"
       ]
     },
     {
       "kind": "fact",
       "topic": "attribution",
       "status": "unavailable",
-      "asOf": "2026-12-29T09:17:00+05:30",
+      "asOf": "2026-12-29T09:16:00+05:30",
       "title": "Nifty constituent attribution",
-      "body": "Verified Nifty 50 index-point contributors and detractors were unavailable at the cutoff. Business Standard identified Tata Consumer Products, Bharat Electronics and Asian Paints among the reported Nifty losers, but stock percentage moves and index-point contributions are not the same; no point attribution is inferred.",
+      "body": "Verified Nifty 50 index-point contributors and detractors were unavailable at the 09:16 IST cutoff. No constituent ranking or point attribution is included; stock percentage moves cannot substitute for index-point contributions.",
       "sourceIds": [
-        "business-standard"
+        "reuters-index"
       ]
     },
     {
@@ -286,13 +285,12 @@
       "kind": "fact",
       "topic": "catalysts",
       "status": "provisional",
-      "asOf": "2026-12-29T09:17:00+05:30",
+      "asOf": "2026-12-29T09:16:00+05:30",
       "title": "Overnight and domestic catalysts",
       "body": "Attacks on two tankers near Oman while transiting the Strait of Hormuz raised Gulf supply concerns and supported crude. Asian equities advanced, while US equities ended lower. Investors also awaited the Federal Reserve meeting minutes. December monthly derivatives expiry and thin year-end participation may amplify intraday swings.",
       "sourceIds": [
         "reuters-oil",
-        "reuters-index",
-        "business-standard"
+        "reuters-index"
       ]
     },
     {
@@ -342,7 +340,7 @@
     },
     {
       "id": "business-standard",
-      "name": "Business Standard — Stock Market LIVE, 29 Dec 2026 09:17 IST",
+      "name": "Business Standard — 09:17 IST live update consulted after the 09:16 report cutoff; excluded from report facts",
       "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html",
       "accessedAt": "2026-12-29T09:45:23+05:30"
     },
@@ -369,6 +367,18 @@
       "name": "Strota — Nifty 50 historical returns to 28 Dec 2026 close, sourced to NSE end-of-day index file",
       "url": "https://strota.in/nifty-50",
       "accessedAt": "2026-12-29T09:45:23+05:30"
+    },
+    {
+      "id": "nse-official-marketdata",
+      "name": "NSE — official live equity market / indices watch; post-publication check at 2026-12-29T19:20:53.490+05:30; historical 29 Dec opening print not retrieved",
+      "url": "https://www.nseindia.in/market-data/live-equity-market",
+      "accessedAt": "2026-12-29T19:20:53.490+05:30"
+    },
+    {
+      "id": "bse-index-archive",
+      "name": "BSE — official index archive page; post-publication access attempt at 2026-12-29T19:20:53.490+05:30 failed; historical 29 Dec opening print not retrieved",
+      "url": "https://www.bseindia.com/indices/IndexArchiveData.html",
+      "accessedAt": "2026-12-29T19:20:53.490+05:30"
     }
   ],
   "scenarios": [
@@ -422,6 +432,10 @@
     {
       "at": "2026-12-29T19:18:53.457+05:30",
       "note": "Corrected the Nifty 50 previous-close label from 24 Dec to 28 Dec 2026. The selected baseline value 25,390.65 was already independently timestamped at the 28 Dec close; no market value, asOf cutoff, or calculated change was altered. Also supplied the existing narrative confidence level ('low') as the required structured confidence field for the 6M and 12M scenarios; the report already described both as low-confidence."
+    },
+    {
+      "at": "2026-12-29T19:20:53.490+05:30",
+      "note": "Corrected post-cutoff content in the 29 Dec Opening Brief: excluded the 09:17 IST Business Standard update from a report whose asOf cutoff is 09:16 IST, aligned affected section cutoffs to 09:16, and documented post-publication NSE/BSE official opening-print retrieval attempts without inventing values. Existing market observations and original asOf were preserved."
     }
   ]
 }
