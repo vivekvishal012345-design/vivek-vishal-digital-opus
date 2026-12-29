@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-29T17:55:00+05:30",
-  "generatedAt": "2026-12-29T18:03:45.132+05:30",
+  "generatedAt": "2026-12-29T18:04:48.414+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -263,15 +263,14 @@
       ]
     },
     {
-      "kind": "estimate",
+      "kind": "fact",
       "topic": "institutional-flows",
       "status": "provisional",
       "asOf": "2026-12-29T17:55:00+05:30",
       "title": "Institutional cash flows",
-      "body": "A Ventura daily update reports 28 December FII net buying of ₹1,297.94 crore and DII net selling of ₹441.85 crore. This is a secondary-source report for the prior session, not a verified 29 December flow print. Final 29 December exchange/depository cash data were not available at the report cutoff. Do not infer positioning from futures/options turnover alone.",
+      "body": "NSE’s combined NSE/BSE/MSEI cash-market disclosure for 28 December reports FII/FPI net buying of ₹1,297.94 crore and DII net selling of ₹441.85 crore. The figures are explicitly provisional, based on PAN/trading-code classifications and subject to custodial confirmation and modifications; NSE warns expiry-day physical-settlement obligations can affect the data. A separate 29 December final/confirmed flow was not available at the report cutoff. The 28 December flow therefore must not be presented as today’s flow. The NSE source supersedes the earlier secondary-only flow reference.",
       "sourceIds": [
-        "ventura",
-        "nse"
+        "nseflows"
       ]
     },
     {
@@ -563,6 +562,12 @@
       "name": "Upstox — BSE Sensex close and intraday range",
       "url": "https://upstox.com/indices/sensex-share-price/",
       "accessedAt": "2026-12-29T18:03:45.132+05:30"
+    },
+    {
+      "id": "nseflows",
+      "name": "NSE — official provisional FII/FPI and DII trading activity",
+      "url": "https://www.nseindia.in/reports/fii-dii/",
+      "accessedAt": "2026-12-29T18:04:48.414+05:30"
     }
   ],
   "scenarios": [
@@ -612,5 +617,10 @@
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-29T18:04:48.414+05:30",
+      "note": "Correction 1: replaced secondary-only 28 December institutional-flow sourcing with NSE’s combined exchange disclosure and its explicit provisional-data caveat; no market-session cutoff or historical values changed."
+    }
+  ]
 }
