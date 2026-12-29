@@ -1,0 +1,420 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-29",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-29T09:16:00+05:30",
+  "generatedAt": "2026-12-29T09:45:23+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Regular NSE/BSE cash-equity trading session on Tuesday, 29 December 2026. This report uses the latest independently located index observations through 09:16 IST; exact official opening prints and synchronized 09:45 quotes were not independently available. Trading session is in progress.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-29T09:45:23+05:30"
+  },
+  "conclusion": "Indian benchmarks were marginally lower at the latest Reuters snapshot (09:16 IST), with 11 of 16 major sectors declining. Banking and broader financial conditions, elevated crude and rupee weakness are the principal risks; Asian-market gains and selective stock buying may cushion the downside. Data are asynchronous and the report is provisional.",
+  "metrics": [
+    {
+      "label": "Nifty 50",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25390.65,
+      "baselineLabel": "24 Dec 2026 previous close",
+      "baselineAt": "2026-12-28T15:30:00+05:30",
+      "latest": 25351.25,
+      "status": "provisional",
+      "sourceId": "reuters-index",
+      "capturedAt": "2026-12-29T09:16:00+05:30",
+      "note": "Reuters reported 25,351.25 at 09:16 IST. Change vs the independently reported 24 Dec close: -39.40 points (-0.155%). Exact official NSE open and a later synchronized quote were not independently verified."
+    },
+    {
+      "label": "Sensex",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 82519.08,
+      "baselineLabel": "28 Dec 2026 previous close",
+      "baselineAt": "2026-12-28T15:30:00+05:30",
+      "latest": 82487.62,
+      "status": "provisional",
+      "sourceId": "reuters-index",
+      "capturedAt": "2026-12-29T09:16:00+05:30",
+      "note": "Reuters reported 82,487.62 at 09:16 IST. Change vs 28 Dec close: -31.46 points (-0.038%). Exact official BSE open and a later synchronized quote were not independently verified."
+    },
+    {
+      "label": "Bank Nifty",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 63391.75,
+      "baselineLabel": "28 Dec 2026 previous close",
+      "baselineAt": "2026-12-28T15:30:00+05:30",
+      "latest": 63711.8,
+      "status": "provisional",
+      "sourceId": "banknifty-feed",
+      "capturedAt": "2026-12-29T09:03:00+05:30",
+      "note": "Third-party Dhan/NSE-linked market page reported 63,711.80 at 09:03 IST, +320.05 points (+0.50%) vs the 28 Dec close. This is earlier than the Nifty/Sensex 09:16 observations; no official opening print independently verified."
+    },
+    {
+      "label": "Nifty 50 official opening print",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse-calendar",
+      "capturedAt": "2026-12-29T09:45:23+05:30",
+      "note": "Not independently retrieved from the official NSE opening record; do not substitute a 09:16 media snapshot."
+    },
+    {
+      "label": "Sensex official opening print",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters-index",
+      "capturedAt": "2026-12-29T09:45:23+05:30",
+      "note": "Exact official BSE opening print not independently retrieved."
+    },
+    {
+      "label": "Bank Nifty official opening print",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "banknifty-feed",
+      "capturedAt": "2026-12-29T09:45:23+05:30",
+      "note": "Exact official NSE opening print not independently retrieved."
+    },
+    {
+      "label": "Major-sector breadth",
+      "scope": "india-session",
+      "unit": "sectors declining of 16",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 11,
+      "status": "provisional",
+      "sourceId": "reuters-index",
+      "capturedAt": "2026-12-29T09:16:00+05:30",
+      "note": "Reuters reported 11 of 16 major sectors lower at 09:16 IST. This is sector breadth, not Nifty constituent advance/decline breadth."
+    },
+    {
+      "label": "USD/INR",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 93.495,
+      "status": "stale",
+      "sourceId": "reuters-fx-bonds",
+      "capturedAt": "2026-12-29T09:45:23+05:30",
+      "note": "Last reported Indian spot close: 93.4950 per USD on Monday, 28 Dec; Reuters pre-open discussion indicated 93.45–93.55. Not a 29 Dec live quote and not the RBI/FBIL reference fixing. FX reference for the conversions below only: 93.4950, 28 Dec close."
+    },
+    {
+      "label": "Brent crude",
+      "scope": "global",
+      "unit": "USD per barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 91.2,
+      "status": "provisional",
+      "sourceId": "reuters-oil",
+      "capturedAt": "2026-12-29T09:16:00+05:30",
+      "note": "Reuters reported $91.20/barrel at 09:16 IST. Mathematical INR reference ≈ ₹53.63/litre using USD/INR 93.4950 (28 Dec close) and 1 barrel = 158.987 litres; not an Indian tradable benchmark, landed cost or retail price. CompanyStockPrice showed $88.84 at 08:17 IST; contract/time/source mismatch not reconciled, so no blended quote or percentage delta is presented."
+    },
+    {
+      "label": "Natural gas (NYMEX front-month)",
+      "scope": "global",
+      "unit": "USD per MMBtu",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 2.75,
+      "status": "provisional",
+      "sourceId": "commodities-snapshot",
+      "capturedAt": "2026-12-29T08:17:00+05:30",
+      "note": "Delayed front-month futures snapshot. Indicative INR reference ≈ ₹257.11/MMBtu at USD/INR 93.4950 (28 Dec close); not a domestic gas price."
+    },
+    {
+      "label": "Gold (COMEX front-month)",
+      "scope": "global",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 3624,
+      "status": "provisional",
+      "sourceId": "commodities-snapshot",
+      "capturedAt": "2026-12-29T08:17:00+05:30",
+      "note": "Delayed front-month futures snapshot. Indicative mathematical reference ≈ ₹108935/10g at USD/INR 93.4950 (28 Dec close), using 1 troy ounce = 31.1035g; not MCX/physical landed price."
+    },
+    {
+      "label": "Silver (COMEX front-month)",
+      "scope": "global",
+      "unit": "USD per troy ounce",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 42.51,
+      "status": "provisional",
+      "sourceId": "commodities-snapshot",
+      "capturedAt": "2026-12-29T08:17:00+05:30",
+      "note": "Delayed front-month futures snapshot. Indicative mathematical reference ≈ ₹127782/kg at USD/INR 93.4950 (28 Dec close), using 1 troy ounce = 31.1035g; not MCX/physical landed price."
+    },
+    {
+      "label": "India 10-year government bond yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 7.2736,
+      "status": "stale",
+      "sourceId": "reuters-fx-bonds",
+      "capturedAt": "2026-12-29T09:45:23+05:30",
+      "note": "Last available quote for the 6.94% 2036 benchmark was 7.2736% on 28 Dec; no fresh 29 Dec observation was verified. Yield is not currency-converted."
+    },
+    {
+      "label": "US 10-year Treasury yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 5.04,
+      "status": "stale",
+      "sourceId": "reuters-fx-bonds",
+      "capturedAt": "2026-12-29T09:45:23+05:30",
+      "note": "HSBC daily market update dated 29 Dec reports 5.04%; exact observation timestamp and official Treasury curve print were not independently confirmed. Treat as last available/indicative, not a synchronized live quote."
+    },
+    {
+      "label": "Nifty 50 trailing 3-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 11.46,
+      "status": "confirmed",
+      "sourceId": "nifty-returns",
+      "capturedAt": "2026-12-28T16:15:00+05:30",
+      "note": "Published 28 Dec 2026 close-to-close price return; dividends excluded."
+    },
+    {
+      "label": "Nifty 50 trailing 6-month price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 5.55,
+      "status": "confirmed",
+      "sourceId": "nifty-returns",
+      "capturedAt": "2026-12-28T16:15:00+05:30",
+      "note": "Published 28 Dec 2026 close-to-close price return; dividends excluded."
+    },
+    {
+      "label": "Nifty 50 trailing 1-year price return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": -2.5,
+      "status": "confirmed",
+      "sourceId": "nifty-returns",
+      "capturedAt": "2026-12-28T16:15:00+05:30",
+      "note": "Published 28 Dec 2026 close-to-close price return; dividends excluded."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-29T09:16:00+05:30",
+      "title": "Benchmark opening reaction",
+      "body": "At 09:16 IST Reuters reported Nifty 50 at 25,351.25, down 39.40 points (-0.155%) from the 28 Dec close of 25,390.65, and Sensex at 82,487.62, down 31.46 points (-0.038%) from 82,519.08. Bank Nifty was 63,711.80 at 09:03 IST, +320.05 points (+0.50%) from 63,391.75 on 28 Dec. Exact official opening prints were not independently verified; observations are asynchronous.",
+      "sourceIds": [
+        "reuters-index",
+        "banknifty-feed"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "provisional",
+      "asOf": "2026-12-29T09:17:00+05:30",
+      "title": "Sector pulse",
+      "body": "Reuters reported 11 of 16 major sectors declining at 09:16 IST. Business Standard's 09:17 live update identified PSU Bank, Realty and IT as the weakest sector groups and Auto as the strongest. Exact sector index percentages were not independently verified.",
+      "sourceIds": [
+        "reuters-index",
+        "business-standard"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-29T09:17:00+05:30",
+      "title": "Nifty constituent attribution",
+      "body": "Verified Nifty 50 index-point contributors and detractors were unavailable at the cutoff. Business Standard identified Tata Consumer Products, Bharat Electronics and Asian Paints among the reported Nifty losers, but stock percentage moves and index-point contributions are not the same; no point attribution is inferred.",
+      "sourceIds": [
+        "business-standard"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-29T09:16:00+05:30",
+      "title": "Breadth and banking",
+      "body": "Eleven of 16 major sectors were lower at 09:16 IST. Small- and mid-cap indices were little changed. Bank Nifty's earlier 09:03 reading was positive by 0.50% versus the previous close, showing a divergence from the weaker broad sector breadth. Nifty constituent advance/decline breadth was not verified.",
+      "sourceIds": [
+        "reuters-index",
+        "banknifty-feed"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-29T09:16:00+05:30",
+      "title": "Currency, commodities and rates",
+      "body": "Reuters reported Brent at $91.20/barrel at 09:16 IST amid Strait of Hormuz shipping risk. USD/INR's last available close was 93.4950 on 28 Dec; it is not a live quote. India 10-year benchmark yield was last reported at 7.2736% on 28 Dec; US 10-year Treasury was reported at 5.04% in HSBC's 29 Dec update without an exact observation time. Delayed 08:17 IST futures snapshot: natural gas $2.75/MMBtu, gold $3,624/troy oz and silver $42.51/troy oz. INR references in metric notes use USD/INR 93.4950 (28 Dec close) and are mathematical conversions, not domestic market quotes.",
+      "sourceIds": [
+        "reuters-oil",
+        "reuters-fx-bonds",
+        "commodities-snapshot"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2026-12-29T09:17:00+05:30",
+      "title": "Overnight and domestic catalysts",
+      "body": "Attacks on two tankers near Oman while transiting the Strait of Hormuz raised Gulf supply concerns and supported crude. Asian equities advanced, while US equities ended lower. Investors also awaited the Federal Reserve meeting minutes. December monthly derivatives expiry and thin year-end participation may amplify intraday swings.",
+      "sourceIds": [
+        "reuters-oil",
+        "reuters-index",
+        "business-standard"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2026-12-29T09:16:00+05:30",
+      "title": "What to watch",
+      "body": "Watch whether Nifty stabilises around the 25,350 area, whether banking breadth confirms the earlier positive Bank Nifty snapshot, and whether PSU Bank/Realty/IT weakness broadens. Track fresh USD/INR and Brent observations, the Fed minutes, and expiry-related positioning. These are monitoring levels and channels, not assured support/resistance.",
+      "sourceIds": [
+        "reuters-index",
+        "reuters-oil",
+        "reuters-fx-bonds",
+        "business-standard"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "confirmed",
+      "asOf": "2026-12-28T16:15:00+05:30",
+      "title": "Trailing Nifty 50 performance",
+      "body": "Through the 28 Dec 2026 close, Nifty 50 price returns were +11.46% over 3 months, +5.55% over 6 months and -2.50% over 1 year. Dividends are excluded. Comparable verified Sensex and Bank Nifty trailing returns are not included.",
+      "sourceIds": [
+        "nifty-returns"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE India — Market Timings & Holidays, 2026 equity calendar",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays/",
+      "accessedAt": "2026-12-29T09:45:23+05:30"
+    },
+    {
+      "id": "reuters-index",
+      "name": "Reuters — Indian shares see muted start as Hormuz attacks lift oil prices, 29 Dec 2026",
+      "url": "https://www.reuters.com/markets/asia/indian-shares-likely-see-muted-start-hormuz-attacks-lift-oil-prices-2026-12-29/",
+      "accessedAt": "2026-12-29T09:45:23+05:30"
+    },
+    {
+      "id": "banknifty-feed",
+      "name": "MidCap Doctor — Indian Market live, 29 Dec 2026 09:03 IST (Dhan/NSE-linked delayed/live display)",
+      "url": "https://www.midcapdoctor.com/markets/india",
+      "accessedAt": "2026-12-29T09:45:23+05:30"
+    },
+    {
+      "id": "business-standard",
+      "name": "Business Standard — Stock Market LIVE, 29 Dec 2026 09:17 IST",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html",
+      "accessedAt": "2026-12-29T09:45:23+05:30"
+    },
+    {
+      "id": "reuters-oil",
+      "name": "Reuters — Oil edges up as Hormuz attacks stoke supply concern, 29 Dec 2026",
+      "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/",
+      "accessedAt": "2026-12-29T09:45:23+05:30"
+    },
+    {
+      "id": "reuters-fx-bonds",
+      "name": "Reuters / HSBC — Rupee and Indian bond observations; HSBC Daily Market Update 29 Dec 2026",
+      "url": "https://www.business.hsbc.bank.in/en-gb/regulations/daily-market-update",
+      "accessedAt": "2026-12-29T09:45:23+05:30"
+    },
+    {
+      "id": "commodities-snapshot",
+      "name": "CompanyStockPrice — delayed front-month commodity futures snapshot, 29 Dec 2026 08:17 IST",
+      "url": "https://companystockprice.com/commodities",
+      "accessedAt": "2026-12-29T09:45:23+05:30"
+    },
+    {
+      "id": "nifty-returns",
+      "name": "Strota — Nifty 50 historical returns to 28 Dec 2026 close, sourced to NSE end-of-day index file",
+      "url": "https://strota.in/nifty-50",
+      "accessedAt": "2026-12-29T09:45:23+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Indian large-cap equities",
+      "status": "estimate",
+      "outlook": "Base case: volatile range-to-recovery, with earnings delivery and domestic flows offsetting currency and oil risk. Confidence low; no numeric target is assigned.",
+      "confidence": "low",
+      "alternative": "A sustained oil shock, rupee weakness or earnings downgrades could extend the correction; easing geopolitical risk and stronger breadth could produce a faster rebound.",
+      "confirmation": "Nifty holds/reclaims key recent closing ranges, breadth improves, earnings revisions stabilise and crude/rupee pressures ease.",
+      "invalidation": "Repeated lower highs, persistent sector-wide declines, material earnings downgrades or further sharp rupee/oil deterioration.",
+      "sourceIds": [
+        "reuters-index",
+        "reuters-oil",
+        "reuters-fx-bonds"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian large-cap equities",
+      "status": "estimate",
+      "outlook": "Base case: earnings-led consolidation with selective sector leadership if inflation and funding conditions stabilise. Confidence low.",
+      "alternative": "Higher imported inflation and sustained foreign outflows could compress valuation multiples; lower crude and improving earnings breadth could strengthen returns.",
+      "confirmation": "Broadening earnings upgrades, stable bond yields and currency, improving market breadth and sustained domestic participation.",
+      "invalidation": "Persistent inflation above tolerance, deteriorating liquidity/credit conditions or broad earnings cuts.",
+      "sourceIds": [
+        "reuters-fx-bonds",
+        "reuters-oil",
+        "nifty-returns"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian large-cap equities",
+      "status": "estimate",
+      "outlook": "Base case: modest earnings-supported upside remains possible, but the starting valuation and macro/geopolitical risks warrant a wide range of outcomes. Confidence low.",
+      "alternative": "A global risk shock or oil-supply disruption could produce a deeper drawdown; stronger earnings and normalised global risk appetite could lift the market above the base case.",
+      "confirmation": "Sustained earnings growth, stable real rates, improved foreign flows and resilient domestic demand.",
+      "invalidation": "A prolonged energy shock, worsening external balance, policy tightening or persistent earnings disappointment.",
+      "sourceIds": [
+        "reuters-fx-bonds",
+        "reuters-oil",
+        "nifty-returns"
+      ]
+    }
+  ],
+  "revisions": []
+}
