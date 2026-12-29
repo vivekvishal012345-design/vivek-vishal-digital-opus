@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-29T09:16:00+05:30",
-  "generatedAt": "2026-12-29T19:17:48.577+05:30",
+  "generatedAt": "2026-12-29T19:18:53.457+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -399,7 +399,8 @@
         "reuters-fx-bonds",
         "reuters-oil",
         "nifty-returns"
-      ]
+      ],
+      "confidence": "low"
     },
     {
       "horizon": "12M",
@@ -413,13 +414,14 @@
         "reuters-fx-bonds",
         "reuters-oil",
         "nifty-returns"
-      ]
+      ],
+      "confidence": "low"
     }
   ],
   "revisions": [
     {
-      "at": "2026-12-29T19:17:48.577+05:30",
-      "note": "Corrected the Nifty 50 previous-close label from 24 Dec to 28 Dec 2026. The selected baseline value 25,390.65 was already independently timestamped at the 28 Dec close; no market value, asOf cutoff, or calculated change was altered."
+      "at": "2026-12-29T19:18:53.457+05:30",
+      "note": "Corrected the Nifty 50 previous-close label from 24 Dec to 28 Dec 2026. The selected baseline value 25,390.65 was already independently timestamped at the 28 Dec close; no market value, asOf cutoff, or calculated change was altered. Also supplied the existing narrative confidence level ('low') as the required structured confidence field for the 6M and 12M scenarios; the report already described both as low-confidence."
     }
   ]
 }
