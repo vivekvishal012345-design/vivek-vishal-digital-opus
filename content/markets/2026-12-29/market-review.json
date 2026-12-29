@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-29T17:55:00+05:30",
-  "generatedAt": "2026-12-29T18:04:48.414+05:30",
+  "generatedAt": "2026-12-29T18:07:37.050+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -426,11 +426,11 @@
       "status": "confirmed",
       "asOf": "2026-12-29T17:55:00+05:30",
       "title": "Macro, policy and event calendar",
-      "body": "Next-session focus: verify the scheduled Indian macro releases and official publication calendar before trading; December month-end and year-end positioning can distort flows. Reuters flags Federal Reserve December meeting minutes for Wednesday and geopolitical developments around Hormuz. No unverified RBI policy change is asserted. NSE’s 2026 holiday circular shows 29 December is not a listed cash-market holiday; Wednesday 30 December is the next scheduled session.",
+      "body": "MoSPI/PIB published November 2026 IIP quick estimates on 28 December 2026 at 16:00 IST: headline IIP growth was 2.8% year on year, versus October’s 13.2% quick estimate. The ministry notes the November estimate uses an 86.8% weighted response rate and is subject to revision. The MoSPI advance calendar scheduled Index of Services Production (ISP) for 29 December; the scheduled date is not proof of publication, and no release was independently confirmed by this cutoff. For the next session (30 December), monitor any ISP release, year-end positioning and developments around Hormuz. Reuters reports the Federal Reserve’s December meeting minutes are due Wednesday; that event is relevant to global rate expectations.",
       "sourceIds": [
+        "pib-iip",
         "nsecalendar",
-        "reutersfx",
-        "nse"
+        "reutersfx"
       ]
     },
     {
@@ -568,6 +568,12 @@
       "name": "NSE — official provisional FII/FPI and DII trading activity",
       "url": "https://www.nseindia.in/reports/fii-dii/",
       "accessedAt": "2026-12-29T18:04:48.414+05:30"
+    },
+    {
+      "id": "pib-iip",
+      "name": "Press Information Bureau / MoSPI — November 2026 IIP release",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355902&lang=1&reg=3",
+      "accessedAt": "2026-12-29T18:07:37.050+05:30"
     }
   ],
   "scenarios": [
@@ -621,6 +627,10 @@
     {
       "at": "2026-12-29T18:04:48.414+05:30",
       "note": "Correction 1: replaced secondary-only 28 December institutional-flow sourcing with NSE’s combined exchange disclosure and its explicit provisional-data caveat; no market-session cutoff or historical values changed."
+    },
+    {
+      "at": "2026-12-29T18:07:37.050+05:30",
+      "note": "Correction 2: replaced the outdated IIP 'scheduled' wording with the official MoSPI/PIB November 2026 release published 28 December; added the reported 2.8% YoY quick estimate and its revision caveat. The 29 December ISP calendar date remains scheduled, not confirmed as published."
     }
   ]
 }
