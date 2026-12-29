@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-29T09:16:00+05:30",
-  "generatedAt": "2026-12-29T19:21:04.036+05:30",
+  "generatedAt": "2026-12-29T19:24:07.315+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -61,7 +61,7 @@
       "latest": null,
       "status": "unavailable",
       "sourceId": "nse-official-marketdata",
-      "capturedAt": "2026-12-29T09:45:23+05:30",
+      "capturedAt": "2026-12-29T19:20:53.490+05:30",
       "note": "Post-publication source check at 2026-12-29T19:20:53.490+05:30: NSE official Live Equity Market / Indices Watch was opened, but a retrievable historical 29 Dec opening print was not obtained. Value remains unavailable; the Reuters 09:16 observation is not substituted."
     },
     {
@@ -73,7 +73,7 @@
       "latest": null,
       "status": "unavailable",
       "sourceId": "bse-index-archive",
-      "capturedAt": "2026-12-29T09:45:23+05:30",
+      "capturedAt": "2026-12-29T19:20:53.490+05:30",
       "note": "Post-publication source check at 2026-12-29T19:20:53.490+05:30: BSE official Index Archive page was attempted but was inaccessible in this run; no historical 29 Dec opening print was retrieved. Value remains unavailable."
     },
     {
@@ -85,7 +85,7 @@
       "latest": null,
       "status": "unavailable",
       "sourceId": "nse-official-marketdata",
-      "capturedAt": "2026-12-29T09:45:23+05:30",
+      "capturedAt": "2026-12-29T19:20:53.490+05:30",
       "note": "Post-publication source check at 2026-12-29T19:20:53.490+05:30: NSE official Live Equity Market / Indices Watch was opened, but a retrievable historical 29 Dec Bank Nifty opening print was not obtained. Value remains unavailable; the 09:03 third-party observation is not substituted."
     },
     {
@@ -436,6 +436,10 @@
     {
       "at": "2026-12-29T19:21:04.036+05:30",
       "note": "Corrected post-cutoff content in the 29 Dec Opening Brief: excluded the 09:17 IST Business Standard update from a report whose asOf cutoff is 09:16 IST, aligned affected section cutoffs to 09:16, and documented post-publication NSE/BSE official opening-print retrieval attempts without inventing values. Existing market observations and original asOf were preserved."
+    },
+    {
+      "at": "2026-12-29T19:24:07.315+05:30",
+      "note": "Aligned capturedAt for the three unavailable official opening-print metrics to the actual documented NSE/BSE source-attempt time (19:20:53 IST). No market observation was returned, so the metrics remain unavailable; report asOf and all selected market values are unchanged."
     }
   ]
 }
