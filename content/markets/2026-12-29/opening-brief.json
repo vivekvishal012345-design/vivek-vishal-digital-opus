@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-29T09:16:00+05:30",
-  "generatedAt": "2026-12-29T09:45:23+05:30",
+  "generatedAt": "2026-12-29T19:18:53.457+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -18,13 +18,13 @@
       "scope": "india-session",
       "unit": "index points",
       "baseline": 25390.65,
-      "baselineLabel": "24 Dec 2026 previous close",
+      "baselineLabel": "28 Dec 2026 previous close",
       "baselineAt": "2026-12-28T15:30:00+05:30",
       "latest": 25351.25,
       "status": "provisional",
       "sourceId": "reuters-index",
       "capturedAt": "2026-12-29T09:16:00+05:30",
-      "note": "Reuters reported 25,351.25 at 09:16 IST. Change vs the independently reported 24 Dec close: -39.40 points (-0.155%). Exact official NSE open and a later synchronized quote were not independently verified."
+      "note": "Reuters reported 25,351.25 at 09:16 IST. Change vs the independently reported 28 Dec close: -39.40 points (-0.155%). Exact official NSE open and a later synchronized quote were not independently verified."
     },
     {
       "label": "Sensex",
@@ -399,7 +399,8 @@
         "reuters-fx-bonds",
         "reuters-oil",
         "nifty-returns"
-      ]
+      ],
+      "confidence": "low"
     },
     {
       "horizon": "12M",
@@ -413,8 +414,14 @@
         "reuters-fx-bonds",
         "reuters-oil",
         "nifty-returns"
-      ]
+      ],
+      "confidence": "low"
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-29T19:18:53.457+05:30",
+      "note": "Corrected the Nifty 50 previous-close label from 24 Dec to 28 Dec 2026. The selected baseline value 25,390.65 was already independently timestamped at the 28 Dec close; no market value, asOf cutoff, or calculated change was altered. Also supplied the existing narrative confidence level ('low') as the required structured confidence field for the 6M and 12M scenarios; the report already described both as low-confidence."
+    }
+  ]
 }
