@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-29T09:16:00+05:30",
-  "generatedAt": "2026-12-29T19:20:53.490+05:30",
+  "generatedAt": "2026-12-29T19:21:04.036+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -434,7 +434,7 @@
       "note": "Corrected the Nifty 50 previous-close label from 24 Dec to 28 Dec 2026. The selected baseline value 25,390.65 was already independently timestamped at the 28 Dec close; no market value, asOf cutoff, or calculated change was altered. Also supplied the existing narrative confidence level ('low') as the required structured confidence field for the 6M and 12M scenarios; the report already described both as low-confidence."
     },
     {
-      "at": "2026-12-29T19:20:53.490+05:30",
+      "at": "2026-12-29T19:21:04.036+05:30",
       "note": "Corrected post-cutoff content in the 29 Dec Opening Brief: excluded the 09:17 IST Business Standard update from a report whose asOf cutoff is 09:16 IST, aligned affected section cutoffs to 09:16, and documented post-publication NSE/BSE official opening-print retrieval attempts without inventing values. Existing market observations and original asOf were preserved."
     }
   ]
