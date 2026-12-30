@@ -3,7 +3,7 @@
   "date": "2026-12-30",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-30T09:22:00+05:30",
-  "generatedAt": "2026-12-30T09:46:12+05:30",
+  "generatedAt": "2026-12-30T19:17:37+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -11,7 +11,7 @@
     "calendarSourceId": "nse-calendar",
     "checkedAt": "2026-12-30T09:44:30+05:30"
   },
-  "conclusion": "Indian benchmarks opened higher and extended gains by the 09:20 IST Reuters snapshot. Nifty was +0.59%, Sensex +0.64%; 13 of 16 major sectors advanced. Easing crude and hopes for direct US-Iran talks supported sentiment, while mixed Asian markets and elevated US yields remained headwinds. Bank Nifty's latest independently located quote is only 09:07 IST and should not be treated as synchronized with the 09:20 index snapshot.",
+  "conclusion": "Indian benchmarks opened higher and extended gains by the 09:20 IST Reuters snapshot. Nifty was +0.59%, Sensex +0.65%; 13 of 16 major sectors advanced. Easing crude and hopes for direct US-Iran talks supported sentiment, while mixed Asian markets and elevated US yields remained headwinds. Bank Nifty's latest independently located quote is only 09:07 IST and should not be treated as synchronized with the 09:20 index snapshot.",
   "metrics": [
     {
       "label": "Nifty 50 previous close",
@@ -26,7 +26,7 @@
       "note": "NSE website's last available official 29 Dec close."
     },
     {
-      "label": "Nifty 50 official open",
+      "label": "Nifty 50 reported opening observation",
       "scope": "india-session",
       "unit": "index points",
       "baseline": 25274.85,
@@ -59,12 +59,12 @@
       "baselineAt": null,
       "latest": 82181.98,
       "status": "confirmed",
-      "sourceId": "nse-home",
+      "sourceId": "ndtv-open",
       "capturedAt": "2026-12-29T15:40:00+05:30",
-      "note": "Previous-session close independently reported by NDTV Profit and ET."
+      "note": "Previous-session close reported by NDTV Profit and ET; NSE is not the authoritative Sensex venue. Direct BSE EOD file was not retrieved."
     },
     {
-      "label": "Sensex official open",
+      "label": "Sensex reported opening observation",
       "scope": "india-session",
       "unit": "index points",
       "baseline": 82181.98,
@@ -90,7 +90,7 @@
       "note": "Reuters 09:20 IST observation; +535.25 points (+0.65%) versus previous close."
     },
     {
-      "label": "Bank Nifty official open",
+      "label": "Bank Nifty reported opening observation",
       "scope": "india-session",
       "unit": "index points",
       "baseline": 62849.75,
@@ -306,12 +306,15 @@
       "topic": "catalysts",
       "status": "provisional",
       "asOf": "2026-12-30T09:20:00+05:30",
-      "title": "Easing oil and negotiation hopes offset mixed global cues",
-      "body": "Reuters attributed support to easing crude and hopes for direct US-Iran negotiations, while attacks on shipping in the Strait of Hormuz continued. Asian markets were mixed and US equities ended lower overnight amid rising Treasury yields and technology-sector concerns. These are reported catalysts, not proof of exclusive causation.",
+      "title": "Probable News / Market Drivers",
+      "body": "1) HIGH — Oil and shipping risk: On 30 Dec, Reuters' morning market coverage reported Brent down about 2.5% to around USD 87/barrel after a US crude inventory build, while hopes for direct US–Iran talks supported risk appetite; continuing attacks on shipping around the Strait of Hormuz remained an offset. Exact event/source publication clock was not supplied in the accessible report. Confirmed: reported oil move and negotiation hopes; uncertain: durability of diplomacy and shipping security. India channel: crude/import bill → USD/INR and inflation/current account → aviation, paints, tyres, chemicals and rate expectations. Near-term direction mixed, with a positive oil-price channel but geopolitical tail risk. Confirm with matched ICE settlement, official inventory data, freight/insurance and USD/INR. 2) MEDIUM — RBI/refiner dollar-purchase arrangement: Times of India published at 08:40 IST on 30 Dec, citing Reuters sources, that state refiners may buy around 70% of FX requirements in the open market and retain the remainder through a dedicated facility. RBI and oil companies had not publicly confirmed details in the article. The channel is a potential shift in spot-dollar demand and reserve usage; mixed/uncertain for INR and oil marketing companies. Confirm with RBI/refiner disclosures, spot/forward premiums and reserve data. 3) MEDIUM — Federal Reserve minutes: the official Fed calendar scheduled minutes of the 8–9 Dec meeting for 14:00 US Eastern on 30 Dec (19:00 UTC; 00:30 IST on 31 Dec). Not yet released at this 09:22 IST cutoff. A hawkish discussion could lift US yields and the dollar and pressure FPI-sensitive valuations; a less hawkish tone could ease the channel. Confirm after release via the Fed document, Treasury yields, DXY and Asian-market response. 4) WATCHLIST — Global technology/rate sensitivity: US equities ended lower on 29 Dec, with technology shares weak amid AI-trade valuation concerns and higher Treasury yields; NDTV Profit's 06:50 IST pre-market note described mixed Asian markets. India channel is indirect through global risk appetite, IT/technology multiples and FPI positioning; near-term direction uncertain. Confirm with Nasdaq/semiconductor performance, US yields and Indian IT relative strength. Do not treat any of these items as the sole cause of an Indian index move.",
       "sourceIds": [
         "reuters-open",
         "oil-reuters",
-        "et-live"
+        "toi-rbi-fx",
+        "fed-calendar",
+        "et-live",
+        "financialexpress"
       ]
     },
     {
@@ -411,6 +414,18 @@
       "name": "Reuters — oil prices dip, 30 December 2026",
       "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-2026-12-30/",
       "accessedAt": "2026-12-30T09:44:30+05:30"
+    },
+    {
+      "id": "toi-rbi-fx",
+      "name": "Times of India — reported RBI/refiner FX purchase arrangement, 30 Dec 2026",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rbi-eases-dollar-curbs-for-oil-refiners-as-rupee-stabilises-shifts-70-buying-to-open-market/articleshow/137156499.cms",
+      "accessedAt": "2026-12-30T19:17:37+05:30"
+    },
+    {
+      "id": "fed-calendar",
+      "name": "Federal Reserve — December 2026 official calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "accessedAt": "2026-12-30T19:17:37+05:30"
     }
   ],
   "scenarios": [
@@ -457,5 +472,10 @@
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-30T19:17:37+05:30",
+      "note": "Corrected reported opening observations so they are not labelled official exchange opens; corrected Sensex previous-close source attribution and rounding; expanded the existing catalysts topic into the required Probable News / Market Drivers coverage with source publication/event timing, uncertainty, India transmission, direction, horizon and confirmation tests. Original 09:22 IST data cutoff preserved."
+    }
+  ]
 }
