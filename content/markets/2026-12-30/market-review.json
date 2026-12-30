@@ -3,7 +3,7 @@
   "date": "2026-12-30",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-30T18:05:00+05:30",
-  "generatedAt": "2026-12-30T19:18:30+05:30",
+  "generatedAt": "2026-12-30T19:17:37+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -50,7 +50,7 @@
       "status": "provisional",
       "sourceId": "etclose",
       "capturedAt": "2026-12-30T16:11:00+05:30",
-      "note": "Secondary close snapshot; change -196.30 points (-0.31%). Direct NSE index EOD observation and independent same-time fallback not retrieved."
+      "note": "Secondary close snapshot; change -196.30 points (-0.31%). Direct NSE index EOD observation and independent same-time fallback not retrieved. NSE official EOD primary was not retrieved; independent close corroboration beyond the secondary feed was unavailable."
     },
     {
       "label": "Nifty Midcap 100",
@@ -86,7 +86,7 @@
       "status": "provisional",
       "sourceId": "etclose",
       "capturedAt": "2026-12-30T18:01:28+05:30",
-      "note": "Secondary close coverage reported 13.39 and +2.21%; a comparable official NSE prior-close observation was not independently verified, so no absolute delta is calculated."
+      "note": "Secondary close coverage reported 13.39 and +2.21%; a comparable official NSE prior-close observation was not independently verified, so no absolute delta is calculated. NSE official EOD fallback was attempted but not retrieved; no independent same-time numeric fallback selected."
     },
     {
       "label": "USD/INR spot",
@@ -99,7 +99,7 @@
       "status": "provisional",
       "sourceId": "reuters",
       "capturedAt": "2026-12-30T19:17:30+05:30",
-      "note": "Reuters reports 93.6750 and a 0.11% rupee decline on 30 Dec; exact quote time is not supplied in the retrieved article, so capturedAt is retrieval time, not observation time. Compared with the reported 29 Dec spot close of 93.57: approximately +0.105 INR per USD (+0.11%). Spot, not FBIL reference rate."
+      "note": "Reuters reports 93.6750 and a 0.11% rupee decline on 30 Dec; exact quote time is not supplied in the retrieved article, so capturedAt is retrieval time, not observation time. Compared with the reported 29 Dec spot close of 93.57: approximately +0.105 INR per USD (+0.11%). Spot, not FBIL reference rate. FBIL/RBI reference rate is a different measure; a matched independent live-spot fallback was not retrieved."
     },
     {
       "label": "Brent crude",
@@ -111,7 +111,7 @@
       "status": "provisional",
       "sourceId": "reuters",
       "capturedAt": "2026-12-30T19:17:30+05:30",
-      "note": "Reuters described Brent as approximately USD 87/barrel after a roughly 2.5% fall; exact contract, quote clock and comparable prior settlement were not supplied. AP later showed a different oil snapshot, so this is a rounded Reuters indication only. No baseline or delta inferred. INR equivalent unavailable: no contemporaneous matched FX quote for this observation."
+      "note": "Reuters described Brent as approximately USD 87/barrel after a roughly 2.5% fall; exact contract, quote clock and comparable prior settlement were not supplied. AP later showed a different oil snapshot, so this is a rounded Reuters indication only. No baseline or delta inferred. INR equivalent unavailable: no contemporaneous matched FX quote for this observation. AP later reported USD 85.16/barrel, but contract/observation time was not matched; fallback consulted but not comparable, so Reuters rounded indication retained provisionally."
     },
     {
       "label": "US Treasury 10-year yield",
@@ -123,7 +123,7 @@
       "status": "provisional",
       "sourceId": "ap",
       "capturedAt": "2026-12-30T19:17:30+05:30",
-      "note": "AP reported 5.085% in a Wednesday market snapshot; exact underlying Treasury observation time is not supplied. Official Treasury curve/FRED matched-time cross-check not verified in this run. No baseline or change calculated."
+      "note": "AP reported 5.085% in a Wednesday market snapshot; exact underlying Treasury observation time is not supplied. Official Treasury curve/FRED matched-time cross-check not verified in this run. No baseline or change calculated. US Treasury official curve and FRED same-time fallback were not retrieved; AP is the sole selected indicative source."
     },
     {
       "label": "India 10-year government security yield",
@@ -135,7 +135,7 @@
       "status": "unavailable",
       "sourceId": "businessstandard",
       "capturedAt": "2026-12-30T19:17:30+05:30",
-      "note": "A same-day exact benchmark/ISIN and matched FBIL/RBI/CCIL observation could not be verified. Prior-session indications are not presented as current."
+      "note": "A same-day exact benchmark/ISIN and matched FBIL/RBI/CCIL observation could not be verified. Prior-session indications are not presented as current. FBIL/RBI/CCIL authoritative benchmark check and an independent bond-data fallback were attempted but no matched same-day observation was available."
     },
     {
       "label": "Gold benchmark",
@@ -514,7 +514,7 @@
     {
       "id": "etclose",
       "name": "Economic Times — 30 Dec 2026 closing market coverage",
-      "url": "https://economictimes.indiatimes.com/markets/sebi-proposes-t0-settlement-26nov25.cms",
+      "url": "https://m.economictimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/amp_liveblog/137155562.cms",
       "accessedAt": "2026-12-30T19:17:30+05:30"
     },
     {
