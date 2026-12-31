@@ -1,0 +1,625 @@
+{
+  "type": "market-review",
+  "date": "2026-12-31",
+  "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
+  "asOf": "2026-12-31T18:00:00+05:30",
+  "generatedAt": "2026-12-31T19:13:30+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Thursday 31 December 2026 was a normal NSE/BSE trading session. Indian cash trading is completed/closed for the day; this is not a no-session or holiday report. This is the final scheduled Indian cash-equity session of calendar 2026.",
+    "calendarSourceId": "nsecalendar",
+    "checkedAt": "2026-12-31T18:00:00+05:30"
+  },
+  "conclusion": "Indian equities rebounded in the final 2026 session: Nifty 50 rose 231.25 points (+0.92%) to 25,309.90 and Sensex gained 702.77 points (+0.86%) to 82,249.19. Thirteen of sixteen major sectors advanced, with metals, financials, autos and IT among the stronger groups. The day’s rebound did not reverse the calendar-year decline: Nifty fell about 3.13% and Sensex about 3.48% in 2026. Key cross-market risks into 2027 are energy/geopolitical volatility, the US rate path, foreign flows and currency stability. The RBI’s Financial Stability Report supports a resilient domestic-bank assessment, while cyber and AI-related operational risks remain watchpoints. The final-session rally is constructive but not, by itself, evidence of a durable trend reversal.",
+  "metrics": [
+    {
+      "label": "Nifty 50",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25078.65,
+      "baselineLabel": "30 Dec 2026 close",
+      "baselineAt": "2026-12-30T15:30:00+05:30",
+      "latest": 25309.9,
+      "status": "confirmed",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-31T15:30:00+05:30",
+      "note": "31 Dec close reported by Reuters and independently matched by NDTV Profit. NSE official EOD page/file was checked but a direct exchange extract was not retrieved; secondary-source corroboration used. +231.25 points (+0.92%)."
+    },
+    {
+      "label": "BSE Sensex",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 81546.42,
+      "baselineLabel": "30 Dec 2026 close",
+      "baselineAt": "2026-12-30T15:30:00+05:30",
+      "latest": 82249.19,
+      "status": "confirmed",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-31T15:30:00+05:30",
+      "note": "31 Dec close reported by Reuters and independently matched by NDTV Profit and HDFC SKY. Direct BSE EOD extract was not retrieved. +702.77 points (+0.86%)."
+    },
+    {
+      "label": "Nifty Bank",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 62653.45,
+      "baselineLabel": "30 Dec 2026 close",
+      "baselineAt": "2026-12-30T15:30:00+05:30",
+      "latest": 62959.55,
+      "status": "provisional",
+      "sourceId": "ndtv",
+      "capturedAt": "2026-12-31T15:30:00+05:30",
+      "note": "NDTV Profit reported the 31 Dec close and +306.10 points (+0.49%). Direct NSE index EOD file and an independent same-time numeric fallback were not retrieved; retain provisional status."
+    },
+    {
+      "label": "Nifty Midcap 100",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 60416.95,
+      "baselineLabel": "30 Dec 2026 close",
+      "baselineAt": "2026-12-30T15:30:00+05:30",
+      "latest": 60870.75,
+      "status": "provisional",
+      "sourceId": "ndtv",
+      "capturedAt": "2026-12-31T15:30:00+05:30",
+      "note": "NDTV Profit reported +0.75% on 31 Dec; previous close and latest close are carried from the same secondary snapshot. No direct NSE EOD extract retrieved."
+    },
+    {
+      "label": "Nifty Smallcap 100",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 19259.55,
+      "baselineLabel": "30 Dec 2026 close",
+      "baselineAt": "2026-12-30T15:30:00+05:30",
+      "latest": 19322.55,
+      "status": "provisional",
+      "sourceId": "ndtv",
+      "capturedAt": "2026-12-31T15:30:00+05:30",
+      "note": "NDTV Profit reported +0.33% on 31 Dec; previous close and latest close are carried from the same secondary snapshot. No direct NSE EOD extract retrieved."
+    },
+    {
+      "label": "USD/INR spot",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineLabel": "matched prior-session spot close not independently verified",
+      "baselineAt": null,
+      "latest": 93.46,
+      "status": "provisional",
+      "sourceId": "ndtv",
+      "capturedAt": "2026-12-31T15:30:00+05:30",
+      "note": "NDTV Profit reported the rupee at 93.46 per USD at the 31 Dec close, strengthening 22 paise. RBI/FBIL reference-rate series is not interchangeable with this spot close; a matched independent live-spot fallback and prior spot baseline were not verified. No delta calculated."
+    },
+    {
+      "label": "Brent crude front-month",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineLabel": "same-contract prior settlement unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters",
+      "capturedAt": "2026-12-31T19:12:53+05:30",
+      "note": "Reuters described oil up about 5.5% to around USD 89/barrel amid reports of possible further US action against Iran, but the retrieved report did not specify a contract or exact observation clock. An exact ICE contract settlement and comparable baseline were not verified; numeric metric omitted. No INR/litre equivalent is asserted."
+    },
+    {
+      "label": "India 10-year government security yield",
+      "scope": "india-session",
+      "unit": "%",
+      "baseline": null,
+      "baselineLabel": "matched benchmark baseline unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-31T19:12:53+05:30",
+      "note": "FBIL/RBI/CCIL exact benchmark and publication-type check did not yield a matched 31 Dec observation. Independent bond-data fallback was not sufficiently comparable. No current yield or delta is asserted."
+    },
+    {
+      "label": "US Treasury 10-year official par yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineLabel": "matched official curve observation unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "ustreasury",
+      "capturedAt": "2026-12-31T19:12:53+05:30",
+      "note": "US Treasury official curve and FRED fallback were checked, but no matched 31 Dec observation was retrieved for this cutoff. No provider indication is substituted as an official par yield."
+    },
+    {
+      "label": "India VIX",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineLabel": "matched official prior close unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse",
+      "capturedAt": "2026-12-31T19:12:53+05:30",
+      "note": "NSE official VIX EOD observation and an independent same-time fallback were not retrieved. Numeric VIX and percentage change omitted."
+    },
+    {
+      "label": "FPI net cash flow",
+      "scope": "india-session",
+      "unit": "INR crore",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nsdl",
+      "capturedAt": "2026-12-31T19:12:53+05:30",
+      "note": "No verified 31 Dec cash-market flow release was available by the 18:00 IST cutoff. 30 Dec provisional exchange figures are previous-session data and are not carried forward as current."
+    },
+    {
+      "label": "India corporate credit spread",
+      "scope": "india-session",
+      "unit": "basis points",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-31T19:12:53+05:30",
+      "note": "No matched rating, tenor and government benchmark spread series verified for 31 Dec."
+    },
+    {
+      "label": "India banking-system liquidity",
+      "scope": "india-session",
+      "unit": "INR crore",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi",
+      "capturedAt": "2026-12-31T19:12:53+05:30",
+      "note": "No same-date RBI banking-system liquidity observation verified for this cutoff."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-closes",
+      "status": "confirmed",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Indian benchmark close",
+      "body": "Nifty 50 closed at 25,309.90, up 231.25 points (+0.92%) from 25,078.65. Sensex closed at 82,249.19, up 702.77 points (+0.86%) from 81,546.42. Bank Nifty was reported at 62,959.55, up 306.10 points (+0.49%) from 62,653.45; this remains provisional pending direct exchange EOD confirmation. Nifty Midcap 100 rose 0.75% and Nifty Smallcap 100 rose 0.33%. Indian cash trading is completed for the day.",
+      "sourceIds": [
+        "reuters",
+        "ndtv",
+        "hdfcsky"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "provisional",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Stock attribution and index-point discipline",
+      "body": "Reuters identified gains in financials and private banks, and reported Hindustan Copper, Hindalco and Nalco up between 3.8% and 7.1%. NDTV Profit identified BSE, Bajaj Auto, Hindalco, TCS and Kotak Mahindra Bank among Nifty gainers; UltraTech Cement, Sun Pharma, Grasim, Titan and Tata Motors Passenger Vehicles were among laggards. These are stock percentage moves, not index-point contributions. A verified constituent-level contribution file was not retrieved, so no Nifty point attribution is assigned.",
+      "sourceIds": [
+        "reuters",
+        "ndtv",
+        "upstox"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "provisional",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Breadth and participation",
+      "body": "Reuters reported 13 of 16 major sectors advancing. NDTV Profit reported Nifty Midcap 100 +0.75% and Nifty Smallcap 100 +0.33%. HDFC SKY reported BSE advances/declines/unchanged of 2,503/1,599/155. The Nifty and BSE breadth universes differ and are not combined. A matched full-day Nifty 500 advances/declines and volume set was not retrieved.",
+      "sourceIds": [
+        "reuters",
+        "ndtv",
+        "hdfcsky"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "provisional",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Sector rotation",
+      "body": "Reuters reported 13 of 16 major sectors advancing; financials rose 1.3%, private banks 1.0%, and the metal gauge 2.2%. NDTV Profit also identified Nifty Metal, IT, Realty, FMCG, Auto and Private Bank among the stronger groups, with Pharma the main sectoral laggard. Provider universes and exact close snapshots can differ; no unsupported complete ranked sector table is asserted.",
+      "sourceIds": [
+        "reuters",
+        "ndtv"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "provisional",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Company and corporate developments",
+      "body": "Tejas Networks gained 3.7% after signing a reported USD 77 million supply agreement for 4G base-station equipment, software and services; INR equivalent is unavailable because a contemporaneous verified FX reference was not used. Yes Bank fell 4.5% after a reported USD 7.5 billion SMBC transaction involving control transfer and dilution. Company-specific price moves are not index-point attribution.",
+      "sourceIds": [
+        "reuters",
+        "ndtv"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "provisional",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Institutional flows and positioning",
+      "body": "No verified 31 Dec FPI/DII cash-market flow release was available by the cutoff. The last figures retained in the desk’s retrieved material relate to 30 Dec and were provisional exchange-derived figures; they are not represented as 31 Dec flows. Derivatives positioning and final depository reconciliation were not verified.",
+      "sourceIds": [
+        "financialexpress",
+        "nsdl",
+        "nse"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "company-deep-dive",
+      "status": "unavailable",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Rotating company study — deferred for data integrity",
+      "body": "No full valuation study is assigned today. Tejas Networks’ supply agreement is a material development, but contract margin, delivery schedule, working-capital terms, customer concentration and cash-flow contribution were not established from a complete primary-source pack. P/E, EV/EBITDA, fair value and sensitivity are not invented.",
+      "sourceIds": [
+        "reuters",
+        "nse",
+        "bse"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "philosophy-fit",
+      "status": "estimate",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Investment-philosophy fit",
+      "body": "No buy/sell conclusion is made from the Tejas contract headline or one-day price move. The desk’s quality/value discipline requires business durability, governance, cash-flow conversion, balance-sheet resilience, capital allocation and valuation against normalised earnings. The required primary financial and peer dataset was not complete today.",
+      "sourceIds": [
+        "reuters",
+        "nse",
+        "bse"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "historical-returns",
+      "status": "provisional",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Historical performance",
+      "body": "Reuters reports calendar-year 2026 declines of about 3.1% for Nifty 50 and 3.5% for Sensex. PTI/ETBFSI reports exact calendar-year declines of 3.13% and 3.48%, respectively. These are calendar-year returns, not trailing 3M/6M series. Matched trailing 3-month and 6-month returns for the same index variants were not independently retrieved; they are omitted.",
+      "sourceIds": [
+        "reuters",
+        "etbfsi"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Cross-asset snapshot",
+      "body": "USD/INR spot was reported at 93.46 per USD at the 31 Dec close by NDTV Profit; this is not an RBI/FBIL reference rate. Reuters described Brent around USD 89/barrel after an approximately 5.5% rise, but the exact contract, observation clock and matched settlement were not verified, so no numeric metric or INR/litre conversion is asserted. India 10Y, US 10Y, VIX, matched gold/silver/natural-gas contracts, corporate credit spreads and banking liquidity are unavailable.",
+      "sourceIds": [
+        "ndtv",
+        "reuters",
+        "rbi",
+        "ustreasury",
+        "fred"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "unavailable",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Volatility and risk appetite",
+      "body": "A matched official NSE India VIX close and independent same-time fallback were not retrieved. No numeric VIX reading is asserted. The broader session rebound and positive breadth do not substitute for an option-implied volatility observation.",
+      "sourceIds": [
+        "nse",
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "provisional",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Rupee and external-flow channel",
+      "body": "NDTV Profit reported the rupee strengthening 22 paise to 93.46 per USD at the 31 Dec close. The quote is spot-market reporting, not an RBI/FBIL reference rate. A matched prior close and independent live-spot confirmation were not verified, so no delta is calculated. A stronger rupee can ease imported energy/input costs at the margin, while sustained foreign selling can still pressure equity valuations.",
+      "sourceIds": [
+        "ndtv",
+        "rbi",
+        "financialexpress"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "provisional",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Energy and metals",
+      "body": "Reuters reported Brent around USD 89/barrel and up about 5.5% amid reports of possible further US action against Iran. The exact ICE contract and prior settlement were not supplied in the retrieved report; no baseline or delta is calculated. Reuters also reported the Nifty metal gauge up 2.2% as copper and other base-metal prices rose following the US refined-copper tariff announcement. These are not interchangeable benchmarks. No INR/litre conversion is supplied.",
+      "sourceIds": [
+        "reuters",
+        "whitehouse",
+        "financialexpress"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "india-rates-liquidity",
+      "status": "unavailable",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Indian rates and banking liquidity",
+      "body": "No same-day exact India 10-year G-sec benchmark from FBIL/RBI/CCIL and no same-date RBI banking-system liquidity measure were verified. Corporate credit spreads also remain unavailable without matched rating and tenor. The RBI Financial Stability Report describes capital and liquidity buffers as adequate at the system level, but this is not a daily liquidity quote.",
+      "sourceIds": [
+        "rbi",
+        "financialexpress"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "confirmed",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "US rates and Federal Reserve policy",
+      "body": "The Federal Reserve released the 8–9 Dec FOMC minutes at 14:00 EST on 30 Dec (19:00 UTC on 30 Dec; 00:30 IST on 31 Dec). The minutes say inflation remained elevated, participants generally supported a 25 bp increase at the December meeting, and almost all judged further increases likely under their baseline outlooks. The minutes also describe a stronger dollar, tighter financial conditions and wider lower-rated corporate spreads. This is a primary-source account of the prior meeting, not a new 31 Dec policy decision.",
+      "sourceIds": [
+        "fed-minutes",
+        "fed-calendar"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Credit spreads and funding",
+      "body": "No matched India corporate-versus-government spread series or global investment-grade/high-yield spread observation at a common timestamp and tenor was verified. The FOMC minutes describe widening in US corporate spreads, particularly lower-rated issuers, but no numeric spread level is available here.",
+      "sourceIds": [
+        "fed-minutes",
+        "rbi"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "confirmed",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Transmission into Indian assets",
+      "body": "Higher crude can raise India’s import bill, pressure the rupee and add to imported inflation, then squeeze margins in aviation, paints, tyres and chemicals. A stronger rupee may partly offset that channel, but a one-day move is not a trend. US rate expectations and dollar strength can tighten global financial conditions and affect FPI appetite and equity discount rates. Refined-copper tariffs may redirect trade flows and lift global copper prices, supporting some miners while raising input costs for downstream electrical, engineering and auto businesses. RBI’s resilience assessment supports bank fundamentals, while cyber incidents raise operational and compliance risks. These channels are plausible and lagged, not proof of exclusive causation for the index move.",
+      "sourceIds": [
+        "reuters",
+        "whitehouse",
+        "fed-minutes",
+        "rbi",
+        "moneycontrol"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "yield-vs-price",
+      "status": "confirmed",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Bond price versus yield",
+      "body": "For a conventional fixed-coupon bond, required yields and existing bond prices generally move inversely: higher yields reduce the present value of fixed cash flows, while lower yields generally raise prices. Corporate borrowing costs also include credit spreads over comparable government benchmarks. The FOMC minutes discuss wider lower-rated US corporate spreads; this is distinct from a sovereign-yield change. No matched India spread or yield series is asserted.",
+      "sourceIds": [
+        "fed-minutes",
+        "ustreasury",
+        "rbi"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Probable News / Market Drivers",
+      "body": "1) HIGH — US refined-copper tariff: The White House proclamation dated 30 Dec imposes a 15% tariff on refined copper imports from 1 Jan 2027 and 30% from 1 Jan 2028. Confirmed: policy and effective dates; uncertain: full trade diversion and global price persistence. Reuters reported copper strength and Indian metal shares up 3.8–7.1%. India channel: copper prices/inventories → miner realisations and downstream input costs; positive for some producers, mixed/negative for electrical equipment, cables and auto supply chains; near-/medium-term. Confirm with LME/COMEX inventories, premiums, Indian metal margins and company disclosures. 2) HIGH — Oil/geopolitical risk: Reuters reported Brent around USD 89/barrel, up about 5.5%, amid reports the US was considering further action against Iran. Confirmed: reported price move and public reporting; uncertain: whether further action occurs and whether supply/shipping is disrupted. India channel: crude/freight → import bill/INR/inflation → oil-sensitive margins and rates; negative if sustained, near-term. Confirm with exact ICE settlement, freight/insurance and USD/INR; thin year-end liquidity is an alternative amplifier. 3) MEDIUM — RBI Financial Stability Report: RBI released its December 2026 FSR on 30 Dec, describing strong bank/NBFC capital, liquidity and asset quality while flagging geopolitical, cyber and AI-linked risks. Confirmed: official assessment; uncertain: future loss incidence and firm-level divergence. India channel: credit costs, bank risk premia and funding confidence; broadly supportive for banks, but risk-aware, medium-term. Confirm with GNPA/slippages, capital, deposit/credit growth and cyber disclosures. 4) MEDIUM — Federal Reserve minutes: Fed released Dec 8–9 minutes at 14:00 EST on 30 Dec (00:30 IST 31 Dec). The minutes describe elevated inflation, broad support for a 25 bp December hike and near-unanimous expectation of further firming. Confirmed: minutes text; uncertain: actual 2027 decisions. India channel: US yields/dollar → FPI appetite and valuation discount rates; negative/uncertain, near-term. Confirm with Treasury curve, DXY, Asian FX and FPI flows. 5) MEDIUM — Jio Payments Bank cyber incident: Jio Financial Services disclosed on 30 Dec a vendor-system incident detected on 19 Dec; the company said there was no material operational impact and reported remediation/notification. Confirmed: company statement as reported; uncertain: financial loss and wider customer impact. India channel: operational risk, compliance and trust in digital banking; negative/uncertain for the affected business, watchlist for peers. Confirm with exchange filings, RBI/CERT-In updates and service/financial disclosures. 6) WATCHLIST — Tejas Networks supply agreement: Reuters reported a USD 77 million 4G base-station equipment/software/services agreement and a 3.7% share rise. Confirmed: Reuters report of the agreement; uncertain: margin, cash conversion, delivery and customer concentration. India channel: telecom equipment order visibility and execution risk; potentially positive, medium-term. Confirm with company filing, order delivery, receivables and margin disclosures. Causal attribution remains probabilistic; the year-end rebound also reflects positioning and broad-based buying.",
+      "sourceIds": [
+        "whitehouse",
+        "reuters",
+        "rbi",
+        "fed-minutes",
+        "moneycontrol"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "macro-calendar",
+      "status": "provisional",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Macro, policy and event calendar",
+      "body": "The December 2026 FOMC minutes were released overnight in India time and are no longer a pending event. The US refined-copper tariff takes effect 1 Jan 2027. The RBI’s December FSR was released 30 Dec. The next India cash-equity session should be checked against the official NSE/BSE calendar after the New Year holiday; no session date is assumed here.",
+      "sourceIds": [
+        "fed-minutes",
+        "whitehouse",
+        "rbi",
+        "nsecalendar"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "valuation-regime",
+      "status": "unavailable",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Valuation and market regime",
+      "body": "A matched 31 Dec index P/E/PB and forward-earnings revision dataset was not retrieved. The Nifty’s calendar-year decline does not imply that every constituent is inexpensive. The regime assessment is based on the year-end rebound, breadth, external risks and the earnings/flow backdrop rather than an unsupported valuation multiple.",
+      "sourceIds": [
+        "reuters",
+        "etbfsi"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2026-12-31T18:00:00+05:30",
+      "title": "Next-session watchlist and learning notes",
+      "body": "Monitor copper inventories and Indian metal/downstream margins; Brent’s exact ICE settlement and freight/insurance; USD/INR spot versus FBIL reference; US Treasury yields and the dollar after the FOMC minutes; FPI/DII flows when published; bank asset-quality disclosures; and cyber updates from Jio Financial Services. A basis point is 0.01 percentage point. Bond prices generally move inversely to yields. Stock percentage return is distinct from index-point contribution.",
+      "sourceIds": [
+        "reuters",
+        "whitehouse",
+        "fed-minutes",
+        "rbi",
+        "moneycontrol",
+        "nsecalendar"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nsecalendar",
+      "name": "NSE — exchange trading calendar",
+      "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "nse",
+      "name": "National Stock Exchange of India — index and market data",
+      "url": "https://www.nseindia.com/",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "bse",
+      "name": "BSE — market data",
+      "url": "https://www.bseindia.com/",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters — Indian shares rise in final 2026 session; 31 Dec 2026",
+      "url": "https://www.reuters.com/world/india/indian-shares-rise-last-day-2026-steady-bank-asset-outlook-2026-12-31/",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "ndtv",
+      "name": "NDTV Profit — 31 Dec 2026 market close and rupee update",
+      "url": "https://www.ndtvprofit.com/markets/stock-market-today-live-sensex-nifty-50-gold-rate-today-silver-prices-crude-oil-prices-rupee-dollar-us-fed-rate-hike-rbi-31-december-2026-12533128",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "hdfcsky",
+      "name": "HDFC SKY — 31 Dec 2026 market close",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-31-2026-d-street-ends-2026-on-a-high",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "upstox",
+      "name": "Upstox — 31 Dec 2026 top gainers and losers",
+      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-on-dec-31-bse-bajaj-auto-gains-over-4-hindalco-up-3-8-ultra-tech-lost-3-3-check-top-movers/article-205905/",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "financialexpress",
+      "name": "Financial Express — 31 Dec 2026 market live coverage",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-dec-31-asian-us-markets-nikkei-kospi-nasdaq-dow-jones-wall-street-crude-oil-rupee-stocks-in-focus-yes-bank-4422770/lite/",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "rbi",
+      "name": "Reserve Bank of India — Financial Stability Report, December 2026",
+      "url": "https://rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64288",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "whitehouse",
+      "name": "The White House — refined copper import tariff proclamation, 30 Dec 2026",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "fed-minutes",
+      "name": "Federal Reserve — FOMC minutes, 8–9 Dec 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "fed-calendar",
+      "name": "Federal Reserve — December 2026 release calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "ustreasury",
+      "name": "US Treasury — daily treasury par yield curve rates",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/textview?type=daily_treasury_yield_curve",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "fred",
+      "name": "Federal Reserve Bank of St. Louis — FRED",
+      "url": "https://fred.stlouisfed.org/",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "nsdl",
+      "name": "NSDL — FPI statistics",
+      "url": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "etbfsi",
+      "name": "ETBFSI / PTI — 31 Dec 2026 year-end market wrap",
+      "url": "https://bfsi.economictimes.indiatimes.com/amp/articles/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-pc-annually/137198009",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "moneycontrol",
+      "name": "Moneycontrol — Jio Payments Bank vendor-system cyber incident, 30 Dec 2026",
+      "url": "https://www.moneycontrol.com/news/business/companies/jio-payments-bank-detects-cyber-incident-at-vendor-system-says-no-material-impact-on-operations-14113793.html",
+      "accessedAt": "2026-12-31T19:12:53+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50 and Indian equities",
+      "status": "estimate",
+      "outlook": "Base case: volatile consolidation as Q3 FY27 earnings, oil risk and global rate expectations compete with domestic demand; no numeric target asserted.",
+      "confidence": "low",
+      "alternative": "A sustained energy shock, rupee weakness or global yield repricing could extend the drawdown; stronger earnings breadth could support a recovery.",
+      "confirmation": "Improving breadth, stable USD/INR, easing crude and positive earnings revisions.",
+      "invalidation": "Further breadth deterioration, persistent foreign selling, sustained INR weakness or broad earnings downgrades.",
+      "sourceIds": [
+        "reuters",
+        "fed-minutes",
+        "rbi"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Nifty 50 and Indian equities",
+      "status": "estimate",
+      "outlook": "Base case: selective earnings-led recovery if domestic profit growth broadens and imported inflation/global rates stabilise.",
+      "confidence": "low",
+      "alternative": "Copper/energy input-cost shocks and higher-for-longer US rates could constrain margins and valuation multiples.",
+      "confirmation": "Broader earnings upgrades, stable domestic yields, improved mid/small-cap participation and calmer FX.",
+      "invalidation": "Broad earnings cuts, higher risk premia, weaker currency or widening credit spreads.",
+      "sourceIds": [
+        "reuters",
+        "whitehouse",
+        "fed-minutes"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Nifty 50 and Indian equities",
+      "status": "estimate",
+      "outlook": "Base case: 2027 returns depend more on earnings delivery and currency stability than on a single year-end rebound; no numeric target asserted.",
+      "confidence": "low",
+      "alternative": "Global energy/geopolitical shocks, AI-linked technology repricing or domestic cyber/credit stress could keep returns subdued.",
+      "confirmation": "Sustained profit growth, stable inflation, resilient bank asset quality and broad capital flows.",
+      "invalidation": "Margin compression, tighter financial conditions, prolonged foreign outflows or deterioration in bank/corporate credit.",
+      "sourceIds": [
+        "reuters",
+        "rbi",
+        "fed-minutes"
+      ]
+    }
+  ],
+  "revisions": []
+}
