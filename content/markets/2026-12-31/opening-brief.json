@@ -3,7 +3,7 @@
   "date": "2026-12-31",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-31T09:26:00+05:30",
-  "generatedAt": "2026-12-31T19:19:14+05:30",
+  "generatedAt": "2026-12-31T19:19:44+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -85,7 +85,7 @@
       "status": "stale",
       "sourceId": "indiadispatch",
       "capturedAt": "2026-12-31T09:44:23+05:30",
-      "note": "Last available FBIL USD/INR reference benchmark: ₹93.6496 per USD on 30 Dec 2026 at 13:00 IST, surfaced by a secondary data provider. Direct FBIL page was checked but a direct official data response was not retrieved. Investing.com showed 93.680 for 30 Dec as a daily spot observation with a different clock/series; not blended. This is stale/last available, not a live 31 Dec spot quote. capturedAt is the 31 Dec 09:44:23 IST retrieval time, not the market-observation time. No comparable baseline or delta."
+      "note": "Last available FBIL USD/INR reference benchmark: ₹93.6496 per USD on 30 Dec 2026 at 13:00 IST, surfaced by a secondary data provider. Direct FBIL page was checked but a direct official data response was not retrieved; the secondary provider reproduces the FBIL reference benchmark. No independently verified live 31 Dec spot fallback was available by the 09:26 IST market-observation cutoff. This is stale/last available, not a live quote. capturedAt is the 31 Dec 09:44:23 IST retrieval time, not the market-observation time. No comparable baseline or delta."
     }
   ],
   "sections": [
@@ -98,7 +98,8 @@
       "body": "The regular cash session is active. Reuters described the opening as nearly flat. At 09:26 IST, Nifty 50 stood at 25,070.90 versus the 30 Dec close of 25,078.65 (-7.75 points, -0.03%); Sensex stood at 81,623.11 versus 81,546.42 (+76.69 points, +0.09%). Exact official opening prints were not present in the retrieved source. Bank Nifty's latest intraday value was unavailable; its 30 Dec close was 62,653.45.",
       "sourceIds": [
         "reuters-open",
-        "nse-index"
+        "nse-index",
+        "bse-index"
       ]
     },
     {
@@ -109,7 +110,8 @@
       "title": "Sector moves",
       "body": "At 09:26 IST, 11 of 16 major sectors were declining. Financials and private banks gained about 0.3% each; metals rebounded 1.6% after the previous session's 2.2% decline. These are sector percentage moves, not Nifty constituent index-point contributions.",
       "sourceIds": [
-        "reuters-open"
+        "reuters-open",
+        "nse-index"
       ]
     },
     {
@@ -332,6 +334,10 @@
     {
       "at": "2026-12-31T19:19:14+05:30",
       "note": "Post-publication source and cutoff QA: aligned report asOf and section cutoffs to the latest market observation at 09:26 IST; corrected NSE source URLs; documented authoritative/fallback attempts for USD/INR, Brent and US 10Y without blending unlike observations."
+    },
+    {
+      "at": "2026-12-31T19:19:44+05:30",
+      "note": "Removed an unverified USD/INR fallback quote; retained only the sourced FBIL reference observation and explicitly documented the unavailable independent live-spot cross-check. Linked the exchange-source attempts in the relevant sections."
     }
   ]
 }
