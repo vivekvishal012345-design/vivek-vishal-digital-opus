@@ -3,7 +3,7 @@
   "date": "2026-12-31",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-31T18:00:00+05:30",
-  "generatedAt": "2026-12-31T19:17:08+05:30",
+  "generatedAt": "2026-12-31T19:17:27+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -11,7 +11,7 @@
     "calendarSourceId": "nsecalendar",
     "checkedAt": "2026-12-31T18:00:00+05:30"
   },
-  "conclusion": "Indian equities rebounded in the final 2026 session: Nifty 50 rose 231.25 points (+0.92%) to 25,309.90 and Sensex gained 702.77 points (+0.86%) to 82,249.19. Thirteen of sixteen major sectors advanced, with metals, financials, autos and IT among the stronger groups. The day’s rebound did not reverse the calendar-year decline: Nifty fell about 3.13% and Sensex about 3.48% in 2026. Key cross-market risks into 2027 are energy/geopolitical volatility, the US rate path, foreign flows and currency stability. The RBI’s Financial Stability Report supports a resilient domestic-bank assessment, while cyber and AI-related operational risks remain watchpoints. The final-session rally is constructive but not, by itself, evidence of a durable trend reversal.",
+  "conclusion": "Indian equities rebounded in the final 2026 session: Nifty 50 rose 231.25 points (+0.92%) to 25,309.90 and Sensex gained 702.77 points (+0.86%) to 82,249.19. The BSE had 24 of 28 sectors higher; Nifty Metal, Realty, Auto and Financial Services were among the stronger NSE groups. The day’s rebound did not reverse the calendar-year decline: Nifty fell about 3.13% and Sensex about 3.48% in 2026. Key cross-market risks into 2027 are energy/geopolitical volatility, the US rate path, foreign flows and currency stability. The RBI’s Financial Stability Report supports a resilient domestic-bank assessment, while cyber and AI-related operational risks remain watchpoints. The final-session rally is constructive but not, by itself, evidence of a durable trend reversal.",
   "metrics": [
     {
       "label": "Nifty 50",
@@ -22,9 +22,9 @@
       "baselineAt": "2026-12-30T15:30:00+05:30",
       "latest": 25309.9,
       "status": "confirmed",
-      "sourceId": "reuters",
+      "sourceId": "ndtv",
       "capturedAt": "2026-12-31T15:30:00+05:30",
-      "note": "31 Dec close reported by Reuters and independently matched by NDTV Profit. NSE official EOD page/file was checked but a direct exchange extract was not retrieved; secondary-source corroboration used. +231.25 points (+0.92%)."
+      "note": "NDTV Profit published the 31 Dec close at 15:50 IST, reporting the 15:30 IST close of 25,309.90 and previous close of 25,078.65. PTI/ThePrint independently confirmed the close at 17:46 IST. Direct NSE EOD extract not retrieved; secondary-source corroboration used."
     },
     {
       "label": "BSE Sensex",
@@ -35,9 +35,9 @@
       "baselineAt": "2026-12-30T15:30:00+05:30",
       "latest": 82249.19,
       "status": "confirmed",
-      "sourceId": "reuters",
+      "sourceId": "ndtv",
       "capturedAt": "2026-12-31T15:30:00+05:30",
-      "note": "31 Dec close reported by Reuters and independently matched by NDTV Profit and HDFC SKY. Direct BSE EOD extract was not retrieved. +702.77 points (+0.86%)."
+      "note": "NDTV Profit published the 31 Dec close at 15:50 IST, reporting the 15:30 IST close of 82,249.19 and previous close of 81,546.42. PTI/ThePrint independently confirmed the close at 17:46 IST. Direct BSE EOD extract not retrieved; secondary-source corroboration used."
     },
     {
       "label": "Nifty Bank",
@@ -50,7 +50,7 @@
       "status": "provisional",
       "sourceId": "ndtv",
       "capturedAt": "2026-12-31T15:30:00+05:30",
-      "note": "NDTV Profit reported the 31 Dec close of 62,959.55, up 306.10 points (+0.49%). ResearchAndInvest independently reported the same close and prior close at 15:49 IST. Direct NSE index EOD file was not retrieved; secondary-source cross-check used, so status remains provisional."
+      "note": "NDTV Profit published the 31 Dec close at 15:50 IST, reporting 62,959.55 and +306.10 points (+0.49%). ResearchAndInvest independently reported the same close and prior close at 15:49 IST. Direct NSE index EOD file was not retrieved; secondary-source cross-check used, so status remains provisional."
     },
     {
       "label": "Nifty Midcap 100",
@@ -100,7 +100,7 @@
       "baselineAt": null,
       "latest": null,
       "status": "unavailable",
-      "sourceId": "reuters",
+      "sourceId": "financialexpress",
       "capturedAt": "2026-12-31T19:12:53+05:30",
       "note": "ICE front-month settlement was attempted but not retrieved. Financial Express reported crude up more than 4% at 15:50 IST on 31 Dec, but did not supply an exact matched ICE contract price or settlement baseline. Reuters’ later/date-only article reported around USD 89/barrel, but its publication clock was not supplied and that number is not used for this 18:00 IST cutoff. Numeric metric omitted. capturedAt is retrieval time, not a market-observation time."
     },
@@ -189,8 +189,8 @@
       "title": "Indian benchmark close",
       "body": "Nifty 50 closed at 25,309.90, up 231.25 points (+0.92%) from 25,078.65. Sensex closed at 82,249.19, up 702.77 points (+0.86%) from 81,546.42. Bank Nifty was reported at 62,959.55, up 306.10 points (+0.49%) from 62,653.45; this remains provisional pending direct exchange EOD confirmation. Nifty Midcap 100 rose 0.75% and Nifty Smallcap 100 rose 0.33%. Indian cash trading is completed for the day.",
       "sourceIds": [
-        "reuters",
         "ndtv",
+        "theprint",
         "hdfcsky",
         "researchinvest"
       ]
@@ -201,11 +201,11 @@
       "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Stock attribution and index-point discipline",
-      "body": "Reuters identified gains in financials and private banks, and reported Hindustan Copper, Hindalco and Nalco up between 3.8% and 7.1%. NDTV Profit identified BSE, Bajaj Auto, Hindalco, TCS and Kotak Mahindra Bank among Nifty gainers; UltraTech Cement, Sun Pharma, Grasim, Titan and Tata Motors Passenger Vehicles were among laggards. These are stock percentage moves, not index-point contributions. A verified constituent-level contribution file was not retrieved, so no Nifty point attribution is assigned.",
+      "body": "NDTV Profit’s 15:50 IST close report identified BSE, Bajaj Auto, Hindalco, TCS and Kotak Mahindra Bank among Nifty gainers; UltraTech Cement, Sun Pharma, Grasim, Titan and Tata Motors Passenger Vehicles were among laggards. These are stock percentage moves, not index-point contributions. A verified constituent-level contribution file was not retrieved, so no Nifty point attribution is assigned.",
       "sourceIds": [
-        "reuters",
         "ndtv",
-        "upstox"
+        "upstox-tejas",
+        "downstox"
       ]
     },
     {
@@ -214,11 +214,10 @@
       "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Breadth and participation",
-      "body": "Reuters reported 13 of 16 major sectors advancing. NDTV Profit reported Nifty Midcap 100 +0.75% and Nifty Smallcap 100 +0.33%. HDFC SKY reported BSE advances/declines/unchanged of 2,503/1,599/155. The Nifty and BSE breadth universes differ and are not combined. A matched full-day Nifty 500 advances/declines and volume set was not retrieved.",
+      "body": "NewsOnAIR reported BSE breadth of 2,648 advances, 1,762 declines and 234 unchanged at 17:02 IST; it also reported 24 of 28 BSE sector indices higher. Downstox’s 15:45 IST snapshot showed Nifty 500 advances/declines/unchanged of 352/144/4. The BSE and Nifty 500 universes differ and are not combined. A matched full-day volume and participation-above-moving-average series was not independently verified.",
       "sourceIds": [
-        "reuters",
-        "ndtv",
-        "hdfcsky"
+        "newsonair",
+        "downstox"
       ]
     },
     {
@@ -227,9 +226,9 @@
       "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Sector rotation",
-      "body": "Reuters reported 13 of 16 major sectors advancing; financials rose 1.3%, private banks 1.0%, and the metal gauge 2.2%. NDTV Profit also identified Nifty Metal, IT, Realty, FMCG, Auto and Private Bank among the stronger groups, with Pharma the main sectoral laggard. Provider universes and exact close snapshots can differ; no unsupported complete ranked sector table is asserted.",
+      "body": "Downstox’s 15:45 IST snapshot showed Nifty Metal +2.15%, Realty +1.98%, Auto +1.46%, Financial Services +1.29%, FMCG +1.12% and IT +1.09%; Nifty Pharma was -1.05%. NDTV Profit’s 15:50 IST close report likewise identified Metal, IT, Realty, FMCG, Auto and Private Bank among the stronger groups. These are secondary-provider sector returns; direct NSE EOD sector files were not retrieved.",
       "sourceIds": [
-        "reuters",
+        "downstox",
         "ndtv"
       ]
     },
@@ -292,10 +291,9 @@
       "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Historical performance",
-      "body": "Reuters reports calendar-year 2026 declines of about 3.1% for Nifty 50 and 3.5% for Sensex. PTI/ETBFSI reports exact calendar-year declines of 3.13% and 3.48%, respectively. These are calendar-year returns, not trailing 3M/6M series. Matched trailing 3-month and 6-month returns for the same index variants were not independently retrieved; they are omitted.",
+      "body": "PTI/ThePrint published at 17:46 IST on 31 Dec that Sensex declined 3.48% and Nifty declined 3.13% over calendar 2026. These are calendar-year returns, not trailing 3M/6M series. Matched trailing 3-month and 6-month returns for the same index variants were not independently retrieved; they are omitted.",
       "sourceIds": [
-        "reuters",
-        "etbfsi"
+        "theprint"
       ]
     },
     {
@@ -304,7 +302,7 @@
       "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Cross-asset snapshot",
-      "body": "USD/INR spot was reported at 93.46 per USD at the 31 Dec close by NDTV Profit. Investing.com daily data showed 93.600 for 31 Dec, but its exact observation clock is not supplied and differs from the 15:30 IST NDTV close; the two quotes are not blended. Reuters described Brent around USD 89/barrel after an approximately 5.5% rise, but the exact contract, observation clock and matched settlement were not verified, so no numeric Brent metric or INR/litre conversion is asserted. The latest official US Treasury 10-year par yield retrieved was 5.06% dated 30 Dec (stale/last available); FRED's latest retrieved DGS10 observation was 5.07% dated 29 Dec and is not a same-date cross-check. India 10Y, matched gold/silver/natural-gas contracts, corporate credit spreads and banking liquidity are unavailable.",
+      "body": "USD/INR spot was reported at 93.46 per USD at the 31 Dec close by NDTV Profit at 15:50 IST. Investing.com daily data showed 93.600 for 31 Dec, but its exact observation clock is not supplied and differs from the NDTV 15:30 IST close; the two quotes are not blended. Financial Express reported crude oil up more than 4% at 15:50 IST, but exact ICE contract price and baseline were not retrieved. The latest official US Treasury 10-year par yield retrieved was 5.06% dated 30 Dec (stale/last available); FRED’s latest retrieved DGS10 observation was 5.07% dated 29 Dec and is not a same-date cross-check. India 10Y, matched gold/silver/natural-gas contracts, corporate credit spreads and banking liquidity are unavailable.",
       "sourceIds": [
         "ndtv",
         "investingfx",
@@ -347,11 +345,11 @@
       "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Energy and metals",
-      "body": "Financial Express reported crude oil up more than 4% at 15:50 IST amid geopolitical supply concerns; exact ICE Brent contract settlement and comparable baseline were not retrieved. Reuters also reported an approximately USD 89/barrel indication, but its publication clock was not supplied and that figure is not used as a 18:00 IST observation. Reuters reported the Nifty metal gauge up 2.2% as copper and other base-metal prices rose following the US refined-copper tariff announcement. These are not interchangeable benchmarks. No INR/litre conversion is supplied.",
+      "body": "Financial Express reported crude oil up more than 4% at 15:50 IST amid geopolitical supply concerns; exact ICE Brent contract settlement and comparable baseline were not retrieved. Downstox’s 15:45 IST snapshot showed Nifty Metal +2.15%; this is an Indian sector index, not a global metal benchmark or physical copper price. The White House refined-copper tariff is a policy catalyst, but its isolated price effect cannot be established from a one-day move. No INR/litre conversion is supplied.",
       "sourceIds": [
-        "reuters",
-        "whitehouse",
-        "financialexpress"
+        "financialexpress",
+        "downstox",
+        "whitehouse"
       ]
     },
     {
@@ -398,11 +396,12 @@
       "title": "Transmission into Indian assets",
       "body": "Higher crude can raise India’s import bill, pressure the rupee and add to imported inflation, then squeeze margins in aviation, paints, tyres and chemicals. A stronger rupee may partly offset that channel, but a one-day move is not a trend. US rate expectations and dollar strength can tighten global financial conditions and affect FPI appetite and equity discount rates. Refined-copper tariffs may redirect trade flows and lift global copper prices, supporting some miners while raising input costs for downstream electrical, engineering and auto businesses. RBI’s resilience assessment supports bank fundamentals, while cyber incidents raise operational and compliance risks. These channels are plausible and lagged, not proof of exclusive causation for the index move.",
       "sourceIds": [
-        "reuters",
+        "financialexpress",
         "whitehouse",
         "fed-minutes",
         "rbi",
-        "moneycontrol"
+        "moneycontrol",
+        "downstox"
       ]
     },
     {
@@ -424,10 +423,11 @@
       "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Probable News / Market Drivers",
-      "body": "1) HIGH — US refined-copper tariff: The White House proclamation is dated 30 Dec 2026; its publication clock is not stated in the retrieved official page. It imposes a 15% tariff on refined copper imports from 1 Jan 2027 and 30% from 1 Jan 2028. Confirmed: policy and effective dates; uncertain: full trade diversion and global price persistence. Reuters’ 31 Dec report (publication clock not supplied) described copper strength and Indian metal shares up 3.8–7.1%. India channel: copper prices/inventories → miner realisations and downstream input costs; positive for some producers, mixed/negative for electrical equipment, cables and auto supply chains; near-/medium-term. Confirm with LME/COMEX inventories, premiums, Indian metal margins and company disclosures. 2) HIGH — Oil/geopolitical risk: Financial Express’ 31 Dec live update at 15:50 IST reported crude oil up more than 4% amid reports of possible further US strikes on Iran and continuing Houthi attacks targeting Saudi Arabia. Confirmed: the reported price rise and geopolitical headlines; uncertain: whether further action occurs and whether supply/shipping is disrupted. Exact ICE Brent contract settlement and matched baseline were not verified. India channel: crude/freight → import bill/INR/inflation → oil-sensitive margins and rates; negative if sustained, near-term. Confirm with exact ICE settlement, freight/insurance and USD/INR; thin year-end liquidity is an alternative amplifier. 3) MEDIUM — RBI Financial Stability Report: RBI’s official release is dated 30 Dec 2026; its publication clock is not stated on the retrieved page. It describes strong bank/NBFC capital, liquidity and asset quality while flagging geopolitical, cyber and AI-linked risks. Confirmed: official system-level assessment; uncertain: future loss incidence and firm-level divergence. India channel: credit costs, bank risk premia and funding confidence; broadly supportive for banks, but risk-aware, medium-term. Confirm with GNPA/slippages, capital, deposit/credit growth and cyber disclosures. 4) MEDIUM — Federal Reserve minutes: Fed released the 8–9 Dec minutes at 14:00 EST on 30 Dec (19:00 UTC on 30 Dec; 00:30 IST on 31 Dec). The minutes describe elevated inflation, broad support for a 25 bp December hike and near-unanimous expectation of further firming. Confirmed: minutes text; uncertain: actual 2027 decisions. India channel: US yields/dollar → FPI appetite and valuation discount rates; negative/uncertain, near-term. Confirm with Treasury curve, DXY, Asian FX and FPI flows. 5) MEDIUM — Jio Payments Bank cyber incident: Moneycontrol published its report at 15:00 IST on 30 Dec; the company said the vendor-system incident was detected on 19 Dec. Confirmed: company acknowledgement, remediation and notification as reported; uncertain: financial loss and wider customer impact. India channel: operational risk, compliance and trust in digital banking; negative/uncertain for the affected business, watchlist for peers. Confirm with exchange filings, RBI/CERT-In updates and service/financial disclosures. 6) WATCHLIST — Tejas Networks supply agreement: The company’s agreement is dated 30 Dec; Upstox published its 31 Dec report at 07:48 IST. It describes a USD 77 million order (INR equivalent unavailable — no verified contemporaneous reference FX rate) for 4G base-station equipment/software/services over three financial years from FY28. Confirmed: reported contract and broad execution period; uncertain: margin, cash conversion, delivery and customer concentration. India channel: telecom equipment order visibility and execution risk; potentially positive, medium-term. Confirm with company filing, order delivery, receivables and margin disclosures. 7) MEDIUM — Yes Bank–SMBC transaction: Yes Bank’s NSE-filed board outcome is timestamped 30 Dec 2026 at 15:18:15 IST. It describes fresh equity infusion up to ₹53,180 crore and a proposed aggregate transaction of up to ₹69,928 crore (approximately USD 7.5 billion, as stated in the filing), subject to regulatory/shareholder approvals. Confirmed: board-approved transaction terms; uncertain: approvals, final ownership and completion. India channel: stronger capital and potential franchise scale versus dilution and integration risk; mixed, medium-term. Confirm with RBI/CCI approvals, final shareholding, capital ratios and integration milestones. Causal attribution remains probabilistic; the year-end rebound also reflects positioning and broad-based buying.",
+      "body": "1) HIGH — US refined-copper tariff: The White House proclamation is dated 30 Dec 2026; its publication clock is not stated in the retrieved official page. It imposes a 15% tariff on refined copper imports from 1 Jan 2027 and 30% from 1 Jan 2028. Confirmed: policy and effective dates; uncertain: full trade diversion and global price persistence. NDTV Profit’s 15:50 IST close report identified Nifty Metal among the stronger sector groups; Downstox’s 15:45 IST snapshot showed Nifty Metal +2.15%. This is observed sector strength, not proof that the tariff alone caused it. India channel: copper prices/inventories → miner realisations and downstream input costs; positive for some producers, mixed/negative for electrical equipment, cables and auto supply chains; near-/medium-term. Confirm with LME/COMEX inventories, premiums, Indian metal margins and company disclosures. 2) HIGH — Oil/geopolitical risk: Financial Express’ 31 Dec live update at 15:50 IST reported crude oil up more than 4% amid reports of possible further US action against Iran. Confirmed: the reported price rise and public reporting; uncertain: whether further action occurs and whether supply/shipping is disrupted. Confirmed: the reported price rise and geopolitical headlines; uncertain: whether further action occurs and whether supply/shipping is disrupted. Exact ICE Brent contract settlement and matched baseline were not verified. India channel: crude/freight → import bill/INR/inflation → oil-sensitive margins and rates; negative if sustained, near-term. Confirm with exact ICE settlement, freight/insurance and USD/INR; thin year-end liquidity is an alternative amplifier. 3) MEDIUM — RBI Financial Stability Report: RBI’s official release is dated 30 Dec 2026; its publication clock is not stated on the retrieved page. It describes strong bank/NBFC capital, liquidity and asset quality while flagging geopolitical, cyber and AI-linked risks. Confirmed: official system-level assessment; uncertain: future loss incidence and firm-level divergence. India channel: credit costs, bank risk premia and funding confidence; broadly supportive for banks, but risk-aware, medium-term. Confirm with GNPA/slippages, capital, deposit/credit growth and cyber disclosures. 4) MEDIUM — Federal Reserve minutes: Fed released the 8–9 Dec minutes at 14:00 EST on 30 Dec (19:00 UTC on 30 Dec; 00:30 IST on 31 Dec). The minutes describe elevated inflation, broad support for a 25 bp December hike and near-unanimous expectation of further firming. Confirmed: minutes text; uncertain: actual 2027 decisions. India channel: US yields/dollar → FPI appetite and valuation discount rates; negative/uncertain, near-term. Confirm with Treasury curve, DXY, Asian FX and FPI flows. 5) MEDIUM — Jio Payments Bank cyber incident: Moneycontrol published its report at 15:00 IST on 30 Dec; the company said the vendor-system incident was detected on 19 Dec. Confirmed: company acknowledgement, remediation and notification as reported; uncertain: financial loss and wider customer impact. India channel: operational risk, compliance and trust in digital banking; negative/uncertain for the affected business, watchlist for peers. Confirm with exchange filings, RBI/CERT-In updates and service/financial disclosures. 6) WATCHLIST — Tejas Networks supply agreement: The company’s agreement is dated 30 Dec; Upstox published its 31 Dec report at 07:48 IST. It describes a USD 77 million order (INR equivalent unavailable — no verified contemporaneous reference FX rate) for 4G base-station equipment/software/services over three financial years from FY28. Confirmed: reported contract and broad execution period; uncertain: margin, cash conversion, delivery and customer concentration. India channel: telecom equipment order visibility and execution risk; potentially positive, medium-term. Confirm with company filing, order delivery, receivables and margin disclosures. 7) MEDIUM — Yes Bank–SMBC transaction: Yes Bank’s NSE-filed board outcome is timestamped 30 Dec 2026 at 15:18:15 IST. It describes fresh equity infusion up to ₹53,180 crore and a proposed aggregate transaction of up to ₹69,928 crore (approximately USD 7.5 billion, as stated in the filing), subject to regulatory/shareholder approvals. Confirmed: board-approved transaction terms; uncertain: approvals, final ownership and completion. India channel: stronger capital and potential franchise scale versus dilution and integration risk; mixed, medium-term. Confirm with RBI/CCI approvals, final shareholding, capital ratios and integration milestones. Causal attribution remains probabilistic; the year-end rebound also reflects positioning and broad-based buying.",
       "sourceIds": [
         "whitehouse",
-        "reuters",
+        "ndtv",
+        "downstox",
         "financialexpress",
         "rbi",
         "fed-minutes",
@@ -611,6 +611,24 @@
       "name": "NSE — Yes Bank board outcome and SMBC transaction filing, 30 Dec 2026 15:18:15 IST",
       "url": "https://nsearchives.nseindia.com/corporate/YESBANK_30122026151815_YBLSEIntimationoutcome.pdf",
       "accessedAt": "2026-12-31T19:17:08+05:30"
+    },
+    {
+      "id": "downstox",
+      "name": "Downstox — Indian market close and sector indices, 31 Dec 2026 15:45 IST",
+      "url": "https://downstox.com/india-markets",
+      "accessedAt": "2026-12-31T19:17:27+05:30"
+    },
+    {
+      "id": "newsonair",
+      "name": "NewsOnAIR — final trading session market breadth, 31 Dec 2026 17:02 IST",
+      "url": "https://newsonair.gov.in/benchmark-domestic-equity-indices-end-higher-on-last-trading-session-of-year-2026/",
+      "accessedAt": "2026-12-31T19:17:27+05:30"
+    },
+    {
+      "id": "theprint",
+      "name": "ThePrint / PTI — year-end market wrap, 31 Dec 2026 17:46 IST",
+      "url": "https://theprint.in/economy/markets-wrap-up-last-session-of-2026-on-bullish-note-record-first-annual-decline-in-over-a-decade/3141194/",
+      "accessedAt": "2026-12-31T19:17:27+05:30"
     }
   ],
   "scenarios": [
@@ -624,7 +642,7 @@
       "confirmation": "Improving breadth, stable USD/INR, easing crude and positive earnings revisions.",
       "invalidation": "Further breadth deterioration, persistent foreign selling, sustained INR weakness or broad earnings downgrades.",
       "sourceIds": [
-        "reuters",
+        "theprint",
         "fed-minutes",
         "rbi"
       ]
@@ -639,7 +657,7 @@
       "confirmation": "Broader earnings upgrades, stable domestic yields, improved mid/small-cap participation and calmer FX.",
       "invalidation": "Broad earnings cuts, higher risk premia, weaker currency or widening credit spreads.",
       "sourceIds": [
-        "reuters",
+        "theprint",
         "whitehouse",
         "fed-minutes"
       ]
@@ -654,7 +672,7 @@
       "confirmation": "Sustained profit growth, stable inflation, resilient bank asset quality and broad capital flows.",
       "invalidation": "Margin compression, tighter financial conditions, prolonged foreign outflows or deterioration in bank/corporate credit.",
       "sourceIds": [
-        "reuters",
+        "theprint",
         "rbi",
         "fed-minutes"
       ]
@@ -680,6 +698,10 @@
     {
       "at": "2026-12-31T19:17:08+05:30",
       "note": "Catalyst evidence refinement: replaced an un-timestamped crude-price level with the pre-cutoff 15:50 IST reported move, and added primary Yes Bank transaction filing and time-stamped Tejas coverage. Currency amounts now use company-stated INR equivalents where supplied."
+    },
+    {
+      "at": "2026-12-31T19:17:27+05:30",
+      "note": "Cutoff/source-time reconciliation: replaced date-only Reuters market-reaction figures with pre-18:00 IST timestamped NDTV, Downstox, NewsOnAIR and PTI observations. Official/secondary source roles and sector universes are now explicit."
     }
   ]
 }
