@@ -3,7 +3,7 @@
   "date": "2026-12-31",
   "title": "The Opening Brief — India Market Opening & Global Signals",
   "asOf": "2026-12-31T09:26:00+05:30",
-  "generatedAt": "2026-12-31T09:44:23+05:30",
+  "generatedAt": "2026-12-31T09:45:10+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -38,30 +38,6 @@
       "sourceId": "reuters-open",
       "capturedAt": "2026-12-31T09:26:00+05:30",
       "note": "Reuters reported 81,623.11 at 09:26 IST. Change versus 30 Dec close: +76.69 points (+0.09%). Exact official opening print not separately verified."
-    },
-    {
-      "label": "Bank Nifty latest intraday observation",
-      "scope": "india-session",
-      "unit": "index points",
-      "baseline": 62653.45,
-      "baselineLabel": "30 Dec 2026 close",
-      "baselineAt": "2026-12-30T15:30:00+05:30",
-      "latest": null,
-      "status": "unavailable",
-      "sourceId": "nse-index",
-      "capturedAt": "2026-12-31T09:44:23+05:30",
-      "note": "No defensible timestamped 31 Dec Bank Nifty intraday observation returned by the checked sources. 62,653.45 is the prior-session close only; it is not a current quote."
-    },
-    {
-      "label": "Exact official opening prints — Nifty/Sensex",
-      "scope": "india-session",
-      "baseline": null,
-      "baselineAt": null,
-      "latest": null,
-      "status": "unavailable",
-      "sourceId": "reuters-open",
-      "capturedAt": "2026-12-31T09:44:23+05:30",
-      "note": "Reuters described the indices as opening nearly flat but did not provide exact official exchange opening prices in the retrieved report. No exact opening print is asserted."
     },
     {
       "label": "Major sector breadth",
@@ -110,18 +86,6 @@
       "sourceId": "reuters-prior",
       "capturedAt": "2026-12-30T15:30:00+05:30",
       "note": "Last defensible located observation is the 30 Dec close, reported by Reuters as 93.675 per USD. No current 31 Dec observation was verified by the cutoff. This is stale/last available, not a live spot quote."
-    },
-    {
-      "label": "Nifty 50 trailing 3M, 6M and 1Y price returns",
-      "scope": "historical",
-      "unit": "%",
-      "baseline": null,
-      "baselineAt": null,
-      "latest": null,
-      "status": "unavailable",
-      "sourceId": "nse-index",
-      "capturedAt": "2026-12-31T09:44:23+05:30",
-      "note": "No reliable, consistently calculated 3M/6M/1Y return series was verified at cutoff. Returns are omitted rather than estimated."
     }
   ],
   "sections": [
@@ -316,5 +280,10 @@
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-31T09:45:10+05:30",
+      "note": "Removed unavailable-only metric rows whose source-attempt timestamps were later than the original 09:26 IST data cutoff. Unavailable fields remain explicitly documented in the relevant sections; original market observations and asOf are unchanged."
+    }
+  ]
 }
