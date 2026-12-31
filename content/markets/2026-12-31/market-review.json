@@ -3,7 +3,7 @@
   "date": "2026-12-31",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-31T18:00:00+05:30",
-  "generatedAt": "2026-12-31T19:13:30+05:30",
+  "generatedAt": "2026-12-31T19:14:36+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -89,7 +89,7 @@
       "status": "provisional",
       "sourceId": "ndtv",
       "capturedAt": "2026-12-31T15:30:00+05:30",
-      "note": "NDTV Profit reported the rupee at 93.46 per USD at the 31 Dec close, strengthening 22 paise. RBI/FBIL reference-rate series is not interchangeable with this spot close; a matched independent live-spot fallback and prior spot baseline were not verified. No delta calculated."
+      "note": "NDTV Profit reported the rupee at 93.46 per USD at the 31 Dec close (15:30 IST). Investing.com daily data later showed 93.600 for 31 Dec and 93.680 for 30 Dec, but its exact observation clock is not supplied and does not match the NDTV 15:30 close. NDTV selected for the explicit 15:30 close; Investing.com consulted as fallback but not blended. RBI/FBIL reference rates are a different measure. No matched same-time baseline or delta calculated."
     },
     {
       "label": "Brent crude front-month",
@@ -124,24 +124,24 @@
       "baseline": null,
       "baselineLabel": "matched official curve observation unavailable",
       "baselineAt": null,
-      "latest": null,
-      "status": "unavailable",
+      "latest": 5.06,
+      "status": "stale",
       "sourceId": "ustreasury",
-      "capturedAt": "2026-12-31T19:12:53+05:30",
-      "note": "US Treasury official curve and FRED fallback were checked, but no matched 31 Dec observation was retrieved for this cutoff. No provider indication is substituted as an official par yield."
+      "capturedAt": "2026-12-31T19:14:36+05:30",
+      "note": "Latest official Treasury par-curve observation retrieved is dated 30 Dec 2026: 5.06%. This is stale/last available, not a 31 Dec close. The official Treasury page provides the observation date but not an exact observation clock; capturedAt is this report's retrieval time, not the market observation time. FRED DGS10's latest retrieved daily observation was 29 Dec at 5.07%, so it is not a same-date fallback and is not blended. No change calculated."
     },
     {
       "label": "India VIX",
       "scope": "india-session",
       "unit": "index points",
-      "baseline": null,
-      "baselineLabel": "matched official prior close unavailable",
-      "baselineAt": null,
-      "latest": null,
-      "status": "unavailable",
-      "sourceId": "nse",
-      "capturedAt": "2026-12-31T19:12:53+05:30",
-      "note": "NSE official VIX EOD observation and an independent same-time fallback were not retrieved. Numeric VIX and percentage change omitted."
+      "baseline": 13.388,
+      "baselineLabel": "31 Dec 2026 prior close",
+      "baselineAt": "2026-12-31T15:30:00+05:30",
+      "latest": 13.365,
+      "status": "provisional",
+      "sourceId": "aliceblue",
+      "capturedAt": "2026-12-31T16:14:00+05:30",
+      "note": "Alice Blue reported 13.365 versus previous close 13.388 at 16:14 IST (-0.023 points, approximately -0.17%). Independent ResearchAndInvest cross-check reported 13.37 at 15:49 IST, consistent after rounding. Direct NSE EOD VIX file was not retrieved; secondary-source status remains provisional."
     },
     {
       "label": "FPI net cash flow",
@@ -301,7 +301,7 @@
       "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Cross-asset snapshot",
-      "body": "USD/INR spot was reported at 93.46 per USD at the 31 Dec close by NDTV Profit; this is not an RBI/FBIL reference rate. Reuters described Brent around USD 89/barrel after an approximately 5.5% rise, but the exact contract, observation clock and matched settlement were not verified, so no numeric metric or INR/litre conversion is asserted. India 10Y, US 10Y, VIX, matched gold/silver/natural-gas contracts, corporate credit spreads and banking liquidity are unavailable.",
+      "body": "USD/INR spot was reported at 93.46 per USD at the 31 Dec close by NDTV Profit. Investing.com daily data showed 93.600 for 31 Dec, but its exact observation clock is not supplied and differs from the 15:30 IST NDTV close; the two quotes are not blended. Reuters described Brent around USD 89/barrel after an approximately 5.5% rise, but the exact contract, observation clock and matched settlement were not verified, so no numeric Brent metric or INR/litre conversion is asserted. The latest official US Treasury 10-year par yield retrieved was 5.06% dated 30 Dec (stale/last available); FRED's latest retrieved DGS10 observation was 5.07% dated 29 Dec and is not a same-date cross-check. India 10Y, matched gold/silver/natural-gas contracts, corporate credit spreads and banking liquidity are unavailable.",
       "sourceIds": [
         "ndtv",
         "reuters",
@@ -313,13 +313,14 @@
     {
       "kind": "fact",
       "topic": "indices-volatility",
-      "status": "unavailable",
+      "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Volatility and risk appetite",
-      "body": "A matched official NSE India VIX close and independent same-time fallback were not retrieved. No numeric VIX reading is asserted. The broader session rebound and positive breadth do not substitute for an option-implied volatility observation.",
+      "body": "Alice Blue reported India VIX at 13.365 at 16:14 IST, versus a prior close of 13.388 (-0.023 points, approximately -0.17%). ResearchAndInvest independently reported 13.37 at 15:49 IST, consistent after rounding. Direct NSE EOD VIX data were not retrieved, so the reading remains provisional. VIX is option-implied volatility, not a directional forecast.",
       "sourceIds": [
-        "nse",
-        "reuters"
+        "aliceblue",
+        "researchinvest",
+        "nse"
       ]
     },
     {
@@ -572,6 +573,24 @@
       "name": "Moneycontrol — Jio Payments Bank vendor-system cyber incident, 30 Dec 2026",
       "url": "https://www.moneycontrol.com/news/business/companies/jio-payments-bank-detects-cyber-incident-at-vendor-system-says-no-material-impact-on-operations-14113793.html",
       "accessedAt": "2026-12-31T19:12:53+05:30"
+    },
+    {
+      "id": "aliceblue",
+      "name": "Alice Blue — Indian indices and India VIX snapshot, 31 Dec 2026 16:14 IST",
+      "url": "https://aliceblueonline.com/indices/indian-indices",
+      "accessedAt": "2026-12-31T19:14:36+05:30"
+    },
+    {
+      "id": "researchinvest",
+      "name": "ResearchAndInvest — Indian market close and breadth, 31 Dec 2026",
+      "url": "https://researchandinvest.com/share-market-today",
+      "accessedAt": "2026-12-31T19:14:36+05:30"
+    },
+    {
+      "id": "investingfx",
+      "name": "Investing.com — USD/INR historical daily data, 31 Dec 2026",
+      "url": "https://in.investing.com/currencies/usd-inr-historical-data",
+      "accessedAt": "2026-12-31T19:14:36+05:30"
     }
   ],
   "scenarios": [
@@ -621,5 +640,10 @@
       ]
     }
   ],
-  "revisions": []
+  "revisions": [
+    {
+      "at": "2026-12-31T19:14:36+05:30",
+      "note": "Post-publication indicator QA: added a timestamped provisional India VIX observation with an independent rounded cross-check; documented the USD/INR provider mismatch without blending quotes; recorded the latest official US Treasury 10-year observation as stale/last available and preserved its true observation date."
+    }
+  ]
 }
