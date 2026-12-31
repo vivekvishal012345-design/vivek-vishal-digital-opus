@@ -3,7 +3,7 @@
   "date": "2026-12-31",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-31T18:00:00+05:30",
-  "generatedAt": "2026-12-31T19:17:27+05:30",
+  "generatedAt": "2026-12-31T19:18:16+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -238,9 +238,8 @@
       "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Company and corporate developments",
-      "body": "Tejas Networks’ agreement dated 30 Dec for approximately USD 77 million (INR equivalent unavailable — no verified contemporaneous reference FX rate) covers 4G base-station equipment, software and services over three financial years from FY28; Upstox reported the development at 07:48 IST on 31 Dec. Yes Bank’s NSE-filed board outcome, timestamped 30 Dec at 15:18:15 IST, describes fresh equity infusion up to ₹53,180 crore and an aggregate proposed transaction up to ₹69,928 crore (approximately USD 7.5 billion, as stated in the filing), subject to approvals. Reuters reported Yes Bank fell 4.5% on 31 Dec, but its article publication clock was not supplied; this stock move is not used as a causal proof. These are company developments, not index-point contributions.",
+      "body": "Tejas Networks’ agreement dated 30 Dec for approximately USD 77 million (INR equivalent unavailable — no verified contemporaneous reference FX rate) covers 4G base-station equipment, software and services over three financial years from FY28; Upstox reported the development at 07:48 IST on 31 Dec. Yes Bank’s NSE-filed board outcome, timestamped 30 Dec at 15:18:15 IST, describes fresh equity infusion up to ₹53,180 crore and an aggregate proposed transaction up to ₹69,928 crore (approximately USD 7.5 billion, as stated in the filing), subject to approvals. These are company developments, not index-point contributions.",
       "sourceIds": [
-        "reuters",
         "upstox-tejas",
         "yesbank-nse",
         "ndtv"
@@ -517,12 +516,6 @@
       "accessedAt": "2026-12-31T19:12:53+05:30"
     },
     {
-      "id": "upstox",
-      "name": "Upstox — 31 Dec 2026 top gainers and losers",
-      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-on-dec-31-bse-bajaj-auto-gains-over-4-hindalco-up-3-8-ultra-tech-lost-3-3-check-top-movers/article-205905/",
-      "accessedAt": "2026-12-31T19:12:53+05:30"
-    },
-    {
       "id": "financialexpress",
       "name": "Financial Express — 31 Dec 2026 market live coverage",
       "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-dec-31-asian-us-markets-nikkei-kospi-nasdaq-dow-jones-wall-street-crude-oil-rupee-stocks-in-focus-yes-bank-4422770/lite/",
@@ -702,6 +695,10 @@
     {
       "at": "2026-12-31T19:17:27+05:30",
       "note": "Cutoff/source-time reconciliation: replaced date-only Reuters market-reaction figures with pre-18:00 IST timestamped NDTV, Downstox, NewsOnAIR and PTI observations. Official/secondary source roles and sector universes are now explicit."
+    },
+    {
+      "at": "2026-12-31T19:18:16+05:30",
+      "note": "Removed an untimestamped secondary Yes Bank share-price reaction from the cutoff-sensitive company section; retained the time-stamped primary transaction filing. Removed an unused source entry."
     }
   ]
 }
