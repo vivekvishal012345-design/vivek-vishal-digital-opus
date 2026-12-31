@@ -156,6 +156,8 @@ export const reportSchema = z
     if (new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(r.asOf)) !== r.date) ctx.addIssue({ code: "custom", message: "asOf IST date must match report date" });
     if (r.session.status === "open") {
       for (const topic of REQUIRED_TOPICS[r.type]) {
+        // Preserve pre-cutover historical Market Reviews; require catalysts from 30 Dec 2026 onward.
+        if (r.type === "market-review" && topic === "catalysts" && r.date < "2026-12-30") continue;
         if (!r.sections.some((s) => s.topic === topic)) ctx.addIssue({ code: "custom", message: `missing required coverage: ${topic}; explicitly mark unavailable when not verifiable` });
       }
       if (r.type !== "mid-market-review") for (const horizon of ["3M", "6M", "12M"] as const) {

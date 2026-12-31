@@ -122,3 +122,27 @@ After connecting GitHub in ChatGPT, verify **both** repository file-write suppor
 ## Static routes and SEO
 
 `/markets`, `/markets/opening-brief`, `/markets/market-review`, `/markets/archive` and each `/markets/archive/<date>/<type>` get page-specific metadata and canonical URLs at vivekvishal.com. New report filenames generate prerender paths; the same validated files feed the archive and sitemap. Each known path is served as its own static HTML, with client navigation thereafter. Unknown URLs receive the existing `404.html`; no hash-router rewrite is needed. Invalid files fail validation. Actual production build output is verified by the platform/GitHub build, not by a runtime backend.
+
+## Mandatory probable news and market drivers
+
+Both active publications must contain a clearly titled **Probable News / Market Drivers** section using the existing `catalysts` topic key. This is required in both `opening-brief` and `market-review`; it is part of the existing report, not a new report or a separate risk monitor.
+
+Research global and Indian/local developments that already influence, or plausibly could influence, Indian market factors and major sectors. Do not restrict coverage to headlines that visibly moved the index. Screen geopolitical and shipping risks; crude, gas, metals, fertiliser and food supply; OPEC; US Fed/Treasury, dollar and global yields; China/global growth; tariffs, sanctions and trade agreements; RBI/Government/SEBI policy, taxation and regulation; inflation, IIP, GDP, employment, fiscal, monsoon and weather; banking, liquidity and credit; technology, AI and semiconductors; corporate earnings, order wins, litigation, cyber incidents and sector-specific disruptions; auto sales, power demand, pharma regulation and export-market changes.
+
+Rank only the **3–7 most decision-relevant items** (fewer when evidence is thin). Avoid generic headline dumps. A smaller local or company-specific development may qualify when it has a credible route to a listed sector, supply chain, major company, regulation, capex, employment or demand.
+
+For each item include:
+- Confirmed event and event date/time; source publication time with timezone.
+- What is confirmed versus uncertain.
+- The India transmission channel and first-/second-order effects.
+- Affected sectors, companies or assets where supported.
+- Probable direction (positive / negative / mixed / uncertain), horizon (intraday / near-term / medium-term), and significance tier (high / medium / watchlist).
+- Observable confirmation and invalidation evidence to monitor.
+
+Connect developments to measurable factors where possible: crude/refined products, freight/insurance, USD/INR, inflation/current account, yields and bond prices, liquidity/credit spreads, FPI flows, earnings/margins, valuations and breadth. Explain why the event matters even if it has not yet moved prices.
+
+Separate confirmed facts from analyst interpretation. Timing alone is not proof of causation. Use qualified language ("may be contributing", "plausible channel", "not yet reflected in prices"), identify alternative explanations and contradictory evidence, and label low-confidence items as watchlist rather than established drivers.
+
+Prefer primary sources (government, RBI, SEBI, NSE/BSE filings, company releases, central banks, regulators and official statistics), with Reuters and reputable business media for context. Link each item directly to sources; verify event dates, avoid recycled/duplicate headlines and retain source publication/observation timestamps.
+
+The report page must visibly render this section as part of the report. Do not add unsupported schema fields or create a separate publication. The watchdog must flag missing catalyst coverage, missing source/date, absent sector/factor transmission, unsupported causal assertions and irrelevant headline volume.
