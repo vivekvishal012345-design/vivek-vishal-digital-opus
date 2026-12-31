@@ -3,7 +3,7 @@
   "date": "2026-12-31",
   "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
   "asOf": "2026-12-31T18:00:00+05:30",
-  "generatedAt": "2026-12-31T19:15:36+05:30",
+  "generatedAt": "2026-12-31T19:15:59+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -102,7 +102,7 @@
       "status": "unavailable",
       "sourceId": "reuters",
       "capturedAt": "2026-12-31T19:12:53+05:30",
-      "note": "Reuters described oil up about 5.5% to around USD 89/barrel amid reports of possible further US action against Iran, but the retrieved report did not specify a contract or exact observation clock. An exact ICE contract settlement and comparable baseline were not verified; numeric metric omitted. No INR/litre equivalent is asserted."
+      "note": "Reuters described oil up about 5.5% to around USD 89/barrel amid reports of possible further US action against Iran, but the retrieved report did not specify a contract or exact observation clock. ICE front-month settlement was attempted but not retrieved; Reuters is the fallback context only. An exact ICE contract settlement and comparable baseline were not verified; numeric metric omitted. INR equivalent unavailable — no verified matched FX/contract conversion. capturedAt is retrieval time, not a market-observation time."
     },
     {
       "label": "India 10-year government security yield",
@@ -115,7 +115,7 @@
       "status": "unavailable",
       "sourceId": "rbi",
       "capturedAt": "2026-12-31T19:12:53+05:30",
-      "note": "FBIL/RBI/CCIL exact benchmark and publication-type check did not yield a matched 31 Dec observation. Independent bond-data fallback was not sufficiently comparable. No current yield or delta is asserted."
+      "note": "FBIL/RBI/CCIL exact benchmark and publication-type check did not yield a matched 31 Dec observation. Independent bond-data fallback was not sufficiently comparable. No current yield or delta is asserted. capturedAt is the source-retrieval/attempt time, not a market-observation time."
     },
     {
       "label": "US Treasury 10-year official par yield",
@@ -153,7 +153,7 @@
       "status": "unavailable",
       "sourceId": "nsdl",
       "capturedAt": "2026-12-31T19:12:53+05:30",
-      "note": "No verified 31 Dec cash-market flow release was available by the 18:00 IST cutoff. 30 Dec provisional exchange figures are previous-session data and are not carried forward as current."
+      "note": "No verified 31 Dec cash-market flow release was available by the 18:00 IST cutoff. 30 Dec provisional exchange figures are previous-session data and are not carried forward as current. capturedAt is the source-retrieval/attempt time, not a market-observation time."
     },
     {
       "label": "India corporate credit spread",
@@ -165,7 +165,7 @@
       "status": "unavailable",
       "sourceId": "rbi",
       "capturedAt": "2026-12-31T19:12:53+05:30",
-      "note": "No matched rating, tenor and government benchmark spread series verified for 31 Dec."
+      "note": "No matched rating, tenor and government benchmark spread series verified for 31 Dec. capturedAt is the source-retrieval/attempt time, not a market-observation time."
     },
     {
       "label": "India banking-system liquidity",
@@ -177,7 +177,7 @@
       "status": "unavailable",
       "sourceId": "rbi",
       "capturedAt": "2026-12-31T19:12:53+05:30",
-      "note": "No same-date RBI banking-system liquidity observation verified for this cutoff."
+      "note": "No same-date RBI banking-system liquidity observation verified for this cutoff. capturedAt is the source-retrieval/attempt time, not a market-observation time."
     }
   ],
   "sections": [
@@ -191,7 +191,8 @@
       "sourceIds": [
         "reuters",
         "ndtv",
-        "hdfcsky"
+        "hdfcsky",
+        "researchinvest"
       ]
     },
     {
@@ -238,7 +239,7 @@
       "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Company and corporate developments",
-      "body": "Tejas Networks gained 3.7% after signing a reported USD 77 million supply agreement for 4G base-station equipment, software and services; INR equivalent is unavailable because a contemporaneous verified FX reference was not used. Yes Bank fell 4.5% after a reported USD 7.5 billion SMBC transaction involving control transfer and dilution. Company-specific price moves are not index-point attribution.",
+      "body": "Tejas Networks gained 3.7% after signing a reported USD 77 million supply agreement (INR equivalent unavailable — no verified contemporaneous reference FX rate) for 4G base-station equipment, software and services; INR equivalent is unavailable because a contemporaneous verified FX reference was not used. Yes Bank fell 4.5% after a reported USD 7.5 billion SMBC transaction (INR equivalent unavailable — no verified contemporaneous reference FX rate) involving control transfer and dilution. Company-specific price moves are not index-point attribution.",
       "sourceIds": [
         "reuters",
         "ndtv"
@@ -304,6 +305,7 @@
       "body": "USD/INR spot was reported at 93.46 per USD at the 31 Dec close by NDTV Profit. Investing.com daily data showed 93.600 for 31 Dec, but its exact observation clock is not supplied and differs from the 15:30 IST NDTV close; the two quotes are not blended. Reuters described Brent around USD 89/barrel after an approximately 5.5% rise, but the exact contract, observation clock and matched settlement were not verified, so no numeric Brent metric or INR/litre conversion is asserted. The latest official US Treasury 10-year par yield retrieved was 5.06% dated 30 Dec (stale/last available); FRED's latest retrieved DGS10 observation was 5.07% dated 29 Dec and is not a same-date cross-check. India 10Y, matched gold/silver/natural-gas contracts, corporate credit spreads and banking liquidity are unavailable.",
       "sourceIds": [
         "ndtv",
+        "investingfx",
         "reuters",
         "rbi",
         "ustreasury",
@@ -332,6 +334,7 @@
       "body": "NDTV Profit reported the rupee strengthening 22 paise to 93.46 per USD at the 31 Dec close. The quote is spot-market reporting, not an RBI/FBIL reference rate. A matched prior close and independent live-spot confirmation were not verified, so no delta is calculated. A stronger rupee can ease imported energy/input costs at the margin, while sustained foreign selling can still pressure equity valuations.",
       "sourceIds": [
         "ndtv",
+        "investingfx",
         "rbi",
         "financialexpress"
       ]
@@ -342,7 +345,7 @@
       "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Energy and metals",
-      "body": "Reuters reported Brent around USD 89/barrel and up about 5.5% amid reports of possible further US action against Iran. The exact ICE contract and prior settlement were not supplied in the retrieved report; no baseline or delta is calculated. Reuters also reported the Nifty metal gauge up 2.2% as copper and other base-metal prices rose following the US refined-copper tariff announcement. These are not interchangeable benchmarks. No INR/litre conversion is supplied.",
+      "body": "Reuters reported Brent around USD 89/barrel (INR equivalent unavailable — no verified matched FX/contract conversion) and up about 5.5% amid reports of possible further US action against Iran. The exact ICE contract and prior settlement were not supplied in the retrieved report; no baseline or delta is calculated. Reuters also reported the Nifty metal gauge up 2.2% as copper and other base-metal prices rose following the US refined-copper tariff announcement. These are not interchangeable benchmarks. No INR/litre conversion is supplied.",
       "sourceIds": [
         "reuters",
         "whitehouse",
@@ -419,7 +422,7 @@
       "status": "provisional",
       "asOf": "2026-12-31T18:00:00+05:30",
       "title": "Probable News / Market Drivers",
-      "body": "1) HIGH — US refined-copper tariff: The White House proclamation dated 30 Dec imposes a 15% tariff on refined copper imports from 1 Jan 2027 and 30% from 1 Jan 2028. Confirmed: policy and effective dates; uncertain: full trade diversion and global price persistence. Reuters reported copper strength and Indian metal shares up 3.8–7.1%. India channel: copper prices/inventories → miner realisations and downstream input costs; positive for some producers, mixed/negative for electrical equipment, cables and auto supply chains; near-/medium-term. Confirm with LME/COMEX inventories, premiums, Indian metal margins and company disclosures. 2) HIGH — Oil/geopolitical risk: Reuters reported Brent around USD 89/barrel, up about 5.5%, amid reports the US was considering further action against Iran. Confirmed: reported price move and public reporting; uncertain: whether further action occurs and whether supply/shipping is disrupted. India channel: crude/freight → import bill/INR/inflation → oil-sensitive margins and rates; negative if sustained, near-term. Confirm with exact ICE settlement, freight/insurance and USD/INR; thin year-end liquidity is an alternative amplifier. 3) MEDIUM — RBI Financial Stability Report: RBI released its December 2026 FSR on 30 Dec, describing strong bank/NBFC capital, liquidity and asset quality while flagging geopolitical, cyber and AI-linked risks. Confirmed: official assessment; uncertain: future loss incidence and firm-level divergence. India channel: credit costs, bank risk premia and funding confidence; broadly supportive for banks, but risk-aware, medium-term. Confirm with GNPA/slippages, capital, deposit/credit growth and cyber disclosures. 4) MEDIUM — Federal Reserve minutes: Fed released Dec 8–9 minutes at 14:00 EST on 30 Dec (00:30 IST 31 Dec). The minutes describe elevated inflation, broad support for a 25 bp December hike and near-unanimous expectation of further firming. Confirmed: minutes text; uncertain: actual 2027 decisions. India channel: US yields/dollar → FPI appetite and valuation discount rates; negative/uncertain, near-term. Confirm with Treasury curve, DXY, Asian FX and FPI flows. 5) MEDIUM — Jio Payments Bank cyber incident: Jio Financial Services disclosed on 30 Dec a vendor-system incident detected on 19 Dec; the company said there was no material operational impact and reported remediation/notification. Confirmed: company statement as reported; uncertain: financial loss and wider customer impact. India channel: operational risk, compliance and trust in digital banking; negative/uncertain for the affected business, watchlist for peers. Confirm with exchange filings, RBI/CERT-In updates and service/financial disclosures. 6) WATCHLIST — Tejas Networks supply agreement: Reuters reported a USD 77 million 4G base-station equipment/software/services agreement and a 3.7% share rise. Confirmed: Reuters report of the agreement; uncertain: margin, cash conversion, delivery and customer concentration. India channel: telecom equipment order visibility and execution risk; potentially positive, medium-term. Confirm with company filing, order delivery, receivables and margin disclosures. Causal attribution remains probabilistic; the year-end rebound also reflects positioning and broad-based buying.",
+      "body": "1) HIGH — US refined-copper tariff: The White House proclamation dated 30 Dec imposes a 15% tariff on refined copper imports from 1 Jan 2027 and 30% from 1 Jan 2028. Confirmed: policy and effective dates; uncertain: full trade diversion and global price persistence. Reuters reported copper strength and Indian metal shares up 3.8–7.1%. India channel: copper prices/inventories → miner realisations and downstream input costs; positive for some producers, mixed/negative for electrical equipment, cables and auto supply chains; near-/medium-term. Confirm with LME/COMEX inventories, premiums, Indian metal margins and company disclosures. 2) HIGH — Oil/geopolitical risk: Reuters reported Brent around USD 89/barrel (INR equivalent unavailable — no verified matched FX/contract conversion), up about 5.5%, amid reports the US was considering further action against Iran. Confirmed: reported price move and public reporting; uncertain: whether further action occurs and whether supply/shipping is disrupted. India channel: crude/freight → import bill/INR/inflation → oil-sensitive margins and rates; negative if sustained, near-term. Confirm with exact ICE settlement, freight/insurance and USD/INR; thin year-end liquidity is an alternative amplifier. 3) MEDIUM — RBI Financial Stability Report: RBI released its December 2026 FSR on 30 Dec, describing strong bank/NBFC capital, liquidity and asset quality while flagging geopolitical, cyber and AI-linked risks. Confirmed: official assessment; uncertain: future loss incidence and firm-level divergence. India channel: credit costs, bank risk premia and funding confidence; broadly supportive for banks, but risk-aware, medium-term. Confirm with GNPA/slippages, capital, deposit/credit growth and cyber disclosures. 4) MEDIUM — Federal Reserve minutes: Fed released Dec 8–9 minutes at 14:00 EST on 30 Dec (00:30 IST 31 Dec). The minutes describe elevated inflation, broad support for a 25 bp December hike and near-unanimous expectation of further firming. Confirmed: minutes text; uncertain: actual 2027 decisions. India channel: US yields/dollar → FPI appetite and valuation discount rates; negative/uncertain, near-term. Confirm with Treasury curve, DXY, Asian FX and FPI flows. 5) MEDIUM — Jio Payments Bank cyber incident: Jio Financial Services disclosed on 30 Dec a vendor-system incident detected on 19 Dec; the company said there was no material operational impact and reported remediation/notification. Confirmed: company statement as reported; uncertain: financial loss and wider customer impact. India channel: operational risk, compliance and trust in digital banking; negative/uncertain for the affected business, watchlist for peers. Confirm with exchange filings, RBI/CERT-In updates and service/financial disclosures. 6) WATCHLIST — Tejas Networks supply agreement: Reuters reported a USD 77 million (INR equivalent unavailable — no verified contemporaneous reference FX rate) 4G base-station equipment/software/services agreement and a 3.7% share rise. Confirmed: Reuters report of the agreement; uncertain: margin, cash conversion, delivery and customer concentration. India channel: telecom equipment order visibility and execution risk; potentially positive, medium-term. Confirm with company filing, order delivery, receivables and margin disclosures. Causal attribution remains probabilistic; the year-end rebound also reflects positioning and broad-based buying.",
       "sourceIds": [
         "whitehouse",
         "reuters",
@@ -648,6 +651,10 @@
     {
       "at": "2026-12-31T19:15:36+05:30",
       "note": "Source-attribution QA: aligned the Midcap 100 and Smallcap 100 metrics with the direct ResearchAndInvest index snapshot, and recorded its same-session Bank Nifty cross-check. No values or baselines were inferred."
+    },
+    {
+      "at": "2026-12-31T19:15:59+05:30",
+      "note": "Final source-link and unit QA: linked all materially consulted fallback sources in their relevant sections, clarified retrieval timestamps for unavailable observations, and added explicit INR-equivalent-unavailable notes to foreign-currency amounts without a verified conversion basis."
     }
   ]
 }
