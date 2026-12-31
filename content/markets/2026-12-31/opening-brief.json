@@ -2,8 +2,8 @@
   "type": "opening-brief",
   "date": "2026-12-31",
   "title": "The Opening Brief — India Market Opening & Global Signals",
-  "asOf": "2026-12-31T09:44:23+05:30",
-  "generatedAt": "2026-12-31T09:45:20+05:30",
+  "asOf": "2026-12-31T09:26:00+05:30",
+  "generatedAt": "2026-12-31T19:19:14+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -24,7 +24,7 @@
       "status": "provisional",
       "sourceId": "reuters-open",
       "capturedAt": "2026-12-31T09:26:00+05:30",
-      "note": "Reuters reported 25,070.90 at 09:26 IST. Change versus independently reported 30 Dec close: -7.75 points (-0.03%). Exact official 09:15 opening print was not available in the source."
+      "note": "Reuters reported 25,070.90 at 09:26 IST. NSE official opening print was checked but not retrieved; this is a provisional reported observation, not the official exchange open. Change versus independently reported 30 Dec close: -7.75 points (-0.03%)."
     },
     {
       "label": "Sensex latest reported observation",
@@ -37,7 +37,7 @@
       "status": "provisional",
       "sourceId": "reuters-open",
       "capturedAt": "2026-12-31T09:26:00+05:30",
-      "note": "Reuters reported 81,623.11 at 09:26 IST. Change versus 30 Dec close: +76.69 points (+0.09%). Exact official opening print not separately verified."
+      "note": "Reuters reported 81,623.11 at 09:26 IST. BSE official opening print was checked but not retrieved; this is a provisional reported observation, not the official exchange open. Change versus 30 Dec close: +76.69 points (+0.09%)."
     },
     {
       "label": "Major sector breadth",
@@ -49,7 +49,7 @@
       "status": "provisional",
       "sourceId": "reuters-open",
       "capturedAt": "2026-12-31T09:26:00+05:30",
-      "note": "Reuters reported 11 of 16 major sectors declining at 09:26 IST. Financials and private banks were each up about 0.3%; metals rebounded 1.6%. Sector moves are not Nifty constituent point contributions."
+      "note": "Reuters reported 11 of 16 major sectors declining at 09:26 IST. Direct NSE sector-index snapshot was not retrieved; Reuters is the secondary fallback. Financials and private banks were each up about 0.3%; metals rebounded 1.6%. Sector moves are not Nifty constituent point contributions."
     },
     {
       "label": "Brent crude front-month futures",
@@ -61,7 +61,7 @@
       "status": "provisional",
       "sourceId": "reuters-open",
       "capturedAt": "2026-12-31T09:26:00+05:30",
-      "note": "Reuters reported Brent at $87.50/barrel, up 3.7%, at its 09:26 IST market snapshot. No independently observed comparable prior settlement was established; therefore no absolute baseline or delta is calculated. INR equivalent unavailable because a contemporaneous matched FX conversion was not verified."
+      "note": "ICE Brent front-month official settlement lookup was attempted but no exact contract/settlement matching the 09:26 IST observation was retrieved. Reuters' 09:26 IST snapshot is the fallback and reports USD 87.50/barrel, up 3.7%; no independently observed comparable prior settlement exists, so baseline and delta remain null. INR equivalent unavailable — no verified contemporaneous matched FX/contract conversion."
     },
     {
       "label": "US 10-year Treasury yield",
@@ -73,7 +73,7 @@
       "status": "provisional",
       "sourceId": "financial-express",
       "capturedAt": "2026-12-31T08:05:00+05:30",
-      "note": "Financial Express reported 5.09%, up 0.32% in its 08:05 IST pre-market update. The comparable prior yield and precise quote methodology were not verified; no basis-point delta is inferred."
+      "note": "Financial Express reported 5.09% in its 08:05 IST pre-market update; retain as a provisional intraday indication. Official US Treasury daily par curve's latest available observation was 5.06% dated 30 Dec (published 20:44 UTC on 30 Dec); FRED DGS10 fallback was 5.07% dated 29 Dec. These are prior-session daily observations, not same-time intraday quotes, and are not blended with the 08:05 indication. No comparable baseline or basis-point delta inferred."
     },
     {
       "label": "USD/INR",
@@ -81,11 +81,11 @@
       "unit": "INR per USD",
       "baseline": null,
       "baselineAt": null,
-      "latest": 93.675,
+      "latest": 93.6496,
       "status": "stale",
-      "sourceId": "reuters-prior",
+      "sourceId": "indiadispatch",
       "capturedAt": "2026-12-31T09:44:23+05:30",
-      "note": "Last located source observation is dated 30 Dec 2026 at 93.675 per USD; the source did not publish an exact observation clock time. capturedAt is the 31 Dec 09:44:23 IST retrieval time, not the market-observation time. No current 31 Dec spot observation was verified. This is stale/last available, not a live quote."
+      "note": "Last available FBIL USD/INR reference benchmark: ₹93.6496 per USD on 30 Dec 2026 at 13:00 IST, surfaced by a secondary data provider. Direct FBIL page was checked but a direct official data response was not retrieved. Investing.com showed 93.680 for 30 Dec as a daily spot observation with a different clock/series; not blended. This is stale/last available, not a live 31 Dec spot quote. capturedAt is the 31 Dec 09:44:23 IST retrieval time, not the market-observation time. No comparable baseline or delta."
     }
   ],
   "sections": [
@@ -142,11 +142,15 @@
       "status": "provisional",
       "asOf": "2026-12-31T09:26:00+05:30",
       "title": "Cross-asset pulse",
-      "body": "Reuters reported Brent at $87.50/barrel, up 3.7%, at 09:26 IST. Financial Express reported the US 10-year Treasury yield at 5.09% in its 08:05 IST update. The last located USD/INR observation was 93.675 per USD at the 30 Dec close and is stale. Current natural gas, gold, silver and India 10-year G-sec observations were not verified. No INR commodity equivalent is shown without a contemporaneous matched FX rate.",
+      "body": "Reuters reported Brent at USD 87.50/barrel, up 3.7%, at its 09:26 IST market snapshot; the ICE front-month contract/settlement was not independently retrieved and no comparable baseline is asserted. Financial Express reported the US 10-year Treasury yield at 5.09% in its 08:05 IST update; official Treasury's latest daily par curve was 5.06% for 30 Dec and FRED's latest DGS10 was 5.07% for 29 Dec, both prior-session observations and not same-time intraday quotes. The last available FBIL USD/INR reference benchmark was ₹93.6496 per USD on 30 Dec at 13:00 IST (secondary data-provider retrieval); it is stale/last available, not live spot. Current natural gas, gold, silver and India 10-year G-sec observations were not verified. INR equivalent for Brent unavailable — no matched contemporaneous FX/contract conversion.",
       "sourceIds": [
         "reuters-open",
         "financial-express",
-        "reuters-prior"
+        "indiadispatch",
+        "fbil",
+        "ustreasury",
+        "fred",
+        "ice-brent"
       ]
     },
     {
@@ -155,7 +159,7 @@
       "status": "provisional",
       "asOf": "2026-12-31T09:26:00+05:30",
       "title": "Probable News / Market Drivers",
-      "body": "1) HIGH, intraday/near-term — Geopolitical and oil risk: Reuters' 31 Dec report, published during the morning IST session, said Brent rose 3.7% to $87.50/barrel after fresh Houthi strikes on Riyadh and a Saudi warning about danger in the capital. Confirmed: Reuters reported the strikes/warning and the oil-price move. Uncertain: duration and any direct disruption to crude exports or shipping. India channel: crude import costs → current account/INR → inflation and input margins; likely negative for oil-sensitive sectors and broader risk appetite if sustained. Confirm/invalidate: Brent follow-through, freight/insurance quotes, INR and energy-sector relative performance. Alternative: thin year-end positioning may amplify the move.\n\n2) HIGH, medium-term — US monetary-policy repricing: Economic Times' 31 Dec 07:24:50 IST update said hawkish December Fed minutes indicated broad support for further rate hikes in 2027 amid persistent inflation concerns. Confirmed: the report's account of the minutes and overnight US equity weakness. Uncertain: actual 2027 policy path and incoming inflation data. India channel: US yields/dollar → FPI risk appetite, INR and valuation discount rates; likely negative for rate-sensitive and richly valued equities if yields remain elevated. Confirm/invalidate: US 10Y yield, dollar index, FPI flows and India bond yields. Alternative: domestic earnings or flows may offset external pressure.\n\n3) MEDIUM, medium-term — RBI financial-system assessment: Reuters' 31 Dec 09:26 IST report said private banks and financials gained about 0.3% after the RBI indicated bad loans should remain contained through March 2028. Confirmed: RBI assessment as reported and contemporaneous sector move. Uncertain: realised future asset quality and credit costs. India channel: lower expected credit losses support bank profitability and lending capacity; potentially positive for banks/NBFCs. Confirm/invalidate: GNPA/NNPA, slippages, credit costs and deposit growth. Alternative: year-end short covering could contribute to the sector move.\n\n4) MEDIUM, near-term — Cybersecurity and operational risk: Reuters' 30 Dec report noted a Jio Financial Services payments-bank cybersecurity incident amid a series of breaches at Indian financial institutions. Confirmed: disclosure/incident reported and Jio Financial fell 2.1% on 30 Dec. Uncertain: scope, customer impact, remediation and regulatory consequences. India channel: operational disruption, remediation costs, trust and compliance risk for financial services. Direction negative for affected entity; broader sector impact uncertain. Confirm/invalidate: company/regulator disclosures, service availability and further incident reports. Alternative: stock weakness may also reflect broader financial-sector selling.\n\n5) WATCHLIST, intraday — Year-end liquidity and positioning: 31 Dec is the final 2026 cash-equity session; pre-market reports describe thin holiday trading and mixed global cues. Confirmed: year-end calendar and muted/weak overseas markets reported by Financial Express and ET. Uncertain: extent of domestic participation and closing flows. India channel: thinner depth can magnify moves and distort breadth/sector signals. Confirm/invalidate: turnover, advance-decline breadth, closing auction activity and institutional flows. Alternative: stock-specific corporate news may dominate individual names.",
+      "body": "1) HIGH, intraday/near-term — Geopolitical and oil risk: Reuters' 09:26 IST market snapshot reported Brent at USD 87.50/barrel, up 3.7%; its syndication mirrors show inconsistent publication clocks (08:07 IST feed metadata versus 09:34 IST mirror), so the publication clock is not reconciled after fresh Houthi strikes on Riyadh and a Saudi warning about danger in the capital. Confirmed: Reuters reported the strikes/warning and the oil-price move. Uncertain: duration and any direct disruption to crude exports or shipping. India channel: crude import costs → current account/INR → inflation and input margins; likely negative for oil-sensitive sectors and broader risk appetite if sustained. Confirm/invalidate: Brent follow-through, freight/insurance quotes, INR and energy-sector relative performance. Alternative: thin year-end positioning may amplify the move.\n\n2) HIGH, medium-term — US monetary-policy repricing: Economic Times' 31 Dec 07:24:50 IST update said hawkish December Fed minutes indicated broad support for further rate hikes in 2027 amid persistent inflation concerns. Confirmed: the report's account of the minutes and overnight US equity weakness. Uncertain: actual 2027 policy path and incoming inflation data. India channel: US yields/dollar → FPI risk appetite, INR and valuation discount rates; likely negative for rate-sensitive and richly valued equities if yields remain elevated. Confirm/invalidate: US 10Y yield, dollar index, FPI flows and India bond yields. Alternative: domestic earnings or flows may offset external pressure.\n\n3) MEDIUM, medium-term — RBI financial-system assessment: Reuters' 31 Dec 09:26 IST report said private banks and financials gained about 0.3% after the RBI indicated bad loans should remain contained through March 2028. Confirmed: RBI assessment as reported and contemporaneous sector move. Uncertain: realised future asset quality and credit costs. India channel: lower expected credit losses support bank profitability and lending capacity; potentially positive for banks/NBFCs. Confirm/invalidate: GNPA/NNPA, slippages, credit costs and deposit growth. Alternative: year-end short covering could contribute to the sector move.\n\n4) MEDIUM, near-term — Cybersecurity and operational risk: Reuters' 30 Dec report noted a Jio Financial Services payments-bank cybersecurity incident amid a series of breaches at Indian financial institutions. Confirmed: disclosure/incident reported and Jio Financial fell 2.1% on 30 Dec. Uncertain: scope, customer impact, remediation and regulatory consequences. India channel: operational disruption, remediation costs, trust and compliance risk for financial services. Direction negative for affected entity; broader sector impact uncertain. Confirm/invalidate: company/regulator disclosures, service availability and further incident reports. Alternative: stock weakness may also reflect broader financial-sector selling.\n\n5) WATCHLIST, intraday — Year-end liquidity and positioning: 31 Dec is the final 2026 cash-equity session; pre-market reports describe thin holiday trading and mixed global cues. Confirmed: year-end calendar and muted/weak overseas markets reported by Financial Express and ET. Uncertain: extent of domestic participation and closing flows. India channel: thinner depth can magnify moves and distort breadth/sector signals. Confirm/invalidate: turnover, advance-decline breadth, closing auction activity and institutional flows. Alternative: stock-specific corporate news may dominate individual names.",
       "sourceIds": [
         "reuters-open",
         "reuters-prior",
@@ -194,25 +198,25 @@
     {
       "id": "nse-calendar",
       "name": "NSE India — 2026 equity trading holidays",
-      "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
       "accessedAt": "2026-12-31T09:44:23+05:30"
     },
     {
       "id": "nse-index",
       "name": "NSE India — index market snapshot",
-      "url": "https://www.nse.in/",
+      "url": "https://www.nseindia.com/",
       "accessedAt": "2026-12-31T09:44:23+05:30"
     },
     {
       "id": "reuters-open",
-      "name": "Reuters — Indian shares open flat as financials, metals offset oil and Fed worries (31 Dec 2026)",
-      "url": "https://www.reuters.com/world/india/indian-shares-rise-last-day-2026-steady-bank-asset-outlook-2026-12-31/",
+      "name": "MarketScreener mirror of Reuters — Indian shares open flat; 09:26 IST market snapshot. Mirror publication time 04:04 GMT (09:34 IST); Reuters feed metadata reports a different publication clock, so publication timestamp is not reconciled.",
+      "url": "https://uk.marketscreener.com/news/indian-shares-open-flat-as-financials-metals-offset-oil-fed-worries-ce7959d9d980f324",
       "accessedAt": "2026-12-31T09:44:23+05:30"
     },
     {
       "id": "reuters-prior",
-      "name": "Reuters — Indian shares close lower on financial weakness and cybersecurity concerns (30 Dec 2026)",
-      "url": "https://www.reuters.com/world/india/indian-shares-seen-opening-higher-easing-crude-2026-12-30/",
+      "name": "Business Recorder republishing Reuters — Indian shares close lower, 30 Dec 2026; published 16:00 IST",
+      "url": "https://www.brecorder.com/news/40456022/financials-drag-indian-shares-down-as-cybersecurity-concerns-outweigh-easing-oil",
       "accessedAt": "2026-12-31T09:44:23+05:30"
     },
     {
@@ -232,6 +236,42 @@
       "name": "ET Now — Market live updates and provisional FII/DII flows, 31 Dec 2026",
       "url": "https://www.etnownews.com/markets/stock-market-live-updates-december-31-2026-sensex-nifty-gift-nifty-fii-dii-data-stocks-to-watch-liveblog-156742791/amp",
       "accessedAt": "2026-12-31T09:44:23+05:30"
+    },
+    {
+      "id": "indiadispatch",
+      "name": "India by the Numbers — FBIL USD/INR reference benchmark, 30 Dec 2026 13:00 IST",
+      "url": "https://data.indiadispatch.com/capital-markets/daily-benchmarks",
+      "accessedAt": "2026-12-31T19:19:14+05:30"
+    },
+    {
+      "id": "fbil",
+      "name": "Financial Benchmarks India — official benchmark publisher",
+      "url": "https://www.fbil.org.in/",
+      "accessedAt": "2026-12-31T19:19:14+05:30"
+    },
+    {
+      "id": "ustreasury",
+      "name": "US Treasury — daily Treasury par yield curve rates",
+      "url": "https://m.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "accessedAt": "2026-12-31T19:19:14+05:30"
+    },
+    {
+      "id": "fred",
+      "name": "FRED — DGS10 daily 10-year constant-maturity Treasury yield",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "accessedAt": "2026-12-31T19:19:14+05:30"
+    },
+    {
+      "id": "ice-brent",
+      "name": "ICE — Brent Crude Futures contract and settlement reference",
+      "url": "https://www.ice.com/products/219/Brent-Crude-Futures",
+      "accessedAt": "2026-12-31T19:19:14+05:30"
+    },
+    {
+      "id": "bse-index",
+      "name": "BSE — official Sensex and index market data",
+      "url": "https://www.bseindia.com/",
+      "accessedAt": "2026-12-31T19:19:14+05:30"
     }
   ],
   "scenarios": [
@@ -288,6 +328,10 @@
     {
       "at": "2026-12-31T09:45:20+05:30",
       "note": "Clarified the USD/INR source's date-only observation precision and aligned report asOf to the final source-retrieval cutoff of 09:44:23 IST. The USD/INR capturedAt is explicitly retrieval time, not an invented market observation time; no market values were added."
+    },
+    {
+      "at": "2026-12-31T19:19:14+05:30",
+      "note": "Post-publication source and cutoff QA: aligned report asOf and section cutoffs to the latest market observation at 09:26 IST; corrected NSE source URLs; documented authoritative/fallback attempts for USD/INR, Brent and US 10Y without blending unlike observations."
     }
   ]
 }
