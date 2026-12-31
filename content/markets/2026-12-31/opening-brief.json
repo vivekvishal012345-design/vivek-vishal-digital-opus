@@ -1,0 +1,320 @@
+{
+  "type": "opening-brief",
+  "date": "2026-12-31",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2026-12-31T09:26:00+05:30",
+  "generatedAt": "2026-12-31T09:44:23+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Regular NSE/BSE cash-equity session on Thursday, 31 December 2026. This is the final scheduled trading session of 2026. Data cutoff is 09:26 IST; the session remains in progress.",
+    "calendarSourceId": "nse-calendar",
+    "checkedAt": "2026-12-31T09:44:23+05:30"
+  },
+  "conclusion": "Indian equities were nearly flat at the latest verified 09:26 IST snapshot. Nifty 50 was 7.75 points lower (-0.03%) and Sensex 76.69 points higher (+0.09%) versus 30 December closes. Reuters described the opening as nearly flat; exact official opening prints and a synchronized Bank Nifty observation were not independently verified. Financials and metals were firmer, but 11 of 16 major sectors declined. Rising Brent after reported Houthi strikes near Riyadh, hawkish Federal Reserve minutes and thin year-end liquidity argue against reading the small benchmark moves as a broad risk-on signal.",
+  "metrics": [
+    {
+      "label": "Nifty 50 latest reported observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25078.65,
+      "baselineLabel": "30 Dec 2026 official close",
+      "baselineAt": "2026-12-30T15:30:00+05:30",
+      "latest": 25070.9,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-31T09:26:00+05:30",
+      "note": "Reuters reported 25,070.90 at 09:26 IST. Change versus independently reported 30 Dec close: -7.75 points (-0.03%). Exact official 09:15 opening print was not available in the source."
+    },
+    {
+      "label": "Sensex latest reported observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 81546.42,
+      "baselineLabel": "30 Dec 2026 close",
+      "baselineAt": "2026-12-30T15:30:00+05:30",
+      "latest": 81623.11,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-31T09:26:00+05:30",
+      "note": "Reuters reported 81,623.11 at 09:26 IST. Change versus 30 Dec close: +76.69 points (+0.09%). Exact official opening print not separately verified."
+    },
+    {
+      "label": "Bank Nifty latest intraday observation",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 62653.45,
+      "baselineLabel": "30 Dec 2026 close",
+      "baselineAt": "2026-12-30T15:30:00+05:30",
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse-index",
+      "capturedAt": "2026-12-31T09:44:23+05:30",
+      "note": "No defensible timestamped 31 Dec Bank Nifty intraday observation returned by the checked sources. 62,653.45 is the prior-session close only; it is not a current quote."
+    },
+    {
+      "label": "Exact official opening prints — Nifty/Sensex",
+      "scope": "india-session",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-31T09:44:23+05:30",
+      "note": "Reuters described the indices as opening nearly flat but did not provide exact official exchange opening prices in the retrieved report. No exact opening print is asserted."
+    },
+    {
+      "label": "Major sector breadth",
+      "scope": "india-session",
+      "unit": "sectors declining out of 16",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 11,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-31T09:26:00+05:30",
+      "note": "Reuters reported 11 of 16 major sectors declining at 09:26 IST. Financials and private banks were each up about 0.3%; metals rebounded 1.6%. Sector moves are not Nifty constituent point contributions."
+    },
+    {
+      "label": "Brent crude front-month futures",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 87.5,
+      "status": "provisional",
+      "sourceId": "reuters-open",
+      "capturedAt": "2026-12-31T09:26:00+05:30",
+      "note": "Reuters reported Brent at $87.50/barrel, up 3.7%, at its 09:26 IST market snapshot. No independently observed comparable prior settlement was established; therefore no absolute baseline or delta is calculated. INR equivalent unavailable because a contemporaneous matched FX conversion was not verified."
+    },
+    {
+      "label": "US 10-year Treasury yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 5.09,
+      "status": "provisional",
+      "sourceId": "financial-express",
+      "capturedAt": "2026-12-31T08:05:00+05:30",
+      "note": "Financial Express reported 5.09%, up 0.32% in its 08:05 IST pre-market update. The comparable prior yield and precise quote methodology were not verified; no basis-point delta is inferred."
+    },
+    {
+      "label": "USD/INR",
+      "scope": "historical",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": 93.675,
+      "status": "stale",
+      "sourceId": "reuters-prior",
+      "capturedAt": "2026-12-30T15:30:00+05:30",
+      "note": "Last defensible located observation is the 30 Dec close, reported by Reuters as 93.675 per USD. No current 31 Dec observation was verified by the cutoff. This is stale/last available, not a live spot quote."
+    },
+    {
+      "label": "Nifty 50 trailing 3M, 6M and 1Y price returns",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "nse-index",
+      "capturedAt": "2026-12-31T09:44:23+05:30",
+      "note": "No reliable, consistently calculated 3M/6M/1Y return series was verified at cutoff. Returns are omitted rather than estimated."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2026-12-31T09:26:00+05:30",
+      "title": "Index opening reaction",
+      "body": "The regular cash session is active. Reuters described the opening as nearly flat. At 09:26 IST, Nifty 50 stood at 25,070.90 versus the 30 Dec close of 25,078.65 (-7.75 points, -0.03%); Sensex stood at 81,623.11 versus 81,546.42 (+76.69 points, +0.09%). Exact official opening prints were not present in the retrieved source. Bank Nifty's latest intraday value was unavailable; its 30 Dec close was 62,653.45.",
+      "sourceIds": [
+        "reuters-open",
+        "nse-index"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "provisional",
+      "asOf": "2026-12-31T09:26:00+05:30",
+      "title": "Sector moves",
+      "body": "At 09:26 IST, 11 of 16 major sectors were declining. Financials and private banks gained about 0.3% each; metals rebounded 1.6% after the previous session's 2.2% decline. These are sector percentage moves, not Nifty constituent index-point contributions.",
+      "sourceIds": [
+        "reuters-open"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2026-12-31T09:26:00+05:30",
+      "title": "Nifty constituent contributors and detractors",
+      "body": "Current-session constituent point attribution was not verified by the cutoff. Do not infer index-point contributions from stock percentage changes. Prior-session context: Reuters reported weakness in financials and metals on 30 December; that is not today's constituent attribution.",
+      "sourceIds": [
+        "reuters-open",
+        "reuters-prior"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2026-12-31T09:26:00+05:30",
+      "title": "Breadth and banking confirmation",
+      "body": "Eleven of sixteen major sectors declined at 09:26 IST, so the benchmark's near-flat reading did not reflect broad participation. Financials and private banks were modestly positive, but a timestamped Bank Nifty quote was unavailable; banking-index confirmation remains incomplete.",
+      "sourceIds": [
+        "reuters-open",
+        "nse-index"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2026-12-31T09:26:00+05:30",
+      "title": "Cross-asset pulse",
+      "body": "Reuters reported Brent at $87.50/barrel, up 3.7%, at 09:26 IST. Financial Express reported the US 10-year Treasury yield at 5.09% in its 08:05 IST update. The last located USD/INR observation was 93.675 per USD at the 30 Dec close and is stale. Current natural gas, gold, silver and India 10-year G-sec observations were not verified. No INR commodity equivalent is shown without a contemporaneous matched FX rate.",
+      "sourceIds": [
+        "reuters-open",
+        "financial-express",
+        "reuters-prior"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2026-12-31T09:26:00+05:30",
+      "title": "Probable News / Market Drivers",
+      "body": "1) HIGH, intraday/near-term — Geopolitical and oil risk: Reuters' 31 Dec report, published during the morning IST session, said Brent rose 3.7% to $87.50/barrel after fresh Houthi strikes on Riyadh and a Saudi warning about danger in the capital. Confirmed: Reuters reported the strikes/warning and the oil-price move. Uncertain: duration and any direct disruption to crude exports or shipping. India channel: crude import costs → current account/INR → inflation and input margins; likely negative for oil-sensitive sectors and broader risk appetite if sustained. Confirm/invalidate: Brent follow-through, freight/insurance quotes, INR and energy-sector relative performance. Alternative: thin year-end positioning may amplify the move.\n\n2) HIGH, medium-term — US monetary-policy repricing: Economic Times' 31 Dec 07:24:50 IST update said hawkish December Fed minutes indicated broad support for further rate hikes in 2027 amid persistent inflation concerns. Confirmed: the report's account of the minutes and overnight US equity weakness. Uncertain: actual 2027 policy path and incoming inflation data. India channel: US yields/dollar → FPI risk appetite, INR and valuation discount rates; likely negative for rate-sensitive and richly valued equities if yields remain elevated. Confirm/invalidate: US 10Y yield, dollar index, FPI flows and India bond yields. Alternative: domestic earnings or flows may offset external pressure.\n\n3) MEDIUM, medium-term — RBI financial-system assessment: Reuters' 31 Dec 09:26 IST report said private banks and financials gained about 0.3% after the RBI indicated bad loans should remain contained through March 2028. Confirmed: RBI assessment as reported and contemporaneous sector move. Uncertain: realised future asset quality and credit costs. India channel: lower expected credit losses support bank profitability and lending capacity; potentially positive for banks/NBFCs. Confirm/invalidate: GNPA/NNPA, slippages, credit costs and deposit growth. Alternative: year-end short covering could contribute to the sector move.\n\n4) MEDIUM, near-term — Cybersecurity and operational risk: Reuters' 30 Dec report noted a Jio Financial Services payments-bank cybersecurity incident amid a series of breaches at Indian financial institutions. Confirmed: disclosure/incident reported and Jio Financial fell 2.1% on 30 Dec. Uncertain: scope, customer impact, remediation and regulatory consequences. India channel: operational disruption, remediation costs, trust and compliance risk for financial services. Direction negative for affected entity; broader sector impact uncertain. Confirm/invalidate: company/regulator disclosures, service availability and further incident reports. Alternative: stock weakness may also reflect broader financial-sector selling.\n\n5) WATCHLIST, intraday — Year-end liquidity and positioning: 31 Dec is the final 2026 cash-equity session; pre-market reports describe thin holiday trading and mixed global cues. Confirmed: year-end calendar and muted/weak overseas markets reported by Financial Express and ET. Uncertain: extent of domestic participation and closing flows. India channel: thinner depth can magnify moves and distort breadth/sector signals. Confirm/invalidate: turnover, advance-decline breadth, closing auction activity and institutional flows. Alternative: stock-specific corporate news may dominate individual names.",
+      "sourceIds": [
+        "reuters-open",
+        "reuters-prior",
+        "et-live",
+        "financial-express",
+        "etnow-flows"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2026-12-31T09:26:00+05:30",
+      "title": "What to watch during the session",
+      "body": "Watch whether Nifty holds around its 09:26 observation near 25,071 and whether Sensex's modest gain broadens. Seek a verified Bank Nifty quote and current official index opens before drawing stronger conclusions. Monitor Brent and USD/INR for an oil-to-inflation channel; US yields and FPI flows for external valuation pressure; sector breadth, turnover and closing-auction behaviour for year-end liquidity effects. BSE monthly derivatives expiry and year-end positioning may increase stock/contract-specific volatility; verify contract schedules before acting.",
+      "sourceIds": [
+        "reuters-open",
+        "financial-express",
+        "etnow-flows",
+        "nse-calendar"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "historical-returns",
+      "status": "unavailable",
+      "asOf": "2026-12-31T09:26:00+05:30",
+      "title": "Trailing market performance",
+      "body": "Reliable, independently comparable 3-month, 6-month and 1-year price-return observations for Nifty 50, Sensex and Bank Nifty were not verified at the cutoff. No return figures are estimated or carried forward from earlier dates.",
+      "sourceIds": [
+        "nse-index"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse-calendar",
+      "name": "NSE India — 2026 equity trading holidays",
+      "url": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "accessedAt": "2026-12-31T09:44:23+05:30"
+    },
+    {
+      "id": "nse-index",
+      "name": "NSE India — index market snapshot",
+      "url": "https://www.nse.in/",
+      "accessedAt": "2026-12-31T09:44:23+05:30"
+    },
+    {
+      "id": "reuters-open",
+      "name": "Reuters — Indian shares open flat as financials, metals offset oil and Fed worries (31 Dec 2026)",
+      "url": "https://www.reuters.com/world/india/indian-shares-rise-last-day-2026-steady-bank-asset-outlook-2026-12-31/",
+      "accessedAt": "2026-12-31T09:44:23+05:30"
+    },
+    {
+      "id": "reuters-prior",
+      "name": "Reuters — Indian shares close lower on financial weakness and cybersecurity concerns (30 Dec 2026)",
+      "url": "https://www.reuters.com/world/india/indian-shares-seen-opening-higher-easing-crude-2026-12-30/",
+      "accessedAt": "2026-12-31T09:44:23+05:30"
+    },
+    {
+      "id": "financial-express",
+      "name": "Financial Express — Market live updates, 31 Dec 2026",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-dec-31-asian-us-markets-nikkei-kospi-nasdaq-dow-jones-crude-oil-rupee-stocks-in-focus-yes-bank-4422770/",
+      "accessedAt": "2026-12-31T09:44:23+05:30"
+    },
+    {
+      "id": "et-live",
+      "name": "Economic Times — Sensex/Nifty live updates, 31 Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-bhel-irfc-share-price-ipo-today-31-december-2026/liveblog/137185679.cms",
+      "accessedAt": "2026-12-31T09:44:23+05:30"
+    },
+    {
+      "id": "etnow-flows",
+      "name": "ET Now — Market live updates and provisional FII/DII flows, 31 Dec 2026",
+      "url": "https://www.etnownews.com/markets/stock-market-live-updates-december-31-2026-sensex-nifty-gift-nifty-fii-dii-data-stocks-to-watch-liveblog-156742791/amp",
+      "accessedAt": "2026-12-31T09:44:23+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50 and Indian equities",
+      "status": "estimate",
+      "outlook": "Base case: volatile consolidation with selective earnings-led recovery if crude stabilises, domestic flows remain supportive and global yields stop rising. No numeric target is asserted.",
+      "confidence": "low",
+      "alternative": "Renewed oil/geopolitical stress or higher US yields could extend valuation compression and foreign outflows.",
+      "confirmation": "Brent stabilises; INR volatility moderates; breadth and earnings revisions improve; FPI selling eases.",
+      "invalidation": "Sustained crude spike, fresh INR weakness, worsening breadth and broad earnings downgrades.",
+      "sourceIds": [
+        "reuters-open",
+        "financial-express",
+        "etnow-flows"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian equities, banks and rate-sensitive sectors",
+      "status": "estimate",
+      "outlook": "Base case: gradual, uneven recovery led by earnings delivery and domestic liquidity; financials may remain relatively resilient if asset quality stays contained.",
+      "confidence": "low",
+      "alternative": "Persistent inflation and restrictive global rates could keep multiples under pressure and delay recovery.",
+      "confirmation": "Stable credit costs, improving earnings breadth, contained bond yields and steady domestic institutional demand.",
+      "invalidation": "Asset-quality deterioration, rising funding costs, persistent FPI outflows or higher energy inflation.",
+      "sourceIds": [
+        "reuters-open",
+        "financial-express"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equity market and macro cycle",
+      "status": "estimate",
+      "outlook": "Base case: moderate earnings-supported upside is possible if domestic growth holds and global rates/energy risks normalise; outcomes remain highly conditional.",
+      "confidence": "low",
+      "alternative": "A prolonged geopolitical/energy shock or global monetary tightening could produce a weaker earnings and valuation cycle.",
+      "confirmation": "Earnings upgrades, stable INR, improving market breadth, lower inflation pressure and easing global yields.",
+      "invalidation": "Sustained supply shock, higher real yields, deteriorating credit conditions or broad earnings cuts.",
+      "sourceIds": [
+        "reuters-open",
+        "financial-express",
+        "reuters-prior"
+      ]
+    }
+  ],
+  "revisions": []
+}
