@@ -2,8 +2,8 @@
   "type": "opening-brief",
   "date": "2026-12-31",
   "title": "The Opening Brief — India Market Opening & Global Signals",
-  "asOf": "2026-12-31T09:26:00+05:30",
-  "generatedAt": "2026-12-31T09:45:10+05:30",
+  "asOf": "2026-12-31T09:44:23+05:30",
+  "generatedAt": "2026-12-31T09:45:20+05:30",
   "provisional": true,
   "session": {
     "status": "open",
@@ -84,8 +84,8 @@
       "latest": 93.675,
       "status": "stale",
       "sourceId": "reuters-prior",
-      "capturedAt": "2026-12-30T15:30:00+05:30",
-      "note": "Last defensible located observation is the 30 Dec close, reported by Reuters as 93.675 per USD. No current 31 Dec observation was verified by the cutoff. This is stale/last available, not a live spot quote."
+      "capturedAt": "2026-12-31T09:44:23+05:30",
+      "note": "Last located source observation is dated 30 Dec 2026 at 93.675 per USD; the source did not publish an exact observation clock time. capturedAt is the 31 Dec 09:44:23 IST retrieval time, not the market-observation time. No current 31 Dec spot observation was verified. This is stale/last available, not a live quote."
     }
   ],
   "sections": [
@@ -284,6 +284,10 @@
     {
       "at": "2026-12-31T09:45:10+05:30",
       "note": "Removed unavailable-only metric rows whose source-attempt timestamps were later than the original 09:26 IST data cutoff. Unavailable fields remain explicitly documented in the relevant sections; original market observations and asOf are unchanged."
+    },
+    {
+      "at": "2026-12-31T09:45:20+05:30",
+      "note": "Clarified the USD/INR source's date-only observation precision and aligned report asOf to the final source-retrieval cutoff of 09:44:23 IST. The USD/INR capturedAt is explicitly retrieval time, not an invented market observation time; no market values were added."
     }
   ]
 }
