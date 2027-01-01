@@ -1,0 +1,359 @@
+{
+  "type": "opening-brief",
+  "date": "2027-01-01",
+  "title": "The Opening Brief — India Market Opening & Global Signals",
+  "asOf": "2027-01-01T09:18:06+05:30",
+  "generatedAt": "2027-01-01T09:41:40+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Friday, 1 January 2027 is a regular NSE/BSE cash-equity trading day; the session was underway at the report cutoff. The latest defensible synchronized index snapshot retrieved is 09:18:06 IST; later live observations were not independently verified before generation.",
+    "calendarSourceId": "nse2027",
+    "checkedAt": "2027-01-01T09:41:00+05:30"
+  },
+  "conclusion": "Indian equities opened lower on the first trading session of 2027. At the latest consistently timestamped snapshot available by the report cutoff, Nifty 50, Sensex and Bank Nifty remained below their previous closes. The sharp rise in Brent crude amid renewed Iran-war concerns is a plausible pressure channel for India through import costs, inflation and the rupee. This is an early-session report, not a full-session assessment.",
+  "metrics": [
+    {
+      "label": "Nifty 50",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25309.9,
+      "baselineLabel": "30 Dec 2026 close",
+      "baselineAt": "2026-12-31T15:30:00+05:30",
+      "latest": 25186,
+      "status": "provisional",
+      "sourceId": "midcap",
+      "capturedAt": "2027-01-01T09:18:06+05:30",
+      "note": "Open 25,206.30; latest 25,186.00 at 09:18:06 IST, down 123.90 points (-0.49%) versus 31 Dec close. Cross-check: Reuters reported 25,173.75 at 09:16 IST (-0.53%); asynchronous snapshots, not averaged. Exact NSE official opening print not independently retrieved."
+    },
+    {
+      "label": "Sensex",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 82249.18,
+      "baselineLabel": "30 Dec 2026 close",
+      "baselineAt": "2026-12-31T15:30:00+05:30",
+      "latest": 81942.7,
+      "status": "provisional",
+      "sourceId": "midcap",
+      "capturedAt": "2027-01-01T09:18:06+05:30",
+      "note": "Open 82,051.02; latest 81,942.70 at 09:18:06 IST, down 306.48 points (-0.37%). Reuters separately reported 81,895.29 at 09:16 IST (-0.43%)."
+    },
+    {
+      "label": "Bank Nifty",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 62959.55,
+      "baselineLabel": "30 Dec 2026 close",
+      "baselineAt": "2026-12-31T15:30:00+05:30",
+      "latest": 62561.6,
+      "status": "provisional",
+      "sourceId": "midcap",
+      "capturedAt": "2027-01-01T09:18:06+05:30",
+      "note": "Open 62,603.45; latest 62,561.60 at 09:18:06 IST, down 397.95 points (-0.63%)."
+    },
+    {
+      "label": "India VIX",
+      "scope": "historical",
+      "unit": "index points",
+      "baseline": 13.39,
+      "baselineLabel": "30 Dec 2026 close",
+      "baselineAt": "2026-12-30T15:30:00+05:30",
+      "latest": 13.37,
+      "status": "stale",
+      "sourceId": "vix",
+      "capturedAt": "2026-12-31T16:00:00+05:30",
+      "note": "Last completed-session close, 31 Dec 2026 16:00 IST: 13.37, down 0.02 (-0.15%) versus 30 Dec close. Not a current-session reading."
+    },
+    {
+      "label": "Brent crude futures",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineLabel": "Comparable prior settlement not independently verified",
+      "baselineAt": null,
+      "latest": 90.2,
+      "status": "provisional",
+      "sourceId": "reuters",
+      "capturedAt": "2027-01-01T09:16:00+05:30",
+      "note": "Reuters reported Brent at $90.20/barrel, up about 7%, at its 09:16 IST market snapshot. No baseline is inferred from the percentage move. INR equivalent unavailable — no contemporaneous verified FX rate matched to this observation."
+    },
+    {
+      "label": "US 10-year Treasury yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineLabel": "Comparable prior yield unavailable",
+      "baselineAt": null,
+      "latest": 5.2,
+      "status": "estimate",
+      "sourceId": "global",
+      "capturedAt": "2027-01-01T08:30:00+05:30",
+      "note": "Indicative reported level around 5.20% in a market summary updated 08:30 IST; exact Treasury observation time and comparable prior yield not supplied. Not an official intraday Treasury close."
+    },
+    {
+      "label": "USD/INR",
+      "scope": "historical",
+      "unit": "INR per USD",
+      "baseline": null,
+      "baselineLabel": "",
+      "baselineAt": null,
+      "latest": 93.53,
+      "status": "stale",
+      "sourceId": "fx",
+      "capturedAt": "2026-12-31T20:45:00+05:30",
+      "note": "Last available indicative FX observation shown as 93.53 INR/USD; the provider's underlying quote time is not independently confirmed. Not an RBI/FBIL reference rate and not treated as a current live spot quote."
+    },
+    {
+      "label": "Nifty 50 trailing 3-month return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineLabel": "",
+      "baselineAt": null,
+      "latest": 12.68,
+      "status": "stale",
+      "sourceId": "returns",
+      "capturedAt": "2027-01-01T09:06:00+05:30",
+      "note": "Provider-reported trailing price return as displayed at 09:06 IST. Not independently recomputed; source methodology and exact start-date close are not exposed in the retrieved snapshot."
+    },
+    {
+      "label": "Nifty 50 trailing 6-month return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineLabel": "",
+      "baselineAt": null,
+      "latest": 5.25,
+      "status": "stale",
+      "sourceId": "returns",
+      "capturedAt": "2027-01-01T09:06:00+05:30",
+      "note": "Provider-reported trailing price return as displayed at 09:06 IST; not independently recomputed."
+    },
+    {
+      "label": "Nifty 50 trailing 1-year return",
+      "scope": "historical",
+      "unit": "%",
+      "baseline": null,
+      "baselineLabel": "",
+      "baselineAt": null,
+      "latest": -3.37,
+      "status": "stale",
+      "sourceId": "returns",
+      "capturedAt": "2027-01-01T09:06:00+05:30",
+      "note": "Provider-reported trailing price return as displayed at 09:06 IST; not independently recomputed."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-open",
+      "status": "provisional",
+      "asOf": "2027-01-01T09:18:06+05:30",
+      "title": "Index opening reaction",
+      "body": "Nifty 50: previous close 25,309.90; open 25,206.30; latest 25,186.00 at 09:18:06 IST (-123.90, -0.49%). Sensex: previous close 82,249.18; open 82,051.02; latest 81,942.70 (-306.48, -0.37%). Bank Nifty: previous close 62,959.55; open 62,603.45; latest 62,561.60 (-397.95, -0.63%). Reuters' separate 09:16 IST snapshot showed Nifty 25,173.75 (-0.53%) and Sensex 81,895.29 (-0.43%); quotes are asynchronous.",
+      "sourceIds": [
+        "midcap",
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sectors",
+      "status": "provisional",
+      "asOf": "2027-01-01T09:18:06+05:30",
+      "title": "Sector moves",
+      "body": "Reuters reported all 16 major sectors declining at the open. Small-cap shares were down 0.7% and mid-caps 0.5% in its 09:16 IST snapshot. Reliable timestamped sector-by-sector percentage moves were not retrieved; no sector ranking is asserted.",
+      "sourceIds": [
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "unavailable",
+      "asOf": "2027-01-01T09:18:06+05:30",
+      "title": "Nifty constituent contributors and detractors",
+      "body": "Current-session constituent index-point contributions were not independently verified by the cutoff. Stock percentage moves and index-point contributions are different measures; no attribution figures are supplied.",
+      "sourceIds": [
+        "reuters",
+        "midcap"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth-bank-nifty",
+      "status": "provisional",
+      "asOf": "2027-01-01T09:18:06+05:30",
+      "title": "Breadth and banking",
+      "body": "A 09:11 IST Economic Times snapshot showed 11 advances and 39 declines in the Nifty 50. Bank Nifty was down 0.63% at 09:18:06 IST. Reuters reported all 16 major sectors lower at the open. Breadth is weak despite the index decline remaining below 1%.",
+      "sourceIds": [
+        "etlive",
+        "midcap",
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2027-01-01T09:18:06+05:30",
+      "title": "Cross-asset pulse",
+      "body": "Brent crude was reported at $90.20/barrel, up about 7%, at Reuters' 09:16 IST snapshot; no comparable prior settlement is inserted. USD/INR 93.53 is a last-available indicative value with quote time caveat, not RBI reference. India VIX 13.37 is the 31 Dec close, not today's live reading. US 10-year yield around 5.20% is an indicative earlier report; natural gas, gold, silver and India 10-year G-sec comparable observations are unavailable. INR equivalent for Brent unavailable without a matched contemporaneous FX rate.",
+      "sourceIds": [
+        "reuters",
+        "fx",
+        "vix",
+        "global"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2027-01-01T09:18:06+05:30",
+      "title": "Probable News / Market Drivers",
+      "body": "1) HIGH — Iran-war escalation and crude: Reuters' 1 Jan report, published before the open and updated with a 09:16 IST market snapshot, says Brent reached $90.20/barrel, about +7%, after US security officials met on Iran and Tehran warned it was prepared for renewed all-out warfare. Confirmed: the reported official statements/meeting and oil-price jump. Uncertain: further military action and duration of any supply/shipping disruption. India channel: crude/import bill → INR and inflation/current account → oil-sensitive margins and rate expectations. Likely negative, intraday to medium-term. Confirm/invalidate with Brent persistence, shipping/freight insurance, USD/INR and fuel/energy spreads. 2) MEDIUM — US equities and Treasury yields: US indices ended 31 Dec lower for a fourth consecutive session; reported S&P 500 -0.90%, Nasdaq -0.96%, Dow -0.88%, while US 10-year yield was indicated near 5.20%. Global risk aversion may pressure Indian valuations and FPI appetite; India-specific earnings and domestic flows can offset. Confirm with global yields, dollar, FPI cash flows and Indian breadth. 3) MEDIUM — Year-end/holiday liquidity: US and several Asian exchanges are closed on 1 Jan, reducing fresh regional price discovery and potentially amplifying moves in thinner liquidity. Confirm through turnover, bid-ask spreads and breadth; do not infer a causal index effect from holiday status alone. 4) WATCHLIST — Domestic company announcements: L&T completed transfer of its data-centre/cloud services business to Vyoma.AI for ₹1,275 crore; this is a company-specific transaction and may affect L&T's portfolio/capital allocation, but broader index impact is unproven. Verify company filing and any subsequent guidance. Observed market reaction: Reuters reports Indian benchmarks opened lower and all 16 major sectors declined; geopolitical oil concerns are a plausible contributor, not proven sole cause.",
+      "sourceIds": [
+        "reuters",
+        "global",
+        "fe",
+        "company"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2027-01-01T09:18:06+05:30",
+      "title": "What to watch during the session",
+      "body": "Track whether Nifty can reclaim its opening level and whether breadth improves from the 11-advance/39-decline snapshot; monitor Bank Nifty relative performance, Brent persistence above $90, USD/INR and any verified institutional-flow update. Watch whether the oil move broadens into inflation-sensitive sectors. Avoid treating the early quote as a full-day trend.",
+      "sourceIds": [
+        "midcap",
+        "etlive",
+        "reuters",
+        "fx"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "provisional",
+      "asOf": "2027-01-01T09:18:06+05:30",
+      "title": "Trailing performance",
+      "body": "Nifty 50 provider snapshot at 09:06 IST reports trailing 3-month +12.68%, 6-month +5.25% and 1-year -3.37%. These are provider-reported price returns and have not been independently recomputed. Comparable Sensex and Bank Nifty trailing returns are unavailable in the retrieved sources.",
+      "sourceIds": [
+        "returns"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nse2027",
+      "name": "NSE 2027 capital-market trading holiday circular 173/2026",
+      "url": "https://archives.nseindia.com/content/circulars/CMTR78111.pdf",
+      "accessedAt": "2027-01-01T09:41:00+05:30"
+    },
+    {
+      "id": "midcap",
+      "name": "MidCap Doctor — Indian Market snapshot, Dhan/NSE",
+      "url": "https://www.midcapdoctor.com/markets/india",
+      "accessedAt": "2027-01-01T09:41:00+05:30"
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters — Indian shares open lower as Middle East worries push oil above $90",
+      "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+      "accessedAt": "2027-01-01T09:41:00+05:30"
+    },
+    {
+      "id": "etlive",
+      "name": "Economic Times — live market indices and breadth snapshot",
+      "url": "https://economictimes.indiatimes.com/markets/live-coverage?curpg=22&from=mdr%5C",
+      "accessedAt": "2027-01-01T09:41:00+05:30"
+    },
+    {
+      "id": "vix",
+      "name": "Upstox — India VIX historical close",
+      "url": "https://upstox.com/indices/india-vix-share-price/",
+      "accessedAt": "2027-01-01T09:41:00+05:30"
+    },
+    {
+      "id": "fx",
+      "name": "Investing.com — USD/INR historical data",
+      "url": "https://www.investing.com/currencies/usd-inr-historical-data",
+      "accessedAt": "2027-01-01T09:41:00+05:30"
+    },
+    {
+      "id": "global",
+      "name": "StockLearn — global market and cross-asset summary",
+      "url": "https://clustermicro.com/news/markets/",
+      "accessedAt": "2027-01-01T09:41:00+05:30"
+    },
+    {
+      "id": "fe",
+      "name": "Financial Express — Indian market live updates, 1 January 2027",
+      "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-us-markets-nikkei-kospi-nasdaq-dow-jones-crude-oil-rupee-fii-dii-stock-market-outlook-stocks-to-watch-4423493/",
+      "accessedAt": "2027-01-01T09:41:00+05:30"
+    },
+    {
+      "id": "company",
+      "name": "Moneycontrol — market live updates, 1 January 2027",
+      "url": "https://www.moneycontrol.com/news/business/markets/gift-nifty-down-150-pts-sensex-nifty-may-open-on-a-weak-note-brent-crude-surges-7-wall-street-slides-14114800.html",
+      "accessedAt": "2027-01-01T09:41:00+05:30"
+    },
+    {
+      "id": "returns",
+      "name": "Economic Times — Nifty 50 returns snapshot",
+      "url": "https://economictimes.indiatimes.com/markets/indices/nifty-50?ncode=1fd06924e46bd164a56e6d9daa65a888",
+      "accessedAt": "2027-01-01T09:41:00+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Nifty 50 / Indian equities",
+      "status": "estimate",
+      "outlook": "Base case: volatile consolidation while markets assess crude, currency stability, earnings and foreign flows; domestic flows may cushion drawdowns.",
+      "confidence": "low",
+      "alternative": "Bull case if crude retraces and earnings breadth improves; bear case if geopolitical premium persists, INR weakens and yields rise.",
+      "confirmation": "Brent eases, USD/INR stabilises, breadth and earnings revisions improve, and FPI selling moderates.",
+      "invalidation": "Sustained crude above $90, renewed currency stress, rising yields and broad earnings downgrades.",
+      "sourceIds": [
+        "reuters",
+        "fx",
+        "global"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Nifty 50 / Indian equities",
+      "status": "estimate",
+      "outlook": "Base case: earnings and domestic demand determine direction; valuation support depends on inflation and funding conditions.",
+      "confidence": "low",
+      "alternative": "Bull case from disinflation and stronger profit growth; bear case from prolonged energy shock and capital outflows.",
+      "confirmation": "Lower energy costs, stable currency, improving credit and earnings growth, wider market participation.",
+      "invalidation": "Persistent imported inflation, weaker margins, tighter financial conditions and contracting breadth.",
+      "sourceIds": [
+        "reuters",
+        "global",
+        "fe"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Nifty 50 / Indian equities",
+      "status": "estimate",
+      "outlook": "Base case: conditional moderate upside if domestic earnings growth normalises and external shocks fade; no numerical target is asserted.",
+      "confidence": "low",
+      "alternative": "Bull case if capex/productivity and earnings accelerate; bear case if geopolitical disruption, global rates or currency stress remain persistent.",
+      "confirmation": "Sustained earnings upgrades, investment activity, stable INR, improving breadth and lower risk premia.",
+      "invalidation": "Earnings downgrades, renewed oil shock, sustained FPI outflows and deterioration in macro stability.",
+      "sourceIds": [
+        "reuters",
+        "global",
+        "fe"
+      ]
+    }
+  ]
+}
