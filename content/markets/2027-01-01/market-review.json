@@ -1,0 +1,587 @@
+{
+  "type": "market-review",
+  "date": "2027-01-01",
+  "title": "The Market Review — India Equities, Macro & Cross-Asset Intelligence",
+  "asOf": "2027-01-01T17:50:00+05:30",
+  "generatedAt": "2027-01-02T18:02:26+05:30",
+  "provisional": true,
+  "session": {
+    "status": "open",
+    "note": "Latest available prior-session report. Friday 1 January 2027 was an Indian cash trading session; the session is completed. Saturday 2 January is a weekend/no-session day, so this report retains the true 1 January market date and does not represent Saturday prices.",
+    "calendarSourceId": "calendar",
+    "checkedAt": "2027-01-02T18:02:26+05:30"
+  },
+  "conclusion": "Latest available Indian session: 1 January 2027. Nifty 50 closed 0.14% lower and Sensex 0.12% lower after recovering much of their intraday decline. The principal risk channel was the reported sharp rise in Brent amid West Asia/Iran tensions, with a weaker rupee and hawkish Federal Reserve minutes adding to caution. The close was modestly negative, not evidence by itself of a new downtrend. Near-term risk is elevated because oil, currency and global rates can affect India's import bill, inflation expectations, margins and foreign flows. This is a prior-session fallback prepared on Saturday 2 January; no Indian equity observations are represented as Saturday data.",
+  "metrics": [
+    {
+      "label": "Nifty 50 close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 25309.9,
+      "baselineLabel": "31 Dec 2026 close",
+      "baselineAt": "2026-12-31T15:30:00+05:30",
+      "latest": 25275.5,
+      "status": "provisional",
+      "sourceId": "bs",
+      "capturedAt": "2027-01-01T15:30:00+05:30",
+      "note": "1 Jan close, secondary-source observation. Previous close is the comparable 31 Dec close. Exchange-native bhavcopy not independently retrieved; Reuters and Financial Express corroborate the reported close and percentage move."
+    },
+    {
+      "label": "Sensex close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 82249.19,
+      "baselineLabel": "31 Dec 2026 close",
+      "baselineAt": "2026-12-31T15:30:00+05:30",
+      "latest": 82154.55,
+      "status": "provisional",
+      "sourceId": "bs",
+      "capturedAt": "2027-01-01T15:30:00+05:30",
+      "note": "1 Jan close, secondary-source observation. Previous close is the comparable 31 Dec close. BSE native bhavcopy not independently retrieved; Reuters and Financial Express corroborate the reported close."
+    },
+    {
+      "label": "Bank Nifty close",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": null,
+      "baselineLabel": "matched exchange close unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "marketdata",
+      "capturedAt": "2027-01-02T18:02:26+05:30",
+      "note": "Conflicting secondary snapshots for the 1 Jan Bank Nifty close were found. No exchange-native matched close/baseline was retrieved; no numeric value or change is asserted. capturedAt is retrieval time, not an observation."
+    },
+    {
+      "label": "USD/INR spot",
+      "scope": "global",
+      "unit": "INR per USD",
+      "baseline": 93.46,
+      "baselineLabel": "31 Dec reported spot close",
+      "baselineAt": "2026-12-31T15:30:00+05:30",
+      "latest": 93.5525,
+      "status": "provisional",
+      "sourceId": "et",
+      "capturedAt": "2027-01-01T15:30:00+05:30",
+      "note": "Reported spot at 15:30 IST on 1 Jan; not the FBIL reference rate. Reuters separately described the rupee close as near 93.55/USD. Change is approximately +0.0925 INR per USD (+0.10%)."
+    },
+    {
+      "label": "Brent crude",
+      "scope": "global",
+      "unit": "USD/barrel",
+      "baseline": null,
+      "baselineLabel": "matched prior settlement unavailable",
+      "baselineAt": null,
+      "latest": 90.2,
+      "status": "provisional",
+      "sourceId": "reuters",
+      "capturedAt": "2027-01-01T17:45:00+05:30",
+      "note": "Reuters reported Brent around US$90.20/barrel and a 7% rise amid Iran-war tensions. Exact contract/settlement and independently observed matched baseline were not established; no delta is calculated. INR equivalent unavailable — no verified matched FX/contract conversion."
+    },
+    {
+      "label": "India VIX",
+      "scope": "india-session",
+      "unit": "index points",
+      "baseline": 13.37,
+      "baselineLabel": "31 Dec 2026 close",
+      "baselineAt": "2026-12-31T15:30:00+05:30",
+      "latest": 13.28,
+      "status": "provisional",
+      "sourceId": "marketdata",
+      "capturedAt": "2027-01-01T15:30:00+05:30",
+      "note": "Secondary market-data snapshot reports 13.28 versus 13.37 previous close (-0.09, approximately -0.67%). NSE-native end-of-day file not independently retrieved."
+    },
+    {
+      "label": "India 10Y government bond yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineLabel": "matched benchmark observation unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "marketdata",
+      "capturedAt": "2027-01-02T18:02:26+05:30",
+      "note": "No matched FBIL/RBI/CCIL benchmark observation and independent fallback were established for the cutoff. capturedAt is source-attempt time, not a market observation."
+    },
+    {
+      "label": "US Treasury 10Y yield",
+      "scope": "global",
+      "unit": "%",
+      "baseline": null,
+      "baselineLabel": "matched observation unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "fed",
+      "capturedAt": "2027-01-02T18:02:26+05:30",
+      "note": "No matched official curve observation was retrieved for the report cutoff; US cash markets were closed for New Year. capturedAt is retrieval time, not a yield observation."
+    },
+    {
+      "label": "Henry Hub natural gas",
+      "scope": "global",
+      "unit": "USD/MMBtu",
+      "baseline": null,
+      "baselineLabel": "matched contract baseline unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "marketdata",
+      "capturedAt": "2027-01-02T18:02:26+05:30",
+      "note": "No matched contract/settlement was established. capturedAt is retrieval time, not a market observation."
+    },
+    {
+      "label": "Gold benchmark",
+      "scope": "global",
+      "unit": "USD/troy ounce",
+      "baseline": null,
+      "baselineLabel": "matched benchmark unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "marketdata",
+      "capturedAt": "2027-01-02T18:02:26+05:30",
+      "note": "No matched benchmark/observation was established; INR equivalent unavailable. capturedAt is retrieval time, not a market observation."
+    },
+    {
+      "label": "Silver benchmark",
+      "scope": "global",
+      "unit": "USD/troy ounce",
+      "baseline": null,
+      "baselineLabel": "matched benchmark unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "marketdata",
+      "capturedAt": "2027-01-02T18:02:26+05:30",
+      "note": "No matched benchmark/observation was established; INR equivalent unavailable. capturedAt is retrieval time, not a market observation."
+    },
+    {
+      "label": "Indian corporate credit spread",
+      "scope": "global",
+      "unit": "basis points",
+      "baseline": null,
+      "baselineLabel": "matched rating/tenor unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "marketdata",
+      "capturedAt": "2027-01-02T18:02:26+05:30",
+      "note": "No matched rating, tenor and government benchmark series established. capturedAt is retrieval time, not a spread observation."
+    },
+    {
+      "label": "RBI banking-system liquidity",
+      "scope": "global",
+      "unit": "INR crore",
+      "baseline": null,
+      "baselineLabel": "same-date RBI measure unavailable",
+      "baselineAt": null,
+      "latest": null,
+      "status": "unavailable",
+      "sourceId": "rbi",
+      "capturedAt": "2027-01-02T18:02:26+05:30",
+      "note": "No same-date RBI liquidity observation verified for the cutoff. capturedAt is retrieval time, not a liquidity observation."
+    }
+  ],
+  "sections": [
+    {
+      "kind": "fact",
+      "topic": "index-closes",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Indian equity snapshot — 1 January close",
+      "body": "Nifty 50: 25,275.50 versus 25,309.90 on 31 Dec, -34.40 points (-0.14%). Sensex: 82,154.55 versus 82,249.19, -94.64 points (-0.12%). Nifty opened at 25,206.30 and traded 25,138.80–25,339.95. Sensex opened at 82,051.02 and traded 81,782.66–82,373.70. Bank Nifty close is omitted because secondary sources conflicted and an exchange-native matched observation was not retrieved. These are 1 Jan observations, not 2 Jan prices.",
+      "sourceIds": [
+        "bs",
+        "reuters",
+        "fe",
+        "marketdata"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "breadth",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Market breadth and participation",
+      "body": "Financial Express reported BSE breadth of 2,648 advances and 1,681 declines. Upstox reported 21 Nifty 50 gainers and 28 decliners. Nifty Midcap 100 fell 0.12%; Nifty Smallcap 100 rose 0.07%. These are different universes and must not be combined into one breadth ratio. New highs/lows, verified total turnover and reliable derivatives positioning were unavailable. The BSE breadth snapshot suggests participation was better outside the largest index constituents, but this needs exchange-file confirmation.",
+      "sourceIds": [
+        "fe",
+        "upstox",
+        "marketdata"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "sector-rotation",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Sector rotation and stock moves",
+      "body": "Reports identify PSU banks and oil & gas among weak areas, while auto and FMCG provided relative support. Eicher Motors rose about 4.3% after reported December motorcycle sales growth of 46% year-on-year. SBI Life fell about 2.7%, Adani Ports 2.2% and Cipla 1.7%. These are individual stock percentage moves, not index-point contributions. Verified constituent-level index-point attribution and a complete official sector-index return table were unavailable.",
+      "sourceIds": [
+        "reuters",
+        "bs",
+        "upstox"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "attribution",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Index attribution versus stock returns",
+      "body": "The reported stock moves above are percentage returns only. No verified NSE/BSE constituent contribution file was retrieved, so index-point contributors and detractors are not asserted. The mild headline-index decline alongside negative Nifty 50 breadth and mixed broader indices indicates that index direction alone understates dispersion.",
+      "sourceIds": [
+        "reuters",
+        "bs",
+        "upstox"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "institutional-flows",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Institutional flows and positioning",
+      "body": "Financial Express reported provisional 1 Jan cash-market net sales of ₹683.65 crore by FIIs and ₹1,215.61 crore by DIIs. Treat these as reported provisional exchange-flow figures, not final depository-confirmed flows. Derivatives positioning was not verified. One session does not establish a durable flow trend.",
+      "sourceIds": [
+        "fe",
+        "marketdata"
+      ]
+    },
+    {
+      "kind": "estimate",
+      "topic": "company-deep-dive",
+      "status": "unavailable",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Company / earnings deep dive — deferred",
+      "body": "A complete rotating company study is unavailable in this publication. Eicher Motors' reported 46% year-on-year December motorcycle sales growth is a watch item, but a defensible business and valuation study requires current filings, segment margins, cash-flow conversion, balance-sheet data, peer multiples and management commentary. No fair value is estimated without those inputs.",
+      "sourceIds": [
+        "reuters",
+        "upstox"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "philosophy-fit",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Investment philosophy assessment",
+      "body": "No company is rated as a buy or rejected on the basis of a one-month sales headline. A quality-and-value assessment should require durable competitive advantage, cash conversion, sensible capital allocation, balance-sheet resilience and a valuation that allows for downside. The company study is deferred rather than filled with unsupported multiples.",
+      "sourceIds": [
+        "reuters",
+        "upstox"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "cross-assets",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Cross-asset dashboard and data gaps",
+      "body": "Reported observations: Brent around US$90.20/barrel, with Reuters reporting a 7% rise but no matched prior settlement; USD/INR spot around 93.5525 versus 93.46 on 31 Dec; India VIX 13.28 versus 13.37. No verified matched data for natural gas, gold, silver, Indian G-sec yields, corporate credit spreads, banking liquidity or US Treasury yields. Foreign currency values are retained in source units; INR commodity equivalence is unavailable without matched FX and contract data.",
+      "sourceIds": [
+        "reuters",
+        "et",
+        "marketdata",
+        "fed",
+        "rbi"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "indices-volatility",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Equity volatility",
+      "body": "A secondary market-data snapshot reports India VIX at 13.28, down 0.09 points from 13.37 on 31 Dec. This is a volatility index reading, not a directional forecast. NSE-native EOD confirmation was not retrieved.",
+      "sourceIds": [
+        "marketdata"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "currency-flows",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Currency and foreign-flow channel",
+      "body": "USD/INR spot was reported at 93.5525 at 15:30 IST on 1 Jan versus 93.46 on 31 Dec, about +0.10% in INR per USD. This is a spot quote, not FBIL reference. Provisional cash-market FII selling was reported at ₹683.65 crore. Currency weakness can raise imported input costs and reduce foreign-currency returns, but the daily relationship with FPI flows is not mechanical.",
+      "sourceIds": [
+        "et",
+        "fe",
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "commodities",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Energy and commodity transmission",
+      "body": "Reuters reported Brent near US$90.20/barrel, up 7%, amid Iran-war tensions. Exact contract and matched prior settlement were not available, so no absolute or percentage delta is calculated here beyond the source's reported move. INR equivalent unavailable. Natural gas, gold, silver and industrial-metal matched observations were unavailable. Higher crude, if sustained, can increase India's import bill and pressure transport, aviation, paints, tyres, chemicals and OMC margins, subject to pass-through and inventory lags.",
+      "sourceIds": [
+        "reuters",
+        "fe"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "india-rates-liquidity",
+      "status": "unavailable",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Indian rates and banking liquidity",
+      "body": "Matched India 10-year benchmark yield, corporate credit spreads and RBI banking-system liquidity observations were not verified. No numerical changes are asserted. A government-yield move and a corporate-spread move are distinct risks and require matched tenor/credit-quality comparisons.",
+      "sourceIds": [
+        "rbi",
+        "marketdata"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "us-rates-policy",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "US rates and policy",
+      "body": "Reuters reported that December Federal Reserve minutes were interpreted as hawkish, with policymakers favouring further rate hikes in 2027. A matched US Treasury 10-year observation was unavailable and US cash markets were closed for New Year. The policy signal can support the dollar and global discount rates, but market pricing and subsequent data may differ from minutes-based interpretation.",
+      "sourceIds": [
+        "reuters",
+        "fed"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "credit-spreads",
+      "status": "unavailable",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Credit spreads",
+      "body": "Indian and global credit-spread observations are unavailable because matched rating, tenor and benchmark series were not retrieved. No spread direction is inferred from equity or government-bond moves.",
+      "sourceIds": [
+        "marketdata",
+        "rbi"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "causal-channels",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Transmission analysis",
+      "body": "A sustained oil rise can widen India's import bill and current-account pressure, weaken INR, lift fuel and freight costs and eventually affect inflation, margins and rate expectations. Currency depreciation raises rupee costs of imported energy and equipment, while some exporters may gain on translation subject to hedging and imported inputs. Higher global yields can raise discount rates and compete with emerging-market assets, potentially affecting FPI demand. These channels operate with lags and can be offset by policy, hedges, inventories, domestic demand and earnings resilience; the day's index decline cannot be attributed to one headline alone.",
+      "sourceIds": [
+        "reuters",
+        "et",
+        "fed"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "yield-vs-price",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Bond price versus yield",
+      "body": "For a fixed stream of coupon and principal payments, a higher required market yield generally lowers the bond's present value and price; a lower yield generally raises price. Duration governs sensitivity. Corporate spreads may widen even when government yields fall, so benchmark-rate risk and credit risk must be evaluated separately.",
+      "sourceIds": [
+        "rbi",
+        "fed"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "historical-returns",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Historical performance",
+      "body": "ICRA Analytics/MFI360's 1 Jan Daily Dossier reports calendar-2026 returns: Nifty 50 -3.14%, Sensex -3.49%, Nifty 100 -2.05% and Nifty 200 -1.57%. These are calendar-year returns, not trailing 3M or 6M. Reuters reported weekly small-cap performance of -2.1% and midcap -0.1%. Matched trailing 3M/6M/1Y sector and cross-asset series are unavailable; yields, spreads and VIX would be changes in levels, not investment returns.",
+      "sourceIds": [
+        "icra",
+        "reuters"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "corporate-developments",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Corporate and earnings developments",
+      "body": "Eicher Motors' December motorcycle sales were reported up 46% year-on-year. Financial Express reported Maruti Suzuki December total sales of 176,153 units, down 19.1% year-on-year, with a supplier-plant fire disrupting component supply; exports rose 45% to 37,332 units. These operating indicators require confirmation from company releases and should not be converted directly into earnings forecasts without mix, inventory and margin context.",
+      "sourceIds": [
+        "reuters",
+        "fe"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "catalysts",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Probable News / Market Drivers",
+      "body": "1) West Asia/Iran escalation and oil: event reported 1 Jan; Reuters publication 1 Jan (article timestamp not exposed in retrieved snippet). Confirmed: Reuters reported Brent near US$90.20/barrel, up 7%, amid Iran-war tensions. Uncertain: duration, physical supply disruption and shipping impact. India channel: crude/LPG/LNG and freight → import bill/INR/inflation → OMC, aviation, paints, tyres, chemicals and rate expectations. Direction: negative if sustained; near-term; HIGH significance due to India's energy-import exposure. Confirm/invalidate: matched ICE Brent settlements, freight/insurance, INR, refinery margins and fuel pass-through. Alternative: thin holiday liquidity may exaggerate price response. 2) Fed minutes: event is the December 2026 FOMC minutes, discussed in Reuters' 1 Jan coverage. Confirmed: Reuters characterised the minutes as hawkish; uncertain: actual 2027 policy path and incoming data. India channel: US yields/dollar → valuation discount rates and FPI appetite. Direction: mixed-to-negative; near/medium term; MEDIUM significance. Confirm/invalidate: US Treasury curve, dollar index, Fed-funds pricing and FPI flows after markets reopen. 3) Auto demand and supply signals: December sales reported around 1 Jan. Eicher motorcycle sales +46% YoY; Maruti total sales reportedly -19.1% YoY with supplier disruption, exports +45%. Confirmed as media-reported company data; company-level release verification not completed. India channel: demand, component availability, production and dealer inventory → auto OEM/component earnings. Direction: mixed; medium term; WATCHLIST. Confirm/invalidate: company sales releases, dispatch/retail split, production normalisation, inventory and margins. These events are plausible drivers, not proof of causation for the day's index move.",
+      "sourceIds": [
+        "reuters",
+        "fe",
+        "fed"
+      ]
+    },
+    {
+      "kind": "fact",
+      "topic": "macro-calendar",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Macro, policy and event calendar",
+      "body": "Saturday 2 Jan and Sunday 3 Jan are weekend no-session days for Indian cash equities. The next expected cash session is Monday 4 Jan, subject to NSE/BSE calendar confirmation. Major overseas markets were closed for New Year on 1 Jan; monitor reopening price discovery, oil, FX, US rates, domestic macro releases and company sales/earnings announcements. Exact upcoming release dates not verified in this report.",
+      "sourceIds": [
+        "calendar",
+        "reuters",
+        "fed"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "valuation-regime",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Valuation and market regime",
+      "body": "A matched current forward P/E, earnings-yield and broad-market valuation dataset was not retrieved. A negative calendar-year return does not by itself establish undervaluation. The session is best described as cautious and externally sensitive, with a modest benchmark decline, mixed broader participation and material energy/currency risk. Constituent-level opportunities require company-specific earnings and valuation work.",
+      "sourceIds": [
+        "icra",
+        "reuters"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "scenarios",
+      "status": "estimate",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Conditional 3-, 6- and 12-month scenarios",
+      "body": "Judgment, not forecast certainty. 3M base: volatile consolidation while oil, INR and earnings compete; bull: geopolitical premium fades and breadth/flows improve; bear: energy shock and hawkish global rates persist. 6M base: earnings and RBI/fiscal policy dominate; bull: disinflation and capex broaden profits; bear: imported inflation and margin pressure persist. 12M base: earnings growth versus valuation normalisation; bull: broad profit growth and stable currency; bear: sustained energy disruption or global slowdown. Confidence low. No index targets are given without a defensible valuation anchor. Confirmation: breadth, earnings revisions, INR, matched crude settlements, yields, spreads and FPI flows. Invalidation: durable broad earnings/breadth recovery or persistent currency/credit stress and earnings downgrades.",
+      "sourceIds": [
+        "reuters",
+        "fed",
+        "icra"
+      ]
+    },
+    {
+      "kind": "interpretation",
+      "topic": "watchlist",
+      "status": "provisional",
+      "asOf": "2027-01-01T17:50:00+05:30",
+      "title": "Next-session watchlist and learning notes",
+      "body": "Next expected Indian session: Monday 4 Jan 2027. Monitor the 1 Jan Nifty close 25,275.50 and its intraday range 25,138.80–25,339.95 as reference observations, not guaranteed support/resistance; watch Brent, USD/INR, global rates after reopening, FPI/DII flows, PSU banks, OMCs, auto dispatches and breadth. VIX is option-implied volatility, not direction; breadth measures participation; credit spread is corporate yield minus a comparable government yield; bond prices generally move inversely to yields.",
+      "sourceIds": [
+        "reuters",
+        "fe",
+        "calendar"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reuters",
+      "name": "Reuters — Indian shares end first session subdued as oil and Fed weigh",
+      "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/",
+      "accessedAt": "2027-01-02T18:02:26+05:30"
+    },
+    {
+      "id": "bs",
+      "name": "Business Standard — 1 January 2027 market close",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-january-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-cupid-share-price-today-127010100063_1.html",
+      "accessedAt": "2027-01-02T18:02:26+05:30"
+    },
+    {
+      "id": "fe",
+      "name": "Financial Express — 1 January market close, breadth and institutional flows",
+      "url": "https://www.financialexpress.com/market/indices-start-new-year-on-a-cautious-note-4423987/",
+      "accessedAt": "2027-01-02T18:02:26+05:30"
+    },
+    {
+      "id": "et",
+      "name": "Economic Times — 1 January market close and USD/INR spot snapshot",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms",
+      "accessedAt": "2027-01-02T18:02:26+05:30"
+    },
+    {
+      "id": "upstox",
+      "name": "Upstox — 1 January close and individual stock returns",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-sensex-end-lower-on-first-trading-day-of-2027-eicher-motors-gains-4-2-after-strong-december-sales/article-205947/",
+      "accessedAt": "2027-01-02T18:02:26+05:30"
+    },
+    {
+      "id": "marketdata",
+      "name": "Research & Invest — 1 January market snapshot and breadth",
+      "url": "https://researchandinvest.com/share-market-today",
+      "accessedAt": "2027-01-02T18:02:26+05:30"
+    },
+    {
+      "id": "icra",
+      "name": "ICRA Analytics / MFI360 — Daily Dossier dated 1 January 2027",
+      "url": "https://www.mutualfundindia.com/Images/Research/latestreport/LatestDailyDossier.pdf",
+      "accessedAt": "2027-01-02T18:02:26+05:30"
+    },
+    {
+      "id": "fed",
+      "name": "Federal Reserve — December 2026 FOMC calendar and minutes context",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "accessedAt": "2027-01-02T18:02:26+05:30"
+    },
+    {
+      "id": "rbi",
+      "name": "Reserve Bank of India — liquidity and financial-market data portal",
+      "url": "https://www.rbi.org.in/",
+      "accessedAt": "2027-01-02T18:02:26+05:30"
+    },
+    {
+      "id": "calendar",
+      "name": "NSE India — official trading holidays calendar",
+      "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+      "accessedAt": "2027-01-02T18:02:26+05:30"
+    }
+  ],
+  "scenarios": [
+    {
+      "horizon": "3M",
+      "subject": "Indian equities and cross-assets",
+      "status": "estimate",
+      "outlook": "Base: volatile consolidation as oil, INR and earnings compete; bull: geopolitical premium eases and breadth/flows improve; bear: sustained energy shock and hawkish global rates pressure margins and valuations.",
+      "confidence": "low",
+      "alternative": "A faster disinflation/earnings recovery or a more severe geopolitical disruption could overwhelm the base case.",
+      "confirmation": "Breadth, earnings revisions, matched Brent settlements, USD/INR, yields, credit spreads and FPI flows after global markets reopen.",
+      "invalidation": "Durable broad earnings and breadth recovery invalidates the cautious base; persistent currency stress and earnings downgrades invalidate the bull case.",
+      "sourceIds": [
+        "reuters",
+        "fed",
+        "icra"
+      ]
+    },
+    {
+      "horizon": "6M",
+      "subject": "Indian equities and cross-assets",
+      "status": "estimate",
+      "outlook": "Base: earnings delivery and RBI/fiscal policy dominate; bull: disinflation and capex broaden profit growth; bear: imported inflation and margin compression persist.",
+      "confidence": "low",
+      "alternative": "Policy support or faster supply normalisation could cushion the energy shock; a deeper global slowdown could worsen it.",
+      "confirmation": "Quarterly earnings, inflation, current account, currency, domestic yields, liquidity and institutional flows.",
+      "invalidation": "Broad earnings acceleration and improving breadth invalidate the bear case; persistent inflation and earnings downgrades invalidate the bull case.",
+      "sourceIds": [
+        "reuters",
+        "fed",
+        "rbi"
+      ]
+    },
+    {
+      "horizon": "12M",
+      "subject": "Indian equities and cross-assets",
+      "status": "estimate",
+      "outlook": "Base: earnings growth competes with valuation normalisation; bull: broad profit growth and currency stability; bear: prolonged energy disruption or global slowdown weighs on growth and multiples.",
+      "confidence": "low",
+      "alternative": "Domestic investment and consumption may prove more resilient than external shocks imply, or external shocks may last longer than expected.",
+      "confirmation": "Earnings growth, valuation versus history, breadth, INR, crude, yields, credit spreads and FPI allocation.",
+      "invalidation": "Sustained broad-based earnings and cash-flow growth invalidates the bear case; persistent macro deterioration and valuation de-rating invalidate the bull case.",
+      "sourceIds": [
+        "reuters",
+        "fed",
+        "icra"
+      ]
+    }
+  ],
+  "revisions": []
+}
